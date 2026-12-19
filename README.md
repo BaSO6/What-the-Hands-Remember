@@ -4,6 +4,8 @@
 
 ## 当前研究路线
 
+- [已知目标纠正与 31 个漏救目标的逐例复核](Robot/outputs/Recovery_Transfer/README_ZH.md) — 含复算代码、历史事件表和物理分支标签。这里的新增实验单独归档，未纳入早期发布时的静态文件清单。
+
 - [研究路线与证据（中文研究文档）](Robot/outputs/What_the_Hands_Remember_研究路线与证据.docx)
 - [已知目标的一次纠正 P0](Robot/outputs/Recovery_Witness_P0/README_ZH.md) — 三杯仿真、真实动力学分支、状态和 RGB 消融、未知未来请求。冻结门槛未通过。
 - [Branch B 盲读记忆与回位](Robot/outputs/BranchB/README_ZH.md) — DROID 人写描述、视觉历史和姿态绑定、强基线、交互结果及动力学审计。

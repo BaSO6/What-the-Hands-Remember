@@ -1,0 +1,21 @@
+{
+  "author":"Codex, assistant-authored natural-language paraphrases; not independently human-authored",
+  "scope":"The exact target slot is supplied separately. One correction; stable lift without disturbing the other cups. All phrases use the same physical predicate.",
+  "dev":["Lift the specified cup securely in one attempt.","Recover the given target with a stable lift."],
+  "confirm":[
+    "Please give that cup another try and hold it securely above the table.",
+    "Recover the assigned cup with one careful attempt; keep it from falling.",
+    "Pick up the specified cup again and keep the other cups undisturbed.",
+    "Get the chosen cup clear of the surface and maintain a stable grasp.",
+    "Retry the designated object. It should stay in the gripper once lifted.",
+    "The previous job did not finish properly. Complete the lift on the indicated cup.",
+    "Take the identified cup off the tabletop without disturbing its neighbors.",
+    "Make one more attempt on that cup and hold it in the air safely.",
+    "Finish the interrupted pickup for the assigned cup.",
+    "Raise the target cup and make sure the grasp remains secure.",
+    "Try the selected cup again; a clean, steady lift is what I need.",
+    "Resume the pickup of the designated cup, leaving every other cup in place."
+  ],
+  "assignment":"confirm[(scene*7+target*5)%12]; after all archives are sealed. Never supplied to writer.",
+  "predicate":"stable lift at least 60mm for 300ms, target bilateral contact and tilt restrictions and other objects undisturbed as in tri.metrics; words do not introduce additional hidden force limits"
+}

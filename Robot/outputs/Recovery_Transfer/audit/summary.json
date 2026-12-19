@@ -1,0 +1,73 @@
+{
+  "verified_choices": 288,
+  "train_scenes": 60,
+  "scenes": 96,
+  "solvable": 200,
+  "failed_history": 200,
+  "failed_history_solvable": 112,
+  "baseline": {
+    "wins": 159,
+    "failed_history_wins": 81,
+    "of31": 0,
+    "gains": 0,
+    "harms": 0
+  },
+  "missed_after_all_failed": 31,
+  "all_missed": 41,
+  "repair": {
+    "position_only": 28,
+    "profile_only": 2,
+    "either_alone": 1
+  },
+  "repeat": {
+    "0": 27,
+    "1": 4
+  },
+  "rank": {
+    "3": 11,
+    "2": 9,
+    "4": 5,
+    "7": 1,
+    "5": 3,
+    "11": 1,
+    "1": 1
+  },
+  "no_lift_60mm": 27,
+  "no_bilateral_hold": 27,
+  "tilt_15deg": 26,
+  "no_contact": 1,
+  "any_history_contact": {
+    "1": 26,
+    "0": 5
+  },
+  "slips": {
+    "0": 31
+  },
+  "permutations": {
+    "changes_choice_total": 165,
+    "changes_win_total": 48,
+    "changes_choice_missed": 27,
+    "can_flip_missed": 19,
+    "avg_scores": {
+      "wins": 163,
+      "failed_history_wins": 85,
+      "of31": 6,
+      "gains": 7,
+      "harms": 3
+    }
+  },
+  "sorted_refit": {
+    "wins": 168,
+    "failed_history_wins": 87,
+    "of31": 10,
+    "gains": 14,
+    "harms": 5
+  },
+  "without_inverse": {
+    "wins": 144,
+    "failed_history_wins": 78,
+    "of31": 11,
+    "gains": 15,
+    "harms": 30
+  }
+}
