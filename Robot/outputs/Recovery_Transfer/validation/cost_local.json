@@ -1,0 +1,72 @@
+{
+  "repeats": 7,
+  "scenes": 96,
+  "workers": 1,
+  "history_bytes": 27254,
+  "cap_bytes": 32768,
+  "training_scenes": 60,
+  "training_targets": 180,
+  "training_branch_labels": 2700,
+  "readers": {
+    "original": {
+      "traversals_per_target": 200,
+      "tree_count": 200,
+      "nodes": 26234,
+      "tree_array_bytes": 4827056,
+      "archive_three_decisions_ms_median": 3.3049,
+      "batch_288_ms_per_target_median": 0.4002,
+      "batch_range_ms_per_target": [
+        0.3962,
+        0.4023
+      ]
+    },
+    "old6000": {
+      "traversals_per_target": 6000,
+      "tree_count": 6000,
+      "nodes": 786814,
+      "tree_array_bytes": 144773776,
+      "archive_three_decisions_ms_median": 59.9351,
+      "batch_288_ms_per_target_median": 1.0281,
+      "batch_range_ms_per_target": [
+        1.0247,
+        1.038
+      ]
+    },
+    "W1I1A1": {
+      "traversals_per_target": 6000,
+      "tree_count": 200,
+      "nodes": 70572,
+      "tree_array_bytes": 5081184,
+      "archive_three_decisions_ms_median": 3.6667,
+      "batch_288_ms_per_target_median": 0.2319,
+      "batch_range_ms_per_target": [
+        0.2314,
+        0.2337
+      ]
+    },
+    "tiny195": {
+      "traversals_per_target": 195,
+      "tree_count": 8,
+      "nodes": 2842,
+      "tree_array_bytes": 204624,
+      "archive_three_decisions_ms_median": 0.7657,
+      "batch_288_ms_per_target_median": 0.0342,
+      "batch_range_ms_per_target": [
+        0.0333,
+        0.035
+      ]
+    },
+    "flat200": {
+      "traversals_per_target": 3000,
+      "tree_count": 200,
+      "nodes": 78386,
+      "tree_array_bytes": 5643792,
+      "archive_three_decisions_ms_median": 3.1889,
+      "batch_288_ms_per_target_median": 0.1266,
+      "batch_range_ms_per_target": [
+        0.1248,
+        0.1279
+      ]
+    }
+  }
+}
