@@ -1,0 +1,26 @@
+{
+  "bytes": 554,
+  "differing_features": 0,
+  "feature_values_checked": {
+    "compact": 46980,
+    "contrast": 97200,
+    "direct": 251100
+  },
+  "packet_sha256": "e14417e590a9ee1417aa643203551f0feadb96e7bb52da0479dcf16c8ab17f94",
+  "readers": {
+    "compact": {
+      "action_changes": 0,
+      "cache_sha256": "5f29238b952ce58340f3542b9057a866c254bba557287265b78728b3dda36619",
+      "choices_sha256": "aa8964beac9d28092525e0947e16ca12f03f8dc29c2b0e93eb8caa07c774b6cc",
+      "committed": null
+    },
+    "full6000": {
+      "action_changes": 0,
+      "cache_sha256": "c4f9a112e027f74cb28d0cf3ca6c3adda09b2f097f52bdf4d0b8b00a2ef82d0a",
+      "choices_sha256": "2e84ff054613a6ae602918d46da9e2839a6a04e0faa9d6a0106b5b2580f7a0c0",
+      "committed": null
+    }
+  },
+  "requests": 180,
+  "scenes": 60
+}

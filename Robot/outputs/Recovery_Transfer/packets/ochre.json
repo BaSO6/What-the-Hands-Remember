@@ -1,0 +1,26 @@
+{
+  "bytes": 554,
+  "differing_features": 0,
+  "feature_values_checked": {
+    "compact": 939600,
+    "contrast": 1944000,
+    "direct": 5022000
+  },
+  "packet_sha256": "e31254399e8990f509f3cda523075343d1aa753fadff41211ae7ef5195e83168",
+  "readers": {
+    "compact": {
+      "action_changes": 0,
+      "cache_sha256": "49c9d1e87d0fa7f1d6e197f2ebc49528e25183adca7bb33032cff8a44247ecbf",
+      "choices_sha256": "3af8b4cbdaffbc826f41fab69d6ddc56de628bfc46aef8f17f443d6a7d7d3c44",
+      "committed": null
+    },
+    "full6000": {
+      "action_changes": 0,
+      "cache_sha256": "d7f0e77e11f1b37aae2d01f89243ebb355653bde846adb272146d359ffe1acf6",
+      "choices_sha256": "9c00e55bb2f76e8b5418e9c749b30ce31d6a39aeac4ae74eece44ab9bc1205b3",
+      "committed": "predictions/ochre.npz"
+    }
+  },
+  "requests": 3600,
+  "scenes": 1200
+}

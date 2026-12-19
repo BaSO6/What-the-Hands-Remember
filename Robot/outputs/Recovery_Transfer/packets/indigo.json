@@ -1,0 +1,26 @@
+{
+  "bytes": 554,
+  "differing_features": 0,
+  "feature_values_checked": {
+    "compact": 939600,
+    "contrast": 1944000,
+    "direct": 5022000
+  },
+  "packet_sha256": "7d6692ff24d2447ee5d0a9f07ee0b5f0104fab3dbf606f0188640c0fd6d87605",
+  "readers": {
+    "compact": {
+      "action_changes": 0,
+      "cache_sha256": "53d4f699d96b9c3d2d12f93cd6ef4d42cb9d51848de9268e991a74a2ba7cd040",
+      "choices_sha256": "b62edc42b9163613d649994481cc93986707703f6c7a8b42648b909048d490cb",
+      "committed": null
+    },
+    "full6000": {
+      "action_changes": 0,
+      "cache_sha256": "3898e4cc23279efc540b030445cbfd376657c465992e22ab515795fcb6b4c1ef",
+      "choices_sha256": "1bb5fb63a5f1475d126599edb13fc5890a7918b9e3a162570189eda09bcfc134",
+      "committed": "predictions/indigo.npz"
+    }
+  },
+  "requests": 3600,
+  "scenes": 1200
+}
