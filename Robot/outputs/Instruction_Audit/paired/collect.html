@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>交给机器人一句话 · 匿名指令采集</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light;--ink:#1c3433;--pine:#095d54;--rule:#cfdbd6;--slate:#4a625e;--paper:#fffefa}
+body{margin:0;background:#eff3ef;color:var(--ink);font:16px/1.7 system-ui,-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft Yahei",sans-serif}
+main{max-width:820px;margin:auto;padding:38px 28px 46px}
+.kicker{display:flex;align-items:center;justify-content:space-between;gap:16px;letter-spacing:.05em;font-weight:650;color:var(--pine);font-size:.81rem}
+h1{font-size:clamp(26px,5vw,39px);line-height:1.3;letter-spacing:-.04em;margin:.62em 0 .4em}
+h2,legend{color:var(--ink);font-size:1.16rem;font-weight:700;margin:0}
+p{margin:.28em 0 .8em}
+.info{color:var(--slate)}
+section{border-radius:18px;background:var(--paper);border:1px solid var(--rule);margin:20px 0;padding:24px}
+.context{border-left:4px solid var(--pine);padding-left:15px;font-size:1rem;margin:14px 0}
+.top{display:grid;grid-template-columns:1.35fr 1fr;gap:18px}
+label{display:block;color:var(--ink);font-size:15px;font-weight:550}
+input[type=text],select,textarea{font:inherit;display:block;width:100%;padding:11px 14px;background:#fff;color:var(--ink);border:1.2px solid #98ada9;border-radius:9px;margin-top:6px;font-weight:400;min-width:0}
+textarea{min-height:80px;resize:vertical}
+input:focus,select:focus,textarea:focus,button:focus-visible{outline:3px solid #93c7b9;outline-offset:2px}
+.step{display:inline-flex;align-items:center;justify-content:center;background:#e5f3ed;color:#0e6259;width:2.1em;height:2.1em;border-radius:50%;font-size:.83rem;margin-right:8px;vertical-align:middle}
+.questions{display:grid;gap:15px;margin-top:17px}
+small,.micro{font-size:.85rem;color:var(--slate)}
+.check{font-weight:450;display:flex;align-items:flex-start;gap:10px}
+input[type=checkbox]{width:20px;height:20px;flex:0 0 auto;accent-color:var(--pine);margin:3px 0}
+button{font:inherit;cursor:pointer;min-height:48px;border-radius:9px;border:1px solid var(--pine);padding:10px 22px;background:var(--pine);color:white;font-weight:650}
+.actions{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px;margin:20px 0 10px}
+output{font-size:15px;color:var(--pine)}
+#error{font-size:.95rem;color:#933612;white-space:pre-wrap;margin-top:8px}
+[aria-invalid=true]{border-color:#a73d10}
+footer{padding:0 5px;color:var(--slate);font-size:.86rem}
+@media(max-width:560px){main{padding:24px 14px}section{padding:17px;margin:14px 0}.top{grid-template-columns:1fr}.actions button{width:100%}textarea{min-height:98px}}
+</style>
+</head>
+<body>
+<main>
+<div class="kicker"><span>WHAT THE HANDS REMEMBER</span><span>离线填写</span></div>
+<h1>交给机器人一句话</h1>
+<p class="info">请独立写四句你会直接对机器人说的话。每组的两句话要让机器人做同一件事，但说法尽量自然、不同。请用自己的语言，不用 AI、翻译器或他人的范句。</p>
+<div class="context">同一个物品在这次作业里先后被稳妥地放在两处。后来机器人再次移动它时失手，物品落进接物托盘。机器人知道指的是哪个物品，也留有之前的录像。它只能补救一次。</div>
+<p class="micro">请只描述要求。别替机器人决定具体位置，不写左右、颜色、坐标、动作编号或答案。两种要求都仅针对刚才的物品。不要填写姓名、联系方式或其他个人信息。</p>
+<form id="draft" autocomplete="off" novalidate>
+<section class="top">
+<label>匿名作者代号<input id="author" type="text" maxlength="12" placeholder="例如 R07" autocapitalize="characters"></label>
+<label>四句使用同一种语言<select id="lang"><option value="zh">中文</option><option value="en">English</option></select></label>
+</section>
+<section>
+<h2><span class="step">1</span>撤销整段作业</h2>
+<p class="info">你需要恢复这次作业开始前的摆放。中途临时放置的地方不符合这个要求。</p>
+<div class="questions">
+<label>你会怎么说<textarea id="a0" maxlength="500" rows="2"></textarea></label>
+<label>保持相同意思，换一种说法<textarea id="a1" maxlength="500" rows="2"></textarea></label>
+</div></section>
+<section>
+<h2><span class="step">2</span>仅撤销失手的那一步</h2>
+<p class="info">之前已经做好的进度要保留。你希望恢复失手前最近一次放稳时的状态。</p>
+<div class="questions">
+<label>你会怎么说<textarea id="b0" maxlength="500" rows="2"></textarea></label>
+<label>保持相同意思，换一种说法<textarea id="b1" maxlength="500" rows="2"></textarea></label>
+</div></section>
+<section>
+<label class="check"><input type="checkbox" id="agree"><span>我独立写作，没有看模型输出或答案。我同意这些原句用于这项匿名研究的内部评估。公开原文需另行征得同意。</span></label>
+<div class="actions"><output id="count" aria-live="polite">0 / 4 句</output><button type="submit">检查并保存原文</button></div>
+<div id="error" role="alert" hidden></div>
+<p id="status" role="status" class="micro"></p>
+</section>
+</form>
+<footer>本页不联网，不发送表单，也不自动保存。下载后请把 JSON 文件交给研究者。页面仅检查格式和重复，不替你修改原句，也不判定是否同义。</footer>
+</main>
+<script>
+'use strict';
+const el=id=>document.getElementById(id);
+const ids=['a0','a1','b0','b1'];
+const normalize=s=>s.normalize('NFKC').toLowerCase().replace(/[\p{Z}\p{P}\s]+/gu,'');
+function reset(){
+  el('count').textContent=ids.filter(k=>el(k).value.trim()).length+' / 4 句';
+  el('status').textContent='';el('error').hidden=true;
+  for(const k of [...ids,'author','agree'])el(k).removeAttribute('aria-invalid');
+}
+function error(k,msg){
+  el(k).setAttribute('aria-invalid','true');el('error').textContent=msg;el('error').hidden=false;el(k).focus();
+}
+el('draft').addEventListener('input',reset);
+el('draft').addEventListener('submit',event=>{
+  event.preventDefault();reset();
+  const author=el('author').value.trim().toUpperCase();
+  if(!/^[A-Z][A-Z0-9_]{1,11}$/.test(author))return error('author','请填匿名代号，字母开头，共 2 至 12 个大写字母、数字或下划线。');
+  const text=ids.map(k=>el(k).value);
+  const seen=new Set();
+  for(let i=0;i<ids.length;i++){
+    const norm=normalize(text[i]);
+    if(!norm)return error(ids[i],'这一句还没有填写。');
+    if(seen.has(norm))return error(ids[i],'有两句话只改了标点、空白或大小写，请独立换个说法。');
+    seen.add(norm);
+  }
+  if(!el('agree').checked)return error('agree','如愿意参与，请先阅读并确认独立写作和匿名研究说明。');
+  const submission={schema:'hands-utterances-1',author,lang:el('lang').value,whole:text.slice(0,2),last:text.slice(2),
+      independent:true,permission:'internal-only'};
+  const b=new Blob([JSON.stringify(submission,null,2)+'\n'],{type:'application/json;charset=utf-8'});
+  const a=document.createElement('a');a.href=URL.createObjectURL(b);
+  a.download='hands-'+author+'.json';document.body.appendChild(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(a.href),10000);
+  el('status').textContent='已请求下载 '+a.download+'。请确认文件已保存在本机。';
+});
+reset();
+</script>
+</body></html>

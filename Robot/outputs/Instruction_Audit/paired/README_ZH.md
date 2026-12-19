@@ -38,3 +38,5 @@ python audit_pairs.py --out /tmp/hands-language-audit
 diff -u by_method.csv /tmp/hands-language-audit/by_method.csv
 diff -u by_pair.csv /tmp/hands-language-audit/by_pair.csv
 ~~~
+
+[下一步的同一物体双历史设计、填写与计分说明](NEXT_ZH.md) · [离线填写页](collect.html)。两份均为准备材料，实际作者输入由本人填写，不进入公开仓库。
