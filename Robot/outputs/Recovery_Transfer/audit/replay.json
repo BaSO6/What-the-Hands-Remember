@@ -1,0 +1,88 @@
+{
+  "original": {
+    "total": 159,
+    "all_failed": 81,
+    "from31": 0,
+    "harmed_after_failures": 0,
+    "total_gains": 0,
+    "total_harms": 0
+  },
+  "sorted": {
+    "total": 168,
+    "all_failed": 87,
+    "from31": 10,
+    "harmed_after_failures": 4,
+    "total_gains": 14,
+    "total_harms": 5
+  },
+  "old6000": {
+    "total": 164,
+    "all_failed": 85,
+    "from31": 5,
+    "harmed_after_failures": 1,
+    "total_gains": 6,
+    "total_harms": 1
+  },
+  "flat160": {
+    "total": 178,
+    "all_failed": 93,
+    "from31": 17,
+    "harmed_after_failures": 5,
+    "total_gains": 25,
+    "total_harms": 6
+  },
+  "flat200": {
+    "total": 178,
+    "all_failed": 93,
+    "from31": 15,
+    "harmed_after_failures": 3,
+    "total_gains": 23,
+    "total_harms": 4
+  },
+  "W0I1A1": {
+    "total": 179,
+    "all_failed": 94,
+    "from31": 16,
+    "harmed_after_failures": 3,
+    "total_gains": 24,
+    "total_harms": 4
+  },
+  "W1I1A0": {
+    "total": 177,
+    "all_failed": 92,
+    "from31": 15,
+    "harmed_after_failures": 4,
+    "total_gains": 23,
+    "total_harms": 5
+  },
+  "W1I0A1": {
+    "total": 164,
+    "all_failed": 87,
+    "from31": 14,
+    "harmed_after_failures": 8,
+    "total_gains": 18,
+    "total_harms": 13
+  },
+  "W1I1A1": {
+    "total": 177,
+    "all_failed": 92,
+    "from31": 15,
+    "harmed_after_failures": 4,
+    "total_gains": 23,
+    "total_harms": 5
+  },
+  "broken_binding": {
+    "total": 131,
+    "all_failed": 84,
+    "from31": 14,
+    "harmed_after_failures": 11,
+    "total_gains": 16,
+    "total_harms": 44
+  },
+  "residual": {
+    "n": 16,
+    "position_alternative": 16,
+    "profile_alternative": 0,
+    "either": 0
+  }
+}
