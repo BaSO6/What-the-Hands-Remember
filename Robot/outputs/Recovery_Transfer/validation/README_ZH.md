@@ -26,3 +26,9 @@ python physics_review.py /path/to/legacy/confirm legacy 62190819 96 --number 1
 python physics_review.py /path/to/indigo indigo 73196041 1200 --number 12 --workers 6
 python physics_review.py /path/to/ochre ochre 73196057 1200 --number 12 --workers 6
 ~~~
+
+## 独立计数
+
+[纯 Python 复算器](../independent_check.py) 从公开逐目标 CSV 重算成功、救回、误伤、四败筛选、主模型三种删项和普通共享回归，不导入正式评分或模型代码。额外用分层场景聚类的线性化标准误检查引导区间的量级。加 --raw records 会进一步读取本地仿真 JSON 检查每一个目标的可行动作集合。
+
+[各分支连续指标与轨迹摘要](../branches/README_ZH.md) 用于核对各格实际物理结果，训练和预测均不调用。
