@@ -1,0 +1,19 @@
+{
+  "name": "legacy",
+  "seed": 62190819,
+  "checkpoints": 96,
+  "archive_hashes": 96,
+  "branches": 4320,
+  "attempts_rechecked": 1152,
+  "max_hold_difference_mm": 0.0,
+  "max_peak_force_difference_N": 0.0,
+  "trace_end_digest": "fea1ce92602fa8a473aeb68784a2aedec607cddd10d34409285a928335455d32",
+  "replays": [
+    {
+      "scene": 46,
+      "checkpoint": "6e9d36a9e835e7a0c9d86fdb069a280db71450daa0e55364f089fba36d0e0090",
+      "verified_probes": 12,
+      "verified_branches": 45
+    }
+  ]
+}
