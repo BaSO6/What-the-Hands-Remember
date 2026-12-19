@@ -1,0 +1,85 @@
+{
+  "name": "indigo",
+  "seed": 73196041,
+  "checkpoints": 1200,
+  "archive_hashes": 1200,
+  "branches": 54000,
+  "attempts_rechecked": 14400,
+  "max_hold_difference_mm": 0.0,
+  "max_peak_force_difference_N": 0.0,
+  "trace_end_digest": "2c8e14abe660297e06ec4467bf16bbfac408d1e1aa663927c8d6f45d66771e03",
+  "replays": [
+    {
+      "scene": 96,
+      "checkpoint": "3951342aab421e268cdd3eaec25a9051c7a66c87d3e34a800373550e55ab6174",
+      "verified_probes": 12,
+      "verified_branches": 45
+    },
+    {
+      "scene": 154,
+      "checkpoint": "adbf601231ce5a83faeb42803c06a7b461cec9b7c94f6890ca3f96211db50071",
+      "verified_probes": 12,
+      "verified_branches": 45
+    },
+    {
+      "scene": 244,
+      "checkpoint": "df7db03c94f54b787d228ee4de539ea977df43925588d916e404245ee8ed8323",
+      "verified_probes": 12,
+      "verified_branches": 45
+    },
+    {
+      "scene": 259,
+      "checkpoint": "7638ff21f1dc8bdaca6d466fed36cdac2e999279d8578442887cabb566671269",
+      "verified_probes": 12,
+      "verified_branches": 45
+    },
+    {
+      "scene": 399,
+      "checkpoint": "8338ab9383404abe02a6bb7ec5b501e7f351b4ec25c49c6387bd42380dae100c",
+      "verified_probes": 12,
+      "verified_branches": 45
+    },
+    {
+      "scene": 444,
+      "checkpoint": "8135144e1f185d24eae1be7b341e38b1dfe61bff93998c3cb463c7ef28831b06",
+      "verified_probes": 12,
+      "verified_branches": 45
+    },
+    {
+      "scene": 515,
+      "checkpoint": "f37c8261689c184d889e315952a87cd2ebdbc05dc24139c7f589032887ceb122",
+      "verified_probes": 12,
+      "verified_branches": 45
+    },
+    {
+      "scene": 612,
+      "checkpoint": "c439c65af5740f4971f45cb60c968002cef69188bb9c1a11986f3c22fcda0750",
+      "verified_probes": 12,
+      "verified_branches": 45
+    },
+    {
+      "scene": 668,
+      "checkpoint": "d74fbb03e7f2caa12a7213c2ea3122e31048880053baf6fedd75f442fc665fe0",
+      "verified_probes": 12,
+      "verified_branches": 45
+    },
+    {
+      "scene": 762,
+      "checkpoint": "c4064299b8c734bca1cf50a9437043a1ab05b5f339e40bb2422b3e9964d4b7a5",
+      "verified_probes": 12,
+      "verified_branches": 45
+    },
+    {
+      "scene": 852,
+      "checkpoint": "868f76339e8a36cec2ce82d88e8920d23eb7ff54efaaf946ac17821f56d7fa28",
+      "verified_probes": 12,
+      "verified_branches": 45
+    },
+    {
+      "scene": 1078,
+      "checkpoint": "2686caa17fbfcb23a1251a31cc2b9cbaf334d3ef808569dc6765ca58f880465e",
+      "verified_probes": 12,
+      "verified_branches": 45
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "queries": 7200,
+  "raw_checked": true,
+  "scenes": 2400,
+  "checks": {
+    "all": {
+      "n": 7200,
+      "orig": 4202,
+      "new": 4681,
+      "oracle": 5138,
+      "gains": 605,
+      "harms": 126,
+      "pp": 6.652778,
+      "paired_scene_se_pp": 0.365329,
+      "linearized_ci95_pp": [
+        5.936747,
+        7.368809
+      ]
+    },
+    "prior": {
+      "n": 2360,
+      "orig": 2042,
+      "new": 2264,
+      "oracle": 2360,
+      "gains": 255,
+      "harms": 33,
+      "pp": 9.40678,
+      "paired_scene_se_pp": 0.687327,
+      "linearized_ci95_pp": [
+        8.059643,
+        10.753916
+      ]
+    },
+    "failed": {
+      "n": 4840,
+      "orig": 2160,
+      "new": 2417,
+      "oracle": 2778,
+      "gains": 350,
+      "harms": 93,
+      "pp": 5.309917,
+      "paired_scene_se_pp": 0.42752,
+      "linearized_ci95_pp": [
+        4.471994,
+        6.14784
+      ]
+    }
+  }
+}

@@ -1,0 +1,85 @@
+indigo {'targets': 3600, 'branches': 54000, 'successful_branches': 10338, 'digest_matches': True, 'all_successes_meet_recorded_conditions': True, 'unclassified_by_necessary_conditions': 2}
+ochre {'targets': 3600, 'branches': 54000, 'successful_branches': 10442, 'digest_matches': True, 'all_successes_meet_recorded_conditions': True, 'unclassified_by_necessary_conditions': 0}
+{
+ "queries": 7200,
+ "raw_checked": false,
+ "scenes": 2400,
+ "checks": {
+  "all": {
+   "n": 7200,
+   "orig": 4202,
+   "new": 4681,
+   "oracle": 5138,
+   "gains": 605,
+   "harms": 126,
+   "pp": 6.652778,
+   "paired_scene_se_pp": 0.365329,
+   "linearized_ci95_pp": [
+    5.936747,
+    7.368809
+   ]
+  },
+  "prior": {
+   "n": 2360,
+   "orig": 2042,
+   "new": 2264,
+   "oracle": 2360,
+   "gains": 255,
+   "harms": 33,
+   "pp": 9.40678,
+   "paired_scene_se_pp": 0.687327,
+   "linearized_ci95_pp": [
+    8.059643,
+    10.753916
+   ]
+  },
+  "failed": {
+   "n": 4840,
+   "orig": 2160,
+   "new": 2417,
+   "oracle": 2778,
+   "gains": 350,
+   "harms": 93,
+   "pp": 5.309917,
+   "paired_scene_se_pp": 0.42752,
+   "linearized_ci95_pp": [
+    4.471994,
+    6.14784
+   ]
+  }
+ }
+}
+rebuilt/indigo.npz 93a348e8ea98f163df69db874c571c23d724ad0c2848d749e582bceeb862e75a
+3600 queries sealed. No evaluation labels read.
+All discrete choices matched. Largest absolute array differences {'base_scores': 0.0, 'direct_scores': 0.0, 'primary_scores': 0.0, 'credit': 0.0}
+rebuilt/ochre.npz 408e72871bcf2879482ac9b8ec42dcf36096110d86d3d276b01685d9fe95c026
+3600 queries sealed. No evaluation labels read.
+All discrete choices matched. Largest absolute array differences {'base_scores': 0.0, 'direct_scores': 0.0, 'primary_scores': 1.0000056338554941e-12, 'credit': 0.0}
+indigo {"W1I1A1": {"actions_disagree": 0, "count": 3600, "max_score_difference": 0.0}, "flat160": {"actions_disagree": 0, "count": 3600, "max_score_difference": 0.0}, "original": {"actions_disagree": 0, "count": 3600, "max_score_difference": 0.0}}
+ochre {"W1I1A1": {"actions_disagree": 0, "count": 3600, "max_score_difference": 1.0000056338554941e-12}, "flat160": {"actions_disagree": 0, "count": 3600, "max_score_difference": 0.0}, "original": {"actions_disagree": 0, "count": 3600, "max_score_difference": 0.0}}
+[
+ {
+  "pp": 6.652778,
+  "ci95": [
+   5.944444,
+   7.375
+  ],
+  "adjusted_lower": 5.819444,
+  "lower_positive": true,
+  "pass_point_and_positive": true,
+  "lower_at_least_target": true
+ },
+ {
+  "pp": 5.309917,
+  "ci95": [
+   4.480066,
+   6.150719
+  ],
+  "adjusted_lower": 4.329895,
+  "lower_positive": true,
+  "pass_point_and_positive": true,
+  "lower_at_least_target": false
+ }
+]
+{"dry": false, "point_and_positive": true, "lower_at_least_five": false, "component_lower_positive": {"W0I1A1": false, "W1I0A1": true, "W1I1A0": false, "flat200": false, "disagree_only": false, "old6000": true, "sorted": true}}
+All official scoring files reproduced byte-for-byte.
