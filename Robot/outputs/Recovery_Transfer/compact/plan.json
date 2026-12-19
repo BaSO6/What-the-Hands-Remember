@@ -1,0 +1,77 @@
+{
+  "train": [
+    "dev",
+    60,
+    62190811
+  ],
+  "excluded": [
+    [
+      "legacy",
+      96,
+      62190819
+    ],
+    [
+      "design",
+      192,
+      19333707
+    ],
+    [
+      "tuning",
+      168,
+      19333731
+    ],
+    [
+      "indigo",
+      1200,
+      73196041
+    ],
+    [
+      "ochre",
+      1200,
+      73196057
+    ]
+  ],
+  "blocks": [
+    [
+      "jade",
+      2400,
+      93417641
+    ],
+    [
+      "coral",
+      2400,
+      93417679
+    ]
+  ],
+  "main": "compact",
+  "baseline": "original",
+  "primary_masks": [
+    "all",
+    "failed"
+  ],
+  "secondary": [
+    "no_W",
+    "no_I",
+    "no_A",
+    "nearby",
+    "plain",
+    "sorted",
+    "nearest",
+    "hand"
+  ],
+  "descriptive": [
+    "full6000",
+    "flat200",
+    "simple_slow",
+    "nearest4",
+    "tiny195",
+    "oracle",
+    "cover"
+  ],
+  "alpha_primary": 0.02,
+  "alpha_secondary": 0.005,
+  "target_pp": 5,
+  "reps": 50000,
+  "bootstrap_seed": 93417803,
+  "rechecks_per_block": 12
+}

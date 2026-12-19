@@ -1,0 +1,239 @@
+{
+  "before": {
+    "compact": 3,
+    "compact_scores": 1480,
+    "cost_compact": 2,
+    "cost_original": 0,
+    "flat200": 0,
+    "full6000": 0,
+    "hand": 0,
+    "instruction_id": 0,
+    "legal": 0,
+    "nearby": 2,
+    "nearest": 0,
+    "nearest4": 0,
+    "no_A": 7,
+    "no_I": 3,
+    "no_W": 9,
+    "original": 0,
+    "original_scores": 0,
+    "plain": 0,
+    "sealed_sha256": 0,
+    "simple_slow": 0,
+    "sorted": 0,
+    "tiny195": 0,
+    "visits_compact": 275,
+    "visits_original": 0
+  },
+  "max_target_rounding": 0.0001219688,
+  "screens": [
+    {
+      "depth_cap": null,
+      "design": {
+        "cover": 413,
+        "four_fail_wins": 193,
+        "mean_visits": 1718.1111,
+        "solvable": 413,
+        "wins": 381
+      },
+      "legacy": {
+        "cover": 200,
+        "four_fail_wins": 90,
+        "mean_visits": 1747.8229,
+        "solvable": 200,
+        "wins": 174
+      },
+      "rounded": false,
+      "trees": 66,
+      "tuning": {
+        "cover": 366,
+        "four_fail_wins": 172,
+        "mean_visits": 1739.125,
+        "solvable": 366,
+        "wins": 331
+      }
+    },
+    {
+      "depth_cap": null,
+      "design": {
+        "cover": 413,
+        "four_fail_wins": 193,
+        "mean_visits": 1558.1024,
+        "solvable": 413,
+        "wins": 382
+      },
+      "legacy": {
+        "cover": 200,
+        "four_fail_wins": 90,
+        "mean_visits": 1585.2708,
+        "solvable": 200,
+        "wins": 174
+      },
+      "rounded": false,
+      "trees": 60,
+      "tuning": {
+        "cover": 366,
+        "four_fail_wins": 173,
+        "mean_visits": 1577.8274,
+        "solvable": 366,
+        "wins": 332
+      }
+    },
+    {
+      "depth_cap": 10,
+      "design": {
+        "cover": 413,
+        "four_fail_wins": 191,
+        "mean_visits": 1330.2674,
+        "solvable": 413,
+        "wins": 378
+      },
+      "legacy": {
+        "cover": 200,
+        "four_fail_wins": 91,
+        "mean_visits": 1347.6562,
+        "solvable": 200,
+        "wins": 174
+      },
+      "rounded": false,
+      "trees": 54,
+      "tuning": {
+        "cover": 366,
+        "four_fail_wins": 169,
+        "mean_visits": 1341.2837,
+        "solvable": 366,
+        "wins": 323
+      }
+    },
+    {
+      "depth_cap": 9,
+      "design": {
+        "cover": 413,
+        "four_fail_wins": 193,
+        "mean_visits": 1413.7222,
+        "solvable": 413,
+        "wins": 380
+      },
+      "legacy": {
+        "cover": 200,
+        "four_fail_wins": 88,
+        "mean_visits": 1427.9549,
+        "solvable": 200,
+        "wins": 173
+      },
+      "rounded": false,
+      "trees": 60,
+      "tuning": {
+        "cover": 366,
+        "four_fail_wins": 172,
+        "mean_visits": 1422.496,
+        "solvable": 366,
+        "wins": 328
+      }
+    },
+    {
+      "depth_cap": null,
+      "design": {
+        "cover": 413,
+        "four_fail_wins": 194,
+        "mean_visits": 1403.717,
+        "solvable": 413,
+        "wins": 382
+      },
+      "legacy": {
+        "cover": 200,
+        "four_fail_wins": 90,
+        "mean_visits": 1427.7778,
+        "solvable": 200,
+        "wins": 174
+      },
+      "rounded": false,
+      "trees": 54,
+      "tuning": {
+        "cover": 366,
+        "four_fail_wins": 173,
+        "mean_visits": 1421.5575,
+        "solvable": 366,
+        "wins": 331
+      }
+    },
+    {
+      "depth_cap": 12,
+      "design": {
+        "cover": 413,
+        "four_fail_wins": 195,
+        "mean_visits": 1229.066,
+        "solvable": 413,
+        "wins": 383
+      },
+      "legacy": {
+        "cover": 200,
+        "four_fail_wins": 92,
+        "mean_visits": 1249.5521,
+        "solvable": 200,
+        "wins": 175
+      },
+      "rounded": false,
+      "trees": 48,
+      "tuning": {
+        "cover": 366,
+        "four_fail_wins": 167,
+        "mean_visits": 1243.3036,
+        "solvable": 366,
+        "wins": 324
+      }
+    },
+    {
+      "depth_cap": null,
+      "design": {
+        "cover": 413,
+        "four_fail_wins": 193,
+        "mean_visits": 1406.5625,
+        "solvable": 413,
+        "wins": 380
+      },
+      "legacy": {
+        "cover": 200,
+        "four_fail_wins": 91,
+        "mean_visits": 1430.9132,
+        "solvable": 200,
+        "wins": 175
+      },
+      "rounded": true,
+      "trees": 54,
+      "tuning": {
+        "cover": 366,
+        "four_fail_wins": 170,
+        "mean_visits": 1423.7897,
+        "solvable": 366,
+        "wins": 328
+      }
+    }
+  ],
+  "updated": {
+    "compact": 0,
+    "compact_scores": 0,
+    "cost_compact": 0,
+    "cost_original": 0,
+    "flat200": 0,
+    "full6000": 0,
+    "hand": 0,
+    "instruction_id": 0,
+    "legal": 0,
+    "nearby": 0,
+    "nearest": 0,
+    "nearest4": 0,
+    "no_A": 0,
+    "no_I": 0,
+    "no_W": 0,
+    "original": 0,
+    "original_scores": 0,
+    "plain": 0,
+    "sealed_sha256": 0,
+    "simple_slow": 0,
+    "sorted": 0,
+    "tiny195": 0,
+    "visits_compact": 0,
+    "visits_original": 0
+  }
+}
