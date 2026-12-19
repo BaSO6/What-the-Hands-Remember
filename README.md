@@ -4,7 +4,8 @@
 
 ## 当前研究路线
 
-- [已知目标纠正与 31 个漏救目标的逐例复核](Robot/outputs/Recovery_Transfer/README_ZH.md) — 含复算代码、历史事件表和物理分支标签。这里的新增实验单独归档，未纳入早期发布时的静态文件清单。
+- [语言主线与现有语料的成对核验](Robot/outputs/Instruction_Audit/paired/README_ZH.md) — 同一目标换说法能否稳定，语义变化时能否正确切换。含两模型的逐组复算和严格语义配对的缺口。
+- [已知目标的一次纠正与 31 个漏救目标的逐例复核](Robot/outputs/Recovery_Transfer/README_ZH.md) — 物理预实验。首轮 7,200 个请求显示动作与响应对齐的价值，尚未证明 Witness 和归因稳定超过普通候选回归。新增研究另行归档，未纳入早期发布时的静态文件清单。
 
 - [研究路线与证据（中文研究文档）](Robot/outputs/What_the_Hands_Remember_研究路线与证据.docx)
 - [已知目标的一次纠正 P0](Robot/outputs/Recovery_Witness_P0/README_ZH.md) — 三杯仿真、真实动力学分支、状态和 RGB 消融、未知未来请求。冻结门槛未通过。
