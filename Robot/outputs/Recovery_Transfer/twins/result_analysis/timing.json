@@ -1,0 +1,482 @@
+[
+  {
+    "axis": "action",
+    "both_real": 26,
+    "both_swapped": 0,
+    "by_mask": [
+      25,
+      43,
+      40,
+      58,
+      43,
+      61,
+      43,
+      61,
+      43,
+      63,
+      43,
+      63,
+      43,
+      63,
+      61,
+      81
+    ],
+    "contribution_count": [
+      19.0,
+      11.0,
+      12.5,
+      13.5
+    ],
+    "n": 57,
+    "real": 81,
+    "scene": "all",
+    "single_restore": [
+      43,
+      40,
+      43,
+      43
+    ],
+    "slot": "all",
+    "swapped": 25
+  },
+  {
+    "axis": "action",
+    "both_real": 0,
+    "both_swapped": 0,
+    "by_mask": [
+      18,
+      18,
+      18,
+      18,
+      18,
+      18,
+      18,
+      18,
+      18,
+      18,
+      18,
+      18,
+      18,
+      18,
+      18,
+      18
+    ],
+    "contribution_count": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "n": 18,
+    "real": 18,
+    "scene": 13,
+    "single_restore": [
+      18,
+      18,
+      18,
+      18
+    ],
+    "slot": 2,
+    "swapped": 18
+  },
+  {
+    "axis": "action",
+    "both_real": 18,
+    "both_swapped": 0,
+    "by_mask": [
+      0,
+      0,
+      15,
+      15,
+      18,
+      18,
+      18,
+      18,
+      18,
+      18,
+      18,
+      18,
+      18,
+      18,
+      36,
+      36
+    ],
+    "contribution_count": [
+      0.0,
+      11.0,
+      12.5,
+      12.5
+    ],
+    "n": 18,
+    "real": 36,
+    "scene": 45,
+    "single_restore": [
+      0,
+      15,
+      18,
+      18
+    ],
+    "slot": 0,
+    "swapped": 0
+  },
+  {
+    "axis": "action",
+    "both_real": 0,
+    "both_swapped": 0,
+    "by_mask": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "contribution_count": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "n": 3,
+    "real": 3,
+    "scene": 54,
+    "single_restore": [
+      3,
+      3,
+      3,
+      3
+    ],
+    "slot": 1,
+    "swapped": 3
+  },
+  {
+    "axis": "action",
+    "both_real": 8,
+    "both_swapped": 0,
+    "by_mask": [
+      4,
+      20,
+      4,
+      20,
+      4,
+      20,
+      4,
+      20,
+      4,
+      20,
+      4,
+      20,
+      4,
+      20,
+      4,
+      20
+    ],
+    "contribution_count": [
+      16.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "n": 12,
+    "real": 20,
+    "scene": 76,
+    "single_restore": [
+      20,
+      4,
+      4,
+      4
+    ],
+    "slot": 1,
+    "swapped": 4
+  },
+  {
+    "axis": "action",
+    "both_real": 0,
+    "both_swapped": 0,
+    "by_mask": [
+      0,
+      2,
+      0,
+      2,
+      0,
+      2,
+      0,
+      2,
+      0,
+      4,
+      0,
+      4,
+      0,
+      4,
+      0,
+      4
+    ],
+    "contribution_count": [
+      3.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "n": 6,
+    "real": 4,
+    "scene": 80,
+    "single_restore": [
+      2,
+      0,
+      0,
+      0
+    ],
+    "slot": 2,
+    "swapped": 0
+  },
+  {
+    "axis": "time",
+    "both_real": 26,
+    "both_swapped": 0,
+    "by_mask": [
+      25,
+      25,
+      34,
+      34,
+      25,
+      25,
+      35,
+      35,
+      71,
+      71,
+      81,
+      81,
+      72,
+      72,
+      79,
+      81
+    ],
+    "contribution_count": [
+      0.5,
+      9.166667,
+      0.166667,
+      46.166667
+    ],
+    "n": 57,
+    "real": 81,
+    "scene": "all",
+    "single_restore": [
+      25,
+      34,
+      25,
+      71
+    ],
+    "slot": "all",
+    "swapped": 25
+  },
+  {
+    "axis": "time",
+    "both_real": 0,
+    "both_swapped": 0,
+    "by_mask": [
+      18,
+      18,
+      18,
+      18,
+      18,
+      18,
+      18,
+      18,
+      18,
+      18,
+      18,
+      18,
+      18,
+      18,
+      18,
+      18
+    ],
+    "contribution_count": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "n": 18,
+    "real": 18,
+    "scene": 13,
+    "single_restore": [
+      18,
+      18,
+      18,
+      18
+    ],
+    "slot": 2,
+    "swapped": 18
+  },
+  {
+    "axis": "time",
+    "both_real": 18,
+    "both_swapped": 0,
+    "by_mask": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      36,
+      36,
+      36,
+      36,
+      36,
+      36,
+      36,
+      36
+    ],
+    "contribution_count": [
+      0.0,
+      0.0,
+      0.0,
+      36.0
+    ],
+    "n": 18,
+    "real": 36,
+    "scene": 45,
+    "single_restore": [
+      0,
+      0,
+      0,
+      36
+    ],
+    "slot": 0,
+    "swapped": 0
+  },
+  {
+    "axis": "time",
+    "both_real": 0,
+    "both_swapped": 0,
+    "by_mask": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "contribution_count": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "n": 3,
+    "real": 3,
+    "scene": 54,
+    "single_restore": [
+      3,
+      3,
+      3,
+      3
+    ],
+    "slot": 1,
+    "swapped": 3
+  },
+  {
+    "axis": "time",
+    "both_real": 8,
+    "both_swapped": 0,
+    "by_mask": [
+      4,
+      4,
+      9,
+      9,
+      4,
+      4,
+      10,
+      10,
+      14,
+      14,
+      20,
+      20,
+      15,
+      15,
+      20,
+      20
+    ],
+    "contribution_count": [
+      0.0,
+      5.333333,
+      0.333333,
+      10.333333
+    ],
+    "n": 12,
+    "real": 20,
+    "scene": 76,
+    "single_restore": [
+      4,
+      9,
+      4,
+      14
+    ],
+    "slot": 1,
+    "swapped": 4
+  },
+  {
+    "axis": "time",
+    "both_real": 0,
+    "both_swapped": 0,
+    "by_mask": [
+      0,
+      0,
+      4,
+      4,
+      0,
+      0,
+      4,
+      4,
+      0,
+      0,
+      4,
+      4,
+      0,
+      0,
+      2,
+      4
+    ],
+    "contribution_count": [
+      0.5,
+      3.833333,
+      -0.166667,
+      -0.166667
+    ],
+    "n": 6,
+    "real": 4,
+    "scene": 80,
+    "single_restore": [
+      0,
+      4,
+      0,
+      0
+    ],
+    "slot": 2,
+    "swapped": 0
+  }
+]

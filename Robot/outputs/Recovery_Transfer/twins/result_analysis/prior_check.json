@@ -1,0 +1,68 @@
+{
+  "flat160": {
+    "prior": {
+      "attribution": {
+        "aperture": 4.667,
+        "finger_force": 8.667,
+        "image_track": 22.667
+      },
+      "pairs": 18,
+      "real": 36,
+      "real_both": 18,
+      "swapped": 0,
+      "targets": [
+        "45_0"
+      ]
+    },
+    "two_fail": {
+      "attribution": {
+        "aperture": 7.333,
+        "finger_force": 6.333,
+        "image_track": 14.333
+      },
+      "pairs": 39,
+      "real": 49,
+      "real_both": 12,
+      "swapped": 21,
+      "targets": [
+        "13_2",
+        "54_1",
+        "76_1",
+        "80_2"
+      ]
+    }
+  },
+  "primary": {
+    "prior": {
+      "attribution": {
+        "aperture": 5.333,
+        "finger_force": 7.333,
+        "image_track": 23.333
+      },
+      "pairs": 18,
+      "real": 36,
+      "real_both": 18,
+      "swapped": 0,
+      "targets": [
+        "45_0"
+      ]
+    },
+    "two_fail": {
+      "attribution": {
+        "aperture": 5.0,
+        "finger_force": 5.0,
+        "image_track": 10.0
+      },
+      "pairs": 39,
+      "real": 45,
+      "real_both": 8,
+      "swapped": 25,
+      "targets": [
+        "13_2",
+        "54_1",
+        "76_1",
+        "80_2"
+      ]
+    }
+  }
+}

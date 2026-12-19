@@ -1,0 +1,238 @@
+{
+  "flat160": {
+    "all": {
+      "attributions_decisions": {
+        "aperture": 28.166667,
+        "finger_force": 7.666667,
+        "image_track": 73.166667
+      },
+      "correct_real": 1620,
+      "correct_swapped": 1511,
+      "decisions": 2790,
+      "drop_one_channel": [
+        1624,
+        1580,
+        1565
+      ],
+      "harmed_pairs": 67,
+      "net_pp": 3.90681,
+      "pairs": 1395,
+      "recover_one_channel": [
+        1518,
+        1515,
+        1590
+      ],
+      "rescued_pairs": 136,
+      "solve_both_real": 596,
+      "solve_both_swapped": 515,
+      "subject_balanced_pp": 3.90681,
+      "subjects": 31,
+      "unchanged_pairs": 1192
+    },
+    "different": {
+      "attributions_decisions": {
+        "aperture": 28.166667,
+        "finger_force": 7.666667,
+        "image_track": 73.166667
+      },
+      "correct_real": 1233,
+      "correct_swapped": 1124,
+      "decisions": 2090,
+      "drop_one_channel": [
+        1236,
+        1199,
+        1175
+      ],
+      "harmed_pairs": 67,
+      "net_pp": 5.215311,
+      "pairs": 1045,
+      "recover_one_channel": [
+        1130,
+        1134,
+        1200
+      ],
+      "rescued_pairs": 136,
+      "solve_both_real": 414,
+      "solve_both_swapped": 333,
+      "subject_balanced_pp": 4.3384,
+      "subjects": 31,
+      "unchanged_pairs": 842
+    },
+    "disjoint": {
+      "attributions_decisions": {
+        "aperture": 12.0,
+        "finger_force": 15.0,
+        "image_track": 37.0
+      },
+      "correct_real": 85,
+      "correct_swapped": 21,
+      "decisions": 114,
+      "drop_one_channel": [
+        73,
+        76,
+        51
+      ],
+      "harmed_pairs": 0,
+      "net_pp": 56.140351,
+      "pairs": 57,
+      "recover_one_channel": [
+        33,
+        30,
+        55
+      ],
+      "rescued_pairs": 34,
+      "solve_both_real": 30,
+      "solve_both_swapped": 0,
+      "subject_balanced_pp": 46.666667,
+      "subjects": 5,
+      "unchanged_pairs": 23
+    },
+    "same_set": {
+      "attributions_decisions": {
+        "aperture": 0.0,
+        "finger_force": 0.0,
+        "image_track": 0.0
+      },
+      "correct_real": 387,
+      "correct_swapped": 387,
+      "decisions": 700,
+      "drop_one_channel": [
+        388,
+        381,
+        390
+      ],
+      "harmed_pairs": 0,
+      "net_pp": 0.0,
+      "pairs": 350,
+      "recover_one_channel": [
+        388,
+        381,
+        390
+      ],
+      "rescued_pairs": 0,
+      "solve_both_real": 182,
+      "solve_both_swapped": 182,
+      "subject_balanced_pp": 0.0,
+      "subjects": 31,
+      "unchanged_pairs": 350
+    }
+  },
+  "primary": {
+    "all": {
+      "attributions_decisions": {
+        "aperture": 18.166667,
+        "finger_force": -1.333333,
+        "image_track": 61.166667
+      },
+      "correct_real": 1584,
+      "correct_swapped": 1506,
+      "decisions": 2790,
+      "drop_one_channel": [
+        1621,
+        1580,
+        1558
+      ],
+      "harmed_pairs": 59,
+      "net_pp": 2.795699,
+      "pairs": 1395,
+      "recover_one_channel": [
+        1525,
+        1523,
+        1587
+      ],
+      "rescued_pairs": 102,
+      "solve_both_real": 574,
+      "solve_both_swapped": 508,
+      "subject_balanced_pp": 2.795699,
+      "subjects": 31,
+      "unchanged_pairs": 1234
+    },
+    "different": {
+      "attributions_decisions": {
+        "aperture": 18.166667,
+        "finger_force": -1.333333,
+        "image_track": 61.166667
+      },
+      "correct_real": 1204,
+      "correct_swapped": 1126,
+      "decisions": 2090,
+      "drop_one_channel": [
+        1236,
+        1197,
+        1172
+      ],
+      "harmed_pairs": 59,
+      "net_pp": 3.732057,
+      "pairs": 1045,
+      "recover_one_channel": [
+        1140,
+        1140,
+        1201
+      ],
+      "rescued_pairs": 102,
+      "solve_both_real": 396,
+      "solve_both_swapped": 330,
+      "subject_balanced_pp": 2.908447,
+      "subjects": 31,
+      "unchanged_pairs": 884
+    },
+    "disjoint": {
+      "attributions_decisions": {
+        "aperture": 10.333333,
+        "finger_force": 12.333333,
+        "image_track": 33.333333
+      },
+      "correct_real": 81,
+      "correct_swapped": 25,
+      "decisions": 114,
+      "drop_one_channel": [
+        75,
+        77,
+        53
+      ],
+      "harmed_pairs": 0,
+      "net_pp": 49.122807,
+      "pairs": 57,
+      "recover_one_channel": [
+        31,
+        29,
+        51
+      ],
+      "rescued_pairs": 30,
+      "solve_both_real": 26,
+      "solve_both_swapped": 0,
+      "subject_balanced_pp": 40.0,
+      "subjects": 5,
+      "unchanged_pairs": 27
+    },
+    "same_set": {
+      "attributions_decisions": {
+        "aperture": 0.0,
+        "finger_force": 0.0,
+        "image_track": 0.0
+      },
+      "correct_real": 380,
+      "correct_swapped": 380,
+      "decisions": 700,
+      "drop_one_channel": [
+        385,
+        383,
+        386
+      ],
+      "harmed_pairs": 0,
+      "net_pp": 0.0,
+      "pairs": 350,
+      "recover_one_channel": [
+        385,
+        383,
+        386
+      ],
+      "rescued_pairs": 0,
+      "solve_both_real": 178,
+      "solve_both_swapped": 178,
+      "subject_balanced_pp": 0.0,
+      "subjects": 31,
+      "unchanged_pairs": 350
+    }
+  }
+}
