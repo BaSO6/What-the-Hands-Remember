@@ -1,0 +1,17 @@
+split,pair,n,max_conflicts,max_oracle_gap_pp
+dev,fast_vs_force,180,3,0.83333
+dev,fast_vs_tilt,180,17,4.72222
+dev,fast_vs_minus_height,180,26,7.22222
+dev,force_vs_tilt_integer_grid,180,34,9.44444
+legacy,fast_vs_force,288,4,0.69444
+legacy,fast_vs_tilt,288,25,4.34028
+legacy,fast_vs_minus_height,288,37,6.42361
+legacy,force_vs_tilt_integer_grid,288,49,8.50694
+design,fast_vs_force,576,8,0.69444
+design,fast_vs_tilt,576,50,4.34028
+design,fast_vs_minus_height,576,65,5.64236
+design,force_vs_tilt_integer_grid,576,83,7.20486
+tuning,fast_vs_force,504,10,0.99206
+tuning,fast_vs_tilt,504,55,5.45635
+tuning,fast_vs_minus_height,504,62,6.15079
+tuning,force_vs_tilt_integer_grid,504,88,8.73016
