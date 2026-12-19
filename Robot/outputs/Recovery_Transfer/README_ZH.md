@@ -33,3 +33,7 @@ data/dev.npz 和 data/legacy.npz 来自 [memory.py](memory.py) 对实际定长�
 此处为已知目标、固定成功谓词、RGB 颜色跟踪与本体接触测量、复位夹具实验。历史封存后没有额外隐蔽扰动。英语句子由助手事前编写，数值策略只读目标编号，未检验独立人写语言、实机、开放任务或连续纠错。新实验须在确认前锁定，所有负结果与改动保留。
 
 [开发对照和完整初筛](development/README_ZH.md)
+
+## 新场景的独立验证
+
+[冻结协议和验收标准](PROTOCOL_ZH.md) · [预定样本及统计计划](plan.json) · [冻结摘要](FREEZE.sha256) · [既往 31 例的逐个回放](audit/replay31.csv)

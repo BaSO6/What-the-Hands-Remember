@@ -1,0 +1,57 @@
+{
+  "study": "paired_transfer",
+  "train": [
+    "dev",
+    60,
+    62190811
+  ],
+  "excluded": [
+    [
+      "legacy",
+      96,
+      62190819
+    ],
+    [
+      "design",
+      192,
+      19333707
+    ],
+    [
+      "tuning",
+      168,
+      19333731
+    ]
+  ],
+  "blocks": [
+    [
+      "indigo",
+      1200,
+      73196041
+    ],
+    [
+      "ochre",
+      1200,
+      73196057
+    ]
+  ],
+  "main": "W1I1A1",
+  "baseline": "original",
+  "target_pp": 5,
+  "primary_masks": [
+    "all",
+    "failed"
+  ],
+  "secondary": [
+    "W0I1A1",
+    "W1I0A1",
+    "W1I1A0",
+    "flat200",
+    "disagree_only",
+    "old6000",
+    "sorted"
+  ],
+  "alpha_primary": 0.02,
+  "alpha_secondary": 0.005,
+  "reps": 50000,
+  "bootstrap_seed": 73196227
+}
