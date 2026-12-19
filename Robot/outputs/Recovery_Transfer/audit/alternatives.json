@@ -1,0 +1,85 @@
+{
+  "missed31": {
+    "n": 31,
+    "any_contact": 26,
+    "both_during_history": 21,
+    "both_at_end": 3,
+    "wins": {
+      "sorted": 10,
+      "nearest": 20,
+      "old6000": 5,
+      "W1I1A1": 15,
+      "flat160": 17,
+      "flat200": 15,
+      "W0I1A1": 16,
+      "W1I0A1": 14,
+      "W1I1A0": 15
+    }
+  },
+  "regained": {
+    "n": 15,
+    "any_contact": 13,
+    "both_during_history": 12,
+    "both_at_end": 1,
+    "wins": {
+      "sorted": 10,
+      "nearest": 11,
+      "old6000": 5,
+      "W1I1A1": 15,
+      "flat160": 15,
+      "flat200": 15,
+      "W0I1A1": 15,
+      "W1I0A1": 9,
+      "W1I1A0": 15
+    }
+  },
+  "still_missing": {
+    "n": 16,
+    "any_contact": 13,
+    "both_during_history": 9,
+    "both_at_end": 2,
+    "wins": {
+      "sorted": 0,
+      "nearest": 9,
+      "old6000": 0,
+      "W1I1A1": 0,
+      "flat160": 2,
+      "flat200": 0,
+      "W0I1A1": 1,
+      "W1I0A1": 5,
+      "W1I1A0": 0
+    }
+  },
+  "all": {
+    "new": {
+      "n": 288,
+      "success": 177,
+      "gains": 23,
+      "harms": 5
+    },
+    "geometry": {
+      "n": 288,
+      "success": 161,
+      "gains": 26,
+      "harms": 24
+    },
+    "geometry_only_vs_new": 11,
+    "new_only_vs_geometry": 27
+  },
+  "all_failed": {
+    "new": {
+      "n": 200,
+      "success": 92,
+      "gains": 15,
+      "harms": 4
+    },
+    "geometry": {
+      "n": 200,
+      "success": 86,
+      "gains": 20,
+      "harms": 15
+    },
+    "geometry_only_vs_new": 9,
+    "new_only_vs_geometry": 15
+  }
+}

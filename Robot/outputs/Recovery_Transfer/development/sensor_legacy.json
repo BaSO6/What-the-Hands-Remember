@@ -1,0 +1,248 @@
+{
+  "all": {
+    "counts": {
+      "000": 159,
+      "001": 172,
+      "010": 177,
+      "011": 175,
+      "100": 175,
+      "101": 172,
+      "110": 178,
+      "111": 177,
+      "bag_all24_average": 163,
+      "drop_response": 164,
+      "fit_average": 172,
+      "fit_rotate": 169,
+      "fit_sort_gap": 174,
+      "full": 177,
+      "shift_average": 145,
+      "shift_rotate": 131,
+      "shift_sort_gap": 164
+    },
+    "full_gain_when_relabelled": {
+      "000": 6,
+      "001": 3,
+      "010": 5,
+      "011": 2,
+      "100": 4,
+      "101": 0,
+      "110": 4,
+      "111": 0,
+      "bag_all24_average": 2,
+      "drop_response": 7,
+      "fit_average": 3,
+      "fit_rotate": 4,
+      "fit_sort_gap": 2,
+      "full": 0,
+      "shift_average": 3,
+      "shift_rotate": 6,
+      "shift_sort_gap": 2
+    },
+    "full_loss_when_relabelled": {
+      "000": 24,
+      "001": 8,
+      "010": 5,
+      "011": 4,
+      "100": 6,
+      "101": 5,
+      "110": 3,
+      "111": 0,
+      "bag_all24_average": 16,
+      "drop_response": 20,
+      "fit_average": 8,
+      "fit_rotate": 12,
+      "fit_sort_gap": 5,
+      "full": 0,
+      "shift_average": 35,
+      "shift_rotate": 52,
+      "shift_sort_gap": 15
+    },
+    "n": 288,
+    "response_relabel_changes_action": 200,
+    "response_relabel_changes_result": 93,
+    "sensor_shapley": {
+      "aperture": {
+        "mean_pp": 3.0093,
+        "mean_success_delta": 8.6667,
+        "order_max": 18,
+        "order_min": 3
+      },
+      "rgb_motion": {
+        "mean_pp": 1.0995,
+        "mean_success_delta": 3.1667,
+        "order_max": 13,
+        "order_min": -3
+      },
+      "tactile": {
+        "mean_pp": 2.1412,
+        "mean_success_delta": 6.1667,
+        "order_max": 16,
+        "order_min": 0
+      }
+    }
+  },
+  "failed": {
+    "counts": {
+      "000": 83,
+      "001": 87,
+      "010": 92,
+      "011": 90,
+      "100": 90,
+      "101": 89,
+      "110": 94,
+      "111": 92,
+      "bag_all24_average": 91,
+      "drop_response": 87,
+      "fit_average": 92,
+      "fit_rotate": 92,
+      "fit_sort_gap": 91,
+      "full": 92,
+      "shift_average": 88,
+      "shift_rotate": 84,
+      "shift_sort_gap": 90
+    },
+    "full_gain_when_relabelled": {
+      "000": 4,
+      "001": 1,
+      "010": 4,
+      "011": 1,
+      "100": 3,
+      "101": 0,
+      "110": 3,
+      "111": 0,
+      "bag_all24_average": 2,
+      "drop_response": 5,
+      "fit_average": 2,
+      "fit_rotate": 3,
+      "fit_sort_gap": 1,
+      "full": 0,
+      "shift_average": 3,
+      "shift_rotate": 5,
+      "shift_sort_gap": 1
+    },
+    "full_loss_when_relabelled": {
+      "000": 13,
+      "001": 6,
+      "010": 4,
+      "011": 3,
+      "100": 5,
+      "101": 3,
+      "110": 1,
+      "111": 0,
+      "bag_all24_average": 3,
+      "drop_response": 10,
+      "fit_average": 2,
+      "fit_rotate": 3,
+      "fit_sort_gap": 2,
+      "full": 0,
+      "shift_average": 7,
+      "shift_rotate": 13,
+      "shift_sort_gap": 3
+    },
+    "n": 200,
+    "response_relabel_changes_action": 113,
+    "response_relabel_changes_result": 34,
+    "sensor_shapley": {
+      "aperture": {
+        "mean_pp": 2.5833,
+        "mean_success_delta": 5.1667,
+        "order_max": 9,
+        "order_min": 3
+      },
+      "rgb_motion": {
+        "mean_pp": 0.0833,
+        "mean_success_delta": 0.1667,
+        "order_max": 4,
+        "order_min": -2
+      },
+      "tactile": {
+        "mean_pp": 1.8333,
+        "mean_success_delta": 3.6667,
+        "order_max": 7,
+        "order_min": 2
+      }
+    }
+  },
+  "prior": {
+    "counts": {
+      "000": 76,
+      "001": 85,
+      "010": 85,
+      "011": 85,
+      "100": 85,
+      "101": 83,
+      "110": 84,
+      "111": 85,
+      "bag_all24_average": 72,
+      "drop_response": 77,
+      "fit_average": 80,
+      "fit_rotate": 77,
+      "fit_sort_gap": 83,
+      "full": 85,
+      "shift_average": 57,
+      "shift_rotate": 47,
+      "shift_sort_gap": 74
+    },
+    "full_gain_when_relabelled": {
+      "000": 2,
+      "001": 2,
+      "010": 1,
+      "011": 1,
+      "100": 1,
+      "101": 0,
+      "110": 1,
+      "111": 0,
+      "bag_all24_average": 0,
+      "drop_response": 2,
+      "fit_average": 1,
+      "fit_rotate": 1,
+      "fit_sort_gap": 1,
+      "full": 0,
+      "shift_average": 0,
+      "shift_rotate": 1,
+      "shift_sort_gap": 1
+    },
+    "full_loss_when_relabelled": {
+      "000": 11,
+      "001": 2,
+      "010": 1,
+      "011": 1,
+      "100": 1,
+      "101": 2,
+      "110": 2,
+      "111": 0,
+      "bag_all24_average": 13,
+      "drop_response": 10,
+      "fit_average": 6,
+      "fit_rotate": 9,
+      "fit_sort_gap": 3,
+      "full": 0,
+      "shift_average": 28,
+      "shift_rotate": 39,
+      "shift_sort_gap": 12
+    },
+    "n": 88,
+    "response_relabel_changes_action": 87,
+    "response_relabel_changes_result": 59,
+    "sensor_shapley": {
+      "aperture": {
+        "mean_pp": 3.9773,
+        "mean_success_delta": 3.5,
+        "order_max": 9,
+        "order_min": -1
+      },
+      "rgb_motion": {
+        "mean_pp": 3.4091,
+        "mean_success_delta": 3.0,
+        "order_max": 9,
+        "order_min": -2
+      },
+      "tactile": {
+        "mean_pp": 2.8409,
+        "mean_success_delta": 2.5,
+        "order_max": 9,
+        "order_min": -2
+      }
+    }
+  }
+}
