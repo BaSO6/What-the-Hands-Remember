@@ -1,0 +1,22 @@
+{
+  "test_id": {
+    "rate": 3.300282573439197,
+    "within_group_rate": 2.7500281189575047,
+    "mcr2": 0.5502544544816925,
+    "effective_rank": 2.7364424492356934,
+    "epsilon": 0.5,
+    "dimension": 5,
+    "nodes": 96000,
+    "numeric_embedding_sha256": "db6441e252b51ab975e2a227ad5c750f34031d19f1f73b1a891e94fd2b3c68c5"
+  },
+  "test_shift": {
+    "rate": 3.305689475118559,
+    "within_group_rate": 2.647495090297273,
+    "mcr2": 0.6581943848212859,
+    "effective_rank": 2.679031195197586,
+    "epsilon": 0.5,
+    "dimension": 5,
+    "nodes": 96000,
+    "numeric_embedding_sha256": "d4bceb3a8f16b32bd6292d6e73a49678a81137ee6dd41aa682999adba5aaa252"
+  }
+}

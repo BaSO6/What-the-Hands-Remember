@@ -1,0 +1,47 @@
+{
+  "posthoc_task": {
+    "n": 40,
+    "base": 26,
+    "success": 33,
+    "rate": 0.825,
+    "R": 7,
+    "H": 0,
+    "delta": 7,
+    "U": 7,
+    "act": 16,
+    "goal": 1
+  },
+  "posthoc_menu": {
+    "n": 40,
+    "base": 26,
+    "success": 34,
+    "rate": 0.85,
+    "R": 8,
+    "H": 0,
+    "delta": 8,
+    "U": 8,
+    "act": 8,
+    "goal": 1
+  },
+  "branch_R": 26,
+  "branch_H": 44,
+  "branch_same": 170,
+  "support": {
+    "R": [
+      8,
+      4
+    ],
+    "H": [
+      17,
+      8
+    ],
+    "FF": [
+      14,
+      7
+    ],
+    "SS": [
+      26,
+      9
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "unix": 1794196138.8519697,
+  "source_hashes": {
+    "train_eval.py": "54699d54b325e3abd74c26746e8f1740f3405272e31d68a93de68b7ed5db6039",
+    "libero_suite_task_map.py": "0c950df0a785aa55de968bb38ccd865d2017f71ddbe6f48cfd05ac0742b6d62d",
+    "diagnostics.py": "f86c14e8eceb7c4163e02e5692fd3a3337574cb86247c53d1b1b85efdaf4815d",
+    "smoke.py": "17ad86163bd76c6b074e778410ac22d57149e6264c850129ee5df16b33023146",
+    "core.py": "6ba19e480fd7293f4c39310cd6ff66e66d6f7fb8a4b6ee0e6d7b0a00849ca8e8",
+    "launch.py": "5f7caed531f465ab1c82a4b4e24bc4f1b2549c556d7f71f9a2057e2fbeff2430",
+    "config.json": "f675dbd55674fc5c55e8f0a398698f9a61fe975b172f91e92f4f7384b6850119"
+  },
+  "workers": [
+    {
+      "worker": 0,
+      "pid": 577390,
+      "log": "/home/ma-user/robot_coupling_20261108/transfer24_20261109/worker0.log"
+    },
+    {
+      "worker": 1,
+      "pid": 577391,
+      "log": "/home/ma-user/robot_coupling_20261108/transfer24_20261109/worker1.log"
+    }
+  ]
+}

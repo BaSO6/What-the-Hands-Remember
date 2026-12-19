@@ -1,0 +1,17 @@
+{
+  "pages": 4,
+  "main_text_pages": 3,
+  "reference_pages": 1,
+  "references": 8,
+  "compile_exit": 0,
+  "visual_review": "All four final page images inspected; no clipping, overlaps, missing symbols, or broken page transitions.",
+  "official_template_unchanged": true,
+  "pdf_sha256": "711692a352e89528940b2b5fe430b5d221052b163c312594b9d9653e10a1a012",
+  "source_files": [
+    "proposal.tex",
+    "references.bib",
+    "iclr2027_conference.sty",
+    "iclr2027_conference.bst",
+    "README.md"
+  ]
+}

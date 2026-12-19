@@ -1,0 +1,461 @@
+% Body-only replacement. The host should load amsmath, amssymb, and
+% amsthm, and define theorem and proposition environments.
+% This text contains mathematical claims, not experimental findings.
+
+\section{Decision information under conditional linear bottlenecks}
+\label{sec:cpkvm_target_v2}
+
+\subsection{Target and admissible information}
+
+Let \(X\in\mathbb R^d\) be a shared, frozen feature vector, let \(C\)
+be a condition observable before intervention, and let
+\(\mathcal A=\{0,1,\ldots,K\}\) be a finite action set. Action \(0\)
+denotes NOOP. The pair \((X,C)\) contains the information available
+before compression; neither component contains future outcome labels.
+All variables are defined on standard Borel spaces so that the
+conditional distributions used below exist.
+
+For action \(a\), let \(Y_a\in\{0,1\}\) denote its terminal
+outcome under a specified paired-branch protocol. Define
+\begin{equation}
+ G_a=\mathbf 1\{Y_0=0,Y_a=1\}
+       -2\mathbf 1\{Y_0=1,Y_a=0\},\qquad G_0=0,
+ \label{eq:cpkvm_paired_utility_v2}
+\end{equation}
+and
+\begin{equation}
+ \Delta_a(X,C)=\mathbb E[G_a\mid X,C].
+ \label{eq:cpkvm_contrast_v2}
+\end{equation}
+The target is expected rescue minus twice expected harm.
+The joint pairing of \(Y_0\) and \(Y_a\), including the coupling
+of rollout randomness, is part of this estimand. For this asymmetric
+utility, marginal success probabilities alone do not determine
+the rescue and harm probabilities.
+
+A conditional linear bottleneck transmits
+\(Z=T_CX\), where \(\operatorname{rank}(T_C)\le r\).
+A global bottleneck uses one fixed matrix \(T\) with the same rank
+constraint. In both classes, the downstream reader observes
+\((Z,C)\) and may be arbitrarily nonlinear. It cannot access \(X\)
+through another input. Thus this comparison does not withhold \(C\)
+from the global reader.
+
+The objective is to retain information needed to select an action.
+An action-independent offset in all action values is irrelevant.
+Relative-to-NOOP contrasts, or action-centered values, remove such
+offsets; absolute-value regression need not do so. The main quantity
+below is an exact decision loss. Squared-error analysis is an
+auxiliary result under additional assumptions.
+
+\subsection{Exact loss of decision information}
+
+\begin{proposition}[Bayes value and its equality condition]
+\label{prop:cpkvm_bayes_gap_v2}
+Fix a bottleneck and write
+\(\mathcal G_T=\sigma(T_CX,C)\). Among all
+\(\mathcal G_T\)-measurable policies, the largest expected utility is
+\begin{equation}
+ V(T)=
+ \mathbb E\!\left[
+   \max_{a\in\mathcal A}
+   \mathbb E[\Delta_a\mid\mathcal G_T]
+ \right].
+ \label{eq:cpkvm_compressed_value_v2}
+\end{equation}
+The full-information value is
+\(V^\star=\mathbb E[\max_a\Delta_a]\), and
+\begin{equation}
+ \begin{split}
+ L_{\mathrm{dec}}(T)
+ &=V^\star-V(T)\\
+ &=\mathbb E\!\left[
+    \mathbb E[\max_a\Delta_a\mid\mathcal G_T]
+       -\max_a\mathbb E[\Delta_a\mid\mathcal G_T]
+   \right]\ge0.
+ \end{split}
+ \label{eq:cpkvm_jensen_gap_v2}
+\end{equation}
+Equality holds if and only if there exists a
+\(\mathcal G_T\)-measurable action that is also full-information
+optimal almost surely.
+\end{proposition}
+
+\begin{proof}
+For any admissible policy \(\pi\), the tower property gives
+\[
+ \mathbb E[G_{\pi}]
+ =\mathbb E[\Delta_{\pi}]
+ =\mathbb E\!\left[
+   \sum_a\mathbf1\{\pi=a\}
+      \mathbb E[\Delta_a\mid\mathcal G_T]
+ \right].
+\]
+Selecting a conditional-mean maximizer attains
+\eqref{eq:cpkvm_compressed_value_v2}. A fixed ordering of the finite
+action set supplies a measurable tie rule. Conditional Jensen
+gives \eqref{eq:cpkvm_jensen_gap_v2}. Let \(\pi_T\) be such a
+maximizer. Then
+\[
+ V^\star-V(T)
+   =\mathbb E[\max_a\Delta_a-\Delta_{\pi_T}],
+\]
+whose integrand is nonnegative. Its expectation is zero precisely
+when \(\pi_T\) is full-information optimal almost surely.
+Conversely, the existence of an admissible full-information optimal
+action immediately yields equality.
+\end{proof}
+
+The equality condition concerns a \emph{common optimal action}
+within almost every conditional distribution given \((Z,C)\).
+Changing sets of maximizing actions does not suffice for a strict
+loss if those sets still share an optimal action. For NOOP and one
+intervention, write \(\Delta=\Delta_1\). Then
+\begin{equation}
+ L_{\mathrm{dec}}(T)
+ =\frac12\left(
+   \mathbb E|\Delta|
+      -\mathbb E|\mathbb E[\Delta\mid\mathcal G_T]|
+ \right).
+ \label{eq:cpkvm_binary_gap_v2}
+\end{equation}
+The loss is strictly positive exactly when, on a set of compressed
+observations of positive probability, the conditional distribution
+of \(\Delta\) assigns positive probability to both signs. If on an
+event of probability \(\rho>0\) these conditional probabilities
+are at least \(\eta_+\) for \(\Delta\ge\gamma\) and \(\eta_-\)
+for \(\Delta\le-\gamma\), with \(\gamma>0\), then
+\[
+ L_{\mathrm{dec}}(T)\ge
+     \rho\gamma\min(\eta_+,\eta_-).
+\]
+Indeed the conditional loss is the minimum of
+\(\mathbb E[\Delta_+\mid\mathcal G_T]\) and
+\(\mathbb E[(-\Delta)_+\mid\mathcal G_T]\).
+Regression error alone does not imply such a boundary crossing.
+
+\subsection{A strict equal-rank result for bounded rescue--harm utility}
+
+\begin{theorem}[Conditional and global rank-one bottlenecks]
+\label{thm:cpkvm_rank_gap_v2}
+Let \(C\) be uniform on \(\{1,2\}\), let
+\(X=(X_1,X_2)\sim N(0,I_2)\), and let
+\(Y_0\sim\operatorname{Bernoulli}(1/3)\), with these variables
+independent. Define \(Y_1=\mathbf1\{X_C>0\}\).
+Under \eqref{eq:cpkvm_paired_utility_v2}, a conditional rank-one
+linear bottleneck achieves the full-information value \(1/3\).
+Every nonzero fixed rank-one linear bottleneck, even with an arbitrary
+reader observing \(C\), has optimal value \(1/6\). Hence
+\[
+ \sup_{\operatorname{rank}(T_C)\le1}V(T_C)
+ -\sup_{\operatorname{rank}(T)\le1}V(T)=\frac16.
+\]
+\end{theorem}
+
+\begin{proof}
+Conditioning on \(X,C\) and averaging over \(Y_0\) gives
+\[
+ \Delta_C(X)=\frac23\operatorname{sign}(X_C).
+\]
+The conditional projection \(T_C=e_C^\top\) reveals this sign.
+Intervening when \(X_C>0\) and taking NOOP otherwise therefore
+attains \(V^\star=(2/3)\Pr(X_C>0)=1/3\).
+
+Any nonzero fixed rank-one map transmits the same information as
+\(Z=u^\top X\) for some unit vector \(u\). Arbitrary scaling or
+sign of the original map does not change its information.
+Given \(Z\) and \(C=c\),
+\[
+ X_c\mid Z,C=c\sim
+ N(u_cZ,1-u_c^2).
+\]
+The optimal conditional-mean decision intervenes when \(u_cZ>0\).
+If \(u_c=0\), its conditional mean utility is zero, and NOOP is
+an optimal tie choice.
+
+For \(u_c\ne0\), the correlation between \(X_c\) and the
+standardized variable \(u_cZ\) is \(\rho_c=|u_c|\). Put
+\(\alpha=2/3\). Symmetry yields
+\[
+ \begin{split}
+ V_c(u)
+ &=\alpha\,\mathbb E[
+       \operatorname{sign}(X_c)\mathbf1\{u_cZ>0\}]\\
+ &=\frac{\alpha}{2}
+       \mathbb E[\operatorname{sign}(X_c)
+                       \operatorname{sign}(u_cZ)]\\
+ &=\frac{\alpha}{\pi}\arcsin|u_c|.
+ \end{split}
+\]
+The last identity follows by representing correlated standard
+normals as two linear projections of an isotropic Gaussian in the
+plane. Its angle is uniform, and the proportion of angles with
+different projection signs is \(\arccos(\rho_c)/\pi\).
+The formula extends to \(|u_c|=0\) and \(1\) by continuity.
+Finally,
+\[
+ \arcsin|u_1|+\arcsin|u_2|=\frac{\pi}{2}
+ \quad\text{because}\quad u_1^2+u_2^2=1.
+\]
+Averaging over \(C\) gives \(V(u)=\alpha/4=1/6\).
+A rank-zero map has value zero and cannot improve the supremum.
+\end{proof}
+
+The theorem isolates a restricted representation effect. With rank
+two, a global map preserves \(X\) and the gap vanishes. If the
+condition-specific decision directions are collinear, including
+opposite signs, a global rank-one map preserves the common direction
+and the reader uses \(C\) to resolve the sign; again no strict
+gap is forced. The theorem does not establish finite-sample
+learnability, equal total parameter count, or performance on
+robotic trajectories.
+
+\paragraph{Upstream conditional encoders can remove the separation.}
+The shared frozen feature assumption is essential. Suppose a
+nominally global model may first apply an unrestricted
+\(C\)-dependent linear encoder \(A_C\). Set \(T_0=[I_r\;0]\),
+and set the first \(r\) rows of \(A_C\) equal to \(T_C\). Then
+\[
+ T_0A_CX=T_CX.
+\]
+Thus a conditional encoder followed by a fixed projection simulates
+the conditional projection exactly. For orthonormal rows, the
+encoder can be completed to a conditional orthogonal rotation.
+An unrestricted nonlinear encoder or a high-dimensional side input
+can likewise invalidate the stated bottleneck comparison.
+A trainable conditional query or reader upstream of the projection
+must therefore be frozen and shared for this mechanism test, or
+compared against a conditional adapter with the same information
+and an explicitly matched resource budget. Equal transmitted rank
+does not establish equal parameter or computation budgets.
+
+\subsection{A computable regression surrogate under Gaussian assumptions}
+
+\begin{proposition}[Conditional spectral risk gap]
+\label{prop:cpkvm_spectral_gap_v2}
+Let \(C\) have finite support with strictly positive probabilities,
+\(X\mid C=c\sim N(0,I_d)\), and
+\[
+ S=B_CX+\varepsilon,\qquad
+ \mathbb E[\varepsilon\mid X,C]=0,\qquad
+ \mathbb E\|\varepsilon\|_2^2=\sigma^2.
+\]
+Here \(S\) is a vector of utility contrasts or action-centered
+values, and \(B_c\in\mathbb R^{m\times d}\).
+Let \(1\le r\le d\), let \(Q_c=B_c^\top B_c\), and let
+\(K_r(Q)=\sum_{i=1}^r\lambda_i(Q)\), with eigenvalues in
+decreasing order. For squared loss summed over the \(m\) outputs
+and arbitrary downstream readers observing \(C\),
+\begin{align}
+ R_{\mathrm{global}}^\star
+   &=\sigma^2+\mathbb E\operatorname{tr}(Q_C)
+                   -K_r(\mathbb E Q_C),\\
+ R_{\mathrm{cond}}^\star
+   &=\sigma^2+\mathbb E\operatorname{tr}(Q_C)
+                   -\mathbb E K_r(Q_C).
+\end{align}
+Their difference is nonnegative. It is zero if and only if a
+single rank-\(r\) orthogonal projector maximizes
+\(\operatorname{tr}(PQ_c)\) for every condition.
+If \(\operatorname{rank}(B_c)\le r\) for every \(c\), the difference
+is strictly positive exactly when
+\(\dim\operatorname{span}_c\operatorname{row}(B_c)>r\).
+\end{proposition}
+
+\begin{proof}
+For a fixed bottleneck let \(P\) project orthogonally onto its row
+space. Gaussian conditioning gives
+\(\mathbb E[X\mid TX,C]=PX\). The Bayes reader is \(B_CPX\),
+and its risk is
+\[
+ \sigma^2+\mathbb E\operatorname{tr}(Q_C)
+                     -\operatorname{tr}(P\,\mathbb E Q_C).
+\]
+Maximizing the last trace over rank-\(r\) projectors gives the
+sum of the largest \(r\) eigenvalues. This follows by diagonalizing
+the positive semidefinite matrix: diagonal entries of a rank-\(r\)
+projector lie in \([0,1]\) and sum to \(r\).
+Condition-specific maximization gives the second risk formula.
+
+Choose a global maximizer \(P^\star\). The risk difference is
+\[
+ \sum_c p_c\{K_r(Q_c)-\operatorname{tr}(P^\star Q_c)\}.
+\]
+Every summand is nonnegative. With positive \(p_c\), equality
+therefore holds precisely when \(P^\star\) is optimal for every
+condition. When each \(B_c\) has rank at most \(r\), the difference
+reduces to \(\sum_{i>r}\lambda_i(\mathbb E Q_C)\).
+The rank of \(\mathbb E Q_C\) is the dimension of the union span
+of the row spaces, proving the final assertion.
+\end{proof}
+
+Different \(Q_c\) need not imply different optimal subspaces,
+particularly with tied eigenvalues. The proposition requires a
+common isotropic conditional covariance. For general Gaussian
+covariance \(\Sigma_c\), the unexplained covariance for fixed \(T\) is
+\[
+ \Sigma_c-\Sigma_cT^\top(T\Sigma_cT^\top)^\dagger T\Sigma_c,
+\]
+and the simple averaged spectral formula need not apply.
+Condition-specific whitening is itself a conditional transformation
+and cannot be inserted silently into a global-map comparison.
+A smaller regression risk also does not imply strictly larger
+decision value; Proposition~\ref{prop:cpkvm_bayes_gap_v2}
+states the relevant exact condition.
+
+\subsection{One paired likelihood and a decision-risk bridge}
+
+For one candidate, model the four paired states
+\((Y_0,Y_a)\in\{00,01,10,11\}\) with probabilities \(q_a\).
+A single training objective is their negative log likelihood:
+\[
+ \ell_a=-\log q_a(Y_0,Y_a\mid Z,C),\qquad
+ \widehat\Delta_a=q_{a,01}-2q_{a,10}.
+\]
+For softmax logits \(z\), with \(w=(0,1,-2,0)\)
+and observed state \(y\),
+\begin{equation}
+ \frac{\partial\ell}{\partial z_j}
+      =q_j-\mathbf1\{j=y\},\qquad
+ \frac{\partial\widehat\Delta}{\partial z_j}
+      =q_j(w_j-\widehat\Delta).
+ \label{eq:cpkvm_probability_gradient_v2}
+\end{equation}
+For \(h=T_\theta(C)X\), differentiation at a fixed observation
+gives \(\partial\ell/\partial T=(\nabla_h\ell)X^\top\).
+These derivatives act on specified logits, features, and parameters.
+
+The original three probabilities parameterize the same joint model:
+\[
+ (q_{00},q_{01},q_{10},q_{11})
+ =((1-p_0)(1-p_R),(1-p_0)p_R,p_0p_H,p_0(1-p_H)).
+\]
+With a shared \(p_0\), this preserves the baseline marginal across
+candidates. By the probability chain rule, the paired likelihood
+factorizes into a baseline term and the appropriate conditional
+term. No arbitrary weighted combination of different objectives
+is required. The coefficient \(2\) belongs to the utility; it need
+not also reweight the likelihood.
+Pairs from one world share \(Y_0\) and can be dependent.
+Averaging marginal paired log scores is a well-defined objective,
+but does not make the pairs independent worlds or establish a
+factorization of the full multi-candidate joint distribution.
+
+Let \(\widehat a=\arg\max_a\widehat\Delta_a\), with
+\(\widehat\Delta_0=\Delta_0=0\), and let \(a^\star\) maximize
+the true contrasts. For \(\epsilon_a=\widehat\Delta_a-\Delta_a\),
+\begin{equation}
+ \Delta_{a^\star}-\Delta_{\widehat a}
+ \le\epsilon_{\widehat a}-\epsilon_{a^\star}
+ \le\min\{2\|\epsilon\|_\infty,\sqrt2\|\epsilon\|_2\}.
+ \label{eq:cpkvm_regression_bridge_v2}
+\end{equation}
+Thus if \(L=\mathbb E\sum_a\epsilon_a^2\), expected regret is at
+most \(\sqrt{2L}\). For one intervention and NOOP, the sharper bound
+\(\mathbb E[\mathrm{regret}]\le
+\sqrt{\mathbb E(\widehat\Delta-\Delta)^2}\) holds: a sign error
+requires \(|\Delta|\le|\widehat\Delta-\Delta|\).
+
+Let \(p_a(\cdot\mid X,C)\) be the true paired distribution.
+Using natural logarithms and
+\(\mathrm{TV}(p,q)=\|p-q\|_1/2\), the utility range is \(3\), so
+\[
+ |\Delta_a-\widehat\Delta_a|
+ \le3\,\mathrm{TV}(p_a,q_a)
+ \le3\sqrt{\mathrm{KL}(p_a\|q_a)/2}.
+\]
+Consequently,
+\begin{equation}
+ \mathbb E[\mathrm{regret}]
+ \le
+ \begin{cases}
+ \dfrac{3}{\sqrt2}
+       \sqrt{\mathbb E\,\mathrm{KL}(p_1\|q_1)},&K=1,\\[4pt]
+ 3\sqrt{2\,\mathbb E\sum_{a=1}^K
+                    \mathrm{KL}(p_a\|q_a)},&K\ge2 .
+ \end{cases}
+ \label{eq:cpkvm_likelihood_bridge_v2}
+\end{equation}
+The KL terms are population excess log losses relative to the
+full-information conditional distribution. If the loss averages
+over \(K\) candidates, its normalization must be reflected in the
+bound. Empirical training loss is not this population quantity.
+Neither bound proves that decreasing a surrogate strictly improves
+value, nor provides simultaneous confidence coverage after candidate
+selection. Such claims require separate evaluation.
+
+\subsection{Evaluation targets and cross-fitting}
+
+For a fixed set of observed tasks \(\mathcal S\), with predetermined
+weights \(\omega_t\), the new-world target evaluates fresh worlds
+from the same task distributions \(P_t\). A new-task target instead
+evaluates a fresh task \(t\sim\Pi\), after training on independent
+tasks drawn from that population. A separate matrix fitted to every
+observed task does not define a predictor for an unseen task:
+a shared mapping from pre-decision condition features to \(T_C\)
+must be specified.
+
+\begin{proposition}[Target-preserving sample splitting]
+\label{prop:cpkvm_crossfit_target_v2}
+Let tasks be independent draws from \(\Pi\), and let base worlds
+within each task be conditionally independent. Suppose task folds are
+assigned independently of the task data, all preprocessing and tuning use
+only training folds, and each equal-sized task fold is evaluated
+with the same learning algorithm trained on \(m\) other tasks.
+Then the expectation of the task-balanced cross-fitted value
+estimate equals the population new-task value of that algorithm
+trained on \(m\) tasks, with the specified per-task training sizes.
+Task splitting therefore need not change the estimand.
+
+Alternatively, conditional on a fixed observed task set, assigning
+independent worlds to folds without using their data targets the new-world
+value on that same task set and its specified training sizes.
+This is not a new-task target.
+\end{proposition}
+
+\begin{proof}
+For task splitting, condition on a fold's training data. Each
+held-out task is an independent draw from \(\Pi\), and its fresh
+worlds have the specified conditional distribution. The conditional
+expectation of its task-balanced score is therefore the population
+value of that fold's fitted policy. Averaging over training data
+and equal-sized folds gives the stated algorithmic target.
+For within-task splitting, the same argument applies conditional
+on the fixed task set, replacing a fresh draw from \(\Pi\) by
+the predetermined mixture \(\sum_{t\in\mathcal S}\omega_tP_t\).
+\end{proof}
+
+These expectation statements do not make fold scores mutually
+independent and do not automatically supply a confidence interval.
+Data-dependent task selection requires its own target and weighting
+argument; merely excluding outcome labels from the split is insufficient.
+All checkpoints and candidate branches from one base world must
+remain in the same evaluation unit. A cross-fitted score at a
+reduced training size also is not, without additional analysis,
+the score of the final policy refitted on all available data.
+
+If cross-fitting instead multiplies nuisance estimates, the common
+target must be checked directly. For independent, unbiased estimates
+\(\widehat B_1,\widehat B_2\) of the same \(B\),
+\[
+ \mathbb E\langle\widehat B_1,\widehat B_2\rangle_F=\|B\|_F^2.
+\]
+If the folds target \(B_1\) and \(B_2\), the corresponding quantity
+is \(\langle B_1,B_2\rangle_F\), not automatically a specified
+squared norm. Bias or cross-fold dependence requires further
+correction. Within-task world splitting alone guarantees none of
+these nuisance conditions; task splitting can be valid when both
+folds estimate the same identifiable population object.
+Separately fitted projection coordinates can also rotate arbitrarily.
+Out-of-fold utility predictions have a common meaning;
+unaligned latent coordinates need not.
+
+\paragraph{Scope of the resulting claim.}
+The exact target is preservation of optimal decisions through a
+specified bottleneck. The strict construction establishes that
+conditional rank allocation can matter in a controlled model;
+the spectral result and risk bounds give limited surrogate
+connections. None establishes that an instrumented Transformer
+preserves its original actions, that an unrestricted conditional
+reader needs an additional projection mechanism, or that the
+construction transfers to unseen robotic tasks.

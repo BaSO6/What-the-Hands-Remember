@@ -1,0 +1,253 @@
+{
+  "experiment": "single_source_transfer24_v1",
+  "seed": 20261109,
+  "tasks": [
+    {
+      "id": "T01",
+      "suite": "libero_spatial",
+      "task_id": 0,
+      "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate"
+    },
+    {
+      "id": "T02",
+      "suite": "libero_spatial",
+      "task_id": 1,
+      "instruction": "pick up the black bowl next to the ramekin and place it on the plate"
+    },
+    {
+      "id": "T03",
+      "suite": "libero_spatial",
+      "task_id": 2,
+      "instruction": "pick up the black bowl from table center and place it on the plate"
+    },
+    {
+      "id": "T04",
+      "suite": "libero_spatial",
+      "task_id": 3,
+      "instruction": "pick up the black bowl on the cookie box and place it on the plate"
+    },
+    {
+      "id": "T05",
+      "suite": "libero_spatial",
+      "task_id": 4,
+      "instruction": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate"
+    },
+    {
+      "id": "T06",
+      "suite": "libero_spatial",
+      "task_id": 5,
+      "instruction": "pick up the black bowl on the ramekin and place it on the plate"
+    },
+    {
+      "id": "T07",
+      "suite": "libero_spatial",
+      "task_id": 6,
+      "instruction": "pick up the black bowl next to the cookie box and place it on the plate"
+    },
+    {
+      "id": "T08",
+      "suite": "libero_spatial",
+      "task_id": 7,
+      "instruction": "pick up the black bowl on the stove and place it on the plate"
+    },
+    {
+      "id": "T09",
+      "suite": "libero_object",
+      "task_id": 0,
+      "instruction": "pick up the alphabet soup and place it in the basket"
+    },
+    {
+      "id": "T10",
+      "suite": "libero_object",
+      "task_id": 1,
+      "instruction": "pick up the cream cheese and place it in the basket"
+    },
+    {
+      "id": "T11",
+      "suite": "libero_object",
+      "task_id": 2,
+      "instruction": "pick up the salad dressing and place it in the basket"
+    },
+    {
+      "id": "T12",
+      "suite": "libero_object",
+      "task_id": 3,
+      "instruction": "pick up the bbq sauce and place it in the basket"
+    },
+    {
+      "id": "T13",
+      "suite": "libero_object",
+      "task_id": 4,
+      "instruction": "pick up the ketchup and place it in the basket"
+    },
+    {
+      "id": "T14",
+      "suite": "libero_object",
+      "task_id": 5,
+      "instruction": "pick up the tomato sauce and place it in the basket"
+    },
+    {
+      "id": "T15",
+      "suite": "libero_object",
+      "task_id": 6,
+      "instruction": "pick up the butter and place it in the basket"
+    },
+    {
+      "id": "T16",
+      "suite": "libero_object",
+      "task_id": 7,
+      "instruction": "pick up the milk and place it in the basket"
+    },
+    {
+      "id": "T17",
+      "suite": "libero_goal",
+      "task_id": 0,
+      "instruction": "open the middle drawer of the cabinet"
+    },
+    {
+      "id": "T18",
+      "suite": "libero_goal",
+      "task_id": 1,
+      "instruction": "put the bowl on the stove"
+    },
+    {
+      "id": "T19",
+      "suite": "libero_goal",
+      "task_id": 2,
+      "instruction": "put the wine bottle on top of the cabinet"
+    },
+    {
+      "id": "T20",
+      "suite": "libero_goal",
+      "task_id": 3,
+      "instruction": "open the top drawer and put the bowl inside"
+    },
+    {
+      "id": "T21",
+      "suite": "libero_goal",
+      "task_id": 4,
+      "instruction": "put the bowl on top of the cabinet"
+    },
+    {
+      "id": "T22",
+      "suite": "libero_goal",
+      "task_id": 5,
+      "instruction": "push the plate to the front of the stove"
+    },
+    {
+      "id": "T23",
+      "suite": "libero_goal",
+      "task_id": 6,
+      "instruction": "put the cream cheese in the bowl"
+    },
+    {
+      "id": "T24",
+      "suite": "libero_goal",
+      "task_id": 7,
+      "instruction": "turn on the stove"
+    }
+  ],
+  "source": "T01",
+  "train_initial_states": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "eval_initial_states": [
+    20,
+    21,
+    22
+  ],
+  "max_steps": 300,
+  "checkpoints": [
+    0,
+    20,
+    40,
+    80,
+    120,
+    160,
+    200
+  ],
+  "training_steps": 64,
+  "lr": 0.0001,
+  "gradient_clip": 1.0,
+  "ppo_clip": 0.2,
+  "kl_weight": 0.02,
+  "batch_size": 2,
+  "model": "openvla/openvla-7b-finetuned-libero-spatial",
+  "model_revision": "962318cec55ac10993ff0f5f43eda9a270b4c873",
+  "pretraining_overlap": "spatial tasks already in checkpoint training; object/goal overlap not certified",
+  "object_goal_action_normalization": "same fixed libero_spatial statistics, never switched across arms",
+  "arms": [
+    {
+      "id": "rl_head_single",
+      "objective": "rl",
+      "locus": "head",
+      "prompt": "single"
+    },
+    {
+      "id": "rl_head_catalog",
+      "objective": "rl",
+      "locus": "head",
+      "prompt": "catalog"
+    },
+    {
+      "id": "rl_llm_single",
+      "objective": "rl",
+      "locus": "llm",
+      "prompt": "single"
+    },
+    {
+      "id": "rl_llm_catalog",
+      "objective": "rl",
+      "locus": "llm",
+      "prompt": "catalog"
+    },
+    {
+      "id": "sft_head_single",
+      "objective": "sft",
+      "locus": "head",
+      "prompt": "single"
+    },
+    {
+      "id": "sft_head_catalog",
+      "objective": "sft",
+      "locus": "head",
+      "prompt": "catalog"
+    },
+    {
+      "id": "sft_llm_single",
+      "objective": "sft",
+      "locus": "llm",
+      "prompt": "single"
+    },
+    {
+      "id": "sft_llm_catalog",
+      "objective": "sft",
+      "locus": "llm",
+      "prompt": "catalog"
+    }
+  ],
+  "stages": [
+    "pilot: all24, init20, all8 arms",
+    "replication: init21,22 same8 checkpoints"
+  ],
+  "paid_api": false,
+  "diagnostic_tasks": [
+    "T01",
+    "T02",
+    "T09",
+    "T10",
+    "T17",
+    "T18"
+  ]
+}

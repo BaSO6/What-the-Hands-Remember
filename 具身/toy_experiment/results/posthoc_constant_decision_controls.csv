@@ -1,0 +1,13 @@
+seed,split,method,alarm_rate,expected_success_after_intervention,expected_completion_cost
+20261104,test_id,never_intervene,0,0.491,0.509
+20261104,test_id,always_intervene_early,1,0.88347,0.19653000000000004
+20261105,test_id,never_intervene,0,0.508,0.492
+20261105,test_id,always_intervene_early,1,0.88636,0.19363999999999998
+20261106,test_id,never_intervene,0,0.502,0.498
+20261106,test_id,always_intervene_early,1,0.88534,0.19466
+20261104,test_shift,never_intervene,0,0.494,0.506
+20261104,test_shift,always_intervene_early,1,0.88398,0.19602000000000003
+20261105,test_shift,never_intervene,0,0.4995,0.5005
+20261105,test_shift,always_intervene_early,1,0.8849149999999999,0.19508500000000012
+20261106,test_shift,never_intervene,0,0.508,0.492
+20261106,test_shift,always_intervene_early,1,0.88636,0.19363999999999998

@@ -1,0 +1,27 @@
+{
+ "n": 40,
+ "model_errors": {
+  "B": 179,
+  "T": 171
+ },
+ "per_family_memory_fields": 320,
+ "role_accuracy": 0.8229166666666666,
+ "raw_choice_compliance": 0.5,
+ "layouts": {
+  "10": 10,
+  "01": 10,
+  "11": 10,
+  "00": 10
+ },
+ "relations": {
+  "AB": 6,
+  "AA": 14,
+  "BA": 13,
+  "BB": 7
+ },
+ "shortcut_counts": {
+  "B": 20,
+  "T": 23
+ },
+ "reading": "816dacb5840b088b5d05db8a2cf25b2cbe168da4b9b0bf8e9d27486166f5bffe"
+}

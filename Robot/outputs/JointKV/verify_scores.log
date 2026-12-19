@@ -1,0 +1,5 @@
+PASS | saved logits -> NumPy float64 | no new model or physics calls
+DEV 40 worlds, 2240 commands, 1680 tables, 9702 prefixes, greedy agreement 34/40
+31_t01: 42 commands x 65 prefix aliases | all panels: 182 overlapping row pairs identical
+26_t06: 169 mug cells, 288 high-grid commands, mass 0.969481839149226, 40 factorization rows
+max |p - CSV| 1.887e-15, max relative error 2.493e-14

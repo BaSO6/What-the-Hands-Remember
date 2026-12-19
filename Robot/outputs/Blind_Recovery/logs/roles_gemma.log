@@ -1,0 +1,150 @@
+start gemma/model Sat Dec 19 01:22:37 2026 2.14.0+cu130 5.27.1 NVIDIA A100-SXM4-80GB
+loaded {'model': 'gemma', 'torch': '2.14.0+cu130', 'transformers': '5.27.1', 'dtype': 'bf16', 'hw': 'NVIDIA A100-SXM4-80GB', 'init': 8.56747317314148, 'memGB': 23.919488512, 'map': '{}', 'eos': [0, 1, 106, 50], 'options': [236798, 236794, 639, 630], 'reader': 'unconstrained greedy first token; whitespace trimmed L/R, all other tokens invalid', 'writer': 'greedy free generation through EOS, no truncation to budget'}
+read 48 48 1.86 tokens 164 sample 'Y'
+progress results/roles/gemma/verify.jsonl 48 1152
+read 48 48 1.42 tokens 164 sample 'N'
+progress results/roles/gemma/verify.jsonl 96 1152
+read 48 48 1.08 tokens 164 sample 'N'
+progress results/roles/gemma/verify.jsonl 144 1152
+read 48 48 1.08 tokens 164 sample 'N'
+progress results/roles/gemma/verify.jsonl 192 1152
+read 48 48 1.08 tokens 164 sample 'Y'
+progress results/roles/gemma/verify.jsonl 240 1152
+read 48 48 1.08 tokens 167 sample 'N'
+progress results/roles/gemma/verify.jsonl 288 1152
+read 48 48 1.08 tokens 165 sample 'N'
+progress results/roles/gemma/verify.jsonl 336 1152
+read 48 48 1.09 tokens 165 sample 'Y'
+progress results/roles/gemma/verify.jsonl 384 1152
+read 48 48 1.1 tokens 167 sample 'N'
+progress results/roles/gemma/verify.jsonl 432 1152
+read 48 48 1.13 tokens 170 sample 'N'
+progress results/roles/gemma/verify.jsonl 480 1152
+read 48 48 1.13 tokens 170 sample 'N'
+progress results/roles/gemma/verify.jsonl 528 1152
+read 48 48 1.13 tokens 171 sample 'N'
+progress results/roles/gemma/verify.jsonl 576 1152
+read 48 48 1.13 tokens 172 sample 'N'
+progress results/roles/gemma/verify.jsonl 624 1152
+read 48 48 1.13 tokens 171 sample 'N'
+progress results/roles/gemma/verify.jsonl 672 1152
+read 48 48 1.14 tokens 173 sample 'N'
+progress results/roles/gemma/verify.jsonl 720 1152
+read 48 48 1.14 tokens 173 sample 'N'
+progress results/roles/gemma/verify.jsonl 768 1152
+read 48 48 1.14 tokens 175 sample 'Y'
+progress results/roles/gemma/verify.jsonl 816 1152
+read 48 48 1.14 tokens 175 sample 'Y'
+progress results/roles/gemma/verify.jsonl 864 1152
+read 48 48 1.15 tokens 174 sample 'Y'
+progress results/roles/gemma/verify.jsonl 912 1152
+read 48 48 1.15 tokens 175 sample 'N'
+progress results/roles/gemma/verify.jsonl 960 1152
+read 48 48 1.17 tokens 174 sample 'N'
+progress results/roles/gemma/verify.jsonl 1008 1152
+read 48 48 1.17 tokens 177 sample 'N'
+progress results/roles/gemma/verify.jsonl 1056 1152
+read 48 48 1.17 tokens 176 sample 'N'
+progress results/roles/gemma/verify.jsonl 1104 1152
+read 48 48 1.17 tokens 177 sample 'N'
+progress results/roles/gemma/verify.jsonl 1152 1152
+recorded results/roles/gemma/verify.jsonl 26b029bd19be39db622ce16df825984508c8f0f1d1397b34344b0948c6b1e58c
+read 48 48 1.08 tokens 165 sample '5'
+progress results/roles/gemma/field.jsonl 48 1152
+read 48 48 1.09 tokens 166 sample '4'
+progress results/roles/gemma/field.jsonl 96 1152
+read 48 48 1.08 tokens 165 sample '5'
+progress results/roles/gemma/field.jsonl 144 1152
+read 48 48 1.09 tokens 167 sample '4'
+progress results/roles/gemma/field.jsonl 192 1152
+read 48 48 1.09 tokens 167 sample '2'
+progress results/roles/gemma/field.jsonl 240 1152
+read 48 48 1.09 tokens 166 sample '5'
+progress results/roles/gemma/field.jsonl 288 1152
+read 48 48 1.09 tokens 168 sample '2'
+progress results/roles/gemma/field.jsonl 336 1152
+read 48 48 1.13 tokens 170 sample '5'
+progress results/roles/gemma/field.jsonl 384 1152
+read 48 48 1.13 tokens 171 sample '4'
+progress results/roles/gemma/field.jsonl 432 1152
+read 48 48 1.13 tokens 172 sample '5'
+progress results/roles/gemma/field.jsonl 480 1152
+read 48 48 1.13 tokens 168 sample '2'
+progress results/roles/gemma/field.jsonl 528 1152
+read 48 48 1.13 tokens 173 sample '4'
+progress results/roles/gemma/field.jsonl 576 1152
+read 48 48 1.14 tokens 174 sample '3'
+progress results/roles/gemma/field.jsonl 624 1152
+read 48 48 1.14 tokens 176 sample '2'
+progress results/roles/gemma/field.jsonl 672 1152
+read 48 48 1.14 tokens 173 sample '4'
+progress results/roles/gemma/field.jsonl 720 1152
+read 48 48 1.16 tokens 177 sample '3'
+progress results/roles/gemma/field.jsonl 768 1152
+read 48 48 1.17 tokens 177 sample '2'
+progress results/roles/gemma/field.jsonl 816 1152
+read 48 48 1.14 tokens 176 sample '5'
+progress results/roles/gemma/field.jsonl 864 1152
+read 48 48 1.14 tokens 175 sample '4'
+progress results/roles/gemma/field.jsonl 912 1152
+read 48 48 1.17 tokens 174 sample '3'
+progress results/roles/gemma/field.jsonl 960 1152
+read 48 48 1.17 tokens 176 sample '4'
+progress results/roles/gemma/field.jsonl 1008 1152
+read 48 48 1.17 tokens 177 sample '5'
+progress results/roles/gemma/field.jsonl 1056 1152
+read 48 48 1.17 tokens 177 sample '5'
+progress results/roles/gemma/field.jsonl 1104 1152
+read 48 48 1.17 tokens 178 sample '5'
+progress results/roles/gemma/field.jsonl 1152 1152
+recorded results/roles/gemma/field.jsonl 0e146e24f38a9e4222c2b403d8ffcc42f27f2612911a4399701efe48e5634ca5
+read 48 48 1.19 tokens 184 sample 'A'
+progress results/roles/gemma/roles.jsonl 48 1152
+read 48 48 1.2 tokens 184 sample 'A'
+progress results/roles/gemma/roles.jsonl 96 1152
+read 48 48 1.2 tokens 185 sample 'D'
+progress results/roles/gemma/roles.jsonl 144 1152
+read 48 48 1.2 tokens 185 sample 'D'
+progress results/roles/gemma/roles.jsonl 192 1152
+read 48 48 1.22 tokens 186 sample 'A'
+progress results/roles/gemma/roles.jsonl 240 1152
+read 48 48 1.2 tokens 185 sample 'A'
+progress results/roles/gemma/roles.jsonl 288 1152
+read 48 48 1.22 tokens 186 sample 'D'
+progress results/roles/gemma/roles.jsonl 336 1152
+read 48 48 1.23 tokens 185 sample 'D'
+progress results/roles/gemma/roles.jsonl 384 1152
+read 48 48 1.22 tokens 187 sample 'D'
+progress results/roles/gemma/roles.jsonl 432 1152
+read 48 48 1.23 tokens 189 sample 'D'
+progress results/roles/gemma/roles.jsonl 480 1152
+read 48 48 1.23 tokens 190 sample 'D'
+progress results/roles/gemma/roles.jsonl 528 1152
+read 48 48 1.23 tokens 192 sample 'D'
+progress results/roles/gemma/roles.jsonl 576 1152
+read 48 48 1.23 tokens 191 sample 'A'
+progress results/roles/gemma/roles.jsonl 624 1152
+read 48 48 1.27 tokens 192 sample 'D'
+progress results/roles/gemma/roles.jsonl 672 1152
+read 48 48 1.28 tokens 193 sample 'A'
+progress results/roles/gemma/roles.jsonl 720 1152
+read 48 48 1.28 tokens 192 sample 'D'
+progress results/roles/gemma/roles.jsonl 768 1152
+read 48 48 1.29 tokens 194 sample 'C'
+progress results/roles/gemma/roles.jsonl 816 1152
+read 48 48 1.29 tokens 193 sample 'D'
+progress results/roles/gemma/roles.jsonl 864 1152
+read 48 48 1.29 tokens 194 sample 'C'
+progress results/roles/gemma/roles.jsonl 912 1152
+read 48 48 1.29 tokens 194 sample 'C'
+progress results/roles/gemma/roles.jsonl 960 1152
+read 48 48 1.29 tokens 195 sample 'D'
+progress results/roles/gemma/roles.jsonl 1008 1152
+read 48 48 1.29 tokens 197 sample 'D'
+progress results/roles/gemma/roles.jsonl 1056 1152
+read 48 48 1.31 tokens 198 sample 'A'
+progress results/roles/gemma/roles.jsonl 1104 1152
+read 48 48 1.3 tokens 197 sample 'D'
+progress results/roles/gemma/roles.jsonl 1152 1152
+recorded results/roles/gemma/roles.jsonl 4a406269c0805476f792c0ab7f08f03636578c8f7f932076e39cea71749b7354
+FINAL gemma

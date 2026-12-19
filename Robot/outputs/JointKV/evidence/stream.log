@@ -1,0 +1,63 @@
+W1212 22:57:20.312000 16498 site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+verified __init__.py
+verified configuration_prismatic.py
+verified modeling_prismatic.py
+verified processing_prismatic.py
+verified .gitattributes
+verified README.md
+verified added_tokens.json
+verified config.json
+verified dataset_statistics.json
+verified generation_config.json
+verified model-00001-of-00004.safetensors
+verified model-00002-of-00004.safetensors
+verified model-00003-of-00004.safetensors
+verified model-00004-of-00004.safetensors
+verified model.safetensors.index.json
+verified preprocessor_config.json
+verified special_tokens_map.json
+verified tokenizer.json
+verified tokenizer.model
+verified tokenizer_config.json
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:00,  8.49it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:00<00:00, 11.16it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 11.86it/s]
+panel 26_t06 453 294 15.411945104598999
+panel 21_t01 119 286 15.582134008407593
+panel 22_t02 119 284 15.88132905960083
+panel 35_t05 119 287 16.056978225708008
+layer 0 18.11 2.71
+layer 1 19.94 2.71
+layer 2 21.77 2.7
+layer 3 23.66 2.7
+layer 4 25.63 2.7
+layer 5 27.49 2.7
+layer 6 29.37 2.7
+layer 7 31.27 2.7
+layer 8 33.08 2.7
+layer 9 34.94 2.7
+layer 10 36.78 2.7
+layer 11 38.59 2.7
+layer 12 40.47 2.7
+layer 13 42.31 2.7
+layer 14 44.16 2.7
+layer 15 46.08 2.71
+layer 16 47.94 2.71
+layer 17 49.92 2.71
+layer 18 51.8 2.71
+layer 19 53.71 2.71
+layer 20 55.55 2.71
+layer 21 57.36 2.71
+layer 22 59.18 2.71
+layer 23 61.1 2.71
+layer 24 62.9 2.71
+layer 25 64.7 2.71
+layer 26 66.51 2.71
+layer 27 68.31 2.71
+layer 28 70.13 2.71
+layer 29 72.02 2.71
+layer 30 73.88 2.71
+layer 31 75.89 2.71
+greedy walk 26_t06 (31884, 31878, 31885, 31895, 31825, 31883, 31872) old [31884, 31878, 31885, 31895, 31825, 31883, 31872]
+greedy walk 21_t01 (31884, 31907, 31885, 31895, 31802, 31874, 31872) old [31884, 31907, 31885, 31895, 31802, 31874, 31872]
+greedy walk 22_t02 (31896, 31863, 31897, 31895, 31877, 31883, 31872) old [31896, 31863, 31897, 31895, 31877, 31883, 31872]
+greedy walk 35_t05 (31895, 31878, 31885, 31895, 31857, 31888, 31872) old [31895, 31878, 31885, 31895, 31857, 31888, 31872]
+seconds 77.08394408226013

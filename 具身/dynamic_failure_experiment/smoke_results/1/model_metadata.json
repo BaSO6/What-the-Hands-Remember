@@ -1,0 +1,31 @@
+{
+  "filter": {
+    "parameter_bytes": 1552,
+    "belief_float64_bytes": 80,
+    "history_storage_bytes": 0
+  },
+  "current": {
+    "selected_epoch": 2,
+    "development_loss": 1.3421880006790161,
+    "parameters": 3269,
+    "parameter_bytes": 13076
+  },
+  "bag_bound": {
+    "selected_epoch": 2,
+    "development_loss": 1.3264683485031128,
+    "parameters": 4037,
+    "parameter_bytes": 16148
+  },
+  "bag_pooled": {
+    "selected_epoch": 2,
+    "development_loss": 1.342215895652771,
+    "parameters": 4037,
+    "parameter_bytes": 16148
+  },
+  "gru": {
+    "selected_epoch": 2,
+    "development_loss": 1.59898042678833,
+    "parameters": 4650,
+    "parameter_bytes": 18600
+  }
+}

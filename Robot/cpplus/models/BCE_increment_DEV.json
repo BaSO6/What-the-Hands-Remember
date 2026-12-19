@@ -1,0 +1,34 @@
+{
+  "status": "FROZEN_NEW_DEV_CANDIDATE_ONLY",
+  "sha256": "7566cb576cb3845cf2915fd50a5e640e7599dbcf87c7bf3ea0cf31b743e3b49b",
+  "train": "40 DEV. OOF reference for training, original full refit for inference.",
+  "reference_sha": "8701ebab6d381f53297c6354e5395431177b7c4f1c231bb4a661f86363f7aaf4",
+  "add_rule": "never",
+  "validation": "None. Does not change the previous G1 list.",
+  "calibration": [
+    {
+      "threshold": "0.0",
+      "add_U": -10
+    },
+    {
+      "threshold": "0.05",
+      "add_U": -10
+    },
+    {
+      "threshold": "0.1",
+      "add_U": -10
+    },
+    {
+      "threshold": "0.2",
+      "add_U": -8
+    },
+    {
+      "threshold": "0.4",
+      "add_U": -6
+    },
+    {
+      "threshold": "inf",
+      "add_U": 0
+    }
+  ]
+}

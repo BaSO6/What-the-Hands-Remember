@@ -1,0 +1,8 @@
+start gemma/model Fri Dec 18 23:47:40 2026 2.14.0+cu130 5.27.1 NVIDIA A100-SXM4-80GB
+loaded {'model': 'gemma', 'torch': '2.14.0+cu130', 'transformers': '5.27.1', 'dtype': 'bf16', 'hw': 'NVIDIA A100-SXM4-80GB', 'init': 24.312524795532227, 'memGB': 23.919488512, 'map': '{}', 'eos': [0, 1, 106, 50], 'options': [236798, 236794, 639, 630], 'reader': 'unconstrained greedy first token; whitespace trimmed L/R, all other tokens invalid', 'writer': 'greedy free generation through EOS, no truncation to budget'}
+read 36 96 1.86 tokens 112 sample '1'
+read 96 96 3.48 tokens 112 sample '1'
+language 0 by B,T, strict and constrained [('B', 48, 48, 48), ('T', 40, 40, 48)]
+read 36 96 0.94 tokens 109 sample '1'
+read 96 96 3.19 tokens 109 sample '1'
+language 1 by B,T, strict and constrained [('B', 40, 40, 48), ('T', 18, 18, 48)]

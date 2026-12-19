@@ -1,0 +1,46 @@
+Loading official pretrained model
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:00,  5.61it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:00<00:00,  6.56it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:00<00:00,  6.95it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00,  7.16it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00,  6.90it/s]
+Model ready
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python /home/ma-user/robot_coupling_20261108/.venv/lib/python3.9/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+TASK 6 pick up the black bowl next to the cookie box and place it on the plate
+{"episode": "task06_init001", "step": 0, "seconds": 8.9, "action": [0.03, -0.001, -0.003, 0.0, 0.0, 0.0, -1.0], "success": false}
+{"episode": "task06_init001", "step": 20, "seconds": 17.1, "action": [0.934, -0.001, -0.23, 0.0, 0.0, 0.0, -1.0], "success": false}
+{"episode": "task06_init001", "step": 40, "seconds": 25.0, "action": [-0.208, -0.001, -0.868, 0.019, -0.165, 0.0, -1.0], "success": false}
+{"episode": "task06_init001", "step": 60, "seconds": 32.7, "action": [-0.003, -0.032, -0.003, 0.0, 0.0, 0.0, 1.0], "success": false}
+{"episode": "task06_init001", "step": 80, "seconds": 40.4, "action": [-0.188, 0.668, 0.415, -0.057, -0.06, 0.018, 1.0], "success": false}
+{"episode": "task06_init001", "step": 100, "seconds": 48.1, "action": [-0.128, 0.204, -0.729, 0.04, 0.0, -0.041, 1.0], "success": false}
+EPISODE_RESULT {"task_id": 6, "initial_state_id": 1, "instruction": "pick up the black bowl next to the cookie box and place it on the plate", "seed": 20267109, "split": "development", "success": true, "steps": 110, "seconds": 52.34116530418396, "error": null, "valid_episode": true, "status": "completed"}
+{"episode": "task06_init002", "step": 0, "seconds": 6.7, "action": [0.109, -0.001, -0.003, 0.0, -0.013, 0.0, -1.0], "success": false}
+{"episode": "task06_init002", "step": 20, "seconds": 14.8, "action": [0.934, -0.001, -0.245, 0.0, 0.0, 0.0, -1.0], "success": false}
+{"episode": "task06_init002", "step": 40, "seconds": 22.7, "action": [-0.003, -0.134, -0.846, 0.0, -0.12, -0.015, -1.0], "success": false}
+{"episode": "task06_init002", "step": 60, "seconds": 30.5, "action": [-0.003, 0.173, 0.928, 0.0, 0.0, -0.043, 1.0], "success": false}
+{"episode": "task06_init002", "step": 80, "seconds": 38.3, "action": [-0.003, 0.873, -0.391, 0.0, 0.036, -0.031, 1.0], "success": false}
+EPISODE_RESULT {"task_id": 6, "initial_state_id": 2, "instruction": "pick up the black bowl next to the cookie box and place it on the plate", "seed": 20267110, "split": "development", "success": true, "steps": 96, "seconds": 45.250205755233765, "error": null, "valid_episode": true, "status": "completed"}
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+TASK 7 pick up the black bowl on the stove and place it on the plate
+{"episode": "task07_init001", "step": 0, "seconds": 6.8, "action": [-0.003, -0.2, -0.003, 0.0, 0.056, -0.005, -1.0], "success": false}
+{"episode": "task07_init001", "step": 20, "seconds": 17.0, "action": [-0.359, -0.188, -0.751, 0.0, 0.0, 0.04, -1.0], "success": false}
+{"episode": "task07_init001", "step": 40, "seconds": 25.1, "action": [-0.208, -0.086, -0.259, -0.028, 0.176, 0.0, 1.0], "success": false}
+{"episode": "task07_init001", "step": 60, "seconds": 33.0, "action": [0.637, 0.469, 0.408, -0.036, 0.0, -0.022, 1.0], "success": false}
+{"episode": "task07_init001", "step": 80, "seconds": 41.0, "action": [0.538, 0.614, 0.159, 0.0, -0.015, -0.022, 1.0], "success": false}
+{"episode": "task07_init001", "step": 100, "seconds": 48.7, "action": [0.604, 0.372, -0.362, 0.0, 0.0, -0.039, 1.0], "success": false}
+{"episode": "task07_init001", "step": 120, "seconds": 56.1, "action": [-0.293, -0.001, -0.597, 0.012, 0.0, 0.0, 1.0], "success": false}
+{"episode": "task07_init001", "step": 140, "seconds": 63.5, "action": [-0.155, 0.023, -0.413, 0.011, 0.0, -0.088, 1.0], "success": false}
+{"episode": "task07_init001", "step": 160, "seconds": 71.0, "action": [-0.003, -0.001, -0.003, 0.0, 0.0, -0.023, -1.0], "success": false}
+{"episode": "task07_init001", "step": 180, "seconds": 78.5, "action": [-0.043, -0.001, -0.003, 0.0, -0.032, -0.026, -1.0], "success": false}
+{"episode": "task07_init001", "step": 200, "seconds": 86.0, "action": [-0.043, -0.001, -0.003, 0.0, -0.032, -0.075, -1.0], "success": false}
+EPISODE_RESULT {"task_id": 7, "initial_state_id": 1, "instruction": "pick up the black bowl on the stove and place it on the plate", "seed": 20268109, "split": "development", "success": false, "steps": 220, "seconds": 93.71403646469116, "error": null, "valid_episode": true, "status": "completed"}
+{"episode": "task07_init002", "step": 0, "seconds": 6.8, "action": [-0.003, -0.321, -0.032, 0.0, 0.035, -0.052, -1.0], "success": false}
+{"episode": "task07_init002", "step": 20, "seconds": 14.9, "action": [-0.353, -0.098, -0.831, 0.0, -0.08, 0.025, -1.0], "success": false}
+{"episode": "task07_init002", "step": 40, "seconds": 22.9, "action": [-0.003, -0.273, -0.113, 0.0, 0.12, 0.0, 1.0], "success": false}
+{"episode": "task07_init002", "step": 60, "seconds": 31.0, "action": [-0.003, -0.08, -0.003, -0.007, 0.072, -0.004, 1.0], "success": false}
+{"episode": "task07_init002", "step": 80, "seconds": 39.1, "action": [0.749, 0.481, 0.884, 0.0, 0.146, 0.0, 1.0], "success": false}
+{"episode": "task07_init002", "step": 100, "seconds": 47.0, "action": [0.617, 0.656, -0.003, 0.011, 0.0, 0.0, 1.0], "success": false}
+{"episode": "task07_init002", "step": 120, "seconds": 54.8, "action": [0.142, 0.065, -0.721, 0.069, -0.08, -0.001, 1.0], "success": false}
+EPISODE_RESULT {"task_id": 7, "initial_state_id": 2, "instruction": "pick up the black bowl on the stove and place it on the plate", "seed": 20268110, "split": "development", "success": true, "steps": 137, "seconds": 61.50591802597046, "error": null, "valid_episode": true, "status": "completed"}

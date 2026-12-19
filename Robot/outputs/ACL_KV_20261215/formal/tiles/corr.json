@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "arms": [
+    "Correct3",
+    "Correct4",
+    "RateQuant3",
+    "RateQuant4"
+  ],
+  "records": 8000,
+  "origin": "Additional closed-loop comparison after the 80-start development sweep, before aggregation of official fixed-controller trajectories. Four official tasks suites, same 2000 starts, seed 7 and B=10. Each controller recomputes the compressed 32-layer prompt at every control tick. No new seed. RateQuant is an OpenVLA adaptation at both rates. The official first-frame panel has been seen before this extension. Keep the previous plans unchanged.",
+  "selection": "Correct3 and Correct4 use the previously frozen WF_100_3 and WF_50_4 respectively. Pay for all width indices, FP16 scales and FP16 offsets, no dynamic side information or uncompressed correction residual. The calibrated pre-RoPE query table is constant per model, resident 31457280 bytes BF16. The fitted Fisher weights and encoder memory are separate. No live future action, gradient or probe is available to the encoder.",
+  "tests": "After completion of the original 16000, additional 10000 and these 8000 trajectories, compare Correct3 and Correct4 to every same-budget alternative including WF and all public operator adaptations. Also compare Correct4 - full to -2 percentage points and Correct3 - strongest to +3 percentage points. Stratified task bootstrap, 10000 draws, fixed seed 20261217. Report 95% and Bonferroni 98.75% intervals for this family of four secondary evaluations. Superiority requires the lower adjusted endpoint to exceed the target for every competitor. Original endpoints remain separate. No interim rates. Record first token sequences, bytes, peak and elapsed times by batch and every termination.",
+  "verification": "Before running, all four suites pass 3 batches per method with exact repeated actions. Every new prompt length compares each of the ten rows elementwise against the packed reconstruction including compensated offsets. Immutable reference arrays, stored full trajectories with exact initialization identities. Pilot timings and shared GPU workload are not isolated latency claims."
+}

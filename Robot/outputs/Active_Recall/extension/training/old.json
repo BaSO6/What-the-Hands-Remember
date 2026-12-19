@@ -1,0 +1,530 @@
+[
+  {
+    "id": 0,
+    "style": 0,
+    "rule": [
+      0,
+      3,
+      6,
+      8
+    ],
+    "text": "Retry the cup whose grasp point remained furthest from the gripper in 3D even at closest approach for a yes and the cup whose grasp point came nearest to the gripper in 3D during approach for a no. Here is how to decide. Do the cup you went for first and the cup with the smallest y-axis alignment error in absolute terms refer to two different cups?"
+  },
+  {
+    "id": 1,
+    "style": 1,
+    "rule": [
+      0,
+      3,
+      6,
+      8
+    ],
+    "text": "If the cup whose alignment along the y-axis was closest to exact is also the cup from the very first grasp attempt, make the next grasp on the cup with the smallest 3D gap between gripper and grasp point at closest approach. In the other case, try again on the cup with the largest 3D gap between gripper and grasp point at closest approach."
+  },
+  {
+    "id": 2,
+    "style": 0,
+    "rule": [
+      0,
+      3,
+      8,
+      6
+    ],
+    "text": "Retry the cup whose grasp point came nearest to the gripper in 3D during approach for a yes and the cup whose grasp point remained furthest from the gripper in 3D even at closest approach for a no. Here is how to decide. Do the cup you went for first and the cup with the smallest y-axis alignment error in absolute terms refer to two different cups?"
+  },
+  {
+    "id": 3,
+    "style": 1,
+    "rule": [
+      0,
+      3,
+      8,
+      6
+    ],
+    "text": "If the cup whose alignment along the y-axis was closest to exact is also the cup from the very first grasp attempt, make the next grasp on the cup with the largest 3D gap between gripper and grasp point at closest approach. In the other case, try again on the cup with the smallest 3D gap between gripper and grasp point at closest approach."
+  },
+  {
+    "id": 4,
+    "style": 0,
+    "rule": [
+      0,
+      5,
+      6,
+      8
+    ],
+    "text": "Do the cup with the largest y-axis alignment error in absolute terms and the cup you went for first refer to two different cups? If so, give the cup whose grasp point remained furthest from the gripper in 3D even at closest approach another go. If not, give the cup whose grasp point came nearest to the gripper in 3D during approach another go."
+  },
+  {
+    "id": 5,
+    "style": 1,
+    "rule": [
+      0,
+      5,
+      6,
+      8
+    ],
+    "text": "Go back to the cup with the smallest 3D gap between gripper and grasp point at closest approach if the cup from the very first grasp attempt is also the cup whose alignment along the y-axis was furthest from exact. In all other cases, go back to the cup with the largest 3D gap between gripper and grasp point at closest approach for the retry."
+  },
+  {
+    "id": 6,
+    "style": 0,
+    "rule": [
+      0,
+      5,
+      8,
+      6
+    ],
+    "text": "Do the cup with the largest y-axis alignment error in absolute terms and the cup you went for first refer to two different cups? If so, give the cup whose grasp point came nearest to the gripper in 3D during approach another go. If not, give the cup whose grasp point remained furthest from the gripper in 3D even at closest approach another go."
+  },
+  {
+    "id": 7,
+    "style": 1,
+    "rule": [
+      0,
+      5,
+      8,
+      6
+    ],
+    "text": "Go back to the cup with the largest 3D gap between gripper and grasp point at closest approach if the cup from the very first grasp attempt is also the cup whose alignment along the y-axis was furthest from exact. In all other cases, go back to the cup with the smallest 3D gap between gripper and grasp point at closest approach for the retry."
+  },
+  {
+    "id": 8,
+    "style": 0,
+    "rule": [
+      2,
+      3,
+      6,
+      8
+    ],
+    "text": "Retry the cup whose grasp point came nearest to the gripper in 3D during approach for a yes and the cup whose grasp point remained furthest from the gripper in 3D even at closest approach for a no. Here is how to decide. Do the cup with the smallest y-axis alignment error in absolute terms and the cup you went for last refer to the same cup?"
+  },
+  {
+    "id": 9,
+    "style": 1,
+    "rule": [
+      2,
+      3,
+      6,
+      8
+    ],
+    "text": "If the cup from the final grasp attempt is distinct from the cup whose alignment along the y-axis was closest to exact, make the next grasp on the cup with the largest 3D gap between gripper and grasp point at closest approach. In the other case, try again on the cup with the smallest 3D gap between gripper and grasp point at closest approach."
+  },
+  {
+    "id": 10,
+    "style": 0,
+    "rule": [
+      2,
+      3,
+      8,
+      6
+    ],
+    "text": "Retry the cup whose grasp point remained furthest from the gripper in 3D even at closest approach for a yes and the cup whose grasp point came nearest to the gripper in 3D during approach for a no. Here is how to decide. Do the cup with the smallest y-axis alignment error in absolute terms and the cup you went for last refer to the same cup?"
+  },
+  {
+    "id": 11,
+    "style": 1,
+    "rule": [
+      2,
+      3,
+      8,
+      6
+    ],
+    "text": "If the cup from the final grasp attempt is distinct from the cup whose alignment along the y-axis was closest to exact, make the next grasp on the cup with the smallest 3D gap between gripper and grasp point at closest approach. In the other case, try again on the cup with the largest 3D gap between gripper and grasp point at closest approach."
+  },
+  {
+    "id": 12,
+    "style": 0,
+    "rule": [
+      2,
+      5,
+      6,
+      8
+    ],
+    "text": "Do the cup you went for last and the cup with the largest y-axis alignment error in absolute terms refer to the same cup? If so, give the cup whose grasp point came nearest to the gripper in 3D during approach another go. If not, give the cup whose grasp point remained furthest from the gripper in 3D even at closest approach another go."
+  },
+  {
+    "id": 13,
+    "style": 1,
+    "rule": [
+      2,
+      5,
+      6,
+      8
+    ],
+    "text": "Go back to the cup with the largest 3D gap between gripper and grasp point at closest approach if the cup whose alignment along the y-axis was furthest from exact is distinct from the cup from the final grasp attempt. In all other cases, go back to the cup with the smallest 3D gap between gripper and grasp point at closest approach for the retry."
+  },
+  {
+    "id": 14,
+    "style": 0,
+    "rule": [
+      2,
+      5,
+      8,
+      6
+    ],
+    "text": "Do the cup you went for last and the cup with the largest y-axis alignment error in absolute terms refer to the same cup? If so, give the cup whose grasp point remained furthest from the gripper in 3D even at closest approach another go. If not, give the cup whose grasp point came nearest to the gripper in 3D during approach another go."
+  },
+  {
+    "id": 15,
+    "style": 1,
+    "rule": [
+      2,
+      5,
+      8,
+      6
+    ],
+    "text": "Go back to the cup with the smallest 3D gap between gripper and grasp point at closest approach if the cup whose alignment along the y-axis was furthest from exact is distinct from the cup from the final grasp attempt. In all other cases, go back to the cup with the largest 3D gap between gripper and grasp point at closest approach for the retry."
+  },
+  {
+    "id": 16,
+    "style": 0,
+    "rule": [
+      3,
+      6,
+      0,
+      2
+    ],
+    "text": "Retry the cup you went for last for a yes and the cup you went for first for a no. Here is how to decide. Do the cup with the smallest y-axis alignment error in absolute terms and the cup whose grasp point came nearest to the gripper in 3D during approach refer to two different cups?"
+  },
+  {
+    "id": 17,
+    "style": 1,
+    "rule": [
+      3,
+      6,
+      0,
+      2
+    ],
+    "text": "If the cup with the smallest 3D gap between gripper and grasp point at closest approach is also the cup whose alignment along the y-axis was closest to exact, make the next grasp on the cup from the very first grasp attempt. In the other case, try again on the cup from the final grasp attempt."
+  },
+  {
+    "id": 18,
+    "style": 0,
+    "rule": [
+      3,
+      6,
+      2,
+      0
+    ],
+    "text": "Retry the cup you went for first for a yes and the cup you went for last for a no. Here is how to decide. Do the cup with the smallest y-axis alignment error in absolute terms and the cup whose grasp point came nearest to the gripper in 3D during approach refer to two different cups?"
+  },
+  {
+    "id": 19,
+    "style": 1,
+    "rule": [
+      3,
+      6,
+      2,
+      0
+    ],
+    "text": "If the cup with the smallest 3D gap between gripper and grasp point at closest approach is also the cup whose alignment along the y-axis was closest to exact, make the next grasp on the cup from the final grasp attempt. In the other case, try again on the cup from the very first grasp attempt."
+  },
+  {
+    "id": 20,
+    "style": 0,
+    "rule": [
+      3,
+      8,
+      0,
+      2
+    ],
+    "text": "Do the cup whose grasp point remained furthest from the gripper in 3D even at closest approach and the cup with the smallest y-axis alignment error in absolute terms refer to two different cups? If so, give the cup you went for last another go. If not, give the cup you went for first another go."
+  },
+  {
+    "id": 21,
+    "style": 1,
+    "rule": [
+      3,
+      8,
+      0,
+      2
+    ],
+    "text": "Go back to the cup from the very first grasp attempt if the cup whose alignment along the y-axis was closest to exact is also the cup with the largest 3D gap between gripper and grasp point at closest approach. In all other cases, go back to the cup from the final grasp attempt for the retry."
+  },
+  {
+    "id": 22,
+    "style": 0,
+    "rule": [
+      3,
+      8,
+      2,
+      0
+    ],
+    "text": "Do the cup whose grasp point remained furthest from the gripper in 3D even at closest approach and the cup with the smallest y-axis alignment error in absolute terms refer to two different cups? If so, give the cup you went for first another go. If not, give the cup you went for last another go."
+  },
+  {
+    "id": 23,
+    "style": 1,
+    "rule": [
+      3,
+      8,
+      2,
+      0
+    ],
+    "text": "Go back to the cup from the final grasp attempt if the cup whose alignment along the y-axis was closest to exact is also the cup with the largest 3D gap between gripper and grasp point at closest approach. In all other cases, go back to the cup from the very first grasp attempt for the retry."
+  },
+  {
+    "id": 24,
+    "style": 0,
+    "rule": [
+      5,
+      6,
+      0,
+      2
+    ],
+    "text": "Retry the cup you went for first for a yes and the cup you went for last for a no. Here is how to decide. Do the cup whose grasp point came nearest to the gripper in 3D during approach and the cup with the largest y-axis alignment error in absolute terms refer to the same cup?"
+  },
+  {
+    "id": 25,
+    "style": 1,
+    "rule": [
+      5,
+      6,
+      0,
+      2
+    ],
+    "text": "If the cup whose alignment along the y-axis was furthest from exact is distinct from the cup with the smallest 3D gap between gripper and grasp point at closest approach, make the next grasp on the cup from the final grasp attempt. In the other case, try again on the cup from the very first grasp attempt."
+  },
+  {
+    "id": 26,
+    "style": 0,
+    "rule": [
+      5,
+      6,
+      2,
+      0
+    ],
+    "text": "Retry the cup you went for last for a yes and the cup you went for first for a no. Here is how to decide. Do the cup whose grasp point came nearest to the gripper in 3D during approach and the cup with the largest y-axis alignment error in absolute terms refer to the same cup?"
+  },
+  {
+    "id": 27,
+    "style": 1,
+    "rule": [
+      5,
+      6,
+      2,
+      0
+    ],
+    "text": "If the cup whose alignment along the y-axis was furthest from exact is distinct from the cup with the smallest 3D gap between gripper and grasp point at closest approach, make the next grasp on the cup from the very first grasp attempt. In the other case, try again on the cup from the final grasp attempt."
+  },
+  {
+    "id": 28,
+    "style": 0,
+    "rule": [
+      5,
+      8,
+      0,
+      2
+    ],
+    "text": "Do the cup with the largest y-axis alignment error in absolute terms and the cup whose grasp point remained furthest from the gripper in 3D even at closest approach refer to the same cup? If so, give the cup you went for first another go. If not, give the cup you went for last another go."
+  },
+  {
+    "id": 29,
+    "style": 1,
+    "rule": [
+      5,
+      8,
+      0,
+      2
+    ],
+    "text": "Go back to the cup from the final grasp attempt if the cup with the largest 3D gap between gripper and grasp point at closest approach is distinct from the cup whose alignment along the y-axis was furthest from exact. In all other cases, go back to the cup from the very first grasp attempt for the retry."
+  },
+  {
+    "id": 30,
+    "style": 0,
+    "rule": [
+      5,
+      8,
+      2,
+      0
+    ],
+    "text": "Do the cup with the largest y-axis alignment error in absolute terms and the cup whose grasp point remained furthest from the gripper in 3D even at closest approach refer to the same cup? If so, give the cup you went for last another go. If not, give the cup you went for first another go."
+  },
+  {
+    "id": 31,
+    "style": 1,
+    "rule": [
+      5,
+      8,
+      2,
+      0
+    ],
+    "text": "Go back to the cup from the very first grasp attempt if the cup with the largest 3D gap between gripper and grasp point at closest approach is distinct from the cup whose alignment along the y-axis was furthest from exact. In all other cases, go back to the cup from the final grasp attempt for the retry."
+  },
+  {
+    "id": 32,
+    "style": 0,
+    "rule": [
+      6,
+      0,
+      3,
+      5
+    ],
+    "text": "Retry the cup with the largest y-axis alignment error in absolute terms for a yes and the cup with the smallest y-axis alignment error in absolute terms for a no. Here is how to decide. Do the cup whose grasp point came nearest to the gripper in 3D during approach and the cup you went for first refer to two different cups?"
+  },
+  {
+    "id": 33,
+    "style": 1,
+    "rule": [
+      6,
+      0,
+      3,
+      5
+    ],
+    "text": "If the cup from the very first grasp attempt is also the cup with the smallest 3D gap between gripper and grasp point at closest approach, make the next grasp on the cup whose alignment along the y-axis was closest to exact. In the other case, try again on the cup whose alignment along the y-axis was furthest from exact."
+  },
+  {
+    "id": 34,
+    "style": 0,
+    "rule": [
+      6,
+      0,
+      5,
+      3
+    ],
+    "text": "Retry the cup with the smallest y-axis alignment error in absolute terms for a yes and the cup with the largest y-axis alignment error in absolute terms for a no. Here is how to decide. Do the cup whose grasp point came nearest to the gripper in 3D during approach and the cup you went for first refer to two different cups?"
+  },
+  {
+    "id": 35,
+    "style": 1,
+    "rule": [
+      6,
+      0,
+      5,
+      3
+    ],
+    "text": "If the cup from the very first grasp attempt is also the cup with the smallest 3D gap between gripper and grasp point at closest approach, make the next grasp on the cup whose alignment along the y-axis was furthest from exact. In the other case, try again on the cup whose alignment along the y-axis was closest to exact."
+  },
+  {
+    "id": 36,
+    "style": 0,
+    "rule": [
+      6,
+      2,
+      3,
+      5
+    ],
+    "text": "Do the cup you went for last and the cup whose grasp point came nearest to the gripper in 3D during approach refer to two different cups? If so, give the cup with the largest y-axis alignment error in absolute terms another go. If not, give the cup with the smallest y-axis alignment error in absolute terms another go."
+  },
+  {
+    "id": 37,
+    "style": 1,
+    "rule": [
+      6,
+      2,
+      3,
+      5
+    ],
+    "text": "Go back to the cup whose alignment along the y-axis was closest to exact if the cup with the smallest 3D gap between gripper and grasp point at closest approach is also the cup from the final grasp attempt. In all other cases, go back to the cup whose alignment along the y-axis was furthest from exact for the retry."
+  },
+  {
+    "id": 38,
+    "style": 0,
+    "rule": [
+      6,
+      2,
+      5,
+      3
+    ],
+    "text": "Do the cup you went for last and the cup whose grasp point came nearest to the gripper in 3D during approach refer to two different cups? If so, give the cup with the smallest y-axis alignment error in absolute terms another go. If not, give the cup with the largest y-axis alignment error in absolute terms another go."
+  },
+  {
+    "id": 39,
+    "style": 1,
+    "rule": [
+      6,
+      2,
+      5,
+      3
+    ],
+    "text": "Go back to the cup whose alignment along the y-axis was furthest from exact if the cup with the smallest 3D gap between gripper and grasp point at closest approach is also the cup from the final grasp attempt. In all other cases, go back to the cup whose alignment along the y-axis was closest to exact for the retry."
+  },
+  {
+    "id": 40,
+    "style": 0,
+    "rule": [
+      8,
+      0,
+      3,
+      5
+    ],
+    "text": "Retry the cup with the smallest y-axis alignment error in absolute terms for a yes and the cup with the largest y-axis alignment error in absolute terms for a no. Here is how to decide. Do the cup you went for first and the cup whose grasp point remained furthest from the gripper in 3D even at closest approach refer to the same cup?"
+  },
+  {
+    "id": 41,
+    "style": 1,
+    "rule": [
+      8,
+      0,
+      3,
+      5
+    ],
+    "text": "If the cup with the largest 3D gap between gripper and grasp point at closest approach is distinct from the cup from the very first grasp attempt, make the next grasp on the cup whose alignment along the y-axis was furthest from exact. In the other case, try again on the cup whose alignment along the y-axis was closest to exact."
+  },
+  {
+    "id": 42,
+    "style": 0,
+    "rule": [
+      8,
+      0,
+      5,
+      3
+    ],
+    "text": "Retry the cup with the largest y-axis alignment error in absolute terms for a yes and the cup with the smallest y-axis alignment error in absolute terms for a no. Here is how to decide. Do the cup you went for first and the cup whose grasp point remained furthest from the gripper in 3D even at closest approach refer to the same cup?"
+  },
+  {
+    "id": 43,
+    "style": 1,
+    "rule": [
+      8,
+      0,
+      5,
+      3
+    ],
+    "text": "If the cup with the largest 3D gap between gripper and grasp point at closest approach is distinct from the cup from the very first grasp attempt, make the next grasp on the cup whose alignment along the y-axis was closest to exact. In the other case, try again on the cup whose alignment along the y-axis was furthest from exact."
+  },
+  {
+    "id": 44,
+    "style": 0,
+    "rule": [
+      8,
+      2,
+      3,
+      5
+    ],
+    "text": "Do the cup whose grasp point remained furthest from the gripper in 3D even at closest approach and the cup you went for last refer to the same cup? If so, give the cup with the smallest y-axis alignment error in absolute terms another go. If not, give the cup with the largest y-axis alignment error in absolute terms another go."
+  },
+  {
+    "id": 45,
+    "style": 1,
+    "rule": [
+      8,
+      2,
+      3,
+      5
+    ],
+    "text": "Go back to the cup whose alignment along the y-axis was furthest from exact if the cup from the final grasp attempt is distinct from the cup with the largest 3D gap between gripper and grasp point at closest approach. In all other cases, go back to the cup whose alignment along the y-axis was closest to exact for the retry."
+  },
+  {
+    "id": 46,
+    "style": 0,
+    "rule": [
+      8,
+      2,
+      5,
+      3
+    ],
+    "text": "Do the cup whose grasp point remained furthest from the gripper in 3D even at closest approach and the cup you went for last refer to the same cup? If so, give the cup with the largest y-axis alignment error in absolute terms another go. If not, give the cup with the smallest y-axis alignment error in absolute terms another go."
+  },
+  {
+    "id": 47,
+    "style": 1,
+    "rule": [
+      8,
+      2,
+      5,
+      3
+    ],
+    "text": "Go back to the cup whose alignment along the y-axis was closest to exact if the cup from the final grasp attempt is distinct from the cup with the largest 3D gap between gripper and grasp point at closest approach. In all other cases, go back to the cup whose alignment along the y-axis was furthest from exact for the retry."
+  }
+]

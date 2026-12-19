@@ -1,0 +1,26 @@
+exec(open('src/coarsen.py').read().split('exec(s);')[0])
+s=s.replace('from scipy.special import rel_entr','''from scipy.special import rel_entr
+def stable(p,q):
+    # Sum generalized KL across categories. Cancels the linear terms analytically.
+    z=(p-q)/q;small=np.abs(z)<1.e-3
+    u=z[small]
+    y=rel_entr(p,q)-p+q
+    y[small]=q[small]*u**2*(1/2+u*(-1/6+u*(1/12+u*(-1/20+u*(1/30-u/42)))))
+    assert np.all(y>=0)
+    return y.sum(0)
+''')
+s=s.replace('A=np.zeros((2,6))','A=np.zeros((2,6));path=np.zeros(3);naive=np.zeros(3)').replace('if j: A[k,0]+=den[0]','').replace('reach=cond[sel,:j,0][0].prod()', '''reach=cond[sel,:j,0][0].prod()
+        A[k,0]+=reach''').replace('A[k,3:]+=reach*rel_entr(prob[:,:1],prob[:,1:]).sum(0)','''div=stable(prob[:,:1],prob[:,1:])
+        A[k,3:]+=reach*div
+        if not k:
+            path+=div
+            naive+=reach*rel_entr(prob[:,:1],prob[:,1:]).sum(0)''').replace('after=phys[j],','''after=phys[j],on_Fisher=A[0,3],on_equal=A[0,4],on_transfer=A[0,5],total_Fisher=KL[0],total_equal=KL[1],total_transfer=KL[2],unweighted=pol[1+path.argmin()],naive=pol[1+naive.argmin()],before_path=phys[path.argmin()],before_naive=phys[naive.argmin()],''')
+s=s.replace("Path('results/exit.json')",'''S=np.array(data).sum(0)
+out['pooled']={label:frac for label,frac in zip(['exposure','entropy','variance','fisher','equal','transfer'],S[1]/S.sum(0))}
+for key in ['path','naive']:
+    x,y=d['before_'+key],d['after']
+    out[key]=dict(switch=int((x!=y).sum()),gain=1-y.sum()/x.sum(),better=int((y<x).sum()),worse=int((y>x).sum()))
+out['differences']=[s for s,a,b in zip(d['name'],d['single'],d['naive']) if a!=b]
+Path('results/exit.json')''')
+s=s.replace('exposure=r[0]','exposure=r[0]').replace('print(out[\'means\']','print(out["pooled"],out["differences"]);print(out[\'means\']')
+open('src/branch.py','w').write(s)

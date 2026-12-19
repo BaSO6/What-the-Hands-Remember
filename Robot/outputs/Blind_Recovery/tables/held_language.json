@@ -1,0 +1,1091 @@
+[
+  {
+    "id": 0,
+    "rule": [
+      -1,
+      -1,
+      0,
+      0
+    ],
+    "style": 0,
+    "text": "Correct the grasp and retry the object you tried first."
+  },
+  {
+    "id": 1,
+    "rule": [
+      -1,
+      -1,
+      0,
+      0
+    ],
+    "style": 1,
+    "text": "Leave the two later attempts alone. Take another run at the earliest one."
+  },
+  {
+    "id": 2,
+    "rule": [
+      -1,
+      -1,
+      0,
+      0
+    ],
+    "style": 2,
+    "text": "Which object should get another try? Go back to the one you attempted before either of the others."
+  },
+  {
+    "id": 3,
+    "rule": [
+      -1,
+      -1,
+      0,
+      1
+    ],
+    "style": 0,
+    "text": "Retry the object whose attempt came in the middle of the sequence."
+  },
+  {
+    "id": 4,
+    "rule": [
+      -1,
+      -1,
+      0,
+      1
+    ],
+    "style": 1,
+    "text": "Leave the earliest and latest attempts alone. Correct the grasp on the object you tried in between."
+  },
+  {
+    "id": 5,
+    "rule": [
+      -1,
+      -1,
+      0,
+      1
+    ],
+    "style": 2,
+    "text": "For the next grasp, choose the object you tried after one of the others but before the other."
+  },
+  {
+    "id": 6,
+    "rule": [
+      -1,
+      -1,
+      0,
+      2
+    ],
+    "style": 0,
+    "text": "Correct the grasp on the object you attempted last and try again."
+  },
+  {
+    "id": 7,
+    "rule": [
+      -1,
+      -1,
+      0,
+      2
+    ],
+    "style": 1,
+    "text": "Leave the two earlier attempts alone. Retry the most recent one."
+  },
+  {
+    "id": 8,
+    "rule": [
+      -1,
+      -1,
+      0,
+      2
+    ],
+    "style": 2,
+    "text": "Which object should get another try? Pick the one you attempted after both of the others."
+  },
+  {
+    "id": 9,
+    "rule": [
+      -1,
+      -1,
+      1,
+      0
+    ],
+    "style": 0,
+    "text": "Retry the object with the smallest absolute alignment error along the y-axis."
+  },
+  {
+    "id": 10,
+    "rule": [
+      -1,
+      -1,
+      1,
+      0
+    ],
+    "style": 1,
+    "text": "Leave the two larger y-axis misalignments alone. Retry the grasp whose y-axis error was closest to zero."
+  },
+  {
+    "id": 11,
+    "rule": [
+      -1,
+      -1,
+      1,
+      0
+    ],
+    "style": 2,
+    "text": "Choose the best aligned object for another grasp, judging only by the magnitude of the y-axis offset."
+  },
+  {
+    "id": 12,
+    "rule": [
+      -1,
+      -1,
+      1,
+      1
+    ],
+    "style": 0,
+    "text": "Retry the object with the middle value of absolute y-axis alignment error."
+  },
+  {
+    "id": 13,
+    "rule": [
+      -1,
+      -1,
+      1,
+      1
+    ],
+    "style": 1,
+    "text": "Ignore the smallest and largest y-axis offsets in magnitude. Retry the grasp with the offset in between."
+  },
+  {
+    "id": 14,
+    "rule": [
+      -1,
+      -1,
+      1,
+      1
+    ],
+    "style": 2,
+    "text": "For the next attempt, choose the object whose y-axis misalignment was greater in magnitude than one of the others and smaller than the other."
+  },
+  {
+    "id": 15,
+    "rule": [
+      -1,
+      -1,
+      1,
+      2
+    ],
+    "style": 0,
+    "text": "Retry the object with the largest absolute alignment error along the y-axis."
+  },
+  {
+    "id": 16,
+    "rule": [
+      -1,
+      -1,
+      1,
+      2
+    ],
+    "style": 1,
+    "text": "Leave the two smaller y-axis misalignments alone. Retry the grasp whose y-axis error was farthest from zero."
+  },
+  {
+    "id": 17,
+    "rule": [
+      -1,
+      -1,
+      1,
+      2
+    ],
+    "style": 2,
+    "text": "Choose the worst aligned object for another grasp, judging only by the magnitude of the y-axis offset."
+  },
+  {
+    "id": 18,
+    "rule": [
+      -1,
+      -1,
+      2,
+      0
+    ],
+    "style": 0,
+    "text": "Retry the object whose rim the gripper came closest to during approach."
+  },
+  {
+    "id": 19,
+    "rule": [
+      -1,
+      -1,
+      2,
+      0
+    ],
+    "style": 1,
+    "text": "Leave the two larger minimum clearances alone. Retry the object with the smallest gripper-to-rim gap recorded on approach."
+  },
+  {
+    "id": 20,
+    "rule": [
+      -1,
+      -1,
+      2,
+      0
+    ],
+    "style": 2,
+    "text": "Choose a grasp to retry by comparing the gripper's closest approach to each rim. Take the shortest of those distances."
+  },
+  {
+    "id": 21,
+    "rule": [
+      -1,
+      -1,
+      2,
+      1
+    ],
+    "style": 0,
+    "text": "For each approach, consider the smallest gap between the gripper and the rim. Retry the object with the middle value."
+  },
+  {
+    "id": 22,
+    "rule": [
+      -1,
+      -1,
+      2,
+      1
+    ],
+    "style": 1,
+    "text": "Set aside the two extremes in minimum gripper-to-rim distance during approach. Give the object in between another try."
+  },
+  {
+    "id": 23,
+    "rule": [
+      -1,
+      -1,
+      2,
+      1
+    ],
+    "style": 2,
+    "text": "Choose a grasp to retry by comparing how close the gripper came to each rim on approach. Take the median of those distances."
+  },
+  {
+    "id": 24,
+    "rule": [
+      -1,
+      -1,
+      2,
+      2
+    ],
+    "style": 0,
+    "text": "Retry the object with the largest minimum distance from the gripper to the rim during approach."
+  },
+  {
+    "id": 25,
+    "rule": [
+      -1,
+      -1,
+      2,
+      2
+    ],
+    "style": 1,
+    "text": "Leave the two smaller minimum clearances alone. Retry the grasp that stayed farthest from the rim even at the gripper's closest point on approach."
+  },
+  {
+    "id": 26,
+    "rule": [
+      -1,
+      -1,
+      2,
+      2
+    ],
+    "style": 2,
+    "text": "Choose a grasp to retry by comparing the gripper's closest approach to each rim. Take the longest of those distances."
+  },
+  {
+    "id": 27,
+    "rule": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "style": 0,
+    "text": "Exclude the object you tried first. Of the remaining two, retry the one with the smaller absolute y-axis alignment error."
+  },
+  {
+    "id": 28,
+    "rule": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "style": 1,
+    "text": "Leave the object from the earliest attempt untouched. For the next grasp, choose the one whose y-axis alignment error was closer to zero from the other two."
+  },
+  {
+    "id": 29,
+    "rule": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "style": 2,
+    "text": "I want another attempt on whichever object had less y-axis misalignment in magnitude. Make that comparison only after ruling out the object you attempted before both others."
+  },
+  {
+    "id": 30,
+    "rule": [
+      0,
+      0,
+      1,
+      2
+    ],
+    "style": 0,
+    "text": "Exclude the object you tried first. Of the remaining two, retry the one with the larger absolute y-axis alignment error."
+  },
+  {
+    "id": 31,
+    "rule": [
+      0,
+      0,
+      1,
+      2
+    ],
+    "style": 1,
+    "text": "Leave the object from the earliest attempt untouched. For the next grasp, choose the one whose y-axis alignment error was farther from zero from the other two."
+  },
+  {
+    "id": 32,
+    "rule": [
+      0,
+      0,
+      1,
+      2
+    ],
+    "style": 2,
+    "text": "I want another attempt on whichever object had more y-axis misalignment in magnitude. Make that comparison only after ruling out the object you attempted before both others."
+  },
+  {
+    "id": 33,
+    "rule": [
+      0,
+      0,
+      2,
+      0
+    ],
+    "style": 0,
+    "text": "Exclude the object you tried first. Of the remaining two, retry the one with the smaller minimum gripper-to-rim gap during approach."
+  },
+  {
+    "id": 34,
+    "rule": [
+      0,
+      0,
+      2,
+      0
+    ],
+    "style": 1,
+    "text": "Leave the object from the earliest attempt untouched. For the next grasp, choose the one whose rim the gripper came closer to during approach from the other two."
+  },
+  {
+    "id": 35,
+    "rule": [
+      0,
+      0,
+      2,
+      0
+    ],
+    "style": 2,
+    "text": "I want another attempt on whichever object had the shorter gripper-to-rim distance at closest approach. Make that comparison only after ruling out the object you attempted before both others."
+  },
+  {
+    "id": 36,
+    "rule": [
+      0,
+      0,
+      2,
+      2
+    ],
+    "style": 0,
+    "text": "Exclude the object you tried first. Of the remaining two, retry the one with the larger minimum gripper-to-rim gap during approach."
+  },
+  {
+    "id": 37,
+    "rule": [
+      0,
+      0,
+      2,
+      2
+    ],
+    "style": 1,
+    "text": "Leave the object from the earliest attempt untouched. For the next grasp, choose the one whose rim was farther from the gripper at closest approach from the other two."
+  },
+  {
+    "id": 38,
+    "rule": [
+      0,
+      0,
+      2,
+      2
+    ],
+    "style": 2,
+    "text": "I want another attempt on whichever object had the longer gripper-to-rim distance at closest approach. Make that comparison only after ruling out the object you attempted before both others."
+  },
+  {
+    "id": 39,
+    "rule": [
+      0,
+      2,
+      1,
+      0
+    ],
+    "style": 0,
+    "text": "Exclude the object you tried last. Of the remaining two, retry the one with the smaller absolute y-axis alignment error."
+  },
+  {
+    "id": 40,
+    "rule": [
+      0,
+      2,
+      1,
+      0
+    ],
+    "style": 1,
+    "text": "Leave the object from the most recent attempt untouched. For the next grasp, choose the one whose y-axis alignment error was closer to zero from the other two."
+  },
+  {
+    "id": 41,
+    "rule": [
+      0,
+      2,
+      1,
+      0
+    ],
+    "style": 2,
+    "text": "I want another attempt on whichever object had less y-axis misalignment in magnitude. Make that comparison only after ruling out the object you attempted after both others."
+  },
+  {
+    "id": 42,
+    "rule": [
+      0,
+      2,
+      1,
+      2
+    ],
+    "style": 0,
+    "text": "Exclude the object you tried last. Of the remaining two, retry the one with the larger absolute y-axis alignment error."
+  },
+  {
+    "id": 43,
+    "rule": [
+      0,
+      2,
+      1,
+      2
+    ],
+    "style": 1,
+    "text": "Leave the object from the most recent attempt untouched. For the next grasp, choose the one whose y-axis alignment error was farther from zero from the other two."
+  },
+  {
+    "id": 44,
+    "rule": [
+      0,
+      2,
+      1,
+      2
+    ],
+    "style": 2,
+    "text": "I want another attempt on whichever object had more y-axis misalignment in magnitude. Make that comparison only after ruling out the object you attempted after both others."
+  },
+  {
+    "id": 45,
+    "rule": [
+      0,
+      2,
+      2,
+      0
+    ],
+    "style": 0,
+    "text": "Exclude the object you tried last. Of the remaining two, retry the one with the smaller minimum gripper-to-rim gap during approach."
+  },
+  {
+    "id": 46,
+    "rule": [
+      0,
+      2,
+      2,
+      0
+    ],
+    "style": 1,
+    "text": "Leave the object from the most recent attempt untouched. For the next grasp, choose the one whose rim the gripper came closer to during approach from the other two."
+  },
+  {
+    "id": 47,
+    "rule": [
+      0,
+      2,
+      2,
+      0
+    ],
+    "style": 2,
+    "text": "I want another attempt on whichever object had the shorter gripper-to-rim distance at closest approach. Make that comparison only after ruling out the object you attempted after both others."
+  },
+  {
+    "id": 48,
+    "rule": [
+      0,
+      2,
+      2,
+      2
+    ],
+    "style": 0,
+    "text": "Exclude the object you tried last. Of the remaining two, retry the one with the larger minimum gripper-to-rim gap during approach."
+  },
+  {
+    "id": 49,
+    "rule": [
+      0,
+      2,
+      2,
+      2
+    ],
+    "style": 1,
+    "text": "Leave the object from the most recent attempt untouched. For the next grasp, choose the one whose rim was farther from the gripper at closest approach from the other two."
+  },
+  {
+    "id": 50,
+    "rule": [
+      0,
+      2,
+      2,
+      2
+    ],
+    "style": 2,
+    "text": "I want another attempt on whichever object had the longer gripper-to-rim distance at closest approach. Make that comparison only after ruling out the object you attempted after both others."
+  },
+  {
+    "id": 51,
+    "rule": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "style": 0,
+    "text": "Exclude the object with the smallest absolute y-axis alignment error. Of the remaining two, retry the one you attempted earlier."
+  },
+  {
+    "id": 52,
+    "rule": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "style": 1,
+    "text": "Leave the object whose y-axis alignment error was closest to zero untouched. For the next grasp, choose the one you tried before the other from the other two."
+  },
+  {
+    "id": 53,
+    "rule": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "style": 2,
+    "text": "I want another attempt on whichever object you tried earlier. Make that comparison only after ruling out the object with the least y-axis misalignment in magnitude."
+  },
+  {
+    "id": 54,
+    "rule": [
+      1,
+      0,
+      0,
+      2
+    ],
+    "style": 0,
+    "text": "Exclude the object with the smallest absolute y-axis alignment error. Of the remaining two, retry the one you attempted later."
+  },
+  {
+    "id": 55,
+    "rule": [
+      1,
+      0,
+      0,
+      2
+    ],
+    "style": 1,
+    "text": "Leave the object whose y-axis alignment error was closest to zero untouched. For the next grasp, choose the one you tried after the other from the other two."
+  },
+  {
+    "id": 56,
+    "rule": [
+      1,
+      0,
+      0,
+      2
+    ],
+    "style": 2,
+    "text": "I want another attempt on whichever object you tried more recently. Make that comparison only after ruling out the object with the least y-axis misalignment in magnitude."
+  },
+  {
+    "id": 57,
+    "rule": [
+      1,
+      0,
+      2,
+      0
+    ],
+    "style": 0,
+    "text": "Exclude the object with the smallest absolute y-axis alignment error. Of the remaining two, retry the one with the smaller minimum gripper-to-rim gap during approach."
+  },
+  {
+    "id": 58,
+    "rule": [
+      1,
+      0,
+      2,
+      0
+    ],
+    "style": 1,
+    "text": "Leave the object whose y-axis alignment error was closest to zero untouched. For the next grasp, choose the one whose rim the gripper came closer to during approach from the other two."
+  },
+  {
+    "id": 59,
+    "rule": [
+      1,
+      0,
+      2,
+      0
+    ],
+    "style": 2,
+    "text": "I want another attempt on whichever object had the shorter gripper-to-rim distance at closest approach. Make that comparison only after ruling out the object with the least y-axis misalignment in magnitude."
+  },
+  {
+    "id": 60,
+    "rule": [
+      1,
+      0,
+      2,
+      2
+    ],
+    "style": 0,
+    "text": "Exclude the object with the smallest absolute y-axis alignment error. Of the remaining two, retry the one with the larger minimum gripper-to-rim gap during approach."
+  },
+  {
+    "id": 61,
+    "rule": [
+      1,
+      0,
+      2,
+      2
+    ],
+    "style": 1,
+    "text": "Leave the object whose y-axis alignment error was closest to zero untouched. For the next grasp, choose the one whose rim was farther from the gripper at closest approach from the other two."
+  },
+  {
+    "id": 62,
+    "rule": [
+      1,
+      0,
+      2,
+      2
+    ],
+    "style": 2,
+    "text": "I want another attempt on whichever object had the longer gripper-to-rim distance at closest approach. Make that comparison only after ruling out the object with the least y-axis misalignment in magnitude."
+  },
+  {
+    "id": 63,
+    "rule": [
+      1,
+      2,
+      0,
+      0
+    ],
+    "style": 0,
+    "text": "Exclude the object with the largest absolute y-axis alignment error. Of the remaining two, retry the one you attempted earlier."
+  },
+  {
+    "id": 64,
+    "rule": [
+      1,
+      2,
+      0,
+      0
+    ],
+    "style": 1,
+    "text": "Leave the object whose y-axis alignment error was farthest from zero untouched. For the next grasp, choose the one you tried before the other from the other two."
+  },
+  {
+    "id": 65,
+    "rule": [
+      1,
+      2,
+      0,
+      0
+    ],
+    "style": 2,
+    "text": "I want another attempt on whichever object you tried earlier. Make that comparison only after ruling out the object with the greatest y-axis misalignment in magnitude."
+  },
+  {
+    "id": 66,
+    "rule": [
+      1,
+      2,
+      0,
+      2
+    ],
+    "style": 0,
+    "text": "Exclude the object with the largest absolute y-axis alignment error. Of the remaining two, retry the one you attempted later."
+  },
+  {
+    "id": 67,
+    "rule": [
+      1,
+      2,
+      0,
+      2
+    ],
+    "style": 1,
+    "text": "Leave the object whose y-axis alignment error was farthest from zero untouched. For the next grasp, choose the one you tried after the other from the other two."
+  },
+  {
+    "id": 68,
+    "rule": [
+      1,
+      2,
+      0,
+      2
+    ],
+    "style": 2,
+    "text": "I want another attempt on whichever object you tried more recently. Make that comparison only after ruling out the object with the greatest y-axis misalignment in magnitude."
+  },
+  {
+    "id": 69,
+    "rule": [
+      1,
+      2,
+      2,
+      0
+    ],
+    "style": 0,
+    "text": "Exclude the object with the largest absolute y-axis alignment error. Of the remaining two, retry the one with the smaller minimum gripper-to-rim gap during approach."
+  },
+  {
+    "id": 70,
+    "rule": [
+      1,
+      2,
+      2,
+      0
+    ],
+    "style": 1,
+    "text": "Leave the object whose y-axis alignment error was farthest from zero untouched. For the next grasp, choose the one whose rim the gripper came closer to during approach from the other two."
+  },
+  {
+    "id": 71,
+    "rule": [
+      1,
+      2,
+      2,
+      0
+    ],
+    "style": 2,
+    "text": "I want another attempt on whichever object had the shorter gripper-to-rim distance at closest approach. Make that comparison only after ruling out the object with the greatest y-axis misalignment in magnitude."
+  },
+  {
+    "id": 72,
+    "rule": [
+      1,
+      2,
+      2,
+      2
+    ],
+    "style": 0,
+    "text": "Exclude the object with the largest absolute y-axis alignment error. Of the remaining two, retry the one with the larger minimum gripper-to-rim gap during approach."
+  },
+  {
+    "id": 73,
+    "rule": [
+      1,
+      2,
+      2,
+      2
+    ],
+    "style": 1,
+    "text": "Leave the object whose y-axis alignment error was farthest from zero untouched. For the next grasp, choose the one whose rim was farther from the gripper at closest approach from the other two."
+  },
+  {
+    "id": 74,
+    "rule": [
+      1,
+      2,
+      2,
+      2
+    ],
+    "style": 2,
+    "text": "I want another attempt on whichever object had the longer gripper-to-rim distance at closest approach. Make that comparison only after ruling out the object with the greatest y-axis misalignment in magnitude."
+  },
+  {
+    "id": 75,
+    "rule": [
+      2,
+      0,
+      0,
+      0
+    ],
+    "style": 0,
+    "text": "Exclude the object whose rim the gripper came closest to during approach. Of the remaining two, retry the one you attempted earlier."
+  },
+  {
+    "id": 76,
+    "rule": [
+      2,
+      0,
+      0,
+      0
+    ],
+    "style": 1,
+    "text": "Leave the object with the smallest minimum gripper-to-rim gap during approach untouched. For the next grasp, choose the one you tried before the other from the other two."
+  },
+  {
+    "id": 77,
+    "rule": [
+      2,
+      0,
+      0,
+      0
+    ],
+    "style": 2,
+    "text": "I want another attempt on whichever object you tried earlier. Make that comparison only after ruling out the object with the shortest distance from the gripper to the rim at closest approach."
+  },
+  {
+    "id": 78,
+    "rule": [
+      2,
+      0,
+      0,
+      2
+    ],
+    "style": 0,
+    "text": "Exclude the object whose rim the gripper came closest to during approach. Of the remaining two, retry the one you attempted later."
+  },
+  {
+    "id": 79,
+    "rule": [
+      2,
+      0,
+      0,
+      2
+    ],
+    "style": 1,
+    "text": "Leave the object with the smallest minimum gripper-to-rim gap during approach untouched. For the next grasp, choose the one you tried after the other from the other two."
+  },
+  {
+    "id": 80,
+    "rule": [
+      2,
+      0,
+      0,
+      2
+    ],
+    "style": 2,
+    "text": "I want another attempt on whichever object you tried more recently. Make that comparison only after ruling out the object with the shortest distance from the gripper to the rim at closest approach."
+  },
+  {
+    "id": 81,
+    "rule": [
+      2,
+      0,
+      1,
+      0
+    ],
+    "style": 0,
+    "text": "Exclude the object whose rim the gripper came closest to during approach. Of the remaining two, retry the one with the smaller absolute y-axis alignment error."
+  },
+  {
+    "id": 82,
+    "rule": [
+      2,
+      0,
+      1,
+      0
+    ],
+    "style": 1,
+    "text": "Leave the object with the smallest minimum gripper-to-rim gap during approach untouched. For the next grasp, choose the one whose y-axis alignment error was closer to zero from the other two."
+  },
+  {
+    "id": 83,
+    "rule": [
+      2,
+      0,
+      1,
+      0
+    ],
+    "style": 2,
+    "text": "I want another attempt on whichever object had less y-axis misalignment in magnitude. Make that comparison only after ruling out the object with the shortest distance from the gripper to the rim at closest approach."
+  },
+  {
+    "id": 84,
+    "rule": [
+      2,
+      0,
+      1,
+      2
+    ],
+    "style": 0,
+    "text": "Exclude the object whose rim the gripper came closest to during approach. Of the remaining two, retry the one with the larger absolute y-axis alignment error."
+  },
+  {
+    "id": 85,
+    "rule": [
+      2,
+      0,
+      1,
+      2
+    ],
+    "style": 1,
+    "text": "Leave the object with the smallest minimum gripper-to-rim gap during approach untouched. For the next grasp, choose the one whose y-axis alignment error was farther from zero from the other two."
+  },
+  {
+    "id": 86,
+    "rule": [
+      2,
+      0,
+      1,
+      2
+    ],
+    "style": 2,
+    "text": "I want another attempt on whichever object had more y-axis misalignment in magnitude. Make that comparison only after ruling out the object with the shortest distance from the gripper to the rim at closest approach."
+  },
+  {
+    "id": 87,
+    "rule": [
+      2,
+      2,
+      0,
+      0
+    ],
+    "style": 0,
+    "text": "Exclude the object with the largest minimum gripper-to-rim gap during approach. Of the remaining two, retry the one you attempted earlier."
+  },
+  {
+    "id": 88,
+    "rule": [
+      2,
+      2,
+      0,
+      0
+    ],
+    "style": 1,
+    "text": "Leave the object whose rim stayed farthest from the gripper even at closest approach untouched. For the next grasp, choose the one you tried before the other from the other two."
+  },
+  {
+    "id": 89,
+    "rule": [
+      2,
+      2,
+      0,
+      0
+    ],
+    "style": 2,
+    "text": "I want another attempt on whichever object you tried earlier. Make that comparison only after ruling out the object with the longest distance from the gripper to the rim at closest approach."
+  },
+  {
+    "id": 90,
+    "rule": [
+      2,
+      2,
+      0,
+      2
+    ],
+    "style": 0,
+    "text": "Exclude the object with the largest minimum gripper-to-rim gap during approach. Of the remaining two, retry the one you attempted later."
+  },
+  {
+    "id": 91,
+    "rule": [
+      2,
+      2,
+      0,
+      2
+    ],
+    "style": 1,
+    "text": "Leave the object whose rim stayed farthest from the gripper even at closest approach untouched. For the next grasp, choose the one you tried after the other from the other two."
+  },
+  {
+    "id": 92,
+    "rule": [
+      2,
+      2,
+      0,
+      2
+    ],
+    "style": 2,
+    "text": "I want another attempt on whichever object you tried more recently. Make that comparison only after ruling out the object with the longest distance from the gripper to the rim at closest approach."
+  },
+  {
+    "id": 93,
+    "rule": [
+      2,
+      2,
+      1,
+      0
+    ],
+    "style": 0,
+    "text": "Exclude the object with the largest minimum gripper-to-rim gap during approach. Of the remaining two, retry the one with the smaller absolute y-axis alignment error."
+  },
+  {
+    "id": 94,
+    "rule": [
+      2,
+      2,
+      1,
+      0
+    ],
+    "style": 1,
+    "text": "Leave the object whose rim stayed farthest from the gripper even at closest approach untouched. For the next grasp, choose the one whose y-axis alignment error was closer to zero from the other two."
+  },
+  {
+    "id": 95,
+    "rule": [
+      2,
+      2,
+      1,
+      0
+    ],
+    "style": 2,
+    "text": "I want another attempt on whichever object had less y-axis misalignment in magnitude. Make that comparison only after ruling out the object with the longest distance from the gripper to the rim at closest approach."
+  },
+  {
+    "id": 96,
+    "rule": [
+      2,
+      2,
+      1,
+      2
+    ],
+    "style": 0,
+    "text": "Exclude the object with the largest minimum gripper-to-rim gap during approach. Of the remaining two, retry the one with the larger absolute y-axis alignment error."
+  },
+  {
+    "id": 97,
+    "rule": [
+      2,
+      2,
+      1,
+      2
+    ],
+    "style": 1,
+    "text": "Leave the object whose rim stayed farthest from the gripper even at closest approach untouched. For the next grasp, choose the one whose y-axis alignment error was farther from zero from the other two."
+  },
+  {
+    "id": 98,
+    "rule": [
+      2,
+      2,
+      1,
+      2
+    ],
+    "style": 2,
+    "text": "I want another attempt on whichever object had more y-axis misalignment in magnitude. Make that comparison only after ruling out the object with the longest distance from the gripper to the rim at closest approach."
+  }
+]

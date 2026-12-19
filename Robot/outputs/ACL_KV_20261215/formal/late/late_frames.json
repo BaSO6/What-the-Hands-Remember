@@ -1,0 +1,5 @@
+{
+  "title": "Further follow-up to mid_plan.json, after scoring all step-40 results",
+  "frame": "Use step 80 or last pre-action observation if shorter, on original full B10 trajectories. Shortest full trajectory has 63 steps. All 2000 retained, later than the step-40 observation. Retain absorbing termination and clock records. No claims of independent episodes or tasks. Reuse the original 11 matched 3-bpe panel and all 96 commands. This is a new frame test on the same LIBERO trajectories.",
+  "design": "The step-40 results will guide development of a new offline selector. Freeze estimators and the set of rivals before computing any probabilities or labels for step 80. No future observations or positions given to selectors."
+}

@@ -1,0 +1,1072 @@
+{
+  "scenes": 800,
+  "unit": "paired questions within scenes, not independent physical trials",
+  "match": "scene, physical ID, round, family, template, exact unchanged question",
+  "action": "selected skill side matches target",
+  "lift": "simulation endpoint for selected skill and target",
+  "expected_move": "switch iff relevant history flipped; stay iff irrelevant history flipped",
+  "conditional": "desired move and correct after among the pairs correct before, at the same endpoint",
+  "all": "desired move and correct after among all pairs; both_ok_all additionally requires correct before",
+  "gg": {
+    "two_flip_B": {
+      "B": {
+        "expected": "switch",
+        "changed": {
+          "count": 4626,
+          "denominator": 4800,
+          "fraction": 0.96375
+        },
+        "action": {
+          "before_ok": 4710,
+          "after_ok": 4716,
+          "expected_move_and_after_ok_given_before_ok": {
+            "count": 4626,
+            "denominator": 4710,
+            "fraction": 0.9821656050955414
+          },
+          "expected_move_and_after_ok_all": {
+            "count": 4626,
+            "denominator": 4800,
+            "fraction": 0.96375
+          },
+          "both_ok_all": {
+            "count": 4626,
+            "denominator": 4800,
+            "fraction": 0.96375
+          }
+        },
+        "lift": {
+          "before_ok": 4686,
+          "after_ok": 4692,
+          "expected_move_and_after_ok_given_before_ok": {
+            "count": 4578,
+            "denominator": 4686,
+            "fraction": 0.9769526248399488
+          },
+          "expected_move_and_after_ok_all": {
+            "count": 4602,
+            "denominator": 4800,
+            "fraction": 0.95875
+          },
+          "both_ok_all": {
+            "count": 4578,
+            "denominator": 4800,
+            "fraction": 0.95375
+          }
+        }
+      },
+      "T": {
+        "expected": "stay",
+        "changed": {
+          "count": 2031,
+          "denominator": 4800,
+          "fraction": 0.423125
+        },
+        "action": {
+          "before_ok": 3422,
+          "after_ok": 3567,
+          "expected_move_and_after_ok_given_before_ok": {
+            "count": 2479,
+            "denominator": 3422,
+            "fraction": 0.7244301578024547
+          },
+          "expected_move_and_after_ok_all": {
+            "count": 2479,
+            "denominator": 4800,
+            "fraction": 0.5164583333333334
+          },
+          "both_ok_all": {
+            "count": 2479,
+            "denominator": 4800,
+            "fraction": 0.5164583333333334
+          }
+        },
+        "lift": {
+          "before_ok": 3402,
+          "after_ok": 3544,
+          "expected_move_and_after_ok_given_before_ok": {
+            "count": 2460,
+            "denominator": 3402,
+            "fraction": 0.7231040564373897
+          },
+          "expected_move_and_after_ok_all": {
+            "count": 2460,
+            "denominator": 4800,
+            "fraction": 0.5125
+          },
+          "both_ok_all": {
+            "count": 2460,
+            "denominator": 4800,
+            "fraction": 0.5125
+          }
+        }
+      }
+    },
+    "two_flip_T": {
+      "B": {
+        "expected": "stay",
+        "changed": {
+          "count": 156,
+          "denominator": 4800,
+          "fraction": 0.0325
+        },
+        "action": {
+          "before_ok": 4710,
+          "after_ok": 4734,
+          "expected_move_and_after_ok_given_before_ok": {
+            "count": 4644,
+            "denominator": 4710,
+            "fraction": 0.9859872611464968
+          },
+          "expected_move_and_after_ok_all": {
+            "count": 4644,
+            "denominator": 4800,
+            "fraction": 0.9675
+          },
+          "both_ok_all": {
+            "count": 4644,
+            "denominator": 4800,
+            "fraction": 0.9675
+          }
+        },
+        "lift": {
+          "before_ok": 4686,
+          "after_ok": 4710,
+          "expected_move_and_after_ok_given_before_ok": {
+            "count": 4620,
+            "denominator": 4686,
+            "fraction": 0.9859154929577465
+          },
+          "expected_move_and_after_ok_all": {
+            "count": 4620,
+            "denominator": 4800,
+            "fraction": 0.9625
+          },
+          "both_ok_all": {
+            "count": 4620,
+            "denominator": 4800,
+            "fraction": 0.9625
+          }
+        }
+      },
+      "T": {
+        "expected": "switch",
+        "changed": {
+          "count": 2526,
+          "denominator": 4800,
+          "fraction": 0.52625
+        },
+        "action": {
+          "before_ok": 3422,
+          "after_ok": 3472,
+          "expected_move_and_after_ok_given_before_ok": {
+            "count": 2310,
+            "denominator": 3422,
+            "fraction": 0.6750438340151957
+          },
+          "expected_move_and_after_ok_all": {
+            "count": 2310,
+            "denominator": 4800,
+            "fraction": 0.48125
+          },
+          "both_ok_all": {
+            "count": 2310,
+            "denominator": 4800,
+            "fraction": 0.48125
+          }
+        },
+        "lift": {
+          "before_ok": 3402,
+          "after_ok": 3453,
+          "expected_move_and_after_ok_given_before_ok": {
+            "count": 2280,
+            "denominator": 3402,
+            "fraction": 0.6701940035273368
+          },
+          "expected_move_and_after_ok_all": {
+            "count": 2296,
+            "denominator": 4800,
+            "fraction": 0.47833333333333333
+          },
+          "both_ok_all": {
+            "count": 2280,
+            "denominator": 4800,
+            "fraction": 0.475
+          }
+        }
+      }
+    },
+    "two_fix_B": {
+      "B": {
+        "action": {
+          "n": 4800,
+          "before_ok": 4710,
+          "after_ok": 4800,
+          "rescued": 90,
+          "harmed": 0,
+          "net": 90,
+          "delta": 0.01875,
+          "rescued_given_error": {
+            "count": 90,
+            "denominator": 90,
+            "fraction": 1.0
+          },
+          "harmed_given_ok": {
+            "count": 0,
+            "denominator": 4710,
+            "fraction": 0.0
+          }
+        },
+        "lift": {
+          "n": 4800,
+          "before_ok": 4686,
+          "after_ok": 4776,
+          "rescued": 90,
+          "harmed": 0,
+          "net": 90,
+          "delta": 0.01875,
+          "rescued_given_error": {
+            "count": 90,
+            "denominator": 114,
+            "fraction": 0.7894736842105263
+          },
+          "harmed_given_ok": {
+            "count": 0,
+            "denominator": 4686,
+            "fraction": 0.0
+          }
+        }
+      },
+      "T": {
+        "action": {
+          "n": 4800,
+          "before_ok": 3422,
+          "after_ok": 3407,
+          "rescued": 0,
+          "harmed": 15,
+          "net": -15,
+          "delta": -0.003125,
+          "rescued_given_error": {
+            "count": 0,
+            "denominator": 1378,
+            "fraction": 0.0
+          },
+          "harmed_given_ok": {
+            "count": 15,
+            "denominator": 3422,
+            "fraction": 0.004383401519579193
+          }
+        },
+        "lift": {
+          "n": 4800,
+          "before_ok": 3402,
+          "after_ok": 3387,
+          "rescued": 0,
+          "harmed": 15,
+          "net": -15,
+          "delta": -0.003125,
+          "rescued_given_error": {
+            "count": 0,
+            "denominator": 1398,
+            "fraction": 0.0
+          },
+          "harmed_given_ok": {
+            "count": 15,
+            "denominator": 3402,
+            "fraction": 0.004409171075837742
+          }
+        }
+      }
+    },
+    "two_fix_T": {
+      "B": {
+        "action": {
+          "n": 4800,
+          "before_ok": 4710,
+          "after_ok": 4710,
+          "rescued": 0,
+          "harmed": 0,
+          "net": 0,
+          "delta": 0.0,
+          "rescued_given_error": {
+            "count": 0,
+            "denominator": 90,
+            "fraction": 0.0
+          },
+          "harmed_given_ok": {
+            "count": 0,
+            "denominator": 4710,
+            "fraction": 0.0
+          }
+        },
+        "lift": {
+          "n": 4800,
+          "before_ok": 4686,
+          "after_ok": 4686,
+          "rescued": 0,
+          "harmed": 0,
+          "net": 0,
+          "delta": 0.0,
+          "rescued_given_error": {
+            "count": 0,
+            "denominator": 114,
+            "fraction": 0.0
+          },
+          "harmed_given_ok": {
+            "count": 0,
+            "denominator": 4686,
+            "fraction": 0.0
+          }
+        }
+      },
+      "T": {
+        "action": {
+          "n": 4800,
+          "before_ok": 3422,
+          "after_ok": 4299,
+          "rescued": 896,
+          "harmed": 19,
+          "net": 877,
+          "delta": 0.18270833333333333,
+          "rescued_given_error": {
+            "count": 896,
+            "denominator": 1378,
+            "fraction": 0.6502177068214804
+          },
+          "harmed_given_ok": {
+            "count": 19,
+            "denominator": 3422,
+            "fraction": 0.005552308591466978
+          }
+        },
+        "lift": {
+          "n": 4800,
+          "before_ok": 3402,
+          "after_ok": 4277,
+          "rescued": 894,
+          "harmed": 19,
+          "net": 875,
+          "delta": 0.18229166666666666,
+          "rescued_given_error": {
+            "count": 894,
+            "denominator": 1398,
+            "fraction": 0.6394849785407726
+          },
+          "harmed_given_ok": {
+            "count": 19,
+            "denominator": 3402,
+            "fraction": 0.005584950029394474
+          }
+        }
+      }
+    }
+  },
+  "qg": {
+    "two_flip_B": {
+      "B": {
+        "expected": "switch",
+        "changed": {
+          "count": 4338,
+          "denominator": 4800,
+          "fraction": 0.90375
+        },
+        "action": {
+          "before_ok": 4590,
+          "after_ok": 4548,
+          "expected_move_and_after_ok_given_before_ok": {
+            "count": 4338,
+            "denominator": 4590,
+            "fraction": 0.9450980392156862
+          },
+          "expected_move_and_after_ok_all": {
+            "count": 4338,
+            "denominator": 4800,
+            "fraction": 0.90375
+          },
+          "both_ok_all": {
+            "count": 4338,
+            "denominator": 4800,
+            "fraction": 0.90375
+          }
+        },
+        "lift": {
+          "before_ok": 4572,
+          "after_ok": 4524,
+          "expected_move_and_after_ok_given_before_ok": {
+            "count": 4302,
+            "denominator": 4572,
+            "fraction": 0.9409448818897638
+          },
+          "expected_move_and_after_ok_all": {
+            "count": 4320,
+            "denominator": 4800,
+            "fraction": 0.9
+          },
+          "both_ok_all": {
+            "count": 4302,
+            "denominator": 4800,
+            "fraction": 0.89625
+          }
+        }
+      },
+      "T": {
+        "expected": "stay",
+        "changed": {
+          "count": 963,
+          "denominator": 4800,
+          "fraction": 0.200625
+        },
+        "action": {
+          "before_ok": 2335,
+          "after_ok": 2358,
+          "expected_move_and_after_ok_given_before_ok": {
+            "count": 1865,
+            "denominator": 2335,
+            "fraction": 0.7987152034261242
+          },
+          "expected_move_and_after_ok_all": {
+            "count": 1865,
+            "denominator": 4800,
+            "fraction": 0.3885416666666667
+          },
+          "both_ok_all": {
+            "count": 1865,
+            "denominator": 4800,
+            "fraction": 0.3885416666666667
+          }
+        },
+        "lift": {
+          "before_ok": 2324,
+          "after_ok": 2345,
+          "expected_move_and_after_ok_given_before_ok": {
+            "count": 1854,
+            "denominator": 2324,
+            "fraction": 0.7977624784853701
+          },
+          "expected_move_and_after_ok_all": {
+            "count": 1854,
+            "denominator": 4800,
+            "fraction": 0.38625
+          },
+          "both_ok_all": {
+            "count": 1854,
+            "denominator": 4800,
+            "fraction": 0.38625
+          }
+        }
+      }
+    },
+    "two_flip_T": {
+      "B": {
+        "expected": "stay",
+        "changed": {
+          "count": 474,
+          "denominator": 4800,
+          "fraction": 0.09875
+        },
+        "action": {
+          "before_ok": 4590,
+          "after_ok": 4536,
+          "expected_move_and_after_ok_given_before_ok": {
+            "count": 4326,
+            "denominator": 4590,
+            "fraction": 0.9424836601307189
+          },
+          "expected_move_and_after_ok_all": {
+            "count": 4326,
+            "denominator": 4800,
+            "fraction": 0.90125
+          },
+          "both_ok_all": {
+            "count": 4326,
+            "denominator": 4800,
+            "fraction": 0.90125
+          }
+        },
+        "lift": {
+          "before_ok": 4572,
+          "after_ok": 4512,
+          "expected_move_and_after_ok_given_before_ok": {
+            "count": 4308,
+            "denominator": 4572,
+            "fraction": 0.9422572178477691
+          },
+          "expected_move_and_after_ok_all": {
+            "count": 4308,
+            "denominator": 4800,
+            "fraction": 0.8975
+          },
+          "both_ok_all": {
+            "count": 4308,
+            "denominator": 4800,
+            "fraction": 0.8975
+          }
+        }
+      },
+      "T": {
+        "expected": "switch",
+        "changed": {
+          "count": 359,
+          "denominator": 4800,
+          "fraction": 0.07479166666666667
+        },
+        "action": {
+          "before_ok": 2335,
+          "after_ok": 2164,
+          "expected_move_and_after_ok_given_before_ok": {
+            "count": 29,
+            "denominator": 2335,
+            "fraction": 0.012419700214132762
+          },
+          "expected_move_and_after_ok_all": {
+            "count": 29,
+            "denominator": 4800,
+            "fraction": 0.0060416666666666665
+          },
+          "both_ok_all": {
+            "count": 29,
+            "denominator": 4800,
+            "fraction": 0.0060416666666666665
+          }
+        },
+        "lift": {
+          "before_ok": 2324,
+          "after_ok": 2152,
+          "expected_move_and_after_ok_given_before_ok": {
+            "count": 29,
+            "denominator": 2324,
+            "fraction": 0.012478485370051634
+          },
+          "expected_move_and_after_ok_all": {
+            "count": 29,
+            "denominator": 4800,
+            "fraction": 0.0060416666666666665
+          },
+          "both_ok_all": {
+            "count": 29,
+            "denominator": 4800,
+            "fraction": 0.0060416666666666665
+          }
+        }
+      }
+    },
+    "two_fix_B": {
+      "B": {
+        "action": {
+          "n": 4800,
+          "before_ok": 4590,
+          "after_ok": 4800,
+          "rescued": 210,
+          "harmed": 0,
+          "net": 210,
+          "delta": 0.04375,
+          "rescued_given_error": {
+            "count": 210,
+            "denominator": 210,
+            "fraction": 1.0
+          },
+          "harmed_given_ok": {
+            "count": 0,
+            "denominator": 4590,
+            "fraction": 0.0
+          }
+        },
+        "lift": {
+          "n": 4800,
+          "before_ok": 4572,
+          "after_ok": 4776,
+          "rescued": 204,
+          "harmed": 0,
+          "net": 204,
+          "delta": 0.0425,
+          "rescued_given_error": {
+            "count": 204,
+            "denominator": 228,
+            "fraction": 0.8947368421052632
+          },
+          "harmed_given_ok": {
+            "count": 0,
+            "denominator": 4572,
+            "fraction": 0.0
+          }
+        }
+      },
+      "T": {
+        "action": {
+          "n": 4800,
+          "before_ok": 2335,
+          "after_ok": 2350,
+          "rescued": 25,
+          "harmed": 10,
+          "net": 15,
+          "delta": 0.003125,
+          "rescued_given_error": {
+            "count": 25,
+            "denominator": 2465,
+            "fraction": 0.010141987829614604
+          },
+          "harmed_given_ok": {
+            "count": 10,
+            "denominator": 2335,
+            "fraction": 0.004282655246252677
+          }
+        },
+        "lift": {
+          "n": 4800,
+          "before_ok": 2324,
+          "after_ok": 2338,
+          "rescued": 24,
+          "harmed": 10,
+          "net": 14,
+          "delta": 0.002916666666666667,
+          "rescued_given_error": {
+            "count": 24,
+            "denominator": 2476,
+            "fraction": 0.009693053311793215
+          },
+          "harmed_given_ok": {
+            "count": 10,
+            "denominator": 2324,
+            "fraction": 0.004302925989672977
+          }
+        }
+      }
+    },
+    "two_fix_T": {
+      "B": {
+        "action": {
+          "n": 4800,
+          "before_ok": 4590,
+          "after_ok": 4590,
+          "rescued": 0,
+          "harmed": 0,
+          "net": 0,
+          "delta": 0.0,
+          "rescued_given_error": {
+            "count": 0,
+            "denominator": 210,
+            "fraction": 0.0
+          },
+          "harmed_given_ok": {
+            "count": 0,
+            "denominator": 4590,
+            "fraction": 0.0
+          }
+        },
+        "lift": {
+          "n": 4800,
+          "before_ok": 4572,
+          "after_ok": 4572,
+          "rescued": 0,
+          "harmed": 0,
+          "net": 0,
+          "delta": 0.0,
+          "rescued_given_error": {
+            "count": 0,
+            "denominator": 228,
+            "fraction": 0.0
+          },
+          "harmed_given_ok": {
+            "count": 0,
+            "denominator": 4572,
+            "fraction": 0.0
+          }
+        }
+      },
+      "T": {
+        "action": {
+          "n": 4800,
+          "before_ok": 2335,
+          "after_ok": 4269,
+          "rescued": 1982,
+          "harmed": 48,
+          "net": 1934,
+          "delta": 0.40291666666666665,
+          "rescued_given_error": {
+            "count": 1982,
+            "denominator": 2465,
+            "fraction": 0.8040567951318458
+          },
+          "harmed_given_ok": {
+            "count": 48,
+            "denominator": 2335,
+            "fraction": 0.020556745182012847
+          }
+        },
+        "lift": {
+          "n": 4800,
+          "before_ok": 2324,
+          "after_ok": 4248,
+          "rescued": 1972,
+          "harmed": 48,
+          "net": 1924,
+          "delta": 0.4008333333333333,
+          "rescued_given_error": {
+            "count": 1972,
+            "denominator": 2476,
+            "fraction": 0.7964458804523424
+          },
+          "harmed_given_ok": {
+            "count": 48,
+            "denominator": 2324,
+            "fraction": 0.020654044750430294
+          }
+        }
+      }
+    }
+  },
+  "qq": {
+    "two_flip_B": {
+      "B": {
+        "expected": "switch",
+        "changed": {
+          "count": 3836,
+          "denominator": 4800,
+          "fraction": 0.7991666666666667
+        },
+        "action": {
+          "before_ok": 3942,
+          "after_ok": 3890,
+          "expected_move_and_after_ok_given_before_ok": {
+            "count": 3434,
+            "denominator": 3942,
+            "fraction": 0.8711314053779807
+          },
+          "expected_move_and_after_ok_all": {
+            "count": 3434,
+            "denominator": 4800,
+            "fraction": 0.7154166666666667
+          },
+          "both_ok_all": {
+            "count": 3434,
+            "denominator": 4800,
+            "fraction": 0.7154166666666667
+          }
+        },
+        "lift": {
+          "before_ok": 3926,
+          "after_ok": 3870,
+          "expected_move_and_after_ok_given_before_ok": {
+            "count": 3406,
+            "denominator": 3926,
+            "fraction": 0.8675496688741722
+          },
+          "expected_move_and_after_ok_all": {
+            "count": 3421,
+            "denominator": 4800,
+            "fraction": 0.7127083333333334
+          },
+          "both_ok_all": {
+            "count": 3406,
+            "denominator": 4800,
+            "fraction": 0.7095833333333333
+          }
+        }
+      },
+      "T": {
+        "expected": "stay",
+        "changed": {
+          "count": 288,
+          "denominator": 4800,
+          "fraction": 0.06
+        },
+        "action": {
+          "before_ok": 2388,
+          "after_ok": 2380,
+          "expected_move_and_after_ok_given_before_ok": {
+            "count": 2240,
+            "denominator": 2388,
+            "fraction": 0.9380234505862647
+          },
+          "expected_move_and_after_ok_all": {
+            "count": 2240,
+            "denominator": 4800,
+            "fraction": 0.4666666666666667
+          },
+          "both_ok_all": {
+            "count": 2240,
+            "denominator": 4800,
+            "fraction": 0.4666666666666667
+          }
+        },
+        "lift": {
+          "before_ok": 2378,
+          "after_ok": 2370,
+          "expected_move_and_after_ok_given_before_ok": {
+            "count": 2230,
+            "denominator": 2378,
+            "fraction": 0.9377628259041211
+          },
+          "expected_move_and_after_ok_all": {
+            "count": 2230,
+            "denominator": 4800,
+            "fraction": 0.46458333333333335
+          },
+          "both_ok_all": {
+            "count": 2230,
+            "denominator": 4800,
+            "fraction": 0.46458333333333335
+          }
+        }
+      }
+    },
+    "two_flip_T": {
+      "B": {
+        "expected": "stay",
+        "changed": {
+          "count": 458,
+          "denominator": 4800,
+          "fraction": 0.09541666666666666
+        },
+        "action": {
+          "before_ok": 3942,
+          "after_ok": 3906,
+          "expected_move_and_after_ok_given_before_ok": {
+            "count": 3695,
+            "denominator": 3942,
+            "fraction": 0.9373414510400812
+          },
+          "expected_move_and_after_ok_all": {
+            "count": 3695,
+            "denominator": 4800,
+            "fraction": 0.7697916666666667
+          },
+          "both_ok_all": {
+            "count": 3695,
+            "denominator": 4800,
+            "fraction": 0.7697916666666667
+          }
+        },
+        "lift": {
+          "before_ok": 3926,
+          "after_ok": 3885,
+          "expected_move_and_after_ok_given_before_ok": {
+            "count": 3679,
+            "denominator": 3926,
+            "fraction": 0.9370860927152318
+          },
+          "expected_move_and_after_ok_all": {
+            "count": 3679,
+            "denominator": 4800,
+            "fraction": 0.7664583333333334
+          },
+          "both_ok_all": {
+            "count": 3679,
+            "denominator": 4800,
+            "fraction": 0.7664583333333334
+          }
+        }
+      },
+      "T": {
+        "expected": "switch",
+        "changed": {
+          "count": 336,
+          "denominator": 4800,
+          "fraction": 0.07
+        },
+        "action": {
+          "before_ok": 2388,
+          "after_ok": 2300,
+          "expected_move_and_after_ok_given_before_ok": {
+            "count": 112,
+            "denominator": 2388,
+            "fraction": 0.04690117252931323
+          },
+          "expected_move_and_after_ok_all": {
+            "count": 112,
+            "denominator": 4800,
+            "fraction": 0.023333333333333334
+          },
+          "both_ok_all": {
+            "count": 112,
+            "denominator": 4800,
+            "fraction": 0.023333333333333334
+          }
+        },
+        "lift": {
+          "before_ok": 2378,
+          "after_ok": 2290,
+          "expected_move_and_after_ok_given_before_ok": {
+            "count": 112,
+            "denominator": 2378,
+            "fraction": 0.04709840201850295
+          },
+          "expected_move_and_after_ok_all": {
+            "count": 112,
+            "denominator": 4800,
+            "fraction": 0.023333333333333334
+          },
+          "both_ok_all": {
+            "count": 112,
+            "denominator": 4800,
+            "fraction": 0.023333333333333334
+          }
+        }
+      }
+    },
+    "two_fix_B": {
+      "B": {
+        "action": {
+          "n": 4800,
+          "before_ok": 3942,
+          "after_ok": 4093,
+          "rescued": 168,
+          "harmed": 17,
+          "net": 151,
+          "delta": 0.03145833333333333,
+          "rescued_given_error": {
+            "count": 168,
+            "denominator": 858,
+            "fraction": 0.1958041958041958
+          },
+          "harmed_given_ok": {
+            "count": 17,
+            "denominator": 3942,
+            "fraction": 0.0043125317097919835
+          }
+        },
+        "lift": {
+          "n": 4800,
+          "before_ok": 3926,
+          "after_ok": 4072,
+          "rescued": 163,
+          "harmed": 17,
+          "net": 146,
+          "delta": 0.030416666666666668,
+          "rescued_given_error": {
+            "count": 163,
+            "denominator": 874,
+            "fraction": 0.18649885583524028
+          },
+          "harmed_given_ok": {
+            "count": 17,
+            "denominator": 3926,
+            "fraction": 0.004330106979113602
+          }
+        }
+      },
+      "T": {
+        "action": {
+          "n": 4800,
+          "before_ok": 2388,
+          "after_ok": 2388,
+          "rescued": 0,
+          "harmed": 0,
+          "net": 0,
+          "delta": 0.0,
+          "rescued_given_error": {
+            "count": 0,
+            "denominator": 2412,
+            "fraction": 0.0
+          },
+          "harmed_given_ok": {
+            "count": 0,
+            "denominator": 2388,
+            "fraction": 0.0
+          }
+        },
+        "lift": {
+          "n": 4800,
+          "before_ok": 2378,
+          "after_ok": 2378,
+          "rescued": 0,
+          "harmed": 0,
+          "net": 0,
+          "delta": 0.0,
+          "rescued_given_error": {
+            "count": 0,
+            "denominator": 2422,
+            "fraction": 0.0
+          },
+          "harmed_given_ok": {
+            "count": 0,
+            "denominator": 2378,
+            "fraction": 0.0
+          }
+        }
+      }
+    },
+    "two_fix_T": {
+      "B": {
+        "action": {
+          "n": 4800,
+          "before_ok": 3942,
+          "after_ok": 3942,
+          "rescued": 154,
+          "harmed": 154,
+          "net": 0,
+          "delta": 0.0,
+          "rescued_given_error": {
+            "count": 154,
+            "denominator": 858,
+            "fraction": 0.1794871794871795
+          },
+          "harmed_given_ok": {
+            "count": 154,
+            "denominator": 3942,
+            "fraction": 0.03906646372399797
+          }
+        },
+        "lift": {
+          "n": 4800,
+          "before_ok": 3926,
+          "after_ok": 3926,
+          "rescued": 153,
+          "harmed": 153,
+          "net": 0,
+          "delta": 0.0,
+          "rescued_given_error": {
+            "count": 153,
+            "denominator": 874,
+            "fraction": 0.17505720823798626
+          },
+          "harmed_given_ok": {
+            "count": 153,
+            "denominator": 3926,
+            "fraction": 0.03897096281202241
+          }
+        }
+      },
+      "T": {
+        "action": {
+          "n": 4800,
+          "before_ok": 2388,
+          "after_ok": 3200,
+          "rescued": 1624,
+          "harmed": 812,
+          "net": 812,
+          "delta": 0.16916666666666666,
+          "rescued_given_error": {
+            "count": 1624,
+            "denominator": 2412,
+            "fraction": 0.6733001658374793
+          },
+          "harmed_given_ok": {
+            "count": 812,
+            "denominator": 2388,
+            "fraction": 0.34003350083752093
+          }
+        },
+        "lift": {
+          "n": 4800,
+          "before_ok": 2378,
+          "after_ok": 3186,
+          "rescued": 1616,
+          "harmed": 808,
+          "net": 808,
+          "delta": 0.16833333333333333,
+          "rescued_given_error": {
+            "count": 1616,
+            "denominator": 2422,
+            "fraction": 0.6672171758876961
+          },
+          "harmed_given_ok": {
+            "count": 808,
+            "denominator": 2378,
+            "fraction": 0.33978132884777124
+          }
+        }
+      }
+    }
+  }
+}

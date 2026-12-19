@@ -1,0 +1,64 @@
+{"mode": "sequence", "step": 0, "loss": 0.02344456873834133, "metrics_before": [7.0, 0.020482469350099564, 0.1547393798828125], "predicted_metric_delta": [0.00933837890625, -0.00012683868408203125, 7.200241088867188e-05], "actual_metric_delta": [0.0, 0.0, -0.00018310546875], "metric_names": ["fixed_candidate_log_odds", "first_action_entropy", "hidden_first32_mean"]}
+{"mode": "sequence", "step": 1, "loss": 0.27224981784820557, "metrics_before": [0.25, 1.767055630683899, 0.066314697265625]}
+{"mode": "sequence", "step": 2, "loss": 0.01200022641569376, "metrics_before": [4.0, 0.2566729784011841, -0.1473846435546875]}
+{"mode": "sequence", "step": 3, "loss": 0.004029019270092249, "metrics_before": [4.25, 0.0919760912656784, -0.241363525390625]}
+{"mode": "sequence", "step": 4, "loss": 0.15509387850761414, "metrics_before": [0.75, 2.0801825523376465, -0.13913726806640625]}
+{"mode": "sequence", "step": 5, "loss": 0.11827179044485092, "metrics_before": [2.75, 0.23334141075611115, 0.1753082275390625]}
+{"mode": "sequence", "step": 6, "loss": 0.20659998059272766, "metrics_before": [4.5, 0.06806416809558868, -0.2589111328125]}
+{"mode": "sequence", "step": 7, "loss": 0.3307807147502899, "metrics_before": [1.25, 0.5514525175094604, 0.18963623046875]}
+{"mode": "sequence", "step": 8, "loss": 0.021394947543740273, "metrics_before": [5.5, 0.03451504930853844, -0.722900390625]}
+{"mode": "sequence", "step": 9, "loss": 0.07687157392501831, "metrics_before": [1.25, 1.0642224550247192, -0.1317596435546875]}
+{"mode": "sequence", "step": 10, "loss": 0.1128188744187355, "metrics_before": [0.0, 0.8892807960510254, -0.44361114501953125]}
+{"mode": "sequence", "step": 11, "loss": 0.2406618297100067, "metrics_before": [1.375, 1.9525831937789917, -0.5876140594482422]}
+{"mode": "sequence", "step": 12, "loss": 0.018867749720811844, "metrics_before": [7.0, 0.020482465624809265, 0.151641845703125]}
+{"mode": "sequence", "step": 13, "loss": 0.2228340357542038, "metrics_before": [0.75, 1.7074552774429321, 0.06280517578125]}
+{"mode": "sequence", "step": 14, "loss": 0.01172854844480753, "metrics_before": [4.0, 0.26869523525238037, -0.1461944580078125]}
+{"mode": "sequence", "step": 15, "loss": 0.0035820400808006525, "metrics_before": [4.5, 0.0783725380897522, -0.2432098388671875], "predicted_metric_delta": [0.0036163330078125, -0.00014495849609375, -4.839897155761719e-05], "actual_metric_delta": [0.0, -7.72625207901001e-06, -0.0009918212890625], "metric_names": ["fixed_candidate_log_odds", "first_action_entropy", "hidden_first32_mean"]}
+{"mode": "probabilities", "step": 0, "loss": 0.0004977599019184709, "metrics_before": [7.0, 0.020482469350099564, 0.1547393798828125], "predicted_metric_delta": [-0.0022125244140625, 1.7404556274414062e-05, 4.1961669921875e-05], "actual_metric_delta": [0.0, -1.862645149230957e-09, -0.0057220458984375], "metric_names": ["fixed_candidate_log_odds", "first_action_entropy", "hidden_first32_mean"]}
+{"mode": "probabilities", "step": 1, "loss": 0.010962891392409801, "metrics_before": [0.25, 1.7665187120437622, 0.0646820068359375]}
+{"mode": "probabilities", "step": 2, "loss": 3.4165535907959566e-05, "metrics_before": [4.0, 0.25404271483421326, -0.1454620361328125]}
+{"mode": "probabilities", "step": 3, "loss": 2.255902927572606e-06, "metrics_before": [4.5, 0.07861542701721191, -0.2430267333984375]}
+{"mode": "probabilities", "step": 4, "loss": 0.0002504384610801935, "metrics_before": [0.75, 2.0740854740142822, -0.13811492919921875]}
+{"mode": "probabilities", "step": 5, "loss": 0.0003631491563282907, "metrics_before": [2.75, 0.23334141075611115, 0.17772674560546875]}
+{"mode": "probabilities", "step": 6, "loss": 0.001206674030981958, "metrics_before": [4.5, 0.06807435303926468, -0.256195068359375]}
+{"mode": "probabilities", "step": 7, "loss": 0.0020338783506304026, "metrics_before": [1.25, 0.5514636635780334, 0.19029998779296875]}
+{"mode": "probabilities", "step": 8, "loss": 0.0003785959561355412, "metrics_before": [5.75, 0.029482707381248474, -0.7264862060546875]}
+{"mode": "probabilities", "step": 9, "loss": 6.344640860334039e-05, "metrics_before": [1.25, 1.0662074089050293, -0.1325225830078125]}
+{"mode": "probabilities", "step": 10, "loss": 0.0010583220282569528, "metrics_before": [0.25, 0.8556193709373474, -0.44347381591796875]}
+{"mode": "probabilities", "step": 11, "loss": 0.00044226314639672637, "metrics_before": [1.5, 1.9036219120025635, -0.5885009765625]}
+{"mode": "probabilities", "step": 12, "loss": 8.889978926163167e-05, "metrics_before": [6.75, 0.022336743772029877, 0.1552734375]}
+{"mode": "probabilities", "step": 13, "loss": 0.0011564213782548904, "metrics_before": [0.75, 1.7241668701171875, 0.0640106201171875]}
+{"mode": "probabilities", "step": 14, "loss": 3.978881795774214e-05, "metrics_before": [4.125, 0.2376907765865326, -0.1439056396484375]}
+{"mode": "probabilities", "step": 15, "loss": 5.278757816995494e-05, "metrics_before": [4.25, 0.09208320081233978, -0.2400665283203125], "predicted_metric_delta": [0.00469970703125, -0.0002346038818359375, -5.030632019042969e-05], "actual_metric_delta": [0.25, -0.01336359977722168, -0.002655029296875], "metric_names": ["fixed_candidate_log_odds", "first_action_entropy", "hidden_first32_mean"]}
+{"mode": "hidden", "step": 0, "loss": 5.211215830058791e-05, "metrics_before": [7.0, 0.020482469350099564, 0.1547393798828125], "predicted_metric_delta": [0.0186767578125, -0.000370025634765625, -0.00012493133544921875], "actual_metric_delta": [0.0, 0.0, -0.001220703125], "metric_names": ["fixed_candidate_log_odds", "first_action_entropy", "hidden_first32_mean"]}
+{"mode": "hidden", "step": 1, "loss": 7.699877460254356e-05, "metrics_before": [0.25, 1.76657235622406, 0.065216064453125]}
+{"mode": "hidden", "step": 2, "loss": 4.941189399687573e-05, "metrics_before": [4.125, 0.24454675614833832, -0.142913818359375]}
+{"mode": "hidden", "step": 3, "loss": 5.6343735195696354e-05, "metrics_before": [4.25, 0.0917377918958664, -0.2436370849609375]}
+{"mode": "hidden", "step": 4, "loss": 7.401961920550093e-05, "metrics_before": [0.75, 2.077638864517212, -0.1403045654296875]}
+{"mode": "hidden", "step": 5, "loss": 5.324883386492729e-05, "metrics_before": [2.75, 0.23334142565727234, 0.17653656005859375]}
+{"mode": "hidden", "step": 6, "loss": 3.73992879758589e-05, "metrics_before": [4.5, 0.06804394721984863, -0.2589263916015625]}
+{"mode": "hidden", "step": 7, "loss": 5.891235559829511e-05, "metrics_before": [1.25, 0.551461935043335, 0.1911773681640625]}
+{"mode": "hidden", "step": 8, "loss": 5.0605089199962094e-05, "metrics_before": [5.5, 0.034511785954236984, -0.72625732421875]}
+{"mode": "hidden", "step": 9, "loss": 2.7167325242771767e-05, "metrics_before": [1.25, 1.0895205736160278, -0.1310577392578125]}
+{"mode": "hidden", "step": 10, "loss": 5.332374348654412e-05, "metrics_before": [0.0, 0.8892289400100708, -0.4434051513671875]}
+{"mode": "hidden", "step": 11, "loss": 6.79796576150693e-05, "metrics_before": [1.375, 1.9558706283569336, -0.5821685791015625]}
+{"mode": "hidden", "step": 12, "loss": 6.0651487729046494e-05, "metrics_before": [6.75, 0.022269340232014656, 0.151824951171875]}
+{"mode": "hidden", "step": 13, "loss": 5.5182736105052754e-05, "metrics_before": [0.5, 1.7880452871322632, 0.0643310546875]}
+{"mode": "hidden", "step": 14, "loss": 5.1243972848169506e-05, "metrics_before": [4.0, 0.2599993646144867, -0.147552490234375]}
+{"mode": "hidden", "step": 15, "loss": 5.09676719957497e-05, "metrics_before": [4.5, 0.07825592160224915, -0.2417449951171875], "predicted_metric_delta": [-0.00066375732421875, -4.798173904418945e-06, 6.4849853515625e-05], "actual_metric_delta": [0.0, -3.077089786529541e-06, -0.0022430419921875], "metric_names": ["fixed_candidate_log_odds", "first_action_entropy", "hidden_first32_mean"]}
+{"mode": "probabilities_hidden", "step": 0, "loss": 0.00054987205658108, "metrics_before": [7.0, 0.020482469350099564, 0.1547393798828125], "predicted_metric_delta": [-3.528594970703125e-05, -1.430511474609375e-05, 4.1961669921875e-05], "actual_metric_delta": [0.0, -0.0007280930876731873, -0.0023956298828125], "metric_names": ["fixed_candidate_log_odds", "first_action_entropy", "hidden_first32_mean"]}
+{"mode": "probabilities_hidden", "step": 1, "loss": 0.010427904315292835, "metrics_before": [0.25, 1.7665067911148071, 0.0650634765625]}
+{"mode": "probabilities_hidden", "step": 2, "loss": 8.621733286418021e-05, "metrics_before": [4.0, 0.2539452016353607, -0.142181396484375]}
+{"mode": "probabilities_hidden", "step": 3, "loss": 0.00010476626630406827, "metrics_before": [4.25, 0.09162741899490356, -0.2392120361328125]}
+{"mode": "probabilities_hidden", "step": 4, "loss": 0.00030845761648379266, "metrics_before": [0.75, 2.0728678703308105, -0.138092041015625]}
+{"mode": "probabilities_hidden", "step": 5, "loss": 0.0008675837889313698, "metrics_before": [2.75, 0.23334142565727234, 0.177764892578125]}
+{"mode": "probabilities_hidden", "step": 6, "loss": 0.00048510072520002723, "metrics_before": [4.5, 0.06806334108114243, -0.25833892822265625]}
+{"mode": "probabilities_hidden", "step": 7, "loss": 0.002491607563570142, "metrics_before": [1.25, 0.5514868497848511, 0.18718338012695312]}
+{"mode": "probabilities_hidden", "step": 8, "loss": 9.345827129436657e-05, "metrics_before": [5.75, 0.029483577236533165, -0.7256546020507812]}
+{"mode": "probabilities_hidden", "step": 9, "loss": 2.7673158911056817e-05, "metrics_before": [1.25, 1.0658286809921265, -0.1332550048828125]}
+{"mode": "probabilities_hidden", "step": 10, "loss": 0.004309941083192825, "metrics_before": [0.0, 0.8890870213508606, -0.443084716796875]}
+{"mode": "probabilities_hidden", "step": 11, "loss": 0.0003291713655926287, "metrics_before": [1.5, 1.8850066661834717, -0.5869522094726562]}
+{"mode": "probabilities_hidden", "step": 12, "loss": 5.757317194365896e-05, "metrics_before": [7.0, 0.02041558362543583, 0.15252685546875]}
+{"mode": "probabilities_hidden", "step": 13, "loss": 0.0034057139419019222, "metrics_before": [0.75, 1.7393304109573364, 0.0644073486328125]}
+{"mode": "probabilities_hidden", "step": 14, "loss": 7.490263669751585e-05, "metrics_before": [4.125, 0.23808851838111877, -0.1438140869140625]}
+{"mode": "probabilities_hidden", "step": 15, "loss": 5.2428265917114913e-05, "metrics_before": [4.5, 0.07872200757265091, -0.2424163818359375], "predicted_metric_delta": [0.00201416015625, -5.435943603515625e-05, -3.719329833984375e-05], "actual_metric_delta": [0.0, -2.4512410163879395e-06, -0.0006103515625], "metric_names": ["fixed_candidate_log_odds", "first_action_entropy", "hidden_first32_mean"]}

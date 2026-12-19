@@ -1,0 +1,16 @@
+test_aliases (test_bridge.IntegrationTests) ... ok
+test_mug_table (test_bridge.IntegrationTests) ... ok
+test_additive_score_has_no_interaction (test_four_cell.FourCellTests) ... ok
+test_full_softmax_with_outside_mass (test_four_cell.FourCellTests) ... ok
+test_invalid_inputs (test_four_cell.FourCellTests) ... ok
+test_same_mean_different_risk (test_four_cell.FourCellTests) ... ok
+test_small_absolute_probability (test_four_cell.FourCellTests) ... ok
+test_sdpa_cache (test_llama.LlamaCheck) ... ok
+test_bad_inputs (test_prefix_scores.TestPrefixScorer) ... ok
+test_own_prefix_and_full_vocab (test_prefix_scores.TestPrefixScorer) ... ok
+test_scores_and_alias_mass (test_prefix_scores.TestPrefixScorer) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 1.000s
+
+OK

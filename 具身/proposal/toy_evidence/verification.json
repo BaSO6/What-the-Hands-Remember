@@ -1,0 +1,17 @@
+{
+  "source_and_config_match_fixed_run": true,
+  "all_saved_cost_and_prediction_metrics_recomputed": true,
+  "saved_filter_and_all_neural_models_replayed": true,
+  "inference_ignores_hidden_label_fields": true,
+  "paired_discarded_representation_predictions_identical": true,
+  "paired_accuracy_ceiling_observed": true,
+  "learned_filter_beats_information_loss_cost_floor_in_each_seed": true,
+  "visible_and_occluded_tests_share_underlying_states": true,
+  "shared_prefix_beliefs_identical_before_branch": true,
+  "learning_statistics_payload_constant": true,
+  "analytic_rollout_table_checked_by_monte_carlo": true,
+  "max_metric_absolute_error": 1.1102230246251565e-16,
+  "max_model_replay_absolute_error": 0.0,
+  "monte_carlo_max_failure_probability_error": 0.0009875006228685368,
+  "figure_review": "All five final PNGs inspected for labels, overlap, scale and interpretation."
+}

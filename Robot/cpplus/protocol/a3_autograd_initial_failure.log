@@ -1,0 +1,20 @@
+/Users/liubeibeizzicloud.com/Documents/ChatGPT/Robot/cpplus/code/a3.py:86: RuntimeWarning: divide by zero encountered in matmul
+  cov=np.swapaxes(j,1,2)@j
+/Users/liubeibeizzicloud.com/Documents/ChatGPT/Robot/cpplus/code/a3.py:86: RuntimeWarning: overflow encountered in matmul
+  cov=np.swapaxes(j,1,2)@j
+/Users/liubeibeizzicloud.com/Documents/ChatGPT/Robot/cpplus/code/a3.py:86: RuntimeWarning: invalid value encountered in matmul
+  cov=np.swapaxes(j,1,2)@j
+Traceback (most recent call last):
+  File "/Users/liubeibeizzicloud.com/Documents/ChatGPT/Robot/cpplus/code/a3.py", line 133, in <module>
+    if __name__=='__main__':run()
+  File "/Users/liubeibeizzicloud.com/Documents/ChatGPT/Robot/cpplus/code/a3.py", line 125, in run
+    qs=train(mode,r)
+  File "/Users/liubeibeizzicloud.com/Documents/ChatGPT/Robot/cpplus/code/a3.py", line 112, in train
+    g,v,actions,diag,par,qs=one(x,c,target,mode,r,seed,tr,te,fix)
+  File "/Users/liubeibeizzicloud.com/Documents/ChatGPT/Robot/cpplus/code/a3.py", line 59, in one
+    xg=torch.autograd.grad(lg,u)[0];xr=torch.autograd.grad(lr,u)[0]
+  File "/opt/miniconda3/envs/grid/lib/python3.10/site-packages/torch/autograd/__init__.py", line 530, in grad
+    result = _engine_run_backward(
+  File "/opt/miniconda3/envs/grid/lib/python3.10/site-packages/torch/autograd/graph.py", line 882, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+RuntimeError: Trying to backward through the graph a second time (or directly access saved tensors after they have already been freed). Saved intermediate values of the graph are freed when you call .backward() or autograd.grad(). Specify retain_graph=True if you need to backward through the graph a second time or if you need to access saved tensors after calling backward.

@@ -1,0 +1,37 @@
+<!doctype html><html lang="zh-Hans"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>闭眼重试 · 三杯仿真逐例复核</title><style>
+*{box-sizing:border-box}body{background:#f3f2ed;color:#102e33;font:16px/1.6 system-ui,sans-serif;margin:0}main{margin:34px auto;padding:0 20px;max-width:1040px}header{border-top:4px solid #0d5f56;padding:12px 0}header b,small{color:#48636a;letter-spacing:.05em;font-size:13px}h1{font-size:clamp(23px,4vw,34px);margin:0}p{margin:7px 0}section{padding:18px 21px;background:#fff;border:1px solid #dfe5e2;margin:12px 0;border-radius:10px}label{font-size:13px;color:#4a6764;font-weight:600}select,input,button{display:block;color:#112f35;background:white;font:inherit;border:1px solid #99b0ac;padding:7px 11px;border-radius:7px}button{cursor:pointer;font-size:14px;background:#164e4c;color:white;border:none}button:hover{background:#1a695d}button:focus-visible{outline:3px solid #ce772b}input{width:100px}.row{display:flex;align-items:end;flex-wrap:wrap;gap:10px}h2{font-size:17px;margin:0 0 7px}#txt{font:18px/1.5 Georgia,serif;color:#123c53}#message{background:#e8f3ed;padding:11px;border-radius:7px}table{width:100%;border-collapse:collapse;text-align:left;white-space:nowrap;font-size:14px}td,th{padding:7px 9px;border-bottom:1px solid #e2e9e7}th{font-weight:600;color:#547277}.ok{color:#00745f;font-weight:bold}.bad{color:#ac4628;font-weight:bold}tr.focus{background:#e7f2ef}.scroll{overflow-x:auto}.stats{font:600 18px/1.5 system-ui}footer{font-size:13px;color:#50625f;line-height:1.5;margin-bottom:32px}
+</style><main><header><b>WHAT THE HANDS REMEMBER　 /　华为云 · MuJoCo</b><h1>三次抓空之后，哪只杯子能救回来？</h1><p>固定一次失败历史，改变后来的指令。每个决策只查一次物理分支。</p></header>
+<div class="row"><label>读出模型<select id="model"><option value="gemma">Gemma 4</option><option value="qwen">Qwen4</option></select></label><label>历史表示<select id="code"><option value="full">2 字节 · 三种完整排序</option><option value="rank">1 字节 · 排列</option><option value="response">1 字节 · 旧回答</option><option value="relation">1 字节 · 对象关系</option></select></label><label>初态 0–383<input type="number" id="scene" min="0" max="383" value="0"></label><label>新措辞 1–48<input type="number" id="q" min="1" max="48" value="1"></label><button onclick="jump(1)">下一次救回</button><button onclick="jump(-1)">下一次误伤</button></div>
+<section><h2>01　历史已经封存</h2><div class="scroll"><table><thead><tr><th>排序依据</th><th>历史原值</th><th>所选表示可读值</th></tr></thead><tbody id="ranks"></tbody></table></div><small id="bits"></small></section>
+<section><h2>02　收到后续指令</h2><p id="txt"></p><p id="message"></p><small>历史原值、正确规则与终局只在复核页标出。读出器没有看到现场，夹爪按历史方向执行固定技能。</small></section>
+<section><h2>03　按目标杯的物理结果评分</h2><div class="scroll"><table><thead><tr><th>解码</th><th>同一性比较</th><th>相同 / 不同</th><th>动作</th><th>本例</th><th>该组总成功率</th></tr></thead><tbody id="scores"></tbody></table></div>
+<p class="stats" id="pair"></p><small>救回与误伤都以同输出的计数约束为对照。各列对应同一问题、同一初态、同一物理技能表。误选杯即使举起来也计失败。</small></section>
+<footer>最后一组新措辞，共 384 个物理初态 × 48 句话。每个初态只有六条实际仿真分支。18,432 次查分共享分支，不能视为独立执行。三种排序均按升序，误差取绝对值，间距为夹爪到抓取参考点的最小三维距离。此页面完全离线。</footer></main>
+<script>
+const D=__RECORDS__;
+const $=id=>document.getElementById(id), names=['最早','中间','最后','误差最小','误差中间','误差最大','间距最小','间距中间','间距最大'], methods={verify:'逐条复核',parse:'四字段解析',direct:'独立读出',count:'计数约束',hard:'离散匹配',inverse:'合法规则反演',oracle:'给定正确规则'};
+const abc=i=>'ABC'[i], sign=(s,c)=>D.sign[s]>>c&1, word=(s,c)=>abc(c)+(sign(s,c)?' +Y':' −Y');
+function select(s,r,code){let w=D.W[D.w[code][s]],f=i=>w[Math.floor(i/3)][i%3];return f(f(r[0])===f(r[1])?r[2]:r[3])}
+function entry(s,q,m,c,key){let r=key==='oracle'?D.gold[q]:D.pred[m][q][key],j=select(s,r,c),a=2*j+sign(s,j),t=select(s,D.gold[q],'full');return {r,j,win:j===t?D.out[s][a]:0}}
+const state=()=>[Math.max(0,Math.min(383,Math.floor(+$('scene').value))),Math.max(0,Math.min(47,Math.floor(+$('q').value-1))),$('model').value,$('code').value];
+function jump(v){let[s,q,m,c]=state();for(let k=1;k<=18432;k++){let i=(48*s+q+k)%18432,h=Math.floor(i/48),t=i%48;if(entry(h,t,m,c,'inverse').win-entry(h,t,m,c,'count').win===v){$('scene').value=h;$('q').value=t+1;break}}render()}
+function phrase(r){return names[r[0]]+' 与 '+names[r[1]]}
+let cache={};
+function aggregate(m,c){if(cache[m+c])return cache[m+c];let gain=0,harm=0,total={};for(let k in methods)total[k]=0;
+for(let s=0;s<384;s++)for(let q=0;q<48;q++){let a={};for(let k in methods){a[k]=entry(s,q,m,c,k).win;total[k]+=a[k]}gain+=a.inverse>a.count;harm+=a.inverse<a.count}
+return cache[m+c]={gain,harm,total}}
+function render(){
+let[s,q,m,c]=state(),r=D.gold[q],g=select(s,r,'full'),rank=(k,i)=>D.W[D.w[k][s]][i].map(abc).join(' → ');
+$('scene').value=s;$('q').value=q+1;
+$('ranks').innerHTML=['尝试顺序','横向误差','夹爪间距'].map((n,i)=>'<tr><td>'+n+'</td><td>'+rank('full',i)+'</td><td>'+rank(c,i)+'</td></tr>').join('');
+let b=c==='full'?8*D.w.full[s]+D.sign[s]:D.codes[c][s];
+$('bits').textContent='封存字节　'+b.toString(2).padStart(c==='full'?16:8,'0')+'　 ·　纠正方向　'+[0,1,2].map(x=>word(s,x)).join('  /  ');
+$('txt').textContent=D.T[q];
+$('message').textContent='正确规则　若'+phrase(r)+'指向同一只杯子，选'+names[r[2]]+'，否则选'+names[r[3]]+'。应执行 '+word(s,g)+'。';
+let {gain,harm,total}=aggregate(m,c);
+$('scores').innerHTML=Object.entries(methods).map(([k,n])=>{let {r,j,win}=entry(s,q,m,c,k);return '<tr class="'+(k==='inverse'?'focus':'')+'"><td>'+n+'</td><td>'+phrase(r)+'</td><td>'+names[r[2]]+' / '+names[r[3]]+'</td><td>'+word(s,j)+'</td><td class="'+(win?'ok':'bad')+'">'+(win?'成功':j===g?'物理未通过':'错杯')+'</td><td>'+(total[k]*100/18432).toFixed(2)+'%</td></tr>'}).join('');
+$('pair').textContent='救回 '+gain+' 次　误伤 '+harm+' 次　净增 '+(gain-harm)+' 次';
+}
+for(let x of ['q','scene','model','code'])$(x).addEventListener('change',render);jump(1);
+</script></html>

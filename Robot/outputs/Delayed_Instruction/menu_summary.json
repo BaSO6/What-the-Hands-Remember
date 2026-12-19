@@ -1,0 +1,162 @@
+{
+  "long_json_sha256": "40095851a9e109890ab68509568c7a75f2b2bb4bf596c8afaaee41d7dd16ffd2",
+  "worlds": 40,
+  "pairs": 20,
+  "menus": 7,
+  "by_excluded_action": {
+    "NONE": {
+      "world_menu_cells": 40,
+      "world_successes": 34,
+      "pair_successes": 34,
+      "lost": 0,
+      "world_rate": 0.85,
+      "pair_rate": 0.85,
+      "loss_pp": 0.0
+    },
+    "X_POS": {
+      "world_menu_cells": 40,
+      "world_successes": 34,
+      "pair_successes": 34,
+      "lost": 0,
+      "world_rate": 0.85,
+      "pair_rate": 0.85,
+      "loss_pp": 0.0
+    },
+    "X_NEG": {
+      "world_menu_cells": 40,
+      "world_successes": 34,
+      "pair_successes": 34,
+      "lost": 0,
+      "world_rate": 0.85,
+      "pair_rate": 0.85,
+      "loss_pp": 0.0
+    },
+    "Y_POS": {
+      "world_menu_cells": 40,
+      "world_successes": 33,
+      "pair_successes": 33,
+      "lost": 0,
+      "world_rate": 0.825,
+      "pair_rate": 0.825,
+      "loss_pp": 0.0
+    },
+    "Y_NEG": {
+      "world_menu_cells": 40,
+      "world_successes": 34,
+      "pair_successes": 33,
+      "lost": 1,
+      "world_rate": 0.85,
+      "pair_rate": 0.825,
+      "loss_pp": 2.5
+    },
+    "Z_POS": {
+      "world_menu_cells": 40,
+      "world_successes": 34,
+      "pair_successes": 34,
+      "lost": 0,
+      "world_rate": 0.85,
+      "pair_rate": 0.85,
+      "loss_pp": 0.0
+    },
+    "Z_NEG": {
+      "world_menu_cells": 40,
+      "world_successes": 34,
+      "pair_successes": 33,
+      "lost": 1,
+      "world_rate": 0.85,
+      "pair_rate": 0.825,
+      "loss_pp": 2.5
+    }
+  },
+  "all_equal_weight": {
+    "world_menu_cells": 280,
+    "world_successes": 237,
+    "pair_successes": 235,
+    "lost": 2,
+    "world_rate": 0.8464285714285714,
+    "pair_rate": 0.8392857142857143,
+    "loss_pp": 0.7142857142857143
+  },
+  "conflicts": [
+    {
+      "excluded": "Y_NEG",
+      "left": "10_t00",
+      "right": "30_t00",
+      "noop_left": 0,
+      "noop_right": 1,
+      "winning_left": "X_POS",
+      "winning_right": "NOOP|X_NEG|Y_POS|Z_POS",
+      "shared_optimal": "",
+      "best_pair_choices": "NOOP|X_POS|X_NEG|Y_POS|Z_POS",
+      "world_successes": 2,
+      "pair_successes": 1,
+      "lost": 1
+    },
+    {
+      "excluded": "Z_NEG",
+      "left": "12_t02",
+      "right": "22_t02",
+      "noop_left": 0,
+      "noop_right": 0,
+      "winning_left": "X_NEG|Y_NEG|Z_POS",
+      "winning_right": "X_POS|Y_POS",
+      "shared_optimal": "",
+      "best_pair_choices": "X_POS|X_NEG|Y_POS|Y_NEG|Z_POS",
+      "world_successes": 2,
+      "pair_successes": 1,
+      "lost": 1
+    }
+  ],
+  "equal_weight_example": {
+    "rows": [
+      {
+        "excluded": "NONE",
+        "left": "12_t02",
+        "right": "22_t02",
+        "noop_left": 0,
+        "noop_right": 0,
+        "winning_left": "X_NEG|Y_NEG|Z_POS|Z_NEG",
+        "winning_right": "X_POS|Y_POS|Z_NEG",
+        "shared_optimal": "Z_NEG",
+        "best_pair_choices": "Z_NEG",
+        "world_successes": 2,
+        "pair_successes": 2,
+        "lost": 0
+      },
+      {
+        "excluded": "Z_NEG",
+        "left": "12_t02",
+        "right": "22_t02",
+        "noop_left": 0,
+        "noop_right": 0,
+        "winning_left": "X_NEG|Y_NEG|Z_POS",
+        "winning_right": "X_POS|Y_POS",
+        "shared_optimal": "",
+        "best_pair_choices": "X_POS|X_NEG|Y_POS|Y_NEG|Z_POS",
+        "world_successes": 2,
+        "pair_successes": 1,
+        "lost": 1
+      }
+    ],
+    "summary": {
+      "world_menu_cells": 4,
+      "world_successes": 4,
+      "pair_successes": 3,
+      "lost": 1,
+      "world_rate": 1.0,
+      "pair_rate": 0.75,
+      "loss_pp": 25.0
+    }
+  },
+  "definitions": [
+    "NONE 允许全部七个动作。其余菜单各禁用一个方向，均允许 NOOP 继续原策略。",
+    "写入时固定近邻配对。揭示菜单后，逐世界上限允许分辨每个世界，合并上限仅按近邻对和菜单选一次动作。",
+    "winning 列仅列成功动作。若所有动作都失败，则所有可选动作均为并列最优。shared_optimal 为最优集合交集。",
+    "总体统计对四十个世界和七种菜单分别等权。案例对两个世界和两种菜单分别等权，loss_pp 以百分点计。"
+  ],
+  "limitations": [
+    "结果来自旧分叉的单次终局。禁用动作只限制选择，不改变其余动作的终局。没有重新运行仿真或测试新的语言目标。",
+    "两种上限都使用事后终局。近邻当前观测并不相同。若决策时还有区分同对世界的输入，合并上限不再适用。",
+    "等权为分析设定。案例经事后筛选，同一世界在不同菜单重复计入，不能视为独立试验。"
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "gemma": {
+    "verify_rank": {
+      "counts": [
+        6913,
+        7768,
+        6922,
+        7297
+      ],
+      "predicate_pp": 4.449,
+      "selector_pp": -1.671
+    },
+    "verify_response": {
+      "counts": [
+        7100,
+        7614,
+        7019,
+        7297
+      ],
+      "predicate_pp": 2.865,
+      "selector_pp": -1.44
+    },
+    "oracle_rank": {
+      "counts": [
+        7659,
+        9300,
+        8406,
+        8931
+      ],
+      "predicate_pp": 7.834,
+      "selector_pp": 1.367
+    },
+    "oracle_response": {
+      "counts": [
+        8700,
+        9477,
+        8634,
+        8931
+      ],
+      "predicate_pp": 3.885,
+      "selector_pp": -2.214
+    },
+    "parse_rank": {
+      "counts": [
+        7283,
+        8134,
+        7685,
+        7814
+      ],
+      "predicate_pp": 3.545,
+      "selector_pp": 0.297
+    },
+    "parse_response": {
+      "counts": [
+        7741,
+        8187,
+        7668,
+        7814
+      ],
+      "predicate_pp": 2.141,
+      "selector_pp": -1.613
+    }
+  },
+  "qwen": {
+    "verify_rank": {
+      "counts": [
+        7081,
+        7794,
+        7135,
+        7345
+      ],
+      "predicate_pp": 3.338,
+      "selector_pp": -1.429
+    },
+    "verify_response": {
+      "counts": [
+        7268,
+        7675,
+        7205,
+        7345
+      ],
+      "predicate_pp": 1.978,
+      "selector_pp": -1.421
+    },
+    "oracle_rank": {
+      "counts": [
+        7659,
+        9300,
+        8406,
+        8931
+      ],
+      "predicate_pp": 7.834,
+      "selector_pp": 1.367
+    },
+    "oracle_response": {
+      "counts": [
+        8700,
+        9477,
+        8634,
+        8931
+      ],
+      "predicate_pp": 3.885,
+      "selector_pp": -2.214
+    },
+    "parse_rank": {
+      "counts": [
+        6436,
+        6369,
+        6183,
+        5980
+      ],
+      "predicate_pp": -0.977,
+      "selector_pp": -2.322
+    },
+    "parse_response": {
+      "counts": [
+        6148,
+        6116,
+        6081,
+        5980
+      ],
+      "predicate_pp": -0.481,
+      "selector_pp": -0.734
+    }
+  }
+}

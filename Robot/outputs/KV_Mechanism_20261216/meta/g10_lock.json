@@ -1,0 +1,633 @@
+{
+ "local_timestamp": "2026-12-13T13:43:08+08:00",
+ "scope": "Local protocol freeze before new policy actions or G10 scoring. No external preregistration.",
+ "code_version": "SHA-256 per file, no Git checkout",
+ "source_root": "/Users/liubeibeizzicloud.com/Documents/ChatGPT/Robot",
+ "environment": {
+  "host": "macOS-26.7.3-arm64-arm-64bit",
+  "chip": "Apple M5 Pro",
+  "memory_bytes": 25769803776,
+  "device": "MPS",
+  "PYTHONHASHSEED": 0,
+  "model": {
+   "python": "3.10.20 (main, Mar 11 2026, 17:43:48) [Clang 20.1.8 ]",
+   "packages": {
+    "torch": "2.12.0",
+    "torchvision": "0.27.0",
+    "timm": "0.9.10",
+    "transformers": "4.40.1",
+    "tokenizers": "0.19.1",
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "safetensors": "0.8.0",
+    "accelerate": "0.30.1",
+    "sentencepiece": "0.2.3",
+    "pillow": "12.2.0",
+    "huggingface_hub": "0.36.0"
+   }
+  },
+  "simulator": {
+   "python": "3.10.20 (main, Mar 11 2026, 17:43:48) [Clang 20.1.8 ]",
+   "packages": {
+    "mujoco": "2.3.7",
+    "robosuite": "1.4.0",
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "bddl": "3.6.0",
+    "numba": "0.65.1",
+    "pillow": "12.2.0",
+    "gym": "0.26.2"
+   }
+  },
+  "vision": "isolated TensorFlow-macos 2.15.0, see sim/tf-requirements.txt",
+  "libero_commit": "8f1084e3132a39270c3a13ebe37270a43ece2a01"
+ },
+ "model": "openvla/openvla-7b-finetuned-libero-10",
+ "revision": "80970322773f81baa2e22fe495d0487b93a05cfa",
+ "checkpoint_sha256": {
+  "work/g12/code/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "work/g12/code/configuration_prismatic.py": "68cc5ae34f1b46af3168d8d479cb81bb776965653453fd904aa8eefb6c8f9f68",
+  "work/g12/code/modeling_prismatic.py": "9ce241c5ca09a4bed73654d0ca509baaff0fc5887d0bdd62e360ca8254f7794a",
+  "work/g12/code/processing_prismatic.py": "06563586bbc73d36501a14a231a3174904ede830d33174d0c625ece8e931ef1e",
+  "work/g12/model/.gitattributes": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361",
+  "work/g12/model/README.md": "2f4d1ee4a885e3b4c0049a26b657a894415837d38bc94c99765ea9b49b59b394",
+  "work/g12/model/added_tokens.json": "ab43123267b190cb7990bc9f2ae4ad32dcb7ed029fb0fccb1b4e062c6f54a2a1",
+  "work/g12/model/config.json": "f1119b0e0d6c93f10fbd0ad1996c3bff5a7bbb18040d8b2b828c69d302eacd4d",
+  "work/g12/model/dataset_statistics.json": "54ca346948d5e62e9519a9ed93e45f0a069b9ec997ad1f48f1d8867d4d2d86d2",
+  "work/g12/model/generation_config.json": "67fbe17b12e8beb5be98eb911483971cc78589e51a37ac0cce9cd499d06a8bf1",
+  "work/g12/model/model-00001-of-00004.safetensors": "72f7196d8768c104073d7e9104ad8023cb27727191de1a490612886428b18c51",
+  "work/g12/model/model-00002-of-00004.safetensors": "92a60a88c7dad2ba1fccc4acbebef98fc7a894891bc49f2e21cfbf1600daf413",
+  "work/g12/model/model-00003-of-00004.safetensors": "12b45ae85535565148907e379d6f35bcba83b9497006ff3b66658fa412ffac85",
+  "work/g12/model/model-00004-of-00004.safetensors": "d3b8e759db56b86709c56f8d156952415dd64e101feccfd01e701487041dd8c1",
+  "work/g12/model/model.safetensors.index.json": "ca8b53fed8133ee2afcd2fc483de8febf7f5bb0f6bcb09f91189772e59e8f659",
+  "work/g12/model/preprocessor_config.json": "52ca6dd7fb31a2757658f94775b659553bc3532ab04babef02779387b3dec214",
+  "work/g12/model/special_tokens_map.json": "cb90ee5cf5793aa444039af9795b00db59d3fef8942e7eca9cf1990bab370d61",
+  "work/g12/model/tokenizer.json": "8f5e2869e1807b8bb3c7717a294539c37e9de5d728ad60e31ef57e83cc5ea527",
+  "work/g12/model/tokenizer.model": "9e556afd44213b6bd1be2b850ebbbd98f5481437a8021afaf58ee7fb1818d347",
+  "work/g12/model/tokenizer_config.json": "0d9176185eb68a54a7be757961c1957b979920cc81339c4def0202dae5b602bc"
+ },
+ "calibration": {
+  "task": 6,
+  "frames": [
+   "26_t06",
+   "06_t06",
+   "16_t06",
+   "36_t06"
+  ],
+  "refit": false
+ },
+ "sampling": "NumPy default_rng(20261213).choice(2**32,72,replace=False), task then trajectory, procedural DEV only",
+ "panel": [
+  {
+   "name": "g10_00_00",
+   "task": 0,
+   "seed": 997371638,
+   "initial_sha": "2e9e050621afbb7ab8b8afe9f93a52085d7f5279713a8a1290e7fa6e4302a02f"
+  },
+  {
+   "name": "g10_00_01",
+   "task": 0,
+   "seed": 196532610,
+   "initial_sha": "242690650dd10e3ffcf454c17d1abdb8614bf6b84da604e03e4ff4d13dba8675"
+  },
+  {
+   "name": "g10_00_02",
+   "task": 0,
+   "seed": 2831693912,
+   "initial_sha": "147f9b017f9d323108f890a45cb722ee80bf68c6087b50a8a0abe5302aeee1d8"
+  },
+  {
+   "name": "g10_00_03",
+   "task": 0,
+   "seed": 473725649,
+   "initial_sha": "5c694c13c1768a09a68ac8779ff9c69663eda7626a4e43729e4d72071fe2ea12"
+  },
+  {
+   "name": "g10_00_04",
+   "task": 0,
+   "seed": 3561804045,
+   "initial_sha": "bddf67e2271fc31e1f87b4a2091155433a1be3d67fc858ad98fe58a77faaabbb"
+  },
+  {
+   "name": "g10_00_05",
+   "task": 0,
+   "seed": 1908183366,
+   "initial_sha": "0198982e35e885449063b3e639e668367ce4b450371a8b0bc766314580715672"
+  },
+  {
+   "name": "g10_00_06",
+   "task": 0,
+   "seed": 2834842610,
+   "initial_sha": "9280919d14b8fdac28d490706db40c56e3b28c7144b2ef5e2f068857b3aecaf9"
+  },
+  {
+   "name": "g10_00_07",
+   "task": 0,
+   "seed": 842656668,
+   "initial_sha": "7b9fc13881fea94cec01373d1420d58e6d0c1f14b92250c2d0db30eb732150ed"
+  },
+  {
+   "name": "g10_01_00",
+   "task": 1,
+   "seed": 2441855675,
+   "initial_sha": "389fdf5bbb8308260fd5cc23da35605ce064870304a2c5d008a4f98fbdce34da"
+  },
+  {
+   "name": "g10_01_01",
+   "task": 1,
+   "seed": 1764486866,
+   "initial_sha": "4274d89ff6b84f9fae01316b587e55ca313a9cebd10aa6e563de42d12bbeca8c"
+  },
+  {
+   "name": "g10_01_02",
+   "task": 1,
+   "seed": 2835758137,
+   "initial_sha": "f017592a4f07fb4dc84b55538113f5602d36ecad61f7e57bb4523aecf340b6dc"
+  },
+  {
+   "name": "g10_01_03",
+   "task": 1,
+   "seed": 300567745,
+   "initial_sha": "c051d245d6724f9d5e0b2e9a83bb7437fdf7d1a3dbcad06fcceecdf095181054"
+  },
+  {
+   "name": "g10_01_04",
+   "task": 1,
+   "seed": 461679165,
+   "initial_sha": "c6c0bdb8dfe6847b81faef4daee1b180b8782e275302ed94eac2ce4f4f423b56"
+  },
+  {
+   "name": "g10_01_05",
+   "task": 1,
+   "seed": 229267988,
+   "initial_sha": "66dbbf0eb6bc6a7f0d0a57f8b959bb09565ea2067e4625cbaf1c1cc9b7a265ac"
+  },
+  {
+   "name": "g10_01_06",
+   "task": 1,
+   "seed": 1269582168,
+   "initial_sha": "c5773f083b360d86a367d46b958d71fc1cda0b98c632291e7d37c8906c8d26d4"
+  },
+  {
+   "name": "g10_01_07",
+   "task": 1,
+   "seed": 2524817357,
+   "initial_sha": "8550ceb9b497a7c9d54e78863403b142952fa3bc6256ed48b647ec3515e290be"
+  },
+  {
+   "name": "g10_02_00",
+   "task": 2,
+   "seed": 4232610745,
+   "initial_sha": "8b165242c2ff970e27f0f69fa7699fc81189cfd1757eabe913ab61623869856b"
+  },
+  {
+   "name": "g10_02_01",
+   "task": 2,
+   "seed": 4191837259,
+   "initial_sha": "33dd6f8c79ef36e41db1e17f9c84e100e9c9206234b2c320e1fabdbffb6f5a8c"
+  },
+  {
+   "name": "g10_02_02",
+   "task": 2,
+   "seed": 3396887463,
+   "initial_sha": "2ddb23ae971e41dd34feee022b3a336cc917dc4485306c6f83989b0de814f5eb"
+  },
+  {
+   "name": "g10_02_03",
+   "task": 2,
+   "seed": 1966482938,
+   "initial_sha": "9125758b58f6a45a819ede3576a0f1b2649346efc405beb7227ece40024c6238"
+  },
+  {
+   "name": "g10_02_04",
+   "task": 2,
+   "seed": 1811603311,
+   "initial_sha": "c1be68527812d2091d810e5ec180a5cc33afd0b30e131cc10029211a04714bd3"
+  },
+  {
+   "name": "g10_02_05",
+   "task": 2,
+   "seed": 1331542575,
+   "initial_sha": "3f04466e15525313595f83e5c77f19c23664f3cc64c6f3c0f6498eb269fb969b"
+  },
+  {
+   "name": "g10_02_06",
+   "task": 2,
+   "seed": 248661172,
+   "initial_sha": "ed3ab0349f3974af891bb2f68de07c4531da786d8a5c790e4c8be399631734db"
+  },
+  {
+   "name": "g10_02_07",
+   "task": 2,
+   "seed": 829579065,
+   "initial_sha": "ef070165a31e6379457d07b5bfa771e951d9f1932e814a6ffc31088c89f18f32"
+  },
+  {
+   "name": "g10_03_00",
+   "task": 3,
+   "seed": 1365508972,
+   "initial_sha": "3119085556c988c7147183a504fe12c2efdde166cdaa977e43a56eaeb5f71b44"
+  },
+  {
+   "name": "g10_03_01",
+   "task": 3,
+   "seed": 1761338263,
+   "initial_sha": "badfa9572e0c1f61cbc171fe977124deaf2f1150940a22a1b5d3f2b57cced7d8"
+  },
+  {
+   "name": "g10_03_02",
+   "task": 3,
+   "seed": 1193507365,
+   "initial_sha": "4493b398f724fa83c5be9c7e17e84151cc76c9cb69cb02a657461fe23e4e40bb"
+  },
+  {
+   "name": "g10_03_03",
+   "task": 3,
+   "seed": 905922598,
+   "initial_sha": "2819a82d2c279bf8fd8d269e3cadac5d1eb464e38d7fe7fc95f51641c2ca2676"
+  },
+  {
+   "name": "g10_03_04",
+   "task": 3,
+   "seed": 708539704,
+   "initial_sha": "03135986462f74f856947218890f79f6f5a71305f20d4402de17332b10735419"
+  },
+  {
+   "name": "g10_03_05",
+   "task": 3,
+   "seed": 2525164657,
+   "initial_sha": "548238687dddd6b67648f744cfebcdfa6ec3dd3b08009db1a80ce7dd5b4a1814"
+  },
+  {
+   "name": "g10_03_06",
+   "task": 3,
+   "seed": 980581772,
+   "initial_sha": "a04843c59805079812419cd704bfa17c5161fa000d0995459506a060575a7fda"
+  },
+  {
+   "name": "g10_03_07",
+   "task": 3,
+   "seed": 1416153657,
+   "initial_sha": "c858ea5be54ea9b8fe650dbec1dafd1737ffb2e06e187c6bbf5bd23025aab77d"
+  },
+  {
+   "name": "g10_04_00",
+   "task": 4,
+   "seed": 3009992369,
+   "initial_sha": "a19c6bde1b53b1178976f1a4ef4effab0ceb3556eff95920011281bcfcd36e10"
+  },
+  {
+   "name": "g10_04_01",
+   "task": 4,
+   "seed": 52124339,
+   "initial_sha": "57f0e0829acb1ccd9a7f9b110c47376eea1ba26111152970b4ac3be4783c3e4c"
+  },
+  {
+   "name": "g10_04_02",
+   "task": 4,
+   "seed": 586298876,
+   "initial_sha": "1b4d561fb3712c4efdf08aabcbcf538f4b1bbcd40fb4c0ba02bf797cf620f8f0"
+  },
+  {
+   "name": "g10_04_03",
+   "task": 4,
+   "seed": 1250297730,
+   "initial_sha": "3640003c686be6558325304527247361b83a260aa4d78d19b034bad8c60faaf3"
+  },
+  {
+   "name": "g10_04_04",
+   "task": 4,
+   "seed": 941026962,
+   "initial_sha": "0a4d3bfc5e2269bacffa54b8af3993e13d7c866546a42af4c3db9d1d1b898969"
+  },
+  {
+   "name": "g10_04_05",
+   "task": 4,
+   "seed": 3048885455,
+   "initial_sha": "13a6db06af9d103f7c0a9a73485e46b7526761a6462a1cba4624e6bbde2e9bba"
+  },
+  {
+   "name": "g10_04_06",
+   "task": 4,
+   "seed": 256925817,
+   "initial_sha": "3bc9fed5fb19e2d3d299178ff25cf967c6996bcdd8c2a069dc717b9a818477a5"
+  },
+  {
+   "name": "g10_04_07",
+   "task": 4,
+   "seed": 944300514,
+   "initial_sha": "bea10797c0801de5615c70ce1e230fb206511772ea2d836afe0aee58db9d7c37"
+  },
+  {
+   "name": "g10_05_00",
+   "task": 5,
+   "seed": 889845224,
+   "initial_sha": "cdd371d813025fa017dfa44276a22ca1fe5d0222e8571275c65ed3f77a72ddd1"
+  },
+  {
+   "name": "g10_05_01",
+   "task": 5,
+   "seed": 436612986,
+   "initial_sha": "5282ac6b661cd091199b47580a096e78574bf13eaa317cc90df668ffa56e37a9"
+  },
+  {
+   "name": "g10_05_02",
+   "task": 5,
+   "seed": 989685319,
+   "initial_sha": "a9a014eb48ceb6efb542ad6b8bdb7c036affe5d88ecf0bf9023ab2efffd92f58"
+  },
+  {
+   "name": "g10_05_03",
+   "task": 5,
+   "seed": 2426489363,
+   "initial_sha": "43d48d21c8c82d1a18069f47f57a93fe973a30bf84505c0e41cde027e40d2e8d"
+  },
+  {
+   "name": "g10_05_04",
+   "task": 5,
+   "seed": 3497724447,
+   "initial_sha": "af21ead6eb6683a426cfe513f55b967ebbc3b7549465fc2a61eb49c53f01e47a"
+  },
+  {
+   "name": "g10_05_05",
+   "task": 5,
+   "seed": 3684747659,
+   "initial_sha": "f7b4c1aa8db1803be78417802c042e0701df26cec0746b232b4481097d19c2c3"
+  },
+  {
+   "name": "g10_05_06",
+   "task": 5,
+   "seed": 762583497,
+   "initial_sha": "1c20c9009225a9581a773bd44ce66811416d439ff88958a5b7574226a8bc0f64"
+  },
+  {
+   "name": "g10_05_07",
+   "task": 5,
+   "seed": 4191264955,
+   "initial_sha": "50192221e1f2ff4c76712c6bb02c1657eeb725d4d569a67b01d7e0732cb95358"
+  },
+  {
+   "name": "g10_07_00",
+   "task": 7,
+   "seed": 1151281695,
+   "initial_sha": "552ce00ebe148750e9129dae2246b26bff8385b6fad3c848fbc9fbba98e65ed0"
+  },
+  {
+   "name": "g10_07_01",
+   "task": 7,
+   "seed": 3774054939,
+   "initial_sha": "ac89dca345214b972dffedaf1ac2558ea439e2b71d1b98e4759ea4c8639888ff"
+  },
+  {
+   "name": "g10_07_02",
+   "task": 7,
+   "seed": 3314084658,
+   "initial_sha": "619e8ada690404e3d934afe5ceaca2d7ae2ef34eec381e447f42ec7f6eef7a2c"
+  },
+  {
+   "name": "g10_07_03",
+   "task": 7,
+   "seed": 2104514255,
+   "initial_sha": "f31684f0525505400ff90f53b164c62de3011796c68b543ebee9f4ad9effff48"
+  },
+  {
+   "name": "g10_07_04",
+   "task": 7,
+   "seed": 31012226,
+   "initial_sha": "66fb44b156e0d03b15142b7876757197d6da1ba5ebfb9f13c585192cd76a8e8c"
+  },
+  {
+   "name": "g10_07_05",
+   "task": 7,
+   "seed": 1757664497,
+   "initial_sha": "c9b9fbb207200906bdc7f159482f634c5ccb48c401ce4a076ee4ddb585cc5a43"
+  },
+  {
+   "name": "g10_07_06",
+   "task": 7,
+   "seed": 2698795861,
+   "initial_sha": "fc00c1ca652c0f8d09df5da78502e87413539cd78b6431b757a20e823b904cfb"
+  },
+  {
+   "name": "g10_07_07",
+   "task": 7,
+   "seed": 3317701394,
+   "initial_sha": "ac554d4e83ad147b070d6b95e8f896a32ba9526a78d0c337bf5bd8c838ceb970"
+  },
+  {
+   "name": "g10_08_00",
+   "task": 8,
+   "seed": 1800004409,
+   "initial_sha": "792da031ea6cdc661d95fc0db5eb063733caf007fd8012f9bb58c795eacfd95e"
+  },
+  {
+   "name": "g10_08_01",
+   "task": 8,
+   "seed": 1832707447,
+   "initial_sha": "a306e27411f66f5a4df6266174165e46d45631351af33119ab292f5e951b55f2"
+  },
+  {
+   "name": "g10_08_02",
+   "task": 8,
+   "seed": 2373739589,
+   "initial_sha": "63fd32fb6a3e47c588039e43978839309d0dc379094badd3ffe8d3e169d29234"
+  },
+  {
+   "name": "g10_08_03",
+   "task": 8,
+   "seed": 1360731766,
+   "initial_sha": "f37dd0d65f8a25445beb8df1885cde7128b7afb3804837d4aedfca77ea75b32e"
+  },
+  {
+   "name": "g10_08_04",
+   "task": 8,
+   "seed": 4033185647,
+   "initial_sha": "e0c4bd5967684a9641cf0259cb2e8dbe0b2a1777129a6df7d3f4d63b29ee3465"
+  },
+  {
+   "name": "g10_08_05",
+   "task": 8,
+   "seed": 2995139707,
+   "initial_sha": "d0b2758080fb51857090371e64003194e06b57b2733402914c759292ba038df8"
+  },
+  {
+   "name": "g10_08_06",
+   "task": 8,
+   "seed": 3676870855,
+   "initial_sha": "068cb9e0524ae723c9ea52d19ac1d65743949e3869a4260f4ab47cdfc896bd6d"
+  },
+  {
+   "name": "g10_08_07",
+   "task": 8,
+   "seed": 298402232,
+   "initial_sha": "7ac3be333c41811c40b496359ea169705ff114fc9c3f968ce80593cb0c29ce26"
+  },
+  {
+   "name": "g10_09_00",
+   "task": 9,
+   "seed": 3726185229,
+   "initial_sha": "25160cbb4a0911c1f72e4098c441a16024d90c1378ec05268f973611ea603c76"
+  },
+  {
+   "name": "g10_09_01",
+   "task": 9,
+   "seed": 3014253256,
+   "initial_sha": "074213720f7f45c7c506820377b29cb41174914f2312806e49bec8d8a25d8c13"
+  },
+  {
+   "name": "g10_09_02",
+   "task": 9,
+   "seed": 229587716,
+   "initial_sha": "56e8583a192efcad0c06183e0dd4e8c1de8a892a990e97bbd8c1953a147a305e"
+  },
+  {
+   "name": "g10_09_03",
+   "task": 9,
+   "seed": 3158320656,
+   "initial_sha": "c85511e620a463f233e430697b6605e0887d1d07d02a4532c28e79837cb3082f"
+  },
+  {
+   "name": "g10_09_04",
+   "task": 9,
+   "seed": 3438681480,
+   "initial_sha": "20749e86a6874ca4db5d2401e2d535ed7b1884ad64fb5dd8751c684bc05c141d"
+  },
+  {
+   "name": "g10_09_05",
+   "task": 9,
+   "seed": 1132880066,
+   "initial_sha": "c1d741897b5a15e079420fc22fee24196260f1d56e78cf8ac95e4dfacf327c28"
+  },
+  {
+   "name": "g10_09_06",
+   "task": 9,
+   "seed": 2319403643,
+   "initial_sha": "24e8e7ea1181d9b99c7d34a4867bcc1de4c90ba6a72cbab9983b9f42aebe9024"
+  },
+  {
+   "name": "g10_09_07",
+   "task": 9,
+   "seed": 1826846204,
+   "initial_sha": "1a10e4121aec0fd6d2d81cd62836d6cac6b37120da54b64aaee6092ecb08b959"
+  }
+ ],
+ "excluded": "No access to sealed evaluation. No comparison to sealed identities.",
+ "development": {
+  "dev": 26,
+  "fresh": 18,
+  "shared_ids": 11
+ },
+ "policy": {
+  "warmup": 10,
+  "max_commands": 45,
+  "frame": "min(40,L-5)",
+  "beam": 48,
+  "grip": 31809
+ },
+ "cache": "layer 31, stress, total=16384+4096*n with 119296-byte prefix",
+ "methods": [
+  "raw",
+  "fisher",
+  "equal",
+  "transfer"
+ ],
+ "numeric": {
+  "vocabulary": 32064,
+  "F": "G9 BF16 attention, FP32 tail",
+  "R": "BF16(F)",
+  "C": "BF16(F-max(F)) in FP32",
+  "N": "native BF16, separate historical comparison",
+  "X": "unchanged",
+  "softmax": "FP64 T=1",
+  "negative_L1_lt": 1e-10
+ },
+ "inference": "G8 unbatched native BF16 SDPA. Common token tree before evaluation. G9 tail batched by retained prefix. Off-tree singleton completion only.",
+ "primary": "Within-state I_R-I_C, mean over three methods, then states within task and tasks equally",
+ "bootstrap": {
+  "seed": 1729,
+  "reps": 200000,
+  "unit": "task",
+  "paired": true,
+  "ci": 0.95,
+  "secondary_ci": 0.975
+ },
+ "gate": {
+  "min_reduction": 0.2,
+  "denom_gt": 1e-14,
+  "lower_gt": 0,
+  "min_positive_tasks": 6,
+  "min_leave_task_gt": 0,
+  "complete": true,
+  "secondary": "both fisher and equal minus transfer at matched C, positive equal-task differences, lower > 0, 6/9 wins, every deletion positive"
+ },
+ "stop": "No search or replacement. Preserve failures. Write up after this panel.",
+ "sha256": {
+  "outputs/G10_Final/initial.json": "767009b9bb106d0b5e7ab258b095ed1416539b41c3ea14e3114fb46880e22beb",
+  "outputs/G10_Final/environment.json": "96d514cc1ca37a604ae5b790a959fd855db1d1c5298538af91a3bd8dc256c995",
+  "outputs/G10_Final/protocol/G10_FINAL.md": "ebf885ca51b8ad78cdaa77e0cc01d78be584a6cf5b885d772d727406f8674bca",
+  "outputs/G10_Final/protocol/G9_Review_ZH.md": "f20991ecbcbdeb03985e2f1b9f9ad21efdc0c292397e143792ab218f77eed85a",
+  "work/action_sim/libero_files.json": "0c862bc9848801c18abca93932c490a00dd57af41107f9a8229bea68533fae73",
+  "work/e1/raw/runs/preflight/environment.json": "d64877142b53a70390df8d4237bb874ca57a91237b133ff8b5ba899d2358c749",
+  "cpplus/inputs/E1_environment.json": "d64877142b53a70390df8d4237bb874ca57a91237b133ff8b5ba899d2358c749",
+  "outputs/Transfer_DEV.zip": "3134cd24bfb7f4ee1d21d44b5497d885f6f64ed4dbfeecb461fcfeaa0799dbf1",
+  "outputs/Geometry_DEV.zip": "cd237e9a26034ba23991c1ebb8f59a4720eb697bea96b1c008584ef1674dc729",
+  "work/g10/final/sim/tf-requirements.txt": "56c0c049ead004c3f6da5c073b677c90d52c4e5f7be69467535904ea4bd02ea9",
+  "work/g10/final/sim/README.md": "5987a318cf9b320e86b8966696194a94914bad3d177ef89a3e025c6dda722ec7",
+  "work/g10/final/run.sh": "2ddf19bf3b10ef616a96c521c6f71f8060a736c9b89257db31dc2be335799477",
+  "work/g10/final/analysis.py": "c6abd3bf100b1b3ffa56854d7879e3608f6ff104f3330862d3d9b3bb0ce6cfda",
+  "work/g10/final/beam_panel.py": "38e84327fdd0f5b39c56bc7c1fc6c5cdecf8207b86aedb4ebdc1ddd9f666d60b",
+  "work/g10/final/common.py": "623f957d48c76671a93b8e5cebcc3556a5e3767e2e8a47126390a90759e370a7",
+  "work/g10/final/complete.py": "428402c150eb140a448b80e09a37cf6afd7dc304c4ba689b5a564f394dec406a",
+  "work/g10/final/freeze.py": "1b4875cb4caaf73f82e96dbe7df518346e6359428e9118acd6c2985ca04a2132",
+  "work/g10/final/logits.py": "e9598089a89073c93ad0f7ff4a97362885f048070228ce45868158bb7fe7f964",
+  "work/g10/final/native_policy.py": "7cdfce86b2f020a0c5e990149fb54fb6c1d4b59bd091c6e80e3d13fc51adb51b",
+  "work/g10/final/packets.py": "7a5cc855cbd94524326b289ba49539572f9bccc2dde242defa6f0a33de7723f9",
+  "work/g10/final/sim/camera.py": "94f572e17206cc23549df2aae3a2b55959fb5b7667ced4888552005dd748e9e6",
+  "work/g10/final/sim/client.py": "f297f522697d94bd9010c585645e386865cb126300d8fa0cb69f9ec664f4abde",
+  "work/g10/final/sim/collect.py": "a000c227f44ece3edb6d63d952a40549b03999e908532e5f778ee0c6c3821f6d",
+  "work/g10/final/sim/initial.py": "6345e4c057766ee900877715c6cdcdd9030263e897db6d25268c30ca0326338a",
+  "work/g10/final/sim/replay.py": "ad53e8c8d7449b04c36620daebe695e4bd89ab1cca88770a82719f2f89ba25c7",
+  "work/g10/final/sim/smoke.py": "6c833e34c78f2c5987b691fdecc27f541a15b008c9dbf77c20f1dfa046495c1c",
+  "work/g10/final/score/check.py": "54ab2b96c200bb41bbd86b2f369176c2abaa4dca401aa0908fba1f96a3f33d66",
+  "work/g10/final/score/g10_panel.py": "4420381baf9960a9dfd8a7db7e211a7afb700a1af5e9d2ce89e671f80a66e8a0",
+  "work/g10/final/score/g10_score.py": "f4af8eeded2f6d24e8e8ef83d67ca07812e5c40c2289828938d441246937eef1",
+  "work/g10/final/score/g10_stats.py": "a87f6e8f3068cf429a6982810e8c9fd35e41519034cd0db85b72b477b4d37a9b",
+  "work/g10/final/score/replay_g9.py": "2a5c601fc79350cac1c37372710b7517da5abc4e859e84f456e46f8ea85b94a0",
+  "work/g10/final/score/test_panel.py": "04b038e566dbed38a76f9f03ab214eee16773c7841eec739022d24b23c65aa07",
+  "outputs/Transfer/precision.py": "90197f32cf1a2226fad8427317968be6fd48cb6c0f37d2fe4c47ff60ff38f563",
+  "outputs/Transfer/precision_audit.py": "e527b44475abf5110e9ba6a7f2074f0480957ed14585f4c4785d631fffce9297",
+  "outputs/Transfer/robust.py": "e7d78e493ed4af44c534db534c37191471d1bfdf9b7b38665c52d33f8798004f",
+  "outputs/Transfer/coder.py": "610779f01904868d77a70a8c643ff1a8fa4c0152ba2f529e8d64a80fbf398c7f",
+  "outputs/Transfer/packet.py": "d6427ee20cbc15618420d2bec266529a15a4d224ce5a4eac076d8b9043fcca25",
+  "outputs/Transfer/stress.py": "7912cf0277b7ceadeaf907781212000545b32510b08e3a81c0c524758900c3db",
+  "outputs/Transfer/readout.py": "6db7fef32b8064f80793039fc8350690ee8952d192db4680bd4f7a741c105293",
+  "outputs/Transfer/measures.py": "03ee77a1dc2ebcd8e2b210c5537010f92c149c9f04a0ef4120d5ec55ec2eab7f",
+  "outputs/Transfer/SHA256SUMS": "7195240cf5bac0d984e4e2ae8b8d5c975265e47f9c441f0b2e89b9ec7760ed73",
+  "outputs/Transfer/fit/q.bin": "3d2cd79049df16a3c34f06e0a3e3bd734614131dcc651e2fdfc28ba8ccac04ee",
+  "outputs/Transfer/fit/fisher.bin": "9fec75b2aaa04bc982957d057f7dec9ebe1078ba293517379f4e14bb3941006a",
+  "outputs/Transfer/fit/transfer.bin": "24173063ac4974725b0db673729afcf9d3a2ff37ab1bf6a9a1b48cb0da7efb0f",
+  "outputs/Transfer/fit/equal.bin": "724f1405706c58b2bca7dc7fdb5d3ed6b7fed1feacc17a31939695e4abadd5e8",
+  "outputs/Transfer/fit/intervention.csv": "22c3ad539bfea2e9906917c16a4faae13aeeb3017e10b58eea4f3bd5404da722",
+  "outputs/Geometry/fresh.py": "80ec5cf388bf4438bd910894bfd0695fddd742c8b2641b1386e93332a309dba7",
+  "outputs/Geometry/physics.py": "03120ccbb6c45d1243375cfe0b7c5a35752a67100545b6e51dd463a9e4fddb9b",
+  "outputs/Geometry/stress.py": "7912cf0277b7ceadeaf907781212000545b32510b08e3a81c0c524758900c3db",
+  "outputs/Geometry/coder.py": "610779f01904868d77a70a8c643ff1a8fa4c0152ba2f529e8d64a80fbf398c7f",
+  "outputs/Geometry/robust.py": "e7d78e493ed4af44c534db534c37191471d1bfdf9b7b38665c52d33f8798004f",
+  "outputs/Geometry/packet.py": "d6427ee20cbc15618420d2bec266529a15a4d224ce5a4eac076d8b9043fcca25",
+  "outputs/Geometry/fit/q.bin": "3d2cd79049df16a3c34f06e0a3e3bd734614131dcc651e2fdfc28ba8ccac04ee",
+  "outputs/Geometry/fit/fisher.bin": "9fec75b2aaa04bc982957d057f7dec9ebe1078ba293517379f4e14bb3941006a",
+  "outputs/Geometry/SHA256SUMS": "10c7f8a4791b149ce397e39975b42df2504682afaf05627d9f33591f3856dc91",
+  "outputs/Geometry/LOCK.json": "cdafbf1dc4b9a258395950bb54f967c5e369fcaa5a5a492c02c685c3a54a3548",
+  "outputs/JointKV/stream.py": "0c79537a8eddf1f1713777e521ef5d1722750dc0c48f7bb3c9f28331ca16fee7",
+  "outputs/JointKV/native.py": "8473f4c85ff276dadb2bb6ea3d87965c9fe741add07b521e1643a15a891a6dcc",
+  "outputs/JointKV/weights.py": "9116bc7649d93ea59e274fb2c04afa5cd3ef1f86f9dd3bd64f276f4091bf1b0a",
+  "outputs/JointKV/jacobian.py": "44ecd9b9a8585ebdda1c653cb67a2631f1d45086f2ce94580531bf3c2f0d7c58",
+  "outputs/JointKV/scores.py": "d23ea7b473d9d6822cf5cb6cd11a7effb87de3dd60889581b7ec2b5646d9f375",
+  "outputs/JointKV/nullspace/__init__.py": "f6693e4ec0b1c578965b06afc3cc6060ed07f5e3716eeb8420a24c5ab52cd18c",
+  "outputs/Storage/beam.py": "c475d7d4250c598c2eff3c0ed2309e64566dbe19015df500d257a74acdb9a471",
+  "outputs/ActionGeometry/action_grid.py": "8c915370f0ad0a6c927ef4f36865a03ab91abdbc529a7894fee07e6c19f2dc7f",
+  "outputs/ActionGeometry/config.json": "f1119b0e0d6c93f10fbd0ad1996c3bff5a7bbb18040d8b2b828c69d302eacd4d",
+  "outputs/ActionGeometry/dataset_statistics.json": "54ca346948d5e62e9519a9ed93e45f0a069b9ec997ad1f48f1d8867d4d2d86d2",
+  "outputs/ActionGeometry/results/controls.csv": "47b0755c20dc70fcb497fae4a8188b3af0fe89e297d402128349d5a15252ac20"
+ }
+}

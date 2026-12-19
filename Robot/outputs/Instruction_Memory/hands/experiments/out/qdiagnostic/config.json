@@ -1,0 +1,9 @@
+{
+ "name": "qdiagnostic",
+ "probe": true,
+ "n": 6,
+ "seed": 7301,
+ "query_seed": 7615,
+ "arms": "now,fact_img,marked,strip,fact_text,id",
+ "rb": 18
+}

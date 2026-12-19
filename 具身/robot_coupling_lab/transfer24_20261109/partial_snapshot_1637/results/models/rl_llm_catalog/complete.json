@@ -1,0 +1,16 @@
+{
+  "arm": {
+    "id": "rl_llm_catalog",
+    "objective": "rl",
+    "locus": "llm",
+    "prompt": "catalog"
+  },
+  "trainable_parameters": 524288,
+  "model_parameters": 7542318528,
+  "source_states": 96,
+  "success_states": 48.0,
+  "update_norm": 0.3143700659275055,
+  "rl_definition": "offline clipped action-importance policy gradient with terminal reward, fixed source occupancy; not on-policy PPO",
+  "sft_definition": "all generated source actions, successes and failures, equally weighted per episode",
+  "no_target_training": true
+}

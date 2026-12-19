@@ -1,0 +1,10 @@
+{
+ "version":1,
+ "scope":"Independent procedural confirmation of a state-dependent selector at 3 bpe after a failure of the original main selection test. Same 40 tasks and checkpoints; new pose and scene draws. No mixing with official initial states or closed loops.",
+ "records":2000,
+ "primary":"PolyPose compared with all non-oracle alternative selectors on per-start native BF16 selection regret in conditional five-step energy distance. One supplemental endpoint. Require lower end of two-sided 95% paired task percentile interval to exceed zero against each alternative. Report point gain vs the strongest rival, the 30% target, total physical error, exact choices, and ties. No replacement of the earlier three endpoints.",
+ "conditions":"Frozen mixed3 compressors and original 48-prefix grid for each scene. Each trained pose model uses 80 shared calibration and 80 shared validation panels. Inputs are the candidate command grid, deltas and the same measured 7-D joint positions. No true future positions in scoring. Train polynomial models with and without action-by-pose interactions, separately tune the ridge penalty and order via normalized validation distance error. SiLU networks with and without pose and pooled linear trained on the same data serve as controls. Prior Fit2, Response, Linear80 and diagonal predictors are transfer controls. Reuse frozen compressor allocation data without any new calibration.",
+ "methods":["LocalJ3","LocalF3","WJ3","WF3","WT3","KIVI3","KVQuant3","KVTuner3","Uniform3"],
+ "competitors":["NetworkPose","PolyBlind","NetworkBlind","LinearPoseSet","Fit2","Response","Linear80","Diagonal","Diagonal80","Joint KL","Joint TV","Marginal KL","Action distance","Fisher","VJP squared","KV MSE","Attention MSE"],
+ "statistics":"Fixed seed 20261217, 10000 bootstrap draws resampling 10 task means with replacement per suite. Maintain all 50 starts of each sampled task. Separate descriptive sensitivity table for any clock regression. No early performance output."
+}

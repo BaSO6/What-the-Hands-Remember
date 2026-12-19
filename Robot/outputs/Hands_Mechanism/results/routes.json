@@ -1,0 +1,458 @@
+{
+ "slot": {
+  "ref": {
+   "1": -1.25,
+   "2": -2.25,
+   "5": -1.625,
+   "6": -2.375
+  },
+  "tests": [
+   {
+    "recipient": 1,
+    "donor": 5,
+    "kind": "mark",
+    "margins": [
+     -1.25,
+     -0.75,
+     0.375,
+     -1.625
+    ],
+    "placebo_ok": true,
+    "joint_ok": true
+   },
+   {
+    "recipient": 1,
+    "donor": 2,
+    "kind": "order",
+    "margins": [
+     -1.25,
+     -2.0,
+     -1.375,
+     -2.25
+    ],
+    "placebo_ok": true,
+    "joint_ok": true
+   },
+   {
+    "recipient": 2,
+    "donor": 6,
+    "kind": "mark",
+    "margins": [
+     -2.25,
+     -2.375,
+     0.375,
+     -2.375
+    ],
+    "placebo_ok": true,
+    "joint_ok": true
+   },
+   {
+    "recipient": 2,
+    "donor": 1,
+    "kind": "order",
+    "margins": [
+     -2.25,
+     -1.375,
+     -2.0,
+     -1.25
+    ],
+    "placebo_ok": true,
+    "joint_ok": true
+   },
+   {
+    "recipient": 5,
+    "donor": 1,
+    "kind": "mark",
+    "margins": [
+     -1.625,
+     0.375,
+     -0.75,
+     -1.25
+    ],
+    "placebo_ok": true,
+    "joint_ok": true
+   },
+   {
+    "recipient": 5,
+    "donor": 6,
+    "kind": "order",
+    "margins": [
+     -1.625,
+     -2.375,
+     -0.375,
+     -2.375
+    ],
+    "placebo_ok": true,
+    "joint_ok": true
+   },
+   {
+    "recipient": 6,
+    "donor": 2,
+    "kind": "mark",
+    "margins": [
+     -2.375,
+     0.375,
+     -2.375,
+     -2.25
+    ],
+    "placebo_ok": true,
+    "joint_ok": true
+   },
+   {
+    "recipient": 6,
+    "donor": 5,
+    "kind": "order",
+    "margins": [
+     -2.375,
+     -0.375,
+     -2.375,
+     -1.625
+    ],
+    "placebo_ok": true,
+    "joint_ok": true
+   }
+  ]
+ },
+ "clean": {
+  "ref": {
+   "1": 0.25,
+   "2": -0.875,
+   "5": -0.5,
+   "6": -1.0
+  },
+  "tests": [
+   {
+    "recipient": 1,
+    "donor": 5,
+    "kind": "mark",
+    "margins": [
+     0.25,
+     -1.0,
+     1.25,
+     -0.5
+    ],
+    "placebo_ok": true,
+    "joint_ok": true
+   },
+   {
+    "recipient": 1,
+    "donor": 2,
+    "kind": "order",
+    "margins": [
+     0.25,
+     -3.0,
+     -1.5,
+     -0.875
+    ],
+    "placebo_ok": true,
+    "joint_ok": true
+   },
+   {
+    "recipient": 2,
+    "donor": 6,
+    "kind": "mark",
+    "margins": [
+     -0.875,
+     -1.875,
+     0.875,
+     -1.0
+    ],
+    "placebo_ok": true,
+    "joint_ok": true
+   },
+   {
+    "recipient": 2,
+    "donor": 1,
+    "kind": "order",
+    "margins": [
+     -0.875,
+     -1.5,
+     -3.0,
+     0.25
+    ],
+    "placebo_ok": true,
+    "joint_ok": true
+   },
+   {
+    "recipient": 5,
+    "donor": 1,
+    "kind": "mark",
+    "margins": [
+     -0.5,
+     1.25,
+     -1.0,
+     0.25
+    ],
+    "placebo_ok": true,
+    "joint_ok": true
+   },
+   {
+    "recipient": 5,
+    "donor": 6,
+    "kind": "order",
+    "margins": [
+     -0.5,
+     -0.375,
+     0.0,
+     -1.0
+    ],
+    "placebo_ok": true,
+    "joint_ok": true
+   },
+   {
+    "recipient": 6,
+    "donor": 2,
+    "kind": "mark",
+    "margins": [
+     -1.0,
+     0.875,
+     -1.875,
+     -0.875
+    ],
+    "placebo_ok": true,
+    "joint_ok": true
+   },
+   {
+    "recipient": 6,
+    "donor": 5,
+    "kind": "order",
+    "margins": [
+     -1.0,
+     0.0,
+     -0.375,
+     -0.5
+    ],
+    "placebo_ok": true,
+    "joint_ok": true
+   }
+  ]
+ },
+ "mask": {
+  "ref": {
+   "1": -0.375,
+   "2": -2.0,
+   "5": -3.5,
+   "6": -2.25
+  },
+  "tests": [
+   {
+    "recipient": 1,
+    "donor": 5,
+    "kind": "mark",
+    "margins": [
+     -0.375,
+     -1.5,
+     -0.875,
+     -3.5
+    ],
+    "placebo_ok": true,
+    "joint_ok": true
+   },
+   {
+    "recipient": 1,
+    "donor": 2,
+    "kind": "order",
+    "margins": [
+     -0.375,
+     -0.25,
+     0.0,
+     -2.0
+    ],
+    "placebo_ok": true,
+    "joint_ok": true
+   },
+   {
+    "recipient": 2,
+    "donor": 6,
+    "kind": "mark",
+    "margins": [
+     -2.0,
+     -2.75,
+     -3.125,
+     -2.25
+    ],
+    "placebo_ok": true,
+    "joint_ok": true
+   },
+   {
+    "recipient": 2,
+    "donor": 1,
+    "kind": "order",
+    "margins": [
+     -2.0,
+     0.0,
+     -0.25,
+     -0.375
+    ],
+    "placebo_ok": true,
+    "joint_ok": true
+   },
+   {
+    "recipient": 5,
+    "donor": 1,
+    "kind": "mark",
+    "margins": [
+     -3.5,
+     -0.875,
+     -1.5,
+     -0.375
+    ],
+    "placebo_ok": true,
+    "joint_ok": true
+   },
+   {
+    "recipient": 5,
+    "donor": 6,
+    "kind": "order",
+    "margins": [
+     -3.5,
+     -0.25,
+     -0.875,
+     -2.25
+    ],
+    "placebo_ok": true,
+    "joint_ok": true
+   },
+   {
+    "recipient": 6,
+    "donor": 2,
+    "kind": "mark",
+    "margins": [
+     -2.25,
+     -3.125,
+     -2.75,
+     -2.0
+    ],
+    "placebo_ok": true,
+    "joint_ok": true
+   },
+   {
+    "recipient": 6,
+    "donor": 5,
+    "kind": "order",
+    "margins": [
+     -2.25,
+     -0.875,
+     -0.25,
+     -3.5
+    ],
+    "placebo_ok": true,
+    "joint_ok": true
+   }
+  ]
+ },
+ "card": {
+  "ref": {
+   "1": 10.5,
+   "2": -14.5,
+   "5": 3.25,
+   "6": -10.625
+  },
+  "tests": [
+   {
+    "recipient": 1,
+    "donor": 5,
+    "kind": "mark",
+    "margins": [
+     10.5,
+     4.625,
+     7.75,
+     3.25
+    ],
+    "placebo_ok": true,
+    "joint_ok": true
+   },
+   {
+    "recipient": 1,
+    "donor": 2,
+    "kind": "order",
+    "margins": [
+     10.5,
+     -16.0625,
+     8.625,
+     -14.5
+    ],
+    "placebo_ok": true,
+    "joint_ok": true
+   },
+   {
+    "recipient": 2,
+    "donor": 6,
+    "kind": "mark",
+    "margins": [
+     -14.5,
+     -8.75,
+     -13.0,
+     -10.625
+    ],
+    "placebo_ok": true,
+    "joint_ok": true
+   },
+   {
+    "recipient": 2,
+    "donor": 1,
+    "kind": "order",
+    "margins": [
+     -14.5,
+     8.625,
+     -16.0625,
+     10.5
+    ],
+    "placebo_ok": true,
+    "joint_ok": true
+   },
+   {
+    "recipient": 5,
+    "donor": 1,
+    "kind": "mark",
+    "margins": [
+     3.25,
+     7.75,
+     4.625,
+     10.5
+    ],
+    "placebo_ok": true,
+    "joint_ok": true
+   },
+   {
+    "recipient": 5,
+    "donor": 6,
+    "kind": "order",
+    "margins": [
+     3.25,
+     -9.75,
+     5.0,
+     -10.625
+    ],
+    "placebo_ok": true,
+    "joint_ok": true
+   },
+   {
+    "recipient": 6,
+    "donor": 2,
+    "kind": "mark",
+    "margins": [
+     -10.625,
+     -13.0,
+     -8.75,
+     -14.5
+    ],
+    "placebo_ok": true,
+    "joint_ok": true
+   },
+   {
+    "recipient": 6,
+    "donor": 5,
+    "kind": "order",
+    "margins": [
+     -10.625,
+     5.0,
+     -9.75,
+     3.25
+    ],
+    "placebo_ok": true,
+    "joint_ok": true
+   }
+  ]
+ }
+}

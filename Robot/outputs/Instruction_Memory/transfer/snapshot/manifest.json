@@ -1,0 +1,4383 @@
+{
+ "rows": [
+  {
+   "name": "pair0_00",
+   "task": 0,
+   "seed": 443735357,
+   "language": "put both the alphabet soup and the tomato sauce in the basket",
+   "bddl": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket.bddl",
+   "bddl_sha": "2e661058917f683a25bce480015197f0a2c1911bcbc2b9dd9d947199069c9618",
+   "drift": 0.0,
+   "objects": [
+    "alphabet_soup_1_main",
+    "butter_1_main"
+   ],
+   "ids": [
+    21,
+    27
+   ],
+   "instructions": [
+    "pick up the alphabet soup",
+    "pick up the butter"
+   ],
+   "shift": -0.12,
+   "choice": 0,
+   "xy": [
+    [
+     119.98861480075901,
+     169.40037950664137
+    ],
+    [
+     116.73062730627306,
+     205.18450184501845
+    ]
+   ],
+   "table": 3,
+   "base": [
+    [
+     140,
+     139
+    ],
+    [
+     197,
+     198
+    ]
+   ],
+   "target": [
+    140,
+    139,
+    142,
+    158
+   ],
+   "background": [
+    125,
+    195,
+    189,
+    99
+   ],
+   "random": [
+    166,
+    112,
+    12,
+    66
+   ],
+   "qpos_idx": 10,
+   "sha256": "b0fdfd0a2b28ac71d66e951b8b7dba65f81a526baa61724f0ce7f356cc8424c5",
+   "rgb": [
+    "a44b62d712b5b0b58acefde8e1f59181aa70c56115666fffab8351e62a6c1f48",
+    "30a81926634bc084f0cd494eadaddd93617041ddf309931c2bf2ca431529cb49"
+   ]
+  },
+  {
+   "name": "pair0_01",
+   "task": 0,
+   "seed": 198102449,
+   "language": "put both the alphabet soup and the tomato sauce in the basket",
+   "bddl": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket.bddl",
+   "bddl_sha": "2e661058917f683a25bce480015197f0a2c1911bcbc2b9dd9d947199069c9618",
+   "drift": 0.0,
+   "objects": [
+    "alphabet_soup_1_main",
+    "butter_1_main"
+   ],
+   "ids": [
+    21,
+    27
+   ],
+   "instructions": [
+    "pick up the alphabet soup",
+    "pick up the butter"
+   ],
+   "shift": 0.1,
+   "choice": 1,
+   "xy": [
+    [
+     166.58713136729222,
+     89.83378016085791
+    ],
+    [
+     166.8188976377953,
+     51.69028871391076
+    ]
+   ],
+   "table": 3,
+   "base": [
+    [
+     139,
+     140
+    ],
+    [
+     182,
+     198
+    ]
+   ],
+   "target": [
+    182,
+    198,
+    195,
+    179
+   ],
+   "background": [
+    64,
+    111,
+    245,
+    242
+   ],
+   "random": [
+    190,
+    16,
+    104,
+    251
+   ],
+   "qpos_idx": 52,
+   "sha256": "67ec97f7553d5d7662f63dcc0b72ff7ca56a0c68bca35d30f76ea837c3b5884f",
+   "rgb": [
+    "25ab68b5f132dd19c55ddc8d8b68ad4b9bc97ac2de622a0894a53ef2bbb4e969",
+    "45569ec61c4971a69bc0c521f7531ae2d6540ce26d37c7fb2b03fbbac6ece985"
+   ]
+  },
+  {
+   "name": "pair0_02",
+   "task": 0,
+   "seed": 1038819862,
+   "language": "put both the alphabet soup and the tomato sauce in the basket",
+   "bddl": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket.bddl",
+   "bddl_sha": "2e661058917f683a25bce480015197f0a2c1911bcbc2b9dd9d947199069c9618",
+   "drift": 0.0,
+   "objects": [
+    "alphabet_soup_1_main",
+    "butter_1_main"
+   ],
+   "ids": [
+    21,
+    27
+   ],
+   "instructions": [
+    "pick up the alphabet soup",
+    "pick up the butter"
+   ],
+   "shift": -0.12,
+   "choice": 0,
+   "xy": [
+    [
+     120.52421052631578,
+     157.68842105263158
+    ],
+    [
+     122.01760563380282,
+     193.3538732394366
+    ]
+   ],
+   "table": 3,
+   "base": [
+    [
+     139,
+     155
+    ],
+    [
+     182,
+     198
+    ]
+   ],
+   "target": [
+    139,
+    155,
+    157,
+    141
+   ],
+   "background": [
+    68,
+    232,
+    204,
+    97
+   ],
+   "random": [
+    189,
+    199,
+    213,
+    171
+   ],
+   "qpos_idx": 10,
+   "sha256": "1d8cecb15602b963c5ccdb8addc076399682c8d3b5bbf6843f72c35d6512d299",
+   "rgb": [
+    "b16f046e56590477993043ab8871927cacf849059e7382f46cffb7bc1f923dd3",
+    "4e660b01503205a966e8fe3bd2f7a635817c05c40c4eec0bfd7e5db197cc89b7"
+   ]
+  },
+  {
+   "name": "pair0_03",
+   "task": 0,
+   "seed": 816826479,
+   "language": "put both the alphabet soup and the tomato sauce in the basket",
+   "bddl": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket.bddl",
+   "bddl_sha": "2e661058917f683a25bce480015197f0a2c1911bcbc2b9dd9d947199069c9618",
+   "drift": 1.1102230246251565e-16,
+   "objects": [
+    "alphabet_soup_1_main",
+    "butter_1_main"
+   ],
+   "ids": [
+    21,
+    27
+   ],
+   "instructions": [
+    "pick up the alphabet soup",
+    "pick up the butter"
+   ],
+   "shift": 0.12,
+   "choice": 1,
+   "xy": [
+    [
+     165.4367816091954,
+     100.54310344827586
+    ],
+    [
+     165.43421052631578,
+     54.71842105263158
+    ]
+   ],
+   "table": 3,
+   "base": [
+    [
+     139,
+     138
+    ],
+    [
+     183,
+     199
+    ]
+   ],
+   "target": [
+    183,
+    199,
+    180,
+    179
+   ],
+   "background": [
+    209,
+    172,
+    77,
+    197
+   ],
+   "random": [
+    235,
+    222,
+    86,
+    140
+   ],
+   "qpos_idx": 52,
+   "sha256": "6dd8bb91fb7ac25c76c1d3645c7760f68ec71826415410c9ddb3914b4e4007d9",
+   "rgb": [
+    "f7a1a7d39cdf4eb8a8e4dea91f1a244b69417fef43bdffae7f501a24a5459496",
+    "3bafa53e691772e466f6a07a09a36cf735e0b070b6e1c15a4ead60c47c50e884"
+   ]
+  },
+  {
+   "name": "pair0_04",
+   "task": 0,
+   "seed": 2118196120,
+   "language": "put both the alphabet soup and the tomato sauce in the basket",
+   "bddl": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket.bddl",
+   "bddl_sha": "2e661058917f683a25bce480015197f0a2c1911bcbc2b9dd9d947199069c9618",
+   "drift": 0.0,
+   "objects": [
+    "alphabet_soup_1_main",
+    "butter_1_main"
+   ],
+   "ids": [
+    21,
+    27
+   ],
+   "instructions": [
+    "pick up the alphabet soup",
+    "pick up the butter"
+   ],
+   "shift": -0.12,
+   "choice": 0,
+   "xy": [
+    [
+     124.08888888888889,
+     168.01538461538462
+    ],
+    [
+     113.88304093567251,
+     208.26315789473685
+    ]
+   ],
+   "table": 3,
+   "base": [
+    [
+     139,
+     140
+    ],
+    [
+     183,
+     182
+    ]
+   ],
+   "target": [
+    139,
+    140,
+    142,
+    143
+   ],
+   "background": [
+    213,
+    244,
+    241,
+    137
+   ],
+   "random": [
+    124,
+    41,
+    197,
+    232
+   ],
+   "qpos_idx": 10,
+   "sha256": "22521621062cdb7cc1ac1334af48521c5d0c64f4dc2e4b26ad3fe42d4b6bc890",
+   "rgb": [
+    "22b6be5fa68828736d8cac9d8a0539903773b27647d471b35063fbea71764b2a",
+    "ae7beda69be2c99e080c8d2e22f585951de1d5f649d0befacfb07cd8773735ee"
+   ]
+  },
+  {
+   "name": "pair0_05",
+   "task": 0,
+   "seed": 714848800,
+   "language": "put both the alphabet soup and the tomato sauce in the basket",
+   "bddl": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket.bddl",
+   "bddl_sha": "2e661058917f683a25bce480015197f0a2c1911bcbc2b9dd9d947199069c9618",
+   "drift": 0.0,
+   "objects": [
+    "alphabet_soup_1_main",
+    "butter_1_main"
+   ],
+   "ids": [
+    21,
+    27
+   ],
+   "instructions": [
+    "pick up the alphabet soup",
+    "pick up the butter"
+   ],
+   "shift": 0.12,
+   "choice": 1,
+   "xy": [
+    [
+     167.39669421487602,
+     101.25619834710744
+    ],
+    [
+     167.29896907216494,
+     55.25515463917526
+    ]
+   ],
+   "table": 3,
+   "base": [
+    [
+     139,
+     138
+    ],
+    [
+     183,
+     199
+    ]
+   ],
+   "target": [
+    183,
+    199,
+    195,
+    180
+   ],
+   "background": [
+    133,
+    245,
+    99,
+    241
+   ],
+   "random": [
+    124,
+    108,
+    19,
+    148
+   ],
+   "qpos_idx": 52,
+   "sha256": "67fd95e4a3ce74af658be4fdc262bef838695905b2145314e3260454810cb02c",
+   "rgb": [
+    "ea5e39a662a55282df31ba4fdf90578d4289630b1da948fa6c6a874131621e36",
+    "21b7fe608bab5c6ef8b80fc90017d1f5bc7276b691962c15b7160834f1dc87fd"
+   ]
+  },
+  {
+   "name": "pair0_06",
+   "task": 0,
+   "seed": 250025792,
+   "language": "put both the alphabet soup and the tomato sauce in the basket",
+   "bddl": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket.bddl",
+   "bddl_sha": "2e661058917f683a25bce480015197f0a2c1911bcbc2b9dd9d947199069c9618",
+   "drift": 1.1102230246251565e-16,
+   "objects": [
+    "alphabet_soup_1_main",
+    "butter_1_main"
+   ],
+   "ids": [
+    21,
+    27
+   ],
+   "instructions": [
+    "pick up the alphabet soup",
+    "pick up the butter"
+   ],
+   "shift": -0.12,
+   "choice": 0,
+   "xy": [
+    [
+     125.44101123595506,
+     164.1488764044944
+    ],
+    [
+     118.12411347517731,
+     201.53900709219857
+    ]
+   ],
+   "table": 3,
+   "base": [
+    [
+     139,
+     155
+    ],
+    [
+     198,
+     182
+    ]
+   ],
+   "target": [
+    139,
+    155,
+    142,
+    157
+   ],
+   "background": [
+    244,
+    245,
+    117,
+    67
+   ],
+   "random": [
+    44,
+    81,
+    115,
+    211
+   ],
+   "qpos_idx": 10,
+   "sha256": "926a76eb888a958a762c3d76a09affb4cfd07b27a596cb25c94546f0cd35deae",
+   "rgb": [
+    "23daa32d4be8a9341cf5dcd98b2ce89f9d16c212083587f5e958407c5907a57d",
+    "fc462030dce50eab1011691db181e817592ae89b33fe61eff080f32a8a67e4f8"
+   ]
+  },
+  {
+   "name": "pair0_07",
+   "task": 0,
+   "seed": 2036246338,
+   "language": "put both the alphabet soup and the tomato sauce in the basket",
+   "bddl": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket.bddl",
+   "bddl_sha": "2e661058917f683a25bce480015197f0a2c1911bcbc2b9dd9d947199069c9618",
+   "drift": 1.1102230246251565e-16,
+   "objects": [
+    "alphabet_soup_1_main",
+    "butter_1_main"
+   ],
+   "ids": [
+    21,
+    27
+   ],
+   "instructions": [
+    "pick up the alphabet soup",
+    "pick up the butter"
+   ],
+   "shift": 0.12,
+   "choice": 1,
+   "xy": [
+    [
+     166.0814606741573,
+     99.81179775280899
+    ],
+    [
+     165.95939086294416,
+     53.746192893401016
+    ]
+   ],
+   "table": 3,
+   "base": [
+    [
+     139,
+     155
+    ],
+    [
+     183,
+     199
+    ]
+   ],
+   "target": [
+    183,
+    199,
+    195,
+    179
+   ],
+   "background": [
+    224,
+    209,
+    228,
+    80
+   ],
+   "random": [
+    130,
+    254,
+    30,
+    95
+   ],
+   "qpos_idx": 52,
+   "sha256": "c07eebf6354a059e3ed09e6eaf06ee5ecc743b34c6de9e974cbdb5dcf3293340",
+   "rgb": [
+    "9d54cec2bf923e39e205868cc60bbd845179d974c915e5d9f8af41915182b708",
+    "d6557ee96e56c422ded4866f95dfc091398613cf6ff786c5a55479dad605de1a"
+   ]
+  },
+  {
+   "name": "pair0_08",
+   "task": 0,
+   "seed": 769895587,
+   "language": "put both the alphabet soup and the tomato sauce in the basket",
+   "bddl": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket.bddl",
+   "bddl_sha": "2e661058917f683a25bce480015197f0a2c1911bcbc2b9dd9d947199069c9618",
+   "drift": 1.1102230246251565e-16,
+   "objects": [
+    "alphabet_soup_1_main",
+    "butter_1_main"
+   ],
+   "ids": [
+    21,
+    27
+   ],
+   "instructions": [
+    "pick up the alphabet soup",
+    "pick up the butter"
+   ],
+   "shift": 0.1,
+   "choice": 0,
+   "xy": [
+    [
+     120.80265339966833,
+     165.28192371475953
+    ],
+    [
+     123.23172413793104,
+     130.49241379310345
+    ]
+   ],
+   "table": 3,
+   "base": [
+    [
+     139,
+     140
+    ],
+    [
+     183,
+     199
+    ]
+   ],
+   "target": [
+    139,
+    140,
+    137,
+    153
+   ],
+   "background": [
+    209,
+    242,
+    213,
+    98
+   ],
+   "random": [
+    88,
+    69,
+    170,
+    208
+   ],
+   "qpos_idx": 10,
+   "sha256": "5886f8c473736d235b61265e68ef76c39c4f7f722afe396fd4a7f7f074aaaea9",
+   "rgb": [
+    "9d2eb87e7320fbacb7b1158b327d3210543d1149b95b63a2a4f94981fd01cfb5",
+    "9314e54675f94ff4a17e59cddfca4830746280433cc58c748b001db37bbf3131"
+   ]
+  },
+  {
+   "name": "pair0_09",
+   "task": 0,
+   "seed": 488798855,
+   "language": "put both the alphabet soup and the tomato sauce in the basket",
+   "bddl": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket.bddl",
+   "bddl_sha": "2e661058917f683a25bce480015197f0a2c1911bcbc2b9dd9d947199069c9618",
+   "drift": 0.0,
+   "objects": [
+    "alphabet_soup_1_main",
+    "butter_1_main"
+   ],
+   "ids": [
+    21,
+    27
+   ],
+   "instructions": [
+    "pick up the alphabet soup",
+    "pick up the butter"
+   ],
+   "shift": 0.1,
+   "choice": 1,
+   "xy": [
+    [
+     170.3272727272727,
+     85.52727272727273
+    ],
+    [
+     170.10476190476192,
+     46.55
+    ]
+   ],
+   "table": 3,
+   "base": [
+    [
+     155,
+     139
+    ],
+    [
+     198,
+     182
+    ]
+   ],
+   "target": [
+    198,
+    182,
+    195,
+    179
+   ],
+   "background": [
+    148,
+    239,
+    215,
+    124
+   ],
+   "random": [
+    168,
+    158,
+    227,
+    11
+   ],
+   "qpos_idx": 52,
+   "sha256": "435a4d98436b05aad4ec62fba6060578c5d65ade4b3e8429c02bba55601c65e5",
+   "rgb": [
+    "ee46c602e05a18ef0e79ffc92c4ec6236ed40d23096206f6f2e44aacf1133ddc",
+    "065fe90e961b75b8b3060788859b94a4a34d66e33d9b26a2a061bf3c4d385d8c"
+   ]
+  },
+  {
+   "name": "pair0_10",
+   "task": 0,
+   "seed": 1459648100,
+   "language": "put both the alphabet soup and the tomato sauce in the basket",
+   "bddl": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket.bddl",
+   "bddl_sha": "2e661058917f683a25bce480015197f0a2c1911bcbc2b9dd9d947199069c9618",
+   "drift": 0.0,
+   "objects": [
+    "alphabet_soup_1_main",
+    "butter_1_main"
+   ],
+   "ids": [
+    21,
+    27
+   ],
+   "instructions": [
+    "pick up the alphabet soup",
+    "pick up the butter"
+   ],
+   "shift": 0.12,
+   "choice": 0,
+   "xy": [
+    [
+     119.66373239436619,
+     166.78521126760563
+    ],
+    [
+     122.65482954545455,
+     126.16051136363636
+    ]
+   ],
+   "table": 3,
+   "base": [
+    [
+     139,
+     140
+    ],
+    [
+     198,
+     182
+    ]
+   ],
+   "target": [
+    139,
+    140,
+    137,
+    153
+   ],
+   "background": [
+    245,
+    253,
+    201,
+    110
+   ],
+   "random": [
+    2,
+    238,
+    131,
+    209
+   ],
+   "qpos_idx": 10,
+   "sha256": "fb2a821878dff1e69d06262a381c4945004b29f39e58333abcee51f313815ee7",
+   "rgb": [
+    "67962dec6b4bf71cedba500e4a45c631e7d16b7d8e9b9c2f6d29ae3a60b26dde",
+    "e3dc9fb183e336df30afe694c2db1665437b50d85112712cff32e76972b2d3f0"
+   ]
+  },
+  {
+   "name": "pair0_11",
+   "task": 0,
+   "seed": 535033515,
+   "language": "put both the alphabet soup and the tomato sauce in the basket",
+   "bddl": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket.bddl",
+   "bddl_sha": "2e661058917f683a25bce480015197f0a2c1911bcbc2b9dd9d947199069c9618",
+   "drift": 0.0,
+   "objects": [
+    "alphabet_soup_1_main",
+    "butter_1_main"
+   ],
+   "ids": [
+    21,
+    27
+   ],
+   "instructions": [
+    "pick up the alphabet soup",
+    "pick up the butter"
+   ],
+   "shift": -0.09,
+   "choice": 1,
+   "xy": [
+    [
+     162.6868131868132,
+     84.95604395604396
+    ],
+    [
+     162.67796610169492,
+     118.92372881355932
+    ]
+   ],
+   "table": 3,
+   "base": [
+    [
+     140,
+     139
+    ],
+    [
+     182,
+     181
+    ]
+   ],
+   "target": [
+    182,
+    181,
+    184,
+    200
+   ],
+   "background": [
+    82,
+    255,
+    109,
+    164
+   ],
+   "random": [
+    239,
+    254,
+    178,
+    62
+   ],
+   "qpos_idx": 52,
+   "sha256": "0b620352344049cfe0a5c73231600dee425f371fb4756789f52f2f2d1d351d19",
+   "rgb": [
+    "61b3c92ec201c07e5734191b9bdbba9bcbd438021370891c27a125f598633b99",
+    "b083a4aa69453adeb9994e870ed7f40dad2654f7237ca0951a8f335ddd7c4d09"
+   ]
+  },
+  {
+   "name": "pair0_12",
+   "task": 0,
+   "seed": 595721639,
+   "language": "put both the alphabet soup and the tomato sauce in the basket",
+   "bddl": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket.bddl",
+   "bddl_sha": "2e661058917f683a25bce480015197f0a2c1911bcbc2b9dd9d947199069c9618",
+   "drift": 0.0,
+   "objects": [
+    "alphabet_soup_1_main",
+    "butter_1_main"
+   ],
+   "ids": [
+    21,
+    27
+   ],
+   "instructions": [
+    "pick up the alphabet soup",
+    "pick up the butter"
+   ],
+   "shift": -0.12,
+   "choice": 0,
+   "xy": [
+    [
+     115.72463768115942,
+     157.0036231884058
+    ],
+    [
+     123.58510638297872,
+     197.72644376899697
+    ]
+   ],
+   "table": 3,
+   "base": [
+    [
+     139,
+     138
+    ],
+    [
+     182,
+     198
+    ]
+   ],
+   "target": [
+    139,
+    138,
+    142,
+    158
+   ],
+   "background": [
+    200,
+    211,
+    210,
+    153
+   ],
+   "random": [
+    101,
+    212,
+    176,
+    159
+   ],
+   "qpos_idx": 10,
+   "sha256": "8d40d2f4f91dbc7e67dc909bfbeeee7142ec982cc49434be0642dc934d1d2348",
+   "rgb": [
+    "ac09cfb9d3615a03a1ef50aafa9f3839f72778ea46d57ed4517003281bb4e38d",
+    "095de6218d83fe2e4773a21080b4a2f0b10c6cf551babc562511d85b811b0ebb"
+   ]
+  },
+  {
+   "name": "pair0_13",
+   "task": 0,
+   "seed": 853369687,
+   "language": "put both the alphabet soup and the tomato sauce in the basket",
+   "bddl": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket.bddl",
+   "bddl_sha": "2e661058917f683a25bce480015197f0a2c1911bcbc2b9dd9d947199069c9618",
+   "drift": 1.1102230246251565e-16,
+   "objects": [
+    "alphabet_soup_1_main",
+    "butter_1_main"
+   ],
+   "ids": [
+    21,
+    27
+   ],
+   "instructions": [
+    "pick up the alphabet soup",
+    "pick up the butter"
+   ],
+   "shift": 0.09,
+   "choice": 1,
+   "xy": [
+    [
+     165.1225626740947,
+     84.63509749303621
+    ],
+    [
+     165.30623306233062,
+     50.05420054200542
+    ]
+   ],
+   "table": 3,
+   "base": [
+    [
+     140,
+     139
+    ],
+    [
+     182,
+     181
+    ]
+   ],
+   "target": [
+    182,
+    181,
+    179,
+    195
+   ],
+   "background": [
+    215,
+    236,
+    85,
+    93
+   ],
+   "random": [
+    130,
+    86,
+    235,
+    242
+   ],
+   "qpos_idx": 52,
+   "sha256": "90cca50997c8dc1968a262a9f852b364492d8259199600f32bbf82037696b383",
+   "rgb": [
+    "358e91af092092447ef0aea3cee46b5a2e63661340b081cd69c086b654e2a899",
+    "5be5b99b94501e2d7947ecdccee76ff3b331da1356a7a25a5026d5496f275c06"
+   ]
+  },
+  {
+   "name": "pair0_14",
+   "task": 0,
+   "seed": 2051662106,
+   "language": "put both the alphabet soup and the tomato sauce in the basket",
+   "bddl": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket.bddl",
+   "bddl_sha": "2e661058917f683a25bce480015197f0a2c1911bcbc2b9dd9d947199069c9618",
+   "drift": 0.0,
+   "objects": [
+    "alphabet_soup_1_main",
+    "butter_1_main"
+   ],
+   "ids": [
+    21,
+    27
+   ],
+   "instructions": [
+    "pick up the alphabet soup",
+    "pick up the butter"
+   ],
+   "shift": -0.12,
+   "choice": 0,
+   "xy": [
+    [
+     123.50507099391481,
+     165.09939148073022
+    ],
+    [
+     122.38607594936708,
+     198.7120253164557
+    ]
+   ],
+   "table": 3,
+   "base": [
+    [
+     139,
+     140
+    ],
+    [
+     198,
+     197
+    ]
+   ],
+   "target": [
+    139,
+    140,
+    142,
+    157
+   ],
+   "background": [
+    253,
+    254,
+    250,
+    94
+   ],
+   "random": [
+    38,
+    160,
+    30,
+    134
+   ],
+   "qpos_idx": 10,
+   "sha256": "c2c582914f92312f7e51d3515cc888691dd415a5fbd350e5f118f742d7cafca9",
+   "rgb": [
+    "7a50c40554e68a99ff651627a8d0b98e45e36932190a031a6829b869fc3c8edb",
+    "ffc8b9e6339fed5ee8460e831181c3356669718497af0533166570d7ffce7bf7"
+   ]
+  },
+  {
+   "name": "pair0_15",
+   "task": 0,
+   "seed": 1724286332,
+   "language": "put both the alphabet soup and the tomato sauce in the basket",
+   "bddl": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket.bddl",
+   "bddl_sha": "2e661058917f683a25bce480015197f0a2c1911bcbc2b9dd9d947199069c9618",
+   "drift": 0.0,
+   "objects": [
+    "alphabet_soup_1_main",
+    "butter_1_main"
+   ],
+   "ids": [
+    21,
+    27
+   ],
+   "instructions": [
+    "pick up the alphabet soup",
+    "pick up the butter"
+   ],
+   "shift": 0.12,
+   "choice": 1,
+   "xy": [
+    [
+     164.58695652173913,
+     101.66304347826087
+    ],
+    [
+     164.51679586563307,
+     56.18087855297158
+    ]
+   ],
+   "table": 3,
+   "base": [
+    [
+     139,
+     138
+    ],
+    [
+     183,
+     199
+    ]
+   ],
+   "target": [
+    183,
+    199,
+    180,
+    179
+   ],
+   "background": [
+    109,
+    65,
+    149,
+    100
+   ],
+   "random": [
+    172,
+    71,
+    167,
+    182
+   ],
+   "qpos_idx": 52,
+   "sha256": "adf86a8e18d35a09ea09a0e21dc4b1a69a21323c626cf8dd6e4516b5e318df71",
+   "rgb": [
+    "7a2c96312dda123666628cb42c8cb2bd0b79f162e0b208171b13fa49da0fbd2c",
+    "323402c4359cf2385fd06caf6b5f1a75427cbba568b93ce94c7518773e2617c1"
+   ]
+  },
+  {
+   "name": "pair1_00",
+   "task": 1,
+   "seed": 1723428788,
+   "language": "put both the cream cheese box and the butter in the basket",
+   "bddl": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket.bddl",
+   "bddl_sha": "3f552805c7ab34c44debcf38a48b8131d6fee3011dd86c039650b84e0f77d058",
+   "drift": 0.0,
+   "objects": [
+    "tomato_sauce_1_main",
+    "cream_cheese_1_main"
+   ],
+   "ids": [
+    23,
+    22
+   ],
+   "instructions": [
+    "pick up the tomato sauce",
+    "pick up the cream cheese"
+   ],
+   "shift": -0.12,
+   "choice": 0,
+   "xy": [
+    [
+     125.09282700421942,
+     87.25175808720113
+    ],
+    [
+     125.15931721194879,
+     128.05689900426742
+    ]
+   ],
+   "table": 3,
+   "base": [
+    [
+     134,
+     150
+    ],
+    [
+     222,
+     205
+    ]
+   ],
+   "target": [
+    134,
+    150,
+    137,
+    153
+   ],
+   "background": [
+    236,
+    247,
+    78,
+    239
+   ],
+   "random": [
+    38,
+    148,
+    162,
+    78
+   ],
+   "qpos_idx": 24,
+   "sha256": "bf1e6405899b5c58c060c7405696983b012fb72bfc61742cfa797fd0239acf28",
+   "rgb": [
+    "388a9033e09a9f5e36fa7c6f1f2c236db2edf8b7ce6dbb7650d207b20f0bd885",
+    "e79beba5b86300559e3df710538d5c3a66a0803a4f55ff2d53b7fc88b71e1ad0"
+   ]
+  },
+  {
+   "name": "pair1_01",
+   "task": 1,
+   "seed": 2132388628,
+   "language": "put both the cream cheese box and the butter in the basket",
+   "bddl": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket.bddl",
+   "bddl_sha": "3f552805c7ab34c44debcf38a48b8131d6fee3011dd86c039650b84e0f77d058",
+   "drift": 0.0,
+   "objects": [
+    "tomato_sauce_1_main",
+    "cream_cheese_1_main"
+   ],
+   "ids": [
+    23,
+    22
+   ],
+   "instructions": [
+    "pick up the tomato sauce",
+    "pick up the cream cheese"
+   ],
+   "shift": -0.1,
+   "choice": 1,
+   "xy": [
+    [
+     181.79396092362344,
+     188.4973357015986
+    ],
+    [
+     175.51239669421489,
+     220.25619834710744
+    ]
+   ],
+   "table": 3,
+   "base": [
+    [
+     134,
+     150
+    ],
+    [
+     221,
+     205
+    ]
+   ],
+   "target": [
+    221,
+    205,
+    207,
+    223
+   ],
+   "background": [
+    117,
+    212,
+    197,
+    95
+   ],
+   "random": [
+    179,
+    119,
+    103,
+    104
+   ],
+   "qpos_idx": 17,
+   "sha256": "91e43dd0a1682aeae893714e82a4ec84f5e0f3cdf34475e500863a9b1fda968c",
+   "rgb": [
+    "854e3e57acbeeff0c90237fc236e204b42a99903e22300a8757c2e74d8a95af5",
+    "e9cedda43a4b02663a3fd59c9397c46889401e9bdf3e6c6f196a660c8d60faeb"
+   ]
+  },
+  {
+   "name": "pair1_02",
+   "task": 1,
+   "seed": 977215383,
+   "language": "put both the cream cheese box and the butter in the basket",
+   "bddl": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket.bddl",
+   "bddl_sha": "3f552805c7ab34c44debcf38a48b8131d6fee3011dd86c039650b84e0f77d058",
+   "drift": 0.0,
+   "objects": [
+    "tomato_sauce_1_main",
+    "cream_cheese_1_main"
+   ],
+   "ids": [
+    23,
+    22
+   ],
+   "instructions": [
+    "pick up the tomato sauce",
+    "pick up the cream cheese"
+   ],
+   "shift": 0.12,
+   "choice": 0,
+   "xy": [
+    [
+     121.53098591549296,
+     93.1
+    ],
+    [
+     121.92700729927007,
+     57.82968369829684
+    ]
+   ],
+   "table": 3,
+   "base": [
+    [
+     134,
+     150
+    ],
+    [
+     206,
+     222
+    ]
+   ],
+   "target": [
+    134,
+    150,
+    132,
+    148
+   ],
+   "background": [
+    185,
+    196,
+    228,
+    240
+   ],
+   "random": [
+    102,
+    241,
+    44,
+    106
+   ],
+   "qpos_idx": 24,
+   "sha256": "cd6ef2d307aeb3fc6643459b52327281bb77e9842a906d36fa00b69df251c642",
+   "rgb": [
+    "79a67d5d46c35aa51bd828764a55de1ffc3f7f7a0b153393d9be8e0d2d985db0",
+    "9d9ec5c3cd309ac8e913946075135225b7b1735ab5512b071f7d9a6b76ca2ddf"
+   ]
+  },
+  {
+   "name": "pair1_03",
+   "task": 1,
+   "seed": 1122224430,
+   "language": "put both the cream cheese box and the butter in the basket",
+   "bddl": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket.bddl",
+   "bddl_sha": "3f552805c7ab34c44debcf38a48b8131d6fee3011dd86c039650b84e0f77d058",
+   "drift": 0.0,
+   "objects": [
+    "tomato_sauce_1_main",
+    "cream_cheese_1_main"
+   ],
+   "ids": [
+    23,
+    22
+   ],
+   "instructions": [
+    "pick up the tomato sauce",
+    "pick up the cream cheese"
+   ],
+   "shift": -0.09,
+   "choice": 1,
+   "xy": [
+    [
+     183.5694200351494,
+     192.10896309314586
+    ],
+    [
+     177.12686567164178,
+     220.00746268656715
+    ]
+   ],
+   "table": 3,
+   "base": [
+    [
+     135,
+     151
+    ],
+    [
+     205,
+     221
+    ]
+   ],
+   "target": [
+    205,
+    221,
+    207,
+    223
+   ],
+   "background": [
+    84,
+    227,
+    126,
+    232
+   ],
+   "random": [
+    237,
+    235,
+    160,
+    21
+   ],
+   "qpos_idx": 17,
+   "sha256": "eb90327de71b284391f607e8527301ab4ed79ccc88ea0e0bbefe577bdd0edd21",
+   "rgb": [
+    "1feae7dd9a1327464c7e9c5094a73614f1755a4daf8c707e8abf7bc01599ff40",
+    "3d1958a068d3281cc2436d1ec30a17ca4f4b7906cc2688b3808b10b607f24bcf"
+   ]
+  },
+  {
+   "name": "pair1_04",
+   "task": 1,
+   "seed": 1691079517,
+   "language": "put both the cream cheese box and the butter in the basket",
+   "bddl": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket.bddl",
+   "bddl_sha": "3f552805c7ab34c44debcf38a48b8131d6fee3011dd86c039650b84e0f77d058",
+   "drift": 0.0,
+   "objects": [
+    "tomato_sauce_1_main",
+    "cream_cheese_1_main"
+   ],
+   "ids": [
+    23,
+    22
+   ],
+   "instructions": [
+    "pick up the tomato sauce",
+    "pick up the cream cheese"
+   ],
+   "shift": 0.1,
+   "choice": 0,
+   "xy": [
+    [
+     124.18555240793201,
+     87.35269121813032
+    ],
+    [
+     124.7228525121556,
+     55.57860615883306
+    ]
+   ],
+   "table": 3,
+   "base": [
+    [
+     134,
+     150
+    ],
+    [
+     221,
+     205
+    ]
+   ],
+   "target": [
+    134,
+    150,
+    148,
+    131
+   ],
+   "background": [
+    250,
+    210,
+    249,
+    84
+   ],
+   "random": [
+    144,
+    191,
+    210,
+    62
+   ],
+   "qpos_idx": 24,
+   "sha256": "ebb503a19acf365e8c743323695d4dd7fcae11aa81cafbfc7b95558ee86e3417",
+   "rgb": [
+    "ac6983ca417e0749298823ca554a69318ec066fe1169bcbac55e9868f51d828d",
+    "312c9cc9f07e18dffb753b21bc097644b3b34b43f03d9e3167048118b049a916"
+   ]
+  },
+  {
+   "name": "pair1_05",
+   "task": 1,
+   "seed": 897213108,
+   "language": "put both the cream cheese box and the butter in the basket",
+   "bddl": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket.bddl",
+   "bddl_sha": "3f552805c7ab34c44debcf38a48b8131d6fee3011dd86c039650b84e0f77d058",
+   "drift": 0.0,
+   "objects": [
+    "tomato_sauce_1_main",
+    "cream_cheese_1_main"
+   ],
+   "ids": [
+    23,
+    22
+   ],
+   "instructions": [
+    "pick up the tomato sauce",
+    "pick up the cream cheese"
+   ],
+   "shift": 0.2,
+   "choice": 1,
+   "xy": [
+    [
+     178.75143403441683,
+     195.96175908221798
+    ],
+    [
+     178.6817248459959,
+     114.94455852156058
+    ]
+   ],
+   "table": 3,
+   "base": [
+    [
+     150,
+     134
+    ],
+    [
+     205,
+     222
+    ]
+   ],
+   "target": [
+    205,
+    222,
+    200,
+    216
+   ],
+   "background": [
+    84,
+    97,
+    77,
+    148
+   ],
+   "random": [
+    174,
+    86,
+    204,
+    91
+   ],
+   "qpos_idx": 17,
+   "sha256": "7c21a73fc47906566bee3238de81cd37d060393e17daf93890a14e1e0432500f",
+   "rgb": [
+    "bc109f2e596adcb212c1ecd05701c5f857665618f15cbcc361d2e8e3260aa2e2",
+    "ec2486dde6fc92b7d9ab3a975e684694700bc925cc9c841e05c55c4530e6a867"
+   ]
+  },
+  {
+   "name": "pair1_06",
+   "task": 1,
+   "seed": 1546565808,
+   "language": "put both the cream cheese box and the butter in the basket",
+   "bddl": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket.bddl",
+   "bddl_sha": "3f552805c7ab34c44debcf38a48b8131d6fee3011dd86c039650b84e0f77d058",
+   "drift": 0.0,
+   "objects": [
+    "tomato_sauce_1_main",
+    "cream_cheese_1_main"
+   ],
+   "ids": [
+    23,
+    22
+   ],
+   "instructions": [
+    "pick up the tomato sauce",
+    "pick up the cream cheese"
+   ],
+   "shift": -0.12,
+   "choice": 0,
+   "xy": [
+    [
+     123.3721244925575,
+     93.063599458728
+    ],
+    [
+     123.37994350282486,
+     132.75282485875707
+    ]
+   ],
+   "table": 3,
+   "base": [
+    [
+     134,
+     150
+    ],
+    [
+     205,
+     206
+    ]
+   ],
+   "target": [
+    134,
+    150,
+    137,
+    153
+   ],
+   "background": [
+    231,
+    98,
+    95,
+    199
+   ],
+   "random": [
+    231,
+    172,
+    110,
+    89
+   ],
+   "qpos_idx": 24,
+   "sha256": "e395b9b0b23533e7679acd37025d011f01c43cbba18efe73c7253c78cbeba63b",
+   "rgb": [
+    "c2ca5f34760dbf5fbff450097118211a27dbe7677ad6950e1bbc418a613a4277",
+    "21440b1f3278c443aa15f6e88f98be3142f6a6f6e65db8989f3990795305360a"
+   ]
+  },
+  {
+   "name": "pair1_07",
+   "task": 1,
+   "seed": 323187504,
+   "language": "put both the cream cheese box and the butter in the basket",
+   "bddl": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket.bddl",
+   "bddl_sha": "3f552805c7ab34c44debcf38a48b8131d6fee3011dd86c039650b84e0f77d058",
+   "drift": 0.0,
+   "objects": [
+    "tomato_sauce_1_main",
+    "cream_cheese_1_main"
+   ],
+   "ids": [
+    23,
+    22
+   ],
+   "instructions": [
+    "pick up the tomato sauce",
+    "pick up the cream cheese"
+   ],
+   "shift": 0.16,
+   "choice": 1,
+   "xy": [
+    [
+     181.07052441229658,
+     188.85352622061484
+    ],
+    [
+     181.18789144050103,
+     123.69519832985387
+    ]
+   ],
+   "table": 3,
+   "base": [
+    [
+     151,
+     135
+    ],
+    [
+     205,
+     221
+    ]
+   ],
+   "target": [
+    205,
+    221,
+    200,
+    216
+   ],
+   "background": [
+    245,
+    252,
+    169,
+    93
+   ],
+   "random": [
+    117,
+    156,
+    66,
+    198
+   ],
+   "qpos_idx": 17,
+   "sha256": "1e0628438ea9842c6859f4e4356f7e9912be793a07c20633c7888d0cda3132a0",
+   "rgb": [
+    "098879e7e12d75cb72e60adf4fa41024de35fa757bee4dbedc8c907091f49939",
+    "3ac743964ddaf6b346d846d03e5f369ac573481cdd4e1ada51e14024a62b3812"
+   ]
+  },
+  {
+   "name": "pair1_08",
+   "task": 1,
+   "seed": 1415585960,
+   "language": "put both the cream cheese box and the butter in the basket",
+   "bddl": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket.bddl",
+   "bddl_sha": "3f552805c7ab34c44debcf38a48b8131d6fee3011dd86c039650b84e0f77d058",
+   "drift": 0.0,
+   "objects": [
+    "tomato_sauce_1_main",
+    "cream_cheese_1_main"
+   ],
+   "ids": [
+    23,
+    22
+   ],
+   "instructions": [
+    "pick up the tomato sauce",
+    "pick up the cream cheese"
+   ],
+   "shift": -0.1,
+   "choice": 0,
+   "xy": [
+    [
+     126.38243626062322,
+     95.76770538243626
+    ],
+    [
+     124.06129597197898,
+     128.27320490367777
+    ]
+   ],
+   "table": 3,
+   "base": [
+    [
+     134,
+     150
+    ],
+    [
+     205,
+     221
+    ]
+   ],
+   "target": [
+    134,
+    150,
+    137,
+    152
+   ],
+   "background": [
+    78,
+    64,
+    232,
+    236
+   ],
+   "random": [
+    22,
+    252,
+    35,
+    9
+   ],
+   "qpos_idx": 24,
+   "sha256": "40b409defa06cf050fd0898a1be691cf1b11f4c16832677161957850de7df6b7",
+   "rgb": [
+    "02fc049b71c8d540bea656e4e16a2cb37b12971f6d3792a39e9b9fc884e77115",
+    "59124f2e96701510ea6271218949e9694f81aa372a6b18306a75aed7dbd34ac8"
+   ]
+  },
+  {
+   "name": "pair1_09",
+   "task": 1,
+   "seed": 1968265740,
+   "language": "put both the cream cheese box and the butter in the basket",
+   "bddl": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket.bddl",
+   "bddl_sha": "3f552805c7ab34c44debcf38a48b8131d6fee3011dd86c039650b84e0f77d058",
+   "drift": 1.1102230246251565e-16,
+   "objects": [
+    "tomato_sauce_1_main",
+    "cream_cheese_1_main"
+   ],
+   "ids": [
+    23,
+    22
+   ],
+   "instructions": [
+    "pick up the tomato sauce",
+    "pick up the cream cheese"
+   ],
+   "shift": -0.09,
+   "choice": 1,
+   "xy": [
+    [
+     182.0508166969147,
+     192.22686025408348
+    ],
+    [
+     175.86821705426357,
+     220.03875968992247
+    ]
+   ],
+   "table": 3,
+   "base": [
+    [
+     151,
+     135
+    ],
+    [
+     205,
+     221
+    ]
+   ],
+   "target": [
+    205,
+    221,
+    207,
+    223
+   ],
+   "background": [
+    211,
+    64,
+    196,
+    101
+   ],
+   "random": [
+    255,
+    119,
+    116,
+    56
+   ],
+   "qpos_idx": 17,
+   "sha256": "f3429118744e67a4822c63198d369697126494a8421c9590dc762bd64d9ae852",
+   "rgb": [
+    "906de5c176c98a6cb51e0ac88f9438c54839c20cec547c33005a77a2eb6437c2",
+    "e2b2b28866e7ebe07a1999bec2f9b0f03643e998511633ac5f204ca2ef1bbf04"
+   ]
+  },
+  {
+   "name": "pair1_10",
+   "task": 1,
+   "seed": 222554945,
+   "language": "put both the cream cheese box and the butter in the basket",
+   "bddl": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket.bddl",
+   "bddl_sha": "3f552805c7ab34c44debcf38a48b8131d6fee3011dd86c039650b84e0f77d058",
+   "drift": 1.1102230246251565e-16,
+   "objects": [
+    "tomato_sauce_1_main",
+    "cream_cheese_1_main"
+   ],
+   "ids": [
+    23,
+    22
+   ],
+   "instructions": [
+    "pick up the tomato sauce",
+    "pick up the cream cheese"
+   ],
+   "shift": 0.12,
+   "choice": 0,
+   "xy": [
+    [
+     123.70914542728636,
+     99.51574212893553
+    ],
+    [
+     123.72346368715084,
+     59.77653631284916
+    ]
+   ],
+   "table": 3,
+   "base": [
+    [
+     135,
+     151
+    ],
+    [
+     222,
+     206
+    ]
+   ],
+   "target": [
+    135,
+    151,
+    132,
+    148
+   ],
+   "background": [
+    229,
+    213,
+    95,
+    183
+   ],
+   "random": [
+    182,
+    127,
+    87,
+    152
+   ],
+   "qpos_idx": 24,
+   "sha256": "9caf6e07225e5ad16751430d044cf847523a294336d95f40da0018aeb4e7a812",
+   "rgb": [
+    "9ec72e41bb6a40ff85fa4e1d148854e31838721a80928bcc35f963e23e36370e",
+    "1e3b718438b933a9a2e148654ab682a749fc00b3897439953568cbd8ab641177"
+   ]
+  },
+  {
+   "name": "pair1_11",
+   "task": 1,
+   "seed": 335887152,
+   "language": "put both the cream cheese box and the butter in the basket",
+   "bddl": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket.bddl",
+   "bddl_sha": "3f552805c7ab34c44debcf38a48b8131d6fee3011dd86c039650b84e0f77d058",
+   "drift": 0.0,
+   "objects": [
+    "tomato_sauce_1_main",
+    "cream_cheese_1_main"
+   ],
+   "ids": [
+    23,
+    22
+   ],
+   "instructions": [
+    "pick up the tomato sauce",
+    "pick up the cream cheese"
+   ],
+   "shift": -0.09,
+   "choice": 1,
+   "xy": [
+    [
+     178.90613026819923,
+     196.411877394636
+    ],
+    [
+     169.9,
+     221.4
+    ]
+   ],
+   "table": 3,
+   "base": [
+    [
+     135,
+     151
+    ],
+    [
+     222,
+     205
+    ]
+   ],
+   "target": [
+    222,
+    205,
+    207,
+    191
+   ],
+   "background": [
+    253,
+    164,
+    227,
+    184
+   ],
+   "random": [
+    109,
+    243,
+    198,
+    255
+   ],
+   "qpos_idx": 17,
+   "sha256": "ac5bfff101c7d034108f9a4a2ca700ffa38737a95b3f18c992e21799293e9195",
+   "rgb": [
+    "45e0eace37d94ce98430d7fbf8efdb61f38197105a6082f1f2a3733d3c64f91d",
+    "b894aee37977b457b71997aeeeac3683f40a4dfec04729308ce670958fa5fc69"
+   ]
+  },
+  {
+   "name": "pair1_12",
+   "task": 1,
+   "seed": 384341287,
+   "language": "put both the cream cheese box and the butter in the basket",
+   "bddl": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket.bddl",
+   "bddl_sha": "3f552805c7ab34c44debcf38a48b8131d6fee3011dd86c039650b84e0f77d058",
+   "drift": 0.0,
+   "objects": [
+    "tomato_sauce_1_main",
+    "cream_cheese_1_main"
+   ],
+   "ids": [
+    23,
+    22
+   ],
+   "instructions": [
+    "pick up the tomato sauce",
+    "pick up the cream cheese"
+   ],
+   "shift": -0.12,
+   "choice": 0,
+   "xy": [
+    [
+     125.34273624823696,
+     90.38787023977433
+    ],
+    [
+     125.45949720670392,
+     130.48743016759778
+    ]
+   ],
+   "table": 3,
+   "base": [
+    [
+     134,
+     150
+    ],
+    [
+     206,
+     222
+    ]
+   ],
+   "target": [
+    134,
+    150,
+    137,
+    153
+   ],
+   "background": [
+    244,
+    240,
+    214,
+    77
+   ],
+   "random": [
+    74,
+    176,
+    135,
+    198
+   ],
+   "qpos_idx": 24,
+   "sha256": "b0059247a0018f5bd74720634c958794d2e67376abb577f7168e78998d101029",
+   "rgb": [
+    "ecdf2cb95e87b42a20dd1015f758829ab948a2b7fd30f1b57491f08e6aa6dea9",
+    "d02581ac9b1310eaa18b88541602bfb93082d967bff4ca42e6767f2e8c3fe494"
+   ]
+  },
+  {
+   "name": "pair1_13",
+   "task": 1,
+   "seed": 1778806601,
+   "language": "put both the cream cheese box and the butter in the basket",
+   "bddl": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket.bddl",
+   "bddl_sha": "3f552805c7ab34c44debcf38a48b8131d6fee3011dd86c039650b84e0f77d058",
+   "drift": 0.0,
+   "objects": [
+    "tomato_sauce_1_main",
+    "cream_cheese_1_main"
+   ],
+   "ids": [
+    23,
+    22
+   ],
+   "instructions": [
+    "pick up the tomato sauce",
+    "pick up the cream cheese"
+   ],
+   "shift": 0.16,
+   "choice": 1,
+   "xy": [
+    [
+     181.5409252669039,
+     191.58362989323842
+    ],
+    [
+     181.85380116959064,
+     126.10136452241716
+    ]
+   ],
+   "table": 3,
+   "base": [
+    [
+     150,
+     134
+    ],
+    [
+     205,
+     221
+    ]
+   ],
+   "target": [
+    205,
+    221,
+    217,
+    201
+   ],
+   "background": [
+    65,
+    227,
+    254,
+    97
+   ],
+   "random": [
+    164,
+    76,
+    206,
+    233
+   ],
+   "qpos_idx": 17,
+   "sha256": "170f582f37786fe04b4e418079b5d512f77cb72bb350041158341a7c0a04f4b6",
+   "rgb": [
+    "cbe0cf5808fd7ad9556068295b2fc3496b20e781af4976af7f443f79e1aa38a2",
+    "c2edac07f151a2abdc52c4dcb2ad674962ea124021982702172e48d26731d401"
+   ]
+  },
+  {
+   "name": "pair1_14",
+   "task": 1,
+   "seed": 2038788476,
+   "language": "put both the cream cheese box and the butter in the basket",
+   "bddl": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket.bddl",
+   "bddl_sha": "3f552805c7ab34c44debcf38a48b8131d6fee3011dd86c039650b84e0f77d058",
+   "drift": 1.1102230246251565e-16,
+   "objects": [
+    "tomato_sauce_1_main",
+    "cream_cheese_1_main"
+   ],
+   "ids": [
+    23,
+    22
+   ],
+   "instructions": [
+    "pick up the tomato sauce",
+    "pick up the cream cheese"
+   ],
+   "shift": 0.12,
+   "choice": 0,
+   "xy": [
+    [
+     122.60795454545455,
+     95.42045454545455
+    ],
+    [
+     122.73022598870057,
+     56.20338983050848
+    ]
+   ],
+   "table": 3,
+   "base": [
+    [
+     134,
+     150
+    ],
+    [
+     222,
+     206
+    ]
+   ],
+   "target": [
+    134,
+    150,
+    148,
+    132
+   ],
+   "background": [
+    108,
+    229,
+    228,
+    64
+   ],
+   "random": [
+    113,
+    242,
+    44,
+    145
+   ],
+   "qpos_idx": 24,
+   "sha256": "6a455fefbeb5ca478eace431fd6a07e52b5e6d7daa40cf123961b7b0c394497a",
+   "rgb": [
+    "2ef120d395e2fd4445998d41c07c83cb26a51327556ccb90132e2412e200d043",
+    "0e74fb2d229b74717473d39032eab871171d12c2f9d23cb05174f92b00e4e501"
+   ]
+  },
+  {
+   "name": "pair1_15",
+   "task": 1,
+   "seed": 1948862952,
+   "language": "put both the cream cheese box and the butter in the basket",
+   "bddl": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket.bddl",
+   "bddl_sha": "3f552805c7ab34c44debcf38a48b8131d6fee3011dd86c039650b84e0f77d058",
+   "drift": 1.1102230246251565e-16,
+   "objects": [
+    "tomato_sauce_1_main",
+    "cream_cheese_1_main"
+   ],
+   "ids": [
+    23,
+    22
+   ],
+   "instructions": [
+    "pick up the tomato sauce",
+    "pick up the cream cheese"
+   ],
+   "shift": 0.12,
+   "choice": 1,
+   "xy": [
+    [
+     188.5726643598616,
+     193.42906574394465
+    ],
+    [
+     188.64144144144143,
+     143.1009009009009
+    ]
+   ],
+   "table": 3,
+   "base": [
+    [
+     135,
+     151
+    ],
+    [
+     221,
+     205
+    ]
+   ],
+   "target": [
+    221,
+    205,
+    218,
+    234
+   ],
+   "background": [
+    84,
+    110,
+    65,
+    210
+   ],
+   "random": [
+    122,
+    206,
+    163,
+    6
+   ],
+   "qpos_idx": 17,
+   "sha256": "951c6374d43109de5c00fc3dee6a952bff6ce176e7cc48c661db6d46d2368632",
+   "rgb": [
+    "b97d9666c4a92c06417df968b6c28bc8c2760d8de45db0881cbac516b5b8b8d9",
+    "5432b572ce49d89eab62e373934ab97b7b9ec3dfb8611cbf4cf7739f69441294"
+   ]
+  },
+  {
+   "name": "pair4_00",
+   "task": 4,
+   "seed": 842482645,
+   "language": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+   "bddl": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate.bddl",
+   "bddl_sha": "0c6749b920bff1e1efe47ffb0e0b801a3e6959a650e710f376dd2b812c74e865",
+   "drift": 0.0,
+   "objects": [
+    "porcelain_mug_1_main",
+    "white_yellow_mug_1_main"
+   ],
+   "ids": [
+    21,
+    23
+   ],
+   "instructions": [
+    "pick up the white mug",
+    "pick up the yellow mug"
+   ],
+   "shift": -0.12,
+   "choice": 0,
+   "xy": [
+    [
+     112.1890243902439,
+     160.92301829268294
+    ],
+    [
+     112.15973254086181,
+     200.9487369985141
+    ]
+   ],
+   "table": 3,
+   "base": [
+    [
+     123,
+     139
+    ],
+    [
+     133,
+     149
+    ]
+   ],
+   "target": [
+    123,
+    139,
+    126,
+    142
+   ],
+   "background": [
+    229,
+    83,
+    215,
+    102
+   ],
+   "random": [
+    187,
+    92,
+    166,
+    85
+   ],
+   "qpos_idx": 10,
+   "sha256": "10776a13c9607b1f81196af45976e11aa4a241af2d96991f0baceb65bed5997f",
+   "rgb": [
+    "b24351068b46900ec9804e372390f77b831843d1b41609fc8ff70520c191cbcd",
+    "d5816a19050708b389d632db2f0ee3c1b26f988ce2b62313aa2869e27ee79268"
+   ]
+  },
+  {
+   "name": "pair4_01",
+   "task": 4,
+   "seed": 1230527594,
+   "language": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+   "bddl": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate.bddl",
+   "bddl_sha": "0c6749b920bff1e1efe47ffb0e0b801a3e6959a650e710f376dd2b812c74e865",
+   "drift": 0.0,
+   "objects": [
+    "porcelain_mug_1_main",
+    "white_yellow_mug_1_main"
+   ],
+   "ids": [
+    21,
+    23
+   ],
+   "instructions": [
+    "pick up the white mug",
+    "pick up the yellow mug"
+   ],
+   "shift": -0.12,
+   "choice": 1,
+   "xy": [
+    [
+     128.56131147540984,
+     69.84786885245902
+    ],
+    [
+     129.26308443824146,
+     113.3831123517097
+    ]
+   ],
+   "table": 3,
+   "base": [
+    [
+     123,
+     139
+    ],
+    [
+     132,
+     133
+    ]
+   ],
+   "target": [
+    132,
+    133,
+    151,
+    152
+   ],
+   "background": [
+    240,
+    172,
+    231,
+    211
+   ],
+   "random": [
+    3,
+    57,
+    18,
+    203
+   ],
+   "qpos_idx": 24,
+   "sha256": "ce3116496e2016eebac6f76e0d18906f8fdb97353b18864bb09eea4370cfac43",
+   "rgb": [
+    "0d464ad86f585f6f6e69213a67298c67e706b075303f685287d4fcf801188dfd",
+    "3c7af59f024b380e6f1136a7c141daaf2be42ac4ed5f36c3660906c8577b616e"
+   ]
+  },
+  {
+   "name": "pair4_02",
+   "task": 4,
+   "seed": 204315323,
+   "language": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+   "bddl": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate.bddl",
+   "bddl_sha": "0c6749b920bff1e1efe47ffb0e0b801a3e6959a650e710f376dd2b812c74e865",
+   "drift": 0.0,
+   "objects": [
+    "porcelain_mug_1_main",
+    "white_yellow_mug_1_main"
+   ],
+   "ids": [
+    21,
+    23
+   ],
+   "instructions": [
+    "pick up the white mug",
+    "pick up the yellow mug"
+   ],
+   "shift": 0.12,
+   "choice": 0,
+   "xy": [
+    [
+     120.15997229916897,
+     171.92313019390582
+    ],
+    [
+     120.02334062727935,
+     131.23924142961343
+    ]
+   ],
+   "table": 3,
+   "base": [
+    [
+     140,
+     156
+    ],
+    [
+     133,
+     149
+    ]
+   ],
+   "target": [
+    140,
+    156,
+    137,
+    153
+   ],
+   "background": [
+    188,
+    92,
+    66,
+    242
+   ],
+   "random": [
+    249,
+    69,
+    93,
+    199
+   ],
+   "qpos_idx": 10,
+   "sha256": "67363b56bd500f8718e3f359c679ea5d8fd7e85f4805c508ce3acfeb8dad9653",
+   "rgb": [
+    "7705e8b4274586a643b68a8bdd244ca754b3d257efaed603cfe1c827c6f980a4",
+    "2085a118205ec30c0d7ee7ec1928cdfd3ab01519a62e3bad46165e22b6927f80"
+   ]
+  },
+  {
+   "name": "pair4_03",
+   "task": 4,
+   "seed": 1779068940,
+   "language": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+   "bddl": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate.bddl",
+   "bddl_sha": "0c6749b920bff1e1efe47ffb0e0b801a3e6959a650e710f376dd2b812c74e865",
+   "drift": 0.0,
+   "objects": [
+    "porcelain_mug_1_main",
+    "white_yellow_mug_1_main"
+   ],
+   "ids": [
+    21,
+    23
+   ],
+   "instructions": [
+    "pick up the white mug",
+    "pick up the yellow mug"
+   ],
+   "shift": -0.12,
+   "choice": 1,
+   "xy": [
+    [
+     128.95128373930217,
+     74.8828176431863
+    ],
+    [
+     129.6445066480056,
+     118.55283414975507
+    ]
+   ],
+   "table": 3,
+   "base": [
+    [
+     123,
+     139
+    ],
+    [
+     133,
+     149
+    ]
+   ],
+   "target": [
+    133,
+    149,
+    152,
+    168
+   ],
+   "background": [
+    206,
+    188,
+    180,
+    197
+   ],
+   "random": [
+    254,
+    192,
+    8,
+    95
+   ],
+   "qpos_idx": 24,
+   "sha256": "350ea3f026f97effcc64ae965b42780b95720eb2737c1e04459e7aeb6ee7f294",
+   "rgb": [
+    "89e146d9da72327cceb0915e5b1ab46bf9fb9c0f8c61501dfe9a8061e5a648dd",
+    "2d23e03f69e7c9a4668925f7f46eee916db8ae70c24818d29667906d559cb6aa"
+   ]
+  },
+  {
+   "name": "pair4_04",
+   "task": 4,
+   "seed": 1752254276,
+   "language": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+   "bddl": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate.bddl",
+   "bddl_sha": "0c6749b920bff1e1efe47ffb0e0b801a3e6959a650e710f376dd2b812c74e865",
+   "drift": 0.0,
+   "objects": [
+    "porcelain_mug_1_main",
+    "white_yellow_mug_1_main"
+   ],
+   "ids": [
+    21,
+    23
+   ],
+   "instructions": [
+    "pick up the white mug",
+    "pick up the yellow mug"
+   ],
+   "shift": -0.12,
+   "choice": 0,
+   "xy": [
+    [
+     120.11875,
+     173.19305555555556
+    ],
+    [
+     120.72348141432457,
+     210.07524932003628
+    ]
+   ],
+   "table": 3,
+   "base": [
+    [
+     140,
+     156
+    ],
+    [
+     133,
+     149
+    ]
+   ],
+   "target": [
+    140,
+    156,
+    143,
+    159
+   ],
+   "background": [
+    146,
+    189,
+    98,
+    78
+   ],
+   "random": [
+    57,
+    183,
+    15,
+    228
+   ],
+   "qpos_idx": 10,
+   "sha256": "51899ebd3d2430c8e98daa99f36437bf305a53344e1a5c305ad9e6793ddf2b88",
+   "rgb": [
+    "3270b16bf936c0c3bea1a9288d6162de4024b54b94d31dc48bf310e40fc744ad",
+    "094e040608f35f14148fae250aa4cce9baf6efa8a3e5e5ca0fc5192b080401de"
+   ]
+  },
+  {
+   "name": "pair4_05",
+   "task": 4,
+   "seed": 1364016964,
+   "language": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+   "bddl": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate.bddl",
+   "bddl_sha": "0c6749b920bff1e1efe47ffb0e0b801a3e6959a650e710f376dd2b812c74e865",
+   "drift": 0.0,
+   "objects": [
+    "porcelain_mug_1_main",
+    "white_yellow_mug_1_main"
+   ],
+   "ids": [
+    21,
+    23
+   ],
+   "instructions": [
+    "pick up the white mug",
+    "pick up the yellow mug"
+   ],
+   "shift": -0.12,
+   "choice": 1,
+   "xy": [
+    [
+     128.12098930481284,
+     79.16510695187166
+    ],
+    [
+     128.6450488145049,
+     123.31799163179916
+    ]
+   ],
+   "table": 3,
+   "base": [
+    [
+     123,
+     139
+    ],
+    [
+     133,
+     149
+    ]
+   ],
+   "target": [
+    133,
+    149,
+    152,
+    137
+   ],
+   "background": [
+    192,
+    202,
+    218,
+    85
+   ],
+   "random": [
+    198,
+    44,
+    176,
+    241
+   ],
+   "qpos_idx": 24,
+   "sha256": "4f631b5ee3a6b30f30fcdb3648b9a1ac01b8b3590c723fc537363c7739f0ea2b",
+   "rgb": [
+    "2ca13eedb8121f4dbaeeb640381818ed704d3fc14d441a0cdd08eee698f4ac8f",
+    "e7af5c2985eb230dd69bca2ce7b6462ebdf5bed1f96b4f104458cd29a6d7cb44"
+   ]
+  },
+  {
+   "name": "pair4_06",
+   "task": 4,
+   "seed": 960476495,
+   "language": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+   "bddl": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate.bddl",
+   "bddl_sha": "0c6749b920bff1e1efe47ffb0e0b801a3e6959a650e710f376dd2b812c74e865",
+   "drift": 0.0,
+   "objects": [
+    "porcelain_mug_1_main",
+    "white_yellow_mug_1_main"
+   ],
+   "ids": [
+    21,
+    23
+   ],
+   "instructions": [
+    "pick up the white mug",
+    "pick up the yellow mug"
+   ],
+   "shift": 0.12,
+   "choice": 0,
+   "xy": [
+    [
+     120.99043062200957,
+     171.22282980177718
+    ],
+    [
+     120.92436363636364,
+     130.45527272727273
+    ]
+   ],
+   "table": 3,
+   "base": [
+    [
+     140,
+     156
+    ],
+    [
+     133,
+     149
+    ]
+   ],
+   "target": [
+    140,
+    156,
+    137,
+    153
+   ],
+   "background": [
+    162,
+    201,
+    195,
+    235
+   ],
+   "random": [
+    106,
+    134,
+    119,
+    117
+   ],
+   "qpos_idx": 10,
+   "sha256": "2189c14cd0439e11e0d986438f6dbe098d3957f4d07270b689ecb844e8ac3fe0",
+   "rgb": [
+    "797af1f5e1a6e699b8c8470e27679f15bf6817d1513c91adb387cd3b11617610",
+    "14d89761e8bf836e7cf023ada1c0549676f1ac4d837d4ce21dac783d45510ce4"
+   ]
+  },
+  {
+   "name": "pair4_07",
+   "task": 4,
+   "seed": 413907832,
+   "language": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+   "bddl": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate.bddl",
+   "bddl_sha": "0c6749b920bff1e1efe47ffb0e0b801a3e6959a650e710f376dd2b812c74e865",
+   "drift": 0.0,
+   "objects": [
+    "porcelain_mug_1_main",
+    "white_yellow_mug_1_main"
+   ],
+   "ids": [
+    21,
+    23
+   ],
+   "instructions": [
+    "pick up the white mug",
+    "pick up the yellow mug"
+   ],
+   "shift": -0.12,
+   "choice": 1,
+   "xy": [
+    [
+     129.91759319816873,
+     70.82014388489209
+    ],
+    [
+     130.59677419354838,
+     114.4312762973352
+    ]
+   ],
+   "table": 3,
+   "base": [
+    [
+     124,
+     140
+    ],
+    [
+     132,
+     148
+    ]
+   ],
+   "target": [
+    132,
+    148,
+    151,
+    152
+   ],
+   "background": [
+    126,
+    115,
+    199,
+    251
+   ],
+   "random": [
+    145,
+    172,
+    87,
+    60
+   ],
+   "qpos_idx": 24,
+   "sha256": "0f5100912e8996f1f88f3a7bdee835958a63a18da89a3ddce5d75b3b3a4a5e56",
+   "rgb": [
+    "abcb7708c91e95fac4f5840c31927ba6f827ce21c8e1c561ff70cd961a72bc85",
+    "00f50b61a8c277559c93bab73e447efa6842c749f30e577863ee8d048232d9e5"
+   ]
+  },
+  {
+   "name": "pair4_08",
+   "task": 4,
+   "seed": 1536378010,
+   "language": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+   "bddl": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate.bddl",
+   "bddl_sha": "0c6749b920bff1e1efe47ffb0e0b801a3e6959a650e710f376dd2b812c74e865",
+   "drift": 0.0,
+   "objects": [
+    "porcelain_mug_1_main",
+    "white_yellow_mug_1_main"
+   ],
+   "ids": [
+    21,
+    23
+   ],
+   "instructions": [
+    "pick up the white mug",
+    "pick up the yellow mug"
+   ],
+   "shift": 0.12,
+   "choice": 0,
+   "xy": [
+    [
+     117.10287769784172,
+     163.81654676258992
+    ],
+    [
+     117.21818181818182,
+     124.09486166007905
+    ]
+   ],
+   "table": 3,
+   "base": [
+    [
+     123,
+     139
+    ],
+    [
+     132,
+     148
+    ]
+   ],
+   "target": [
+    123,
+    139,
+    137,
+    121
+   ],
+   "background": [
+    85,
+    183,
+    204,
+    90
+   ],
+   "random": [
+    148,
+    65,
+    143,
+    247
+   ],
+   "qpos_idx": 10,
+   "sha256": "dfd502ed6e8d5b500098aaed96e018ec5ebb68b60b9adbc6869774a767ae7d55",
+   "rgb": [
+    "46cfe9cbbfd610e1b4008cb756716fd6abfcfe88afd9fd58d42d64d92fbc05b9",
+    "7f864bbeb30862388cc74805cd9d2aba0f21d0493a7416731453bca3f96dd625"
+   ]
+  },
+  {
+   "name": "pair4_09",
+   "task": 4,
+   "seed": 1142101740,
+   "language": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+   "bddl": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate.bddl",
+   "bddl_sha": "0c6749b920bff1e1efe47ffb0e0b801a3e6959a650e710f376dd2b812c74e865",
+   "drift": 0.0,
+   "objects": [
+    "porcelain_mug_1_main",
+    "white_yellow_mug_1_main"
+   ],
+   "ids": [
+    21,
+    23
+   ],
+   "instructions": [
+    "pick up the white mug",
+    "pick up the yellow mug"
+   ],
+   "shift": -0.12,
+   "choice": 1,
+   "xy": [
+    [
+     125.7318244170096,
+     70.0727023319616
+    ],
+    [
+     126.37159253945481,
+     113.10043041606886
+    ]
+   ],
+   "table": 3,
+   "base": [
+    [
+     123,
+     139
+    ],
+    [
+     132,
+     133
+    ]
+   ],
+   "target": [
+    132,
+    133,
+    151,
+    152
+   ],
+   "background": [
+    248,
+    201,
+    206,
+    231
+   ],
+   "random": [
+    194,
+    163,
+    70,
+    1
+   ],
+   "qpos_idx": 24,
+   "sha256": "5fb5db0854c5bab081fa7499f5edeae7de0812492c5a2dd88449a815daad942b",
+   "rgb": [
+    "8e5d138b85326a363cb8a13b4ff8265cc03637f455da3ecaa7d5915ad3e4f559",
+    "027a885000770ed448f9b4b7163e480877d1648fa52c75bb52d344fdd7650b8f"
+   ]
+  },
+  {
+   "name": "pair4_10",
+   "task": 4,
+   "seed": 1449056749,
+   "language": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+   "bddl": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate.bddl",
+   "bddl_sha": "0c6749b920bff1e1efe47ffb0e0b801a3e6959a650e710f376dd2b812c74e865",
+   "drift": 0.0,
+   "objects": [
+    "porcelain_mug_1_main",
+    "white_yellow_mug_1_main"
+   ],
+   "ids": [
+    21,
+    23
+   ],
+   "instructions": [
+    "pick up the white mug",
+    "pick up the yellow mug"
+   ],
+   "shift": 0.12,
+   "choice": 0,
+   "xy": [
+    [
+     117.66053748231965,
+     158.2927864214993
+    ],
+    [
+     118.07274119448698,
+     118.29402756508422
+    ]
+   ],
+   "table": 3,
+   "base": [
+    [
+     123,
+     139
+    ],
+    [
+     132,
+     133
+    ]
+   ],
+   "target": [
+    123,
+    139,
+    136,
+    152
+   ],
+   "background": [
+    235,
+    248,
+    239,
+    142
+   ],
+   "random": [
+    143,
+    161,
+    184,
+    19
+   ],
+   "qpos_idx": 10,
+   "sha256": "4980634d7bf4b33224513b3dfffcb68a850990801067e4a99755c756aa39b716",
+   "rgb": [
+    "f1f24533299f392d4ceb052a21c74ec05807cb20ef0b5fcfc9e4442af0be6186",
+    "b030f30137dcee5c017eb5f71602f7c89ea0931027390faa97372d1d357b7b9d"
+   ]
+  },
+  {
+   "name": "pair4_11",
+   "task": 4,
+   "seed": 2031668353,
+   "language": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+   "bddl": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate.bddl",
+   "bddl_sha": "0c6749b920bff1e1efe47ffb0e0b801a3e6959a650e710f376dd2b812c74e865",
+   "drift": 0.0,
+   "objects": [
+    "porcelain_mug_1_main",
+    "white_yellow_mug_1_main"
+   ],
+   "ids": [
+    21,
+    23
+   ],
+   "instructions": [
+    "pick up the white mug",
+    "pick up the yellow mug"
+   ],
+   "shift": -0.12,
+   "choice": 1,
+   "xy": [
+    [
+     126.38270777479893,
+     76.16823056300268
+    ],
+    [
+     126.99147121535181,
+     119.32835820895522
+    ]
+   ],
+   "table": 3,
+   "base": [
+    [
+     123,
+     124
+    ],
+    [
+     133,
+     149
+    ]
+   ],
+   "target": [
+    133,
+    149,
+    152,
+    136
+   ],
+   "background": [
+    238,
+    218,
+    207,
+    179
+   ],
+   "random": [
+    121,
+    140,
+    161,
+    50
+   ],
+   "qpos_idx": 24,
+   "sha256": "fcc62ddd4c30a991d32784e490a255df63c2a516107217b8cc7077e55ea71026",
+   "rgb": [
+    "4b8df593e8d8960d08376b39c23c1f55da57b0d6d4c7c391df0e378b8999b008",
+    "043bb15fd52ab177ad402a81a33e3206de37be3eabeed8bada2da3c62e1b9989"
+   ]
+  },
+  {
+   "name": "pair4_12",
+   "task": 4,
+   "seed": 1875233786,
+   "language": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+   "bddl": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate.bddl",
+   "bddl_sha": "0c6749b920bff1e1efe47ffb0e0b801a3e6959a650e710f376dd2b812c74e865",
+   "drift": 0.0,
+   "objects": [
+    "porcelain_mug_1_main",
+    "white_yellow_mug_1_main"
+   ],
+   "ids": [
+    21,
+    23
+   ],
+   "instructions": [
+    "pick up the white mug",
+    "pick up the yellow mug"
+   ],
+   "shift": -0.12,
+   "choice": 0,
+   "xy": [
+    [
+     112.53181818181818,
+     161.02348484848486
+    ],
+    [
+     112.44592592592592,
+     201.10518518518518
+    ]
+   ],
+   "table": 3,
+   "base": [
+    [
+     123,
+     139
+    ],
+    [
+     132,
+     148
+    ]
+   ],
+   "target": [
+    123,
+    139,
+    126,
+    142
+   ],
+   "background": [
+    247,
+    232,
+    250,
+    211
+   ],
+   "random": [
+    113,
+    3,
+    118,
+    215
+   ],
+   "qpos_idx": 10,
+   "sha256": "c70e1755d0db60b35e9ac49c74109490d8d5e1790d8dafae81e245f53277eec5",
+   "rgb": [
+    "71e3b0d1d3947c1f33d8c089955dd06239cc58f94e30a6c4100233015f177c97",
+    "dadb85cb80fdc23fac79cbfc1c1c0a96d408a7116a6be299140cae9e2b476f7e"
+   ]
+  },
+  {
+   "name": "pair4_13",
+   "task": 4,
+   "seed": 598710902,
+   "language": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+   "bddl": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate.bddl",
+   "bddl_sha": "0c6749b920bff1e1efe47ffb0e0b801a3e6959a650e710f376dd2b812c74e865",
+   "drift": 0.0,
+   "objects": [
+    "porcelain_mug_1_main",
+    "white_yellow_mug_1_main"
+   ],
+   "ids": [
+    21,
+    23
+   ],
+   "instructions": [
+    "pick up the white mug",
+    "pick up the yellow mug"
+   ],
+   "shift": -0.12,
+   "choice": 1,
+   "xy": [
+    [
+     126.49294828744124,
+     66.65077233042311
+    ],
+    [
+     126.98720682302772,
+     109.73276474769013
+    ]
+   ],
+   "table": 3,
+   "base": [
+    [
+     123,
+     139
+    ],
+    [
+     132,
+     148
+    ]
+   ],
+   "target": [
+    132,
+    148,
+    151,
+    135
+   ],
+   "background": [
+    195,
+    65,
+    230,
+    80
+   ],
+   "random": [
+    47,
+    139,
+    170,
+    159
+   ],
+   "qpos_idx": 24,
+   "sha256": "050f6868c09e74f7c41a3e4be7ac63ee2757efd706a20162aec06a4cfd7d288c",
+   "rgb": [
+    "2ace8baeb5fb89b91b1c2944425b3791e46bd429461cf001a1ee5cbd9361f531",
+    "57be6c032511f2978e4ed100d4fa23b18173f9dd1f8fa8e007bb2023c0d92d21"
+   ]
+  },
+  {
+   "name": "pair4_14",
+   "task": 4,
+   "seed": 399004588,
+   "language": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+   "bddl": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate.bddl",
+   "bddl_sha": "0c6749b920bff1e1efe47ffb0e0b801a3e6959a650e710f376dd2b812c74e865",
+   "drift": 0.0,
+   "objects": [
+    "porcelain_mug_1_main",
+    "white_yellow_mug_1_main"
+   ],
+   "ids": [
+    21,
+    23
+   ],
+   "instructions": [
+    "pick up the white mug",
+    "pick up the yellow mug"
+   ],
+   "shift": -0.12,
+   "choice": 0,
+   "xy": [
+    [
+     116.46859562455893,
+     170.27664079040227
+    ],
+    [
+     117.03173311635476,
+     208.40683482506103
+    ]
+   ],
+   "table": 3,
+   "base": [
+    [
+     124,
+     140
+    ],
+    [
+     132,
+     148
+    ]
+   ],
+   "target": [
+    124,
+    140,
+    127,
+    142
+   ],
+   "background": [
+    223,
+    215,
+    193,
+    242
+   ],
+   "random": [
+    23,
+    17,
+    11,
+    122
+   ],
+   "qpos_idx": 10,
+   "sha256": "d2a786cbd71a56ba68a1dd32927b06e1221c7c4268ea11d452d23e9fed7839fe",
+   "rgb": [
+    "0c255ee6ed1662a892dd7158c5ab5dbfefd3c7d33528634231741e089efc8596",
+    "4b044e9bca2d0799385ba53c9ab3a24ec186ffbb15c39af4cf437096fb5e65b0"
+   ]
+  },
+  {
+   "name": "pair4_15",
+   "task": 4,
+   "seed": 109454854,
+   "language": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+   "bddl": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate.bddl",
+   "bddl_sha": "0c6749b920bff1e1efe47ffb0e0b801a3e6959a650e710f376dd2b812c74e865",
+   "drift": 0.0,
+   "objects": [
+    "porcelain_mug_1_main",
+    "white_yellow_mug_1_main"
+   ],
+   "ids": [
+    21,
+    23
+   ],
+   "instructions": [
+    "pick up the white mug",
+    "pick up the yellow mug"
+   ],
+   "shift": -0.12,
+   "choice": 1,
+   "xy": [
+    [
+     122.15231316725979,
+     65.37651245551602
+    ],
+    [
+     122.66385911179174,
+     106.93338437978561
+    ]
+   ],
+   "table": 3,
+   "base": [
+    [
+     123,
+     139
+    ],
+    [
+     132,
+     148
+    ]
+   ],
+   "target": [
+    132,
+    148,
+    151,
+    135
+   ],
+   "background": [
+    209,
+    193,
+    208,
+    100
+   ],
+   "random": [
+    211,
+    212,
+    153,
+    33
+   ],
+   "qpos_idx": 24,
+   "sha256": "89c8d88f935581e4de0eb53fcb1f13fd819635ff3aa33e57c6bd50a132660508",
+   "rgb": [
+    "cb0e276faa057edfe874b2094eee333d9af509063a21373b96093fd1d30dfb9a",
+    "89b42fb72d999854430683a598f48f1ed7b5b4e8f90df06e2d4e3a5b7a6df106"
+   ]
+  },
+  {
+   "name": "pair7_00",
+   "task": 7,
+   "seed": 134472249,
+   "language": "put both the alphabet soup and the cream cheese box in the basket",
+   "bddl": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket.bddl",
+   "bddl_sha": "e27ab37f512fe42e35771d6130f531e6a9656929e7b4c60b348b81360cf5675d",
+   "drift": 0.0,
+   "objects": [
+    "tomato_sauce_1_main",
+    "cream_cheese_1_main"
+   ],
+   "ids": [
+    23,
+    22
+   ],
+   "instructions": [
+    "pick up the tomato sauce",
+    "pick up the cream cheese"
+   ],
+   "shift": 0.16,
+   "choice": 0,
+   "xy": [
+    [
+     174.47408666100256,
+     194.6644010195412
+    ],
+    [
+     174.40231935771632,
+     127.13291703835861
+    ]
+   ],
+   "table": 3,
+   "base": [
+    [
+     205,
+     206
+    ],
+    [
+     150,
+     134
+    ]
+   ],
+   "target": [
+    205,
+    206,
+    201,
+    185
+   ],
+   "background": [
+    255,
+    219,
+    239,
+    208
+   ],
+   "random": [
+    100,
+    24,
+    121,
+    57
+   ],
+   "qpos_idx": 24,
+   "sha256": "7bba1ec321153991c4a7f2f56e5dc48790ce01543d716f68e6ec3a5817631020",
+   "rgb": [
+    "4c9e6185a7f763aa35764746126d860dbc8849661ecf1a81f8f4b388b74d2d25",
+    "5a5440858c29dfd7426657c78b45e40e46e21bbf58b380a9e79d37f49f956c85"
+   ]
+  },
+  {
+   "name": "pair7_01",
+   "task": 7,
+   "seed": 705198914,
+   "language": "put both the alphabet soup and the cream cheese box in the basket",
+   "bddl": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket.bddl",
+   "bddl_sha": "e27ab37f512fe42e35771d6130f531e6a9656929e7b4c60b348b81360cf5675d",
+   "drift": 0.0,
+   "objects": [
+    "tomato_sauce_1_main",
+    "cream_cheese_1_main"
+   ],
+   "ids": [
+    23,
+    22
+   ],
+   "instructions": [
+    "pick up the tomato sauce",
+    "pick up the cream cheese"
+   ],
+   "shift": 0.12,
+   "choice": 1,
+   "xy": [
+    [
+     121.64285714285714,
+     92.71008403361344
+    ],
+    [
+     121.47222222222223,
+     55.71825396825397
+    ]
+   ],
+   "table": 3,
+   "base": [
+    [
+     190,
+     206
+    ],
+    [
+     134,
+     150
+    ]
+   ],
+   "target": [
+    134,
+    150,
+    132,
+    131
+   ],
+   "background": [
+    81,
+    105,
+    141,
+    83
+   ],
+   "random": [
+    233,
+    35,
+    169,
+    112
+   ],
+   "qpos_idx": 17,
+   "sha256": "ffc4ac243d2cfae9bffcf3e27e8a51c23ce03dd27f5cb63b5344ce11e950371c",
+   "rgb": [
+    "9cfe6abc11ad5433d385a0d48319a5bba69b20729c5a0147d56272945b53c127",
+    "7716ca2ab54dbbc10de0bd0e16d6ef4ff7455d1e8e68f12f3ebd7656ee55f32c"
+   ]
+  },
+  {
+   "name": "pair7_02",
+   "task": 7,
+   "seed": 1221650080,
+   "language": "put both the alphabet soup and the cream cheese box in the basket",
+   "bddl": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket.bddl",
+   "bddl_sha": "e27ab37f512fe42e35771d6130f531e6a9656929e7b4c60b348b81360cf5675d",
+   "drift": 0.0,
+   "objects": [
+    "tomato_sauce_1_main",
+    "cream_cheese_1_main"
+   ],
+   "ids": [
+    23,
+    22
+   ],
+   "instructions": [
+    "pick up the tomato sauce",
+    "pick up the cream cheese"
+   ],
+   "shift": 0.22,
+   "choice": 0,
+   "xy": [
+    [
+     172.4199655765921,
+     205.61790017211703
+    ],
+    [
+     172.35384615384615,
+     113.30045248868778
+    ]
+   ],
+   "table": 3,
+   "base": [
+    [
+     190,
+     206
+    ],
+    [
+     134,
+     150
+    ]
+   ],
+   "target": [
+    190,
+    206,
+    200,
+    184
+   ],
+   "background": [
+    230,
+    96,
+    248,
+    228
+   ],
+   "random": [
+    47,
+    52,
+    232,
+    214
+   ],
+   "qpos_idx": 24,
+   "sha256": "799457a97374b6ba3f64cee944e5830fe6e13c8b8e1d79d64d03020efd8b93f4",
+   "rgb": [
+    "f9b5518e792a57619e6e13e23ca3fd8ea4ea10734549de4bd5dce00719a6d355",
+    "fdc0d679f57ec99bb9a5e2d603e5c702d53df3bba08b0f547b0194df2ddd52bb"
+   ]
+  },
+  {
+   "name": "pair7_03",
+   "task": 7,
+   "seed": 1302521485,
+   "language": "put both the alphabet soup and the cream cheese box in the basket",
+   "bddl": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket.bddl",
+   "bddl_sha": "e27ab37f512fe42e35771d6130f531e6a9656929e7b4c60b348b81360cf5675d",
+   "drift": 0.0,
+   "objects": [
+    "tomato_sauce_1_main",
+    "cream_cheese_1_main"
+   ],
+   "ids": [
+    23,
+    22
+   ],
+   "instructions": [
+    "pick up the tomato sauce",
+    "pick up the cream cheese"
+   ],
+   "shift": 0.12,
+   "choice": 1,
+   "xy": [
+    [
+     122.9163179916318,
+     90.26359832635983
+    ],
+    [
+     122.1822429906542,
+     54.16355140186916
+    ]
+   ],
+   "table": 3,
+   "base": [
+    [
+     189,
+     205
+    ],
+    [
+     134,
+     150
+    ]
+   ],
+   "target": [
+    134,
+    150,
+    131,
+    132
+   ],
+   "background": [
+    175,
+    153,
+    94,
+    231
+   ],
+   "random": [
+    61,
+    73,
+    68,
+    51
+   ],
+   "qpos_idx": 17,
+   "sha256": "7bdfd0f0620113a36f90a0b354e91b7ea75a4accd1c7846a588963cfa4d6e492",
+   "rgb": [
+    "0fa96d8d412a59acd8d1c4933a30292382af1370e62c417cbc52c6c4c95cfc3d",
+    "b72b5235a77ba38b0e08e75041b014ef066c9166ba3223299e8b40c0e118e103"
+   ]
+  },
+  {
+   "name": "pair7_04",
+   "task": 7,
+   "seed": 981119271,
+   "language": "put both the alphabet soup and the cream cheese box in the basket",
+   "bddl": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket.bddl",
+   "bddl_sha": "e27ab37f512fe42e35771d6130f531e6a9656929e7b4c60b348b81360cf5675d",
+   "drift": 0.0,
+   "objects": [
+    "tomato_sauce_1_main",
+    "cream_cheese_1_main"
+   ],
+   "ids": [
+    23,
+    22
+   ],
+   "instructions": [
+    "pick up the tomato sauce",
+    "pick up the cream cheese"
+   ],
+   "shift": 0.2,
+   "choice": 0,
+   "xy": [
+    [
+     167.07319304666058,
+     199.0576395242452
+    ],
+    [
+     166.90319457889643,
+     116.93804453049371
+    ]
+   ],
+   "table": 3,
+   "base": [
+    [
+     190,
+     206
+    ],
+    [
+     134,
+     135
+    ]
+   ],
+   "target": [
+    190,
+    206,
+    184,
+    200
+   ],
+   "background": [
+    220,
+    82,
+    253,
+    65
+   ],
+   "random": [
+    27,
+    164,
+    198,
+    250
+   ],
+   "qpos_idx": 24,
+   "sha256": "07a806149e6e77850debeb7985effac3aafada6d61ccd29b9cafb10c7e28276e",
+   "rgb": [
+    "26f27c36af8eec8f0fbe6868ca949f9ee36df69ffdddb13ae41d4061d2fd2f92",
+    "135a585d60657f8ef49e986a47cb4b9958c5dac524b5315fd26779720742696a"
+   ]
+  },
+  {
+   "name": "pair7_05",
+   "task": 7,
+   "seed": 960276302,
+   "language": "put both the alphabet soup and the cream cheese box in the basket",
+   "bddl": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket.bddl",
+   "bddl_sha": "e27ab37f512fe42e35771d6130f531e6a9656929e7b4c60b348b81360cf5675d",
+   "drift": 0.0,
+   "objects": [
+    "tomato_sauce_1_main",
+    "cream_cheese_1_main"
+   ],
+   "ids": [
+    23,
+    22
+   ],
+   "instructions": [
+    "pick up the tomato sauce",
+    "pick up the cream cheese"
+   ],
+   "shift": 0.12,
+   "choice": 1,
+   "xy": [
+    [
+     127.62773722627738,
+     89.28467153284672
+    ],
+    [
+     127.02904564315352,
+     52.572614107883815
+    ]
+   ],
+   "table": 3,
+   "base": [
+    [
+     206,
+     221
+    ],
+    [
+     150,
+     134
+    ]
+   ],
+   "target": [
+    150,
+    134,
+    147,
+    131
+   ],
+   "background": [
+    231,
+    84,
+    117,
+    159
+   ],
+   "random": [
+    82,
+    114,
+    35,
+    72
+   ],
+   "qpos_idx": 17,
+   "sha256": "2f13c849a4d6df28fe752277e48a13532e03fdc163467b3a8a8205f646456db2",
+   "rgb": [
+    "8db5219ac09ddc95e89cb68957f9c925a408866ab4a35db4f891aa1ef59c676f",
+    "6fb72f6fee5c1da91dcd02a0d70309380cdedcc3b92f0d75b8ce198473f7b122"
+   ]
+  },
+  {
+   "name": "pair7_06",
+   "task": 7,
+   "seed": 370788791,
+   "language": "put both the alphabet soup and the cream cheese box in the basket",
+   "bddl": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket.bddl",
+   "bddl_sha": "e27ab37f512fe42e35771d6130f531e6a9656929e7b4c60b348b81360cf5675d",
+   "drift": 0.0,
+   "objects": [
+    "tomato_sauce_1_main",
+    "cream_cheese_1_main"
+   ],
+   "ids": [
+    23,
+    22
+   ],
+   "instructions": [
+    "pick up the tomato sauce",
+    "pick up the cream cheese"
+   ],
+   "shift": 0.22,
+   "choice": 0,
+   "xy": [
+    [
+     167.82792792792793,
+     203.40540540540542
+    ],
+    [
+     167.84500466853407,
+     112.81792717086834
+    ]
+   ],
+   "table": 3,
+   "base": [
+    [
+     190,
+     206
+    ],
+    [
+     134,
+     150
+    ]
+   ],
+   "target": [
+    190,
+    206,
+    184,
+    200
+   ],
+   "background": [
+    132,
+    148,
+    76,
+    211
+   ],
+   "random": [
+    229,
+    37,
+    138,
+    162
+   ],
+   "qpos_idx": 24,
+   "sha256": "a16fdd5b9804725338b0a2f5e396ef313233f5ff401eecf19a40af5419523956",
+   "rgb": [
+    "622e7c3e73f0af0b4d6b92e4ea8b624605170f80762aca7fd7a7dfda4d4a6c5d",
+    "bc2d97c90b9267c426871e797cac089e15ff9ee9e7111d90e60ec6780226854f"
+   ]
+  },
+  {
+   "name": "pair7_07",
+   "task": 7,
+   "seed": 825679818,
+   "language": "put both the alphabet soup and the cream cheese box in the basket",
+   "bddl": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket.bddl",
+   "bddl_sha": "e27ab37f512fe42e35771d6130f531e6a9656929e7b4c60b348b81360cf5675d",
+   "drift": 0.0,
+   "objects": [
+    "tomato_sauce_1_main",
+    "cream_cheese_1_main"
+   ],
+   "ids": [
+    23,
+    22
+   ],
+   "instructions": [
+    "pick up the tomato sauce",
+    "pick up the cream cheese"
+   ],
+   "shift": 0.12,
+   "choice": 1,
+   "xy": [
+    [
+     120.67622950819673,
+     86.25409836065573
+    ],
+    [
+     119.4076923076923,
+     53.01538461538462
+    ]
+   ],
+   "table": 3,
+   "base": [
+    [
+     206,
+     222
+    ],
+    [
+     134,
+     133
+    ]
+   ],
+   "target": [
+    134,
+    133,
+    131,
+    132
+   ],
+   "background": [
+    121,
+    185,
+    216,
+    166
+   ],
+   "random": [
+    167,
+    13,
+    195,
+    243
+   ],
+   "qpos_idx": 17,
+   "sha256": "d08a75d7f6f91de1d954c8fd3b50c71d93d5e0f62ab32daf7f04a434861a4b16",
+   "rgb": [
+    "9f5dfddbae93f3a59613a495b89b27fbbef096c2de8696de46396c92a3539f25",
+    "d6a244af97175b6e8a7e6d1603bb9270c4b9e0bfb6e9b7d66c743acfec416411"
+   ]
+  },
+  {
+   "name": "pair7_08",
+   "task": 7,
+   "seed": 218351939,
+   "language": "put both the alphabet soup and the cream cheese box in the basket",
+   "bddl": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket.bddl",
+   "bddl_sha": "e27ab37f512fe42e35771d6130f531e6a9656929e7b4c60b348b81360cf5675d",
+   "drift": 0.0,
+   "objects": [
+    "tomato_sauce_1_main",
+    "cream_cheese_1_main"
+   ],
+   "ids": [
+    23,
+    22
+   ],
+   "instructions": [
+    "pick up the tomato sauce",
+    "pick up the cream cheese"
+   ],
+   "shift": -0.1,
+   "choice": 0,
+   "xy": [
+    [
+     170.04245709123757,
+     189.5736224028907
+    ],
+    [
+     172.6679389312977,
+     219.66030534351145
+    ]
+   ],
+   "table": 3,
+   "base": [
+    [
+     189,
+     205
+    ],
+    [
+     134,
+     135
+    ]
+   ],
+   "target": [
+    189,
+    205,
+    207,
+    191
+   ],
+   "background": [
+    197,
+    209,
+    253,
+    180
+   ],
+   "random": [
+    226,
+    230,
+    19,
+    141
+   ],
+   "qpos_idx": 24,
+   "sha256": "464fb98e87c42996732992b0c9e10b485875519ee9cec10de7211fee55a4e9f0",
+   "rgb": [
+    "c930bb6c88d6adae0d9cc0a65b23dc88f9be04772ba49a343d8a5a6ea65129a3",
+    "c6e571198585a5b9eda29e048b5c94c54b438230400d47096c9b7d84c40f9d6a"
+   ]
+  },
+  {
+   "name": "pair7_09",
+   "task": 7,
+   "seed": 1855706043,
+   "language": "put both the alphabet soup and the cream cheese box in the basket",
+   "bddl": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket.bddl",
+   "bddl_sha": "e27ab37f512fe42e35771d6130f531e6a9656929e7b4c60b348b81360cf5675d",
+   "drift": 0.0,
+   "objects": [
+    "tomato_sauce_1_main",
+    "cream_cheese_1_main"
+   ],
+   "ids": [
+    23,
+    22
+   ],
+   "instructions": [
+    "pick up the tomato sauce",
+    "pick up the cream cheese"
+   ],
+   "shift": 0.12,
+   "choice": 1,
+   "xy": [
+    [
+     123.50833333333334,
+     98.32916666666667
+    ],
+    [
+     123.54651162790698,
+     60.60077519379845
+    ]
+   ],
+   "table": 3,
+   "base": [
+    [
+     205,
+     206
+    ],
+    [
+     135,
+     134
+    ]
+   ],
+   "target": [
+    135,
+    134,
+    132,
+    148
+   ],
+   "background": [
+    81,
+    96,
+    76,
+    78
+   ],
+   "random": [
+    73,
+    216,
+    218,
+    102
+   ],
+   "qpos_idx": 17,
+   "sha256": "44d8fc39a6e596475583acd8496e3ec944c5162680f18fa53db01015bb42db3a",
+   "rgb": [
+    "7602bd9ba8059ed86eee3dccf3f72c6b1a367b5f3899e30c8cce2915a432eea5",
+    "d066821bbbcc3e2f99b159e4ae25035496ab07ddbe99c27eb93ea606b0d40c51"
+   ]
+  },
+  {
+   "name": "pair7_10",
+   "task": 7,
+   "seed": 244941504,
+   "language": "put both the alphabet soup and the cream cheese box in the basket",
+   "bddl": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket.bddl",
+   "bddl_sha": "e27ab37f512fe42e35771d6130f531e6a9656929e7b4c60b348b81360cf5675d",
+   "drift": 1.1102230246251565e-16,
+   "objects": [
+    "tomato_sauce_1_main",
+    "cream_cheese_1_main"
+   ],
+   "ids": [
+    23,
+    22
+   ],
+   "instructions": [
+    "pick up the tomato sauce",
+    "pick up the cream cheese"
+   ],
+   "shift": -0.09,
+   "choice": 0,
+   "xy": [
+    [
+     174.6769230769231,
+     196.58632478632478
+    ],
+    [
+     179.53333333333333,
+     220.8962962962963
+    ]
+   ],
+   "table": 3,
+   "base": [
+    [
+     206,
+     205
+    ],
+    [
+     135,
+     134
+    ]
+   ],
+   "target": [
+    206,
+    205,
+    207,
+    223
+   ],
+   "background": [
+    127,
+    255,
+    215,
+    111
+   ],
+   "random": [
+    60,
+    220,
+    2,
+    232
+   ],
+   "qpos_idx": 24,
+   "sha256": "7280a5068ae7cabbe9a946cecd3bfdc4991de52724673f697b4e270596ac9a0a",
+   "rgb": [
+    "8689ea8f6035f7363166d355a090de32df609f6e0271cceef0341dcd809e7db6",
+    "f527bb3b004de8f3ac296c14b6c63e4ed4ce3a523e43514948450d8f3248b57b"
+   ]
+  },
+  {
+   "name": "pair7_11",
+   "task": 7,
+   "seed": 1969561152,
+   "language": "put both the alphabet soup and the cream cheese box in the basket",
+   "bddl": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket.bddl",
+   "bddl_sha": "e27ab37f512fe42e35771d6130f531e6a9656929e7b4c60b348b81360cf5675d",
+   "drift": 1.1102230246251565e-16,
+   "objects": [
+    "tomato_sauce_1_main",
+    "cream_cheese_1_main"
+   ],
+   "ids": [
+    23,
+    22
+   ],
+   "instructions": [
+    "pick up the tomato sauce",
+    "pick up the cream cheese"
+   ],
+   "shift": 0.12,
+   "choice": 1,
+   "xy": [
+    [
+     121.48101265822785,
+     98.41772151898734
+    ],
+    [
+     121.58267716535433,
+     61.031496062992126
+    ]
+   ],
+   "table": 3,
+   "base": [
+    [
+     206,
+     222
+    ],
+    [
+     135,
+     134
+    ]
+   ],
+   "target": [
+    135,
+    134,
+    132,
+    148
+   ],
+   "background": [
+    246,
+    159,
+    143,
+    68
+   ],
+   "random": [
+    157,
+    101,
+    234,
+    140
+   ],
+   "qpos_idx": 17,
+   "sha256": "096f025d018d86e32fcac527566128f23782a8cb378cc20e33ab63ddaa63006b",
+   "rgb": [
+    "3357ff7dba8c57ad84677c9bffdb090e4258ff6dceb6d6634aad503053519f1f",
+    "b2dfc1704ecae3201de0621f778f3e5dfd37bb69fbf7ede227f253144e0b07dc"
+   ]
+  },
+  {
+   "name": "pair7_12",
+   "task": 7,
+   "seed": 1614835171,
+   "language": "put both the alphabet soup and the cream cheese box in the basket",
+   "bddl": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket.bddl",
+   "bddl_sha": "e27ab37f512fe42e35771d6130f531e6a9656929e7b4c60b348b81360cf5675d",
+   "drift": 0.0,
+   "objects": [
+    "tomato_sauce_1_main",
+    "cream_cheese_1_main"
+   ],
+   "ids": [
+    23,
+    22
+   ],
+   "instructions": [
+    "pick up the tomato sauce",
+    "pick up the cream cheese"
+   ],
+   "shift": 0.22,
+   "choice": 0,
+   "xy": [
+    [
+     166.88065099457503,
+     203.0759493670886
+    ],
+    [
+     166.88504672897196,
+     112.79158878504673
+    ]
+   ],
+   "table": 3,
+   "base": [
+    [
+     190,
+     206
+    ],
+    [
+     134,
+     150
+    ]
+   ],
+   "target": [
+    190,
+    206,
+    184,
+    200
+   ],
+   "background": [
+    226,
+    209,
+    249,
+    102
+   ],
+   "random": [
+    179,
+    176,
+    20,
+    22
+   ],
+   "qpos_idx": 24,
+   "sha256": "c2b5cf66e24cfe633aa96988af2e2b985ac5858fd955308e9a5016142dd90b4a",
+   "rgb": [
+    "c0017321459ba65371be52c3d6822101deb7a2c43150824db74b369db1f2128b",
+    "1549b0895b8260f66ce8aab0c2ee3870e5248b132ce7d5f60c60c3e20598ebf2"
+   ]
+  },
+  {
+   "name": "pair7_13",
+   "task": 7,
+   "seed": 999418025,
+   "language": "put both the alphabet soup and the cream cheese box in the basket",
+   "bddl": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket.bddl",
+   "bddl_sha": "e27ab37f512fe42e35771d6130f531e6a9656929e7b4c60b348b81360cf5675d",
+   "drift": 0.0,
+   "objects": [
+    "tomato_sauce_1_main",
+    "cream_cheese_1_main"
+   ],
+   "ids": [
+    23,
+    22
+   ],
+   "instructions": [
+    "pick up the tomato sauce",
+    "pick up the cream cheese"
+   ],
+   "shift": 0.12,
+   "choice": 1,
+   "xy": [
+    [
+     125.4734693877551,
+     97.34693877551021
+    ],
+    [
+     125.56923076923077,
+     59.14230769230769
+    ]
+   ],
+   "table": 3,
+   "base": [
+    [
+     190,
+     206
+    ],
+    [
+     150,
+     135
+    ]
+   ],
+   "target": [
+    150,
+    135,
+    132,
+    148
+   ],
+   "background": [
+    108,
+    181,
+    225,
+    212
+   ],
+   "random": [
+    205,
+    93,
+    103,
+    95
+   ],
+   "qpos_idx": 17,
+   "sha256": "cbb57f42da534df9bbf0e66f7377e63cd0cc75c6f62db47dc6ddd2a6ad66249d",
+   "rgb": [
+    "d06b11d516c5053424e7a7ada6e5727504c86c11d6d4fde4a8c165a6036c539e",
+    "804a1b5405a0e1a96212923fefc8faf655212a514b3b66b36045b97168b30b74"
+   ]
+  },
+  {
+   "name": "pair7_14",
+   "task": 7,
+   "seed": 48061641,
+   "language": "put both the alphabet soup and the cream cheese box in the basket",
+   "bddl": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket.bddl",
+   "bddl_sha": "e27ab37f512fe42e35771d6130f531e6a9656929e7b4c60b348b81360cf5675d",
+   "drift": 0.0,
+   "objects": [
+    "tomato_sauce_1_main",
+    "cream_cheese_1_main"
+   ],
+   "ids": [
+    23,
+    22
+   ],
+   "instructions": [
+    "pick up the tomato sauce",
+    "pick up the cream cheese"
+   ],
+   "shift": -0.1,
+   "choice": 0,
+   "xy": [
+    [
+     168.59724770642202,
+     189.648623853211
+    ],
+    [
+     171.45353159851302,
+     219.63940520446096
+    ]
+   ],
+   "table": 3,
+   "base": [
+    [
+     189,
+     205
+    ],
+    [
+     135,
+     151
+    ]
+   ],
+   "target": [
+    189,
+    205,
+    207,
+    191
+   ],
+   "background": [
+    78,
+    164,
+    159,
+    98
+   ],
+   "random": [
+    183,
+    18,
+    241,
+    7
+   ],
+   "qpos_idx": 24,
+   "sha256": "1c4e84f24445c8672b63bd8b45e2d8e348a617158a855d38b77b1729f480b879",
+   "rgb": [
+    "c1ba8ee58ddfc97da919b7c1149d7edf0ec863b74f40c86c161818afa2caee6e",
+    "8b8c2635f296c1f50e082c7bb80ac53c58efc78205b167a06451daff9998c538"
+   ]
+  },
+  {
+   "name": "pair7_15",
+   "task": 7,
+   "seed": 734563985,
+   "language": "put both the alphabet soup and the cream cheese box in the basket",
+   "bddl": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket.bddl",
+   "bddl_sha": "e27ab37f512fe42e35771d6130f531e6a9656929e7b4c60b348b81360cf5675d",
+   "drift": 0.0,
+   "objects": [
+    "tomato_sauce_1_main",
+    "cream_cheese_1_main"
+   ],
+   "ids": [
+    23,
+    22
+   ],
+   "instructions": [
+    "pick up the tomato sauce",
+    "pick up the cream cheese"
+   ],
+   "shift": 0.12,
+   "choice": 1,
+   "xy": [
+    [
+     121.18807339449542,
+     99.07339449541284
+    ],
+    [
+     121.22222222222223,
+     61.863247863247864
+    ]
+   ],
+   "table": 3,
+   "base": [
+    [
+     189,
+     205
+    ],
+    [
+     135,
+     134
+    ]
+   ],
+   "target": [
+    135,
+    134,
+    132,
+    148
+   ],
+   "background": [
+    196,
+    157,
+    236,
+    82
+   ],
+   "random": [
+    178,
+    122,
+    143,
+    27
+   ],
+   "qpos_idx": 17,
+   "sha256": "af925d4ca987cccce3489d16a89bce9a4085928a155152b36500481e343c0336",
+   "rgb": [
+    "c7205ca1ccd0142b600d5905e4cb510f438dc1074d6913a441801cb2fb25ee04",
+    "b2042d0fc4121fd3fc1dbce98515b1b766beb1a0e599fcf6b7ac83f0d5c7a846"
+   ]
+  }
+ ],
+ "reject": [
+  [
+   1,
+   924309971,
+   "no_valid_destination"
+  ],
+  [
+   1,
+   470533282,
+   "no_valid_destination"
+  ],
+  [
+   1,
+   144395469,
+   "no_valid_destination"
+  ],
+  [
+   1,
+   1138527999,
+   "no_valid_destination"
+  ],
+  [
+   1,
+   2125076608,
+   "no_valid_destination"
+  ]
+ ]
+}

@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="UTF-8"><title>同一只杯子，换个说法还能拿对吗？</title>
+<style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box}body{margin:0;background:#ecf1f4;color:#192f42;font:14.1px/1.62 "PingFang SC","Hiragino Sans GB",sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{position:relative;background:white;width:210mm;height:296.8mm;padding:14mm 16mm 15mm;break-after:page;margin:0 auto}
+.page:last-child{break-after:auto}header,footer{display:flex;align-items:center;justify-content:space-between;color:#456375;font:bold 11px/1.45 Arial,sans-serif;letter-spacing:1.38px}
+header{border-top:4px solid #0c7e75;padding:12px 0 22px}footer{border-top:1px solid #b4c8cb;padding-top:10px;position:absolute;bottom:10mm;left:16mm;right:16mm;font-size:10px;letter-spacing:1.05px}
+h1,h2,h3,p,figure{margin:0}h1,h2,h3,b,strong{font-weight:650;color:#112c42}h1{font-size:35px;line-height:1.36;letter-spacing:-1px}h2{font-size:26px;line-height:1.4;letter-spacing:-.6px;margin-bottom:10px}h3{font-size:16px;line-height:1.42;margin:20px 0 7px}
+p+p{margin-top:8px}.lead{font-size:16px;line-height:1.62;color:#354f5e}.eng{font:italic 16.2px/1.4 Georgia,serif;color:#08756c;margin:7px 0 20px}
+.green,a{color:#006f68}a{text-decoration:underline;text-underline-offset:2px}small,.note,figcaption{display:block;font-size:12.3px;color:#496472;line-height:1.55}figcaption{margin-top:7px}table{width:100%;border-collapse:collapse;margin:10px 0;font-size:13.25px;line-height:1.54}
+td,th{padding:8px 10px;text-align:left;vertical-align:top;border-bottom:1px solid #dce5e7}th{background:#e9f2f2;color:#204b50;font-weight:600}tr:last-child td{border-color:#a8c0c5}
+td:first-child{font-weight:600}.num td:not(:first-child),.num th:not(:first-child){text-align:right;font-variant-numeric:tabular-nums}.compact td,.compact th{padding:7px 8px}.box,.warm,.dark{padding:15px 18px;margin-top:17px;border-left:4px solid #0a7d73;background:#ebf6f3}
+.warm{background:#fff4e7;border-color:#bf6435}.dark{background:#102e41;color:white;border:none;padding:18px 20px}.dark b{color:#7fe0cd}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.grid>div{padding:14px 16px;background:#eff4f6}.grid>div:nth-child(2){background:#edf6f3}
+.k{display:block;color:#107469;font:600 11px/1.2 Arial;letter-spacing:1.35px;margin-bottom:7px}
+.big{display:block;font:600 29px/1.2 Arial;color:#112f46;margin-bottom:7px}
+.seq{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;margin-top:12px}.seq img{display:block;width:100%}.seq div{font-size:12.2px;color:#375666;text-align:center;line-height:2.12;background:#eef4f5}
+.eq{font:18px/1.7 Georgia,"PingFang SC",serif}.eq span{color:#a2e5d8}.tag{display:inline-block;background:#e5f3ef;color:#11665f;padding:2px 6px;font-size:12px;font-weight:600;margin-right:6px}.step{display:grid;grid-template-columns:34px 1fr;gap:9px;padding:11px 0;border-bottom:1px solid #dce5e7}.step>strong{font:600 18px Arial;color:#0d796f}.step p{font-size:13.6px}
+.gap{margin-top:15px}.refs td:first-child{white-space:nowrap}code{font:12px/1.5 Menlo,monospace}.minor{font-size:13.35px}.subtitle{font-weight:600;color:#097368;margin-bottom:8px}
+@media screen{.page{margin:12px auto;box-shadow:0 2px 8px #19445b18}}
+</style>
+<body>
+<section class="page">
+<header><span>ROBOTICS &nbsp; / &nbsp; LANGUAGE AND MEMORY</span><span>研究决策 &nbsp; · &nbsp; 2026.12.18</span></header>
+<main>
+<h1>同一只杯子，换个说法还能拿对吗？</h1>
+<div class="eng">Same Cup, Different Evidence: How Memory Budgets Change Robotic Reference Resolution</div>
+<p class="lead">机器人先看一段经历，写好记忆，再听指令。当两句话指向同一只杯子，分别依赖“哪个杯子被标红”和“哪个杯子先被扫描”时，缩短记忆会不会让它只做对其中一种？</p>
+<figure><div class="seq">
+<div><img src="pilot/frames/43b6ff3191fb1cc639a0534f892ef6289973ca15903fa5cb58794913f72a25fa.png" alt="红灯在左，蓝灯在右">① 临时标记</div>
+<div><img src="pilot/frames/4503cc14539502ab18398d12cfcaeade525fbb82e72567b98f54f500eb6dcc2c.png" alt="先扫描左杯">② 先扫描</div>
+<div><img src="pilot/frames/e93f05dee9d3183b42fc515ab251b33327f00f7421cd033935b4dea3d729a865.png" alt="再扫描右杯">③ 再扫描</div>
+<div><img src="pilot/frames/5472117ae8ca841dea99b69b1090b771772f95681ec48c64ad6982ec67776dc2.png" alt="标记消失，终态相同">④ 封存后提问</div></div>
+<figcaption>本次 MuJoCo 开发场景的四帧。在这段历史里，“拿刚才标红的杯子”和“拿先被扫描的杯子”都要求拿左杯。换一段历史，两句话可以指向不同的杯子。</figcaption></figure>
+<h3>一个能被推翻的猜想</h3>
+<div class="dark"><b>主猜想</b>　收紧自由写入的字节预算，会让机器人在同一目标的两类指代之间出现更多成败分歧。这个增量要超过普通同义改写带来的波动，并在实际提杯结果中可见。</div>
+<h3>两条证据决定了怎么检验</h3>
+<div class="grid">
+<div><span class="k">01 &nbsp; 旧闭环逐例复算</span><span class="big">24.15%</span>两套旧控制器的总成功率只相差 0.85 个百分点，逐例看却有 483 / 2,000 次成败相反。仅看均值会漏掉大量变化。</div>
+<div><span class="k">02 &nbsp; 新建规则对照</span><span class="big">75% = 75%</span>只记标记和只记顺序，平均成绩相同。拆开指令，一种达到 100% 和 50%，另一种恰好相反。这个结果由控制条件构造。</div>
+</div>
+<h3>路线选择</h3>
+<p>聚焦语言指代与记忆写入。以近期多模态模型独立写入、读取，用冻结抓取技能验收。OpenVLA 留作历史证据。MOSAIC 可用后再做外部复核。当前完成的是开发对照，真实模型上的主猜想尚未检验。</p><div class="box"><b>与早期失败纠正研究的联系。</b> 继续用同起点分叉验证最终成败。这里把一次决策固定为“选哪一只杯子提起”。只有在后续增加拿错归位、滑落重抓等有明确偏差的任务后，才把结论延伸到失败恢复。</div><p></p>
+</main><footer><span>SAME CUP, DIFFERENT EVIDENCE &nbsp; / &nbsp; 技术路线</span><span>01 &nbsp; / &nbsp; 06</span></footer>
+</section>
+<section class="page">
+<header><span>01 &nbsp; / &nbsp; DEVELOPMENT EVIDENCE</span><span>已实测 &nbsp; · &nbsp; 物理与规则分开计数</span></header>
+<main>
+<h2>先分清“选错了”和“选对却抓不起来”</h2>
+<p class="lead">同一个物理初态恢复两次，分别执行左、右技能。两条分支都不知道语言目标。计分时由目标杯和另一只杯子的真实运动决定成败。</p>
+<h3>开发试验 A　接触条件决定物理上限</h3>
+<table class="num compact"><tr><th>夹爪配置</th><th>左技能提左杯</th><th>右技能提右杯</th><th>配对分支合计</th></tr>
+<tr><td>开启指垫扭转摩擦</td><td>12 / 12</td><td>12 / 12</td><td><b>24 / 24</b></td></tr>
+<tr><td>关闭指垫扭转摩擦</td><td>8 / 12</td><td>8 / 12</td><td>16 / 24</td></tr>
+<tr><td>夹爪始终张开</td><td>0 / 12</td><td>0 / 12</td><td>0 / 24</td></tr></table>
+<p class="minor">两只杯子采用 LIBERO 的 porcelain_mug 碰撞体。四自由度平行夹爪依靠接触抬起杯子。每次 2.1 秒，最后 300 毫秒升高至少 60 毫米、倾角小于 15°、高度极差至多 3 毫米且双侧受力达标。另一杯全程位移至多 2 毫米，另查倾角与接触。</p>
+<p class="note">12 个初态参与过接触调试，不能计入正式测试。主设置反序执行得到逐项相同的轨迹。仿真用了杯子资产，尚未运行完整 LIBERO 机械臂或真机。光点仅改变渲染，未改变物理状态。</p>
+<h3>开发试验 B　同样两格记忆，删不同的关系</h3>
+<p class="minor">每个初态生成四段历史，红灯位置与首次扫描位置独立取左或右。规则程序从 RGB 读出这两格，用两个 ASCII 字节保存。另一个程序解析固定句式，缺失时猜左。两侧目标严格配平。</p>
+<table class="num compact"><tr><th>写入后处理</th><th>按标记 B</th><th>按顺序 T</th><th>提杯均值</th><th>分歧 D</th></tr>
+<tr><td>保留两格或精确复制</td><td>100%</td><td>100%</td><td>100%</td><td>0</td></tr>
+<tr><td>只保留标记</td><td><b>100%</b></td><td>50%</td><td>75%</td><td>0.50</td></tr>
+<tr><td>只保留顺序</td><td>50%</td><td><b>100%</b></td><td>75%</td><td>0.50</td></tr>
+<tr><td>两格均隐藏</td><td>50%</td><td>50%</td><td>50%</td><td>0</td></tr>
+<tr><td>仅颠倒标记 / 仅颠倒顺序</td><td>0% / 100%</td><td>100% / 0%</td><td>50%</td><td>1.00</td></tr></table>
+<p class="note">主接触设置。每种处理 48 段历史 × 12 条指令，共 576 次查分，复用同一组 24 条物理分支。无扭转摩擦时，两种单格方案都降至 50%，D 均为 0.333。关键信息被设计为互补，结果不代表模型会自然遗漏它们。</p>
+<div class="box"><b>八轮强对照已跑通。</b> 每轮存“红灯在哪、谁先被扫”两个字符。16 字节足以写全八轮。每档 144 次读取均选对，三个接触设置分别成功 144、96、0 次。共享编码和语法由人指定。16 字节的自由写入若失败，需追查表示、格式与读出。</div>
+</main><footer><span>数据 &nbsp; / &nbsp; physics · pilot/reference · study/code_control.csv</span><span>02 &nbsp; / &nbsp; 06</span></footer>
+</section>
+<section class="page">
+<header><span>02 &nbsp; / &nbsp; ESTIMAND</span><span>唯一主检验 &nbsp; · &nbsp; 预先指定</span></header>
+<main>
+<h2>扣掉同义改写的波动，再比较记忆预算</h2>
+<p class="lead">对同一段历史、同一个目标、同一物理初态和同一执行种子，生成六句话。每句话单独开新会话，所有判断共享该预算下同一份封存记忆。</p>
+<table class="compact"><tr><th style="width:18%">配对层次</th><th>示例，目标均为左杯</th><th style="width:31%">控制的变化</th></tr>
+<tr><td>标记 B</td><td>拿刚才标红的杯子。<br>把蓝灯标过的留在原处，拿另一只。</td><td>相同历史事实，不同表达与肯否结构。</td></tr>
+<tr><td>时序 T</td><td>拿先被扫描的杯子。<br>留下第二个被扫描的，提起另一个。</td><td>相同顺序事实，匹配句式与否定结构。</td></tr>
+<tr><td>跨类 B × T</td><td>标红的杯子 ↔ 先被扫描的杯子</td><td>固定本次指代对象，改变识别它所需的证据。</td></tr></table>
+<p class="note">主实验先用英语，表内为释义。跨类两句话仅在给定历史里同指，不能视作普遍同义句。另一半条件交换红蓝或先后。每段历史左右目标都问，防止永远选左也得高分。</p>
+<h3>每个预算 m 算一个分歧值</h3>
+<div class="dark">
+<div class="eq">D(m) = <span>跨类分歧率</span> − ½ × (B 类内分歧率 + T 类内分歧率)</div>
+<div class="eq">Δ = mean<sub>场景</sub> [ D(16 B) − D(128 B) ]</div>
+</div>
+<p class="gap">Y 取实际提杯成功 1 或失败 0。两句话的分歧为 |Y₁ − Y₂|。每类各三句，跨类平均九对，类内各平均三对。先对相同场景内的目标、重复与种子等权平均，再平均独立场景。正的 Δ 表示短记忆增加了超出普通改写的分歧。</p>
+<h3>怎么读结果</h3>
+<div class="step"><strong>01</strong><p><b>两边都错也能让 D 为零。</b> 同报两类绝对成功率、共同成功率、选杯正确率、选对后的抓稳率、长短互换的救回与损失、格式无效率。不能只优化 D。</p></div>
+<div class="step"><strong>02</strong><p><b>方向靠干预确认。</b> 等长度隐藏或反转标记，应主要影响标记指令。动顺序应反过来。补回对应事实应比补无关事实更有效。对自由文本另提供等长的正确或无关线索，比较救回差。只对结构化记录做定点编辑。</p></div>
+<div class="step"><strong>03</strong><p><b>不把统计量当定理。</b> 若两类改写各自独立同分布抽样，条件期望为 (p<sub>B</sub> − p<sub>T</sub>)²。固定模板下它只是一个有限样本对比，可以为负。各模板配对不构成独立试次。</p></div>
+</main><footer><span>复算 &nbsp; / &nbsp; pilot/metric.py · study/protocol.py</span><span>03 &nbsp; / &nbsp; 06</span></footer>
+</section>
+<section class="page">
+<header><span>03 &nbsp; / &nbsp; SYSTEM DESIGN</span><span>待实施 &nbsp; · &nbsp; 模型与机械臂</span></header>
+<main>
+<h2>一套记忆接口，两个独立的模型家族</h2>
+<p class="lead">让近期多模态模型处理经历与指令。固定执行器只接收一次 L 或 R。这样可以直接检验语言决策造成的损失，也能定位机械故障。</p>
+<table class="compact"><tr><th style="width:21%">角色</th><th>选定实现</th><th style="width:38%">边界与核查</th></tr>
+<tr><td>主模型</td><td><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">Qwen4-35B-A3B</a>，同一冻结权重分两次调用，读取时清空会话。</td><td><a href="https://huggingface.co/blog/qwen4">官方发布说明</a>列出图像与视频输入。含 PLE 约 56B 总参数，先实测显存与延迟。</td></tr>
+<tr><td>独立复核</td><td><a href="https://huggingface.co/google/gemma-4-12B-it">Gemma 4 12B IT</a> 独立完成两次调用，保持事件、预算、计分相同。</td><td>先验证帧序、图像数与输入长度。若需分段，两模型按同一协议重跑。</td></tr>
+<tr><td>正式物理层</td><td>在 <a href="https://github.com/Lifelong-Robot-Learning/LIBERO/blob/master/libero/libero/envs/problems/libero_tabletop_manipulation.py">LIBERO / robosuite 桌面环境</a>自建双杯任务，冻结 Panda 抓取技能和目标验收。</td><td>单独给定正确杯号校验可达性。原型只有平行夹爪。不得混报标准套件成绩。</td></tr>
+</table>
+<p class="note">以上是选型。未下载或运行这两套模型，未完成 Panda 新任务。LIBERO 提供可复现的物理环境。无需用旧 OpenVLA 生成新论文主结果，也无需依赖某一条端到端控制路线的流行程度。</p>
+<h3>一次写入，封存后才选问题</h3>
+<div class="step"><strong>1</strong><p><b>观察。</b> 每段八轮，每轮先后展示临时标记和两次扫描，结束后清空信号。开发接口按轮提供 56 帧。正式数据对调标记与扫描阶段，随机化等待时长、灯色、背景和镜头，避免固定帧号捷径。</p></div>
+<div class="step"><strong>2</strong><p><b>写入。</b> 写入者知道可能的任务类型，看不到未来轮次、目标、措辞或答案。分别给 16 与 128 字节可打印 ASCII，允许自由编码。封存字节和摘要，固定共享说明。空串、超长、非法字符全计失败并单列。</p></div>
+<div class="step"><strong>3</strong><p><b>读取。</b> 封存后平衡抽取查询轮次。新会话只给记忆、清空标记后的当前图和一条指令。禁止历史缓存、评分键、文件名和其他回答。保留当前图帮助定位，另做无图对照。禁止重试。</p></div>
+<div class="step"><strong>4</strong><p><b>执行。</b> 从同一状态恢复，执行一次所选技能。仅在执行器完全不读语言、记忆且物理随机源相同时才复用分支。若后续换成能看指令的控制器，每条指令须单独跑到终局。</p></div>
+<div class="warm"><b>防止把“记左边”误称为对象绑定。</b> 正式复核中给两杯稳定的中性图案，标记消失后交换或保持位置，终态布局与事件独立配平。对时序加一组相同末次扫描、相同事件集合但前两次顺序对调的试次，明确询问最先扫到哪只。若效果无法迁移，只声称固定位置的标记或先后记忆。</div><p class="note gap">复用早期答辩中的“同一对象换方向”设计。主测试将身份、方向、扫描顺序和提问类别交叉配平。额外留出未见的身份与方位组合，测试事件能否跟随物体。原型中杯子固定，尚不具备这项证据。</p>
+</main><footer><span>开发接口 &nbsp; / &nbsp; study/protocol.py &nbsp; · &nbsp; 模型权重及推理服务未随包提供</span><span>04 &nbsp; / &nbsp; 06</span></footer>
+</section>
+<section class="page">
+<header><span>04 &nbsp; / &nbsp; EVIDENCE MAP</span><span>具身 × Robot &nbsp; · &nbsp; 旧证据如何取舍</span></header>
+<main>
+<h2>把旧实验变成新检验的依据</h2>
+<p class="lead">两个目录中与本路线直接相关的 22 项实验分成六组。保留正面和负面结果。每项都有原路径、摘录和限制。下表按论文需要重排，复用样本不能累加。</p>
+<table class="compact"><tr><th style="width:23%">需要回答的问题</th><th style="width:41%">旧数据实际支持到哪一步</th><th>新设计如何承接</th></tr>
+<tr><td>为何要逐例配对<br><span class="green">E17、E18</span></td><td>2,000 个初态里，只有 WF3 成功 250 次，只有 Correct3 成功 233 次。净差 17 次。共同匹配前五步的 926 例仍有 197 例成败相反。</td><td>引言保留一个对照。正文同时报告净差、分歧与共同成功。单列提前终止。旧数据不能解释指令作用。</td></tr>
+<tr><td>关系能否被丢失<br><span class="green">E01、E02</span></td><td>严格配平的合成任务中，丢失相应关系后为 50%。已知拓扑的路径滤波器对时序与绑定为 92.8%、92.5%。</td><td>借用严格配对。做相同当前帧、固定事实集合、身份换位与顺序反转。旧任务只用编号。</td></tr>
+<tr><td>未来问题改变什么<br><span class="green">E19、E20</span></td><td>6,000 段合成经历上，复现指定策略需 2、4、6 bit。物理近邻一对随禁令切换，但全表仅由 237/280 降到 235/280。</td><td>封存后揭示问题，报完整分母。保留禁令为扩展，不加第二个主任务。位数只适用于旧策略和查询集。</td></tr>
+<tr><td>读了历史就会受益吗<br><span class="green">E13–E16</span></td><td>Spatial 继续成功 95/120，25 个失败中 10 个可救，95 个成功中 23 个有受损可能。另一七选一设置下当前观测 69.17%，八步历史 60%。</td><td>同查救回和误伤，加入无历史、乱序、错配。先验证目标与技能。受损可能按事后最差分支定义。</td></tr>
+<tr><td>换指令能否定向改变行为<br><span class="green">E03–E08、移植复算</span></td><td>64 对静态场景，等幅移植物体相对桌面的指令双差 0.00814 nat，95% 描述区间 [−0.10415, 0.11946]。方向证据弱。</td><td>放附录。固定状态和目标，用同一事实的改写校正。动作变化、注意力或 KL 不能代替选对并抓稳。</td></tr>
+<tr><td>假效应从哪里来<br><span class="green">E09–E12、E21、E22</span></td><td>旧词频对照削弱了表面重合效应。G10 有 69 例贪心动作相同，其中 32 例仍换选。1,302 个动作四格中仅 39 个出现接触非加性。</td><td>平衡词汇和位置，固定生成精度。加入等长无关编辑与精确复制。归因、梯度、GUI 和二阶项只保留复核材料。</td></tr></table>
+<div class="box"><b>证据只服务一条论证。</b> 旧闭环显示均值会掩盖分歧。旧配对实验提供操纵关系的方法。新实验负责回答语言改变依据时，真实模型是否因写入取舍而改变物理成败。三者的数据不能拼接成同一个模型的因果证据。</div>
+<p class="note gap">旧纠错选择器在 Long 上用八步历史做到 28/40，去掉任务 02 后重新训练降至 23/36，低于继续的 26/36。保持最后一步、打乱前七步有 34/200 次达到原成绩。740 行预测的复算见 recovery。此协议与 E14 的受限 GRU 分开。</p><p class="note gap">审计入口　evidence/index.csv 给出 22 项的原路径和包内路径。evidence/files.csv 给出 73 份摘录的哈希。old_pairs 和 transfer 保存本次两项独立复算。E18 保留两种提前终止分母。</p>
+</main><footer><span>审计索引 &nbsp; / &nbsp; evidence/README_ZH.md</span><span>05 &nbsp; / &nbsp; 06</span></footer>
+</section>
+<section class="page">
+<header><span>05 &nbsp; / &nbsp; DECISION RULES</span><span>近期对照 &nbsp; · &nbsp; 何时继续或收窄</span></header>
+<main>
+<h2>什么结果值得写成论文</h2>
+<p class="lead">将贡献限定在同一目标下，记忆预算怎样改变不同指代方式的可靠性。延迟指令、同状态配对、记忆干预和隐式指代都有近期先例。</p>
+<table class="refs compact"><tr><th>近期工作</th><th>已有设计与本研究的差异</th></tr>
+<tr><td><a href="https://arxiv.org/abs/2612.27226">MOSAIC</a> · <a href="https://github.com/YTY101/MOSAIC-Code">作者仓库</a></td><td>共享历史和执行起点，后到指令可改变所需动作。这里锁住目标与正确技能，只换指代依据。核查日仓库称代码、基准、检查点仍在准备。</td></tr>
+<tr><td><a href="https://arxiv.org/abs/2609.27247">CMA</a> · <a href="https://arxiv.org/abs/2610.23372">IMEP</a></td><td>前者交叉历史并核对相同当下，后者已有事实干预与运动分解。这里增加同指跨依据、类内改写和写入预算的配对比较。</td></tr>
+<tr><td><a href="https://arxiv.org/abs/2609.34384">RoboIRGBench</a> · <a href="https://arxiv.org/abs/2612.12668">RAEM</a></td><td>分别覆盖隐式指代与受限记忆管理。涉及不同输入与动作接口，讨论研究边界，不直接比较跨榜单的分数。</td></tr></table>
+<h3>正式执行顺序与建议门槛</h3>
+<div class="step"><strong>A</strong><p><b>新建 40 个独立开发场景。</b> 先让 Panda 按正确杯号执行，每侧目标成功率建议至少 90%。全历史两类选杯正确率各至少 85%。仅当前图应在配平设计下接近 50%。未过关则先排查可达性、输入帧和泄漏。开发数据全部排除。</p></div>
+<div class="step"><strong>B</strong><p><b>锁定模型、模板和测试量。</b> 以开发集场景级配对差的标准差 s 估算 n ≈ (2.80s / 0.05)²，双侧 5%，约 80% 功效。若 s = 0.25，估算 196，可取 200。此为算例。200 场景对应每模型 400 次写入、4,800 次读取、最少 400 条固定技能分支，额外对照另计。</p></div>
+<div class="step"><strong>C</strong><p><b>独立留出。</b> 按场景、外观与句式族隔离。短长预算共用查询与种子。保留原始响应、输入帧、令牌数、峰值显存、写读时延和共享说明成本。按独立场景整组重抽 20,000 次，报告 95% 区间。模型分别报告。</p></div>
+<div class="step"><strong>D</strong><p><b>强对照。</b> 完整视频、当前帧、等预算最近或均匀抽轮、16 字节显式关系码、相同长度的无关记录。另将正确事实交给同一读取模型，区分没写下、没读懂和没抓稳。读取提示与预算在相应对照内匹配。</p></div>
+<div class="dark"><b>建议提前锁定判定标准</b>　主模型 Δ 点估计至少 5 个百分点、区间下端大于 0，同时排除格式失效率和地板效应。复核模型同向，且选择性编辑与换位对照成立，再主张跨模型的关系依赖。只有总体下降就报告普通退化。若强基线已解题，不主张压缩算法优势。</div>
+<p class="note gap">论文只放一张设计图、一张跨类与类内成败图、一张预算与干预表。未通过时保留负结果，不为追求显著性重选预算、模型或子集。以上门槛为计划，尚未公开预注册。</p>
+</main><footer><span>文献与仓库核查 &nbsp; / &nbsp; 2026.12.18 &nbsp; · &nbsp; 链接可点击</span><span>06 &nbsp; / &nbsp; 06</span></footer>
+</section>
+</body></html>

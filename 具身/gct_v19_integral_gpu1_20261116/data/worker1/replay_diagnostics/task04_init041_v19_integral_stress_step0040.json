@@ -1,0 +1,65 @@
+{
+  "case": {
+    "episode": "task04_init041_v19_integral_stress",
+    "task": 4,
+    "init": 41,
+    "seed": 2026115968,
+    "worker": 1,
+    "cohort": "new_prospective",
+    "stress_m": 0.015,
+    "stress_axis": 0
+  },
+  "cut": 40,
+  "attempts": [
+    {
+      "attempt": 0,
+      "first_difference": {
+        "step": 12,
+        "physics": {
+          "qpos": 2.330515911945084e-08,
+          "qvel": 3.570528570909069e-07,
+          "ctrl": 0.0
+        },
+        "image_exact": false,
+        "raw_exact": false,
+        "sim_time_difference": 0.0
+      },
+      "old_cache_image_disagreements": 41,
+      "first_old_cache_disagreement": 0
+    },
+    {
+      "attempt": 1,
+      "first_difference": {
+        "step": 0,
+        "physics": {
+          "qpos": 0.011333647263744084,
+          "qvel": 6.259488767091425e-07,
+          "ctrl": 0.0
+        },
+        "image_exact": false,
+        "raw_exact": false,
+        "sim_time_difference": 0.0
+      },
+      "old_cache_image_disagreements": 41,
+      "first_old_cache_disagreement": 0
+    },
+    {
+      "attempt": 2,
+      "first_difference": {
+        "step": 0,
+        "physics": {
+          "qpos": 0.011333647263744084,
+          "qvel": 6.259488767091425e-07,
+          "ctrl": 0.0
+        },
+        "image_exact": false,
+        "raw_exact": false,
+        "sim_time_difference": 0.0
+      },
+      "old_cache_image_disagreements": 41,
+      "first_old_cache_disagreement": 0
+    }
+  ],
+  "strict_gate": true,
+  "note": "Never interpret replay mismatch as a failure recovery effect"
+}

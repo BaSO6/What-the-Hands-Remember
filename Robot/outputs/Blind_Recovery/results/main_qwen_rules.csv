@@ -1,0 +1,100 @@
+id,text,rule,style,parse2,parse4,parse12,verify12,inverse12,w8,anchor,omitted,mixed12,randommix12,w12,random8,wmix12,in8
+88857,"Leave the object whose y-axis alignment error was closest to zero untouched. For the next grasp, choose the one you tried after the other from the other two.",18,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+79580,I want another attempt on whichever object you tried more recently. Make that comparison only after ruling out the object with the greatest y-axis misalignment in magnitude.,22,2,1,1,1,1,1,0,0,0,0,0,0,0,0,1
+48449,"Exclude the object with the largest minimum gripper-to-rim gap during approach. Of the remaining two, retry the one you attempted later.",30,0,1,0,1,1,0,0,0,0,0,0,0,0,0,1
+79921,"Exclude the object with the smallest absolute y-axis alignment error. Of the remaining two, retry the one you attempted earlier.",17,0,1,1,1,1,1,0,0,0,1,0,0,0,1,1
+50294,"Exclude the object you tried last. Of the remaining two, retry the one with the smaller absolute y-axis alignment error.",13,0,0,0,0,0,1,1,0,0,0,0,0,0,1,1
+97973,"Exclude the object you tried last. Of the remaining two, retry the one with the larger minimum gripper-to-rim gap during approach.",16,0,0,0,1,1,1,0,0,0,1,0,0,0,1,1
+12368,Ignore the smallest and largest y-axis offsets in magnitude. Retry the grasp with the offset in between.,4,1,1,1,1,0,1,0,0,0,1,1,0,0,1,1
+30129,Leave the two larger minimum clearances alone. Retry the object with the smallest gripper-to-rim gap recorded on approach.,6,1,0,0,1,1,1,0,0,0,0,0,0,0,0,1
+36498,"Exclude the object with the smallest absolute y-axis alignment error. Of the remaining two, retry the one with the larger minimum gripper-to-rim gap during approach.",20,0,1,1,1,1,0,0,0,0,0,0,0,0,0,1
+57905,Retry the object with the middle value of absolute y-axis alignment error.,4,0,0,1,1,1,0,1,0,0,1,1,0,0,1,1
+44357,"Leave the object whose y-axis alignment error was farthest from zero untouched. For the next grasp, choose the one whose rim the gripper came closer to during approach from the other two.",23,1,0,0,1,0,1,0,0,0,0,0,0,0,0,1
+20310,Leave the two larger y-axis misalignments alone. Retry the grasp whose y-axis error was closest to zero.,3,1,0,0,1,1,0,1,1,1,1,1,1,1,0,1
+64453,I want another attempt on whichever object had the shorter gripper-to-rim distance at closest approach. Make that comparison only after ruling out the object you attempted before both others.,11,2,0,1,0,1,1,1,0,0,1,0,1,0,1,1
+52190,Leave the two later attempts alone. Take another run at the earliest one.,0,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1
+45804,I want another attempt on whichever object had more y-axis misalignment in magnitude. Make that comparison only after ruling out the object you attempted before both others.,10,2,0,0,0,1,1,0,0,0,0,0,0,0,0,1
+78183,I want another attempt on whichever object had the longer gripper-to-rim distance at closest approach. Make that comparison only after ruling out the object with the greatest y-axis misalignment in magnitude.,24,2,0,0,0,0,0,0,1,1,0,1,0,0,0,1
+87610,I want another attempt on whichever object had less y-axis misalignment in magnitude. Make that comparison only after ruling out the object you attempted after both others.,13,2,1,1,1,0,0,0,0,0,1,0,0,0,0,1
+28914,Retry the object with the largest minimum distance from the gripper to the rim during approach.,8,0,0,1,0,1,0,0,0,0,0,1,0,1,1,1
+29085,I want another attempt on whichever object had the shorter gripper-to-rim distance at closest approach. Make that comparison only after ruling out the object with the least y-axis misalignment in magnitude.,19,2,0,0,0,0,0,0,0,0,1,1,0,0,1,1
+26162,I want another attempt on whichever object you tried more recently. Make that comparison only after ruling out the object with the least y-axis misalignment in magnitude.,18,2,0,0,0,1,1,0,0,0,0,0,0,0,0,1
+67444,Correct the grasp on the object you attempted last and try again.,2,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1
+16109,"For the next attempt, choose the object whose y-axis misalignment was greater in magnitude than one of the others and smaller than the other.",4,2,0,1,1,0,1,0,1,1,1,1,0,0,1,1
+78588,Leave the two earlier attempts alone. Retry the most recent one.,2,1,0,0,1,0,0,1,1,1,1,0,1,1,0,0
+96962,"Leave the object from the most recent attempt untouched. For the next grasp, choose the one whose y-axis alignment error was farther from zero from the other two.",14,1,1,0,1,1,1,0,0,0,0,0,0,0,0,1
+81487,Set aside the two extremes in minimum gripper-to-rim distance during approach. Give the object in between another try.,7,1,1,1,1,0,0,0,0,0,1,0,0,0,0,1
+53253,"Leave the object from the earliest attempt untouched. For the next grasp, choose the one whose y-axis alignment error was closer to zero from the other two.",9,1,1,1,0,1,0,0,0,0,1,0,0,0,0,1
+58383,"Exclude the object you tried last. Of the remaining two, retry the one with the larger absolute y-axis alignment error.",14,0,0,0,1,1,1,0,0,0,0,0,0,0,0,1
+11268,"Leave the object from the earliest attempt untouched. For the next grasp, choose the one whose y-axis alignment error was farther from zero from the other two.",10,1,0,0,1,1,1,0,0,0,1,0,0,0,1,1
+69865,Leave the two smaller minimum clearances alone. Retry the grasp that stayed farthest from the rim even at the gripper's closest point on approach.,8,1,0,0,0,1,1,0,0,0,0,0,0,0,0,1
+21526,"Exclude the object with the largest minimum gripper-to-rim gap during approach. Of the remaining two, retry the one with the larger absolute y-axis alignment error.",32,0,0,0,1,1,0,0,0,0,1,0,0,0,0,1
+83724,I want another attempt on whichever object had the longer gripper-to-rim distance at closest approach. Make that comparison only after ruling out the object you attempted before both others.,12,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+48857,"Exclude the object with the largest absolute y-axis alignment error. Of the remaining two, retry the one with the larger minimum gripper-to-rim gap during approach.",24,0,0,1,1,1,0,0,1,1,1,1,0,0,1,1
+83897,"Leave the object whose rim stayed farthest from the gripper even at closest approach untouched. For the next grasp, choose the one you tried before the other from the other two.",29,1,0,0,1,1,1,0,0,0,0,0,0,0,0,1
+75894,"Leave the object whose rim stayed farthest from the gripper even at closest approach untouched. For the next grasp, choose the one you tried after the other from the other two.",30,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+52496,"Exclude the object you tried last. Of the remaining two, retry the one with the smaller minimum gripper-to-rim gap during approach.",15,0,0,0,1,1,1,0,1,0,0,0,0,0,0,1
+12791,Retry the object whose attempt came in the middle of the sequence.,1,0,1,1,1,1,1,1,1,1,1,1,1,0,1,1
+70359,"Leave the object whose rim stayed farthest from the gripper even at closest approach untouched. For the next grasp, choose the one whose y-axis alignment error was farther from zero from the other two.",32,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+23997,Correct the grasp and retry the object you tried first.,0,0,0,1,1,1,0,0,0,0,0,1,0,1,1,1
+33425,I want another attempt on whichever object you tried more recently. Make that comparison only after ruling out the object with the shortest distance from the gripper to the rim at closest approach.,26,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+83430,Leave the two smaller y-axis misalignments alone. Retry the grasp whose y-axis error was farthest from zero.,5,1,0,0,0,1,0,0,1,1,1,0,1,1,0,1
+88178,"Leave the object with the smallest minimum gripper-to-rim gap during approach untouched. For the next grasp, choose the one whose y-axis alignment error was farther from zero from the other two.",28,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+23184,I want another attempt on whichever object you tried earlier. Make that comparison only after ruling out the object with the shortest distance from the gripper to the rim at closest approach.,25,2,0,0,1,1,1,0,0,0,0,0,0,0,0,1
+54380,"Exclude the object whose rim the gripper came closest to during approach. Of the remaining two, retry the one with the larger absolute y-axis alignment error.",28,0,0,0,1,1,0,0,0,0,0,0,0,0,0,1
+27609,"Leave the object whose y-axis alignment error was closest to zero untouched. For the next grasp, choose the one whose rim was farther from the gripper at closest approach from the other two.",20,1,0,1,0,0,1,0,0,0,1,0,0,0,0,1
+43245,"Choose the worst aligned object for another grasp, judging only by the magnitude of the y-axis offset.",5,2,0,1,1,1,0,1,1,1,1,1,1,1,1,1
+36442,I want another attempt on whichever object you tried earlier. Make that comparison only after ruling out the object with the longest distance from the gripper to the rim at closest approach.,29,2,0,0,0,0,0,0,1,1,0,0,0,0,0,0
+76092,"Leave the object from the most recent attempt untouched. For the next grasp, choose the one whose rim the gripper came closer to during approach from the other two.",15,1,0,0,1,1,1,0,0,0,0,0,0,0,0,1
+71302,Retry the object whose rim the gripper came closest to during approach.,6,0,0,0,0,1,1,0,0,0,0,0,0,0,1,1
+86779,I want another attempt on whichever object had less y-axis misalignment in magnitude. Make that comparison only after ruling out the object with the shortest distance from the gripper to the rim at closest approach.,27,2,0,0,0,0,1,0,0,0,0,0,0,0,0,1
+87638,"Leave the object whose y-axis alignment error was closest to zero untouched. For the next grasp, choose the one you tried before the other from the other two.",17,1,0,0,0,0,1,0,0,0,0,0,0,0,0,1
+90463,"Exclude the object you tried first. Of the remaining two, retry the one with the larger absolute y-axis alignment error.",10,0,1,0,0,1,1,0,0,0,1,1,0,0,1,1
+99155,I want another attempt on whichever object had the longer gripper-to-rim distance at closest approach. Make that comparison only after ruling out the object with the least y-axis misalignment in magnitude.,20,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+41506,"Leave the object with the smallest minimum gripper-to-rim gap during approach untouched. For the next grasp, choose the one you tried before the other from the other two.",25,1,0,0,1,1,1,0,0,0,0,0,0,0,0,1
+60282,"Exclude the object with the largest minimum gripper-to-rim gap during approach. Of the remaining two, retry the one with the smaller absolute y-axis alignment error.",31,0,0,0,1,1,0,0,0,0,0,0,0,0,0,1
+95959,I want another attempt on whichever object had the shorter gripper-to-rim distance at closest approach. Make that comparison only after ruling out the object you attempted after both others.,15,2,1,0,1,1,0,0,0,0,0,0,0,0,0,1
+10913,"Exclude the object whose rim the gripper came closest to during approach. Of the remaining two, retry the one you attempted later.",26,0,0,0,0,1,1,0,0,0,0,0,0,0,0,1
+61279,"Exclude the object with the largest minimum gripper-to-rim gap during approach. Of the remaining two, retry the one you attempted earlier.",29,0,1,0,1,1,1,0,0,0,1,0,0,0,0,1
+41193,"Exclude the object with the largest absolute y-axis alignment error. Of the remaining two, retry the one with the smaller minimum gripper-to-rim gap during approach.",23,0,0,1,1,1,0,0,0,0,1,0,0,0,0,1
+37485,I want another attempt on whichever object you tried earlier. Make that comparison only after ruling out the object with the greatest y-axis misalignment in magnitude.,21,2,0,0,0,0,1,0,0,0,1,0,0,0,1,1
+62479,"Exclude the object whose rim the gripper came closest to during approach. Of the remaining two, retry the one you attempted earlier.",25,0,0,0,1,1,1,0,0,0,0,0,0,0,0,1
+10858,"Exclude the object with the smallest absolute y-axis alignment error. Of the remaining two, retry the one you attempted later.",18,0,1,0,1,1,1,0,0,0,1,1,0,0,1,1
+39712,"Leave the object whose y-axis alignment error was farthest from zero untouched. For the next grasp, choose the one whose rim was farther from the gripper at closest approach from the other two.",24,1,0,1,0,0,1,0,1,1,1,0,0,0,0,1
+40939,"Leave the object with the smallest minimum gripper-to-rim gap during approach untouched. For the next grasp, choose the one whose y-axis alignment error was closer to zero from the other two.",27,1,0,0,1,1,1,0,0,1,0,0,0,0,0,1
+67605,Which object should get another try? Go back to the one you attempted before either of the others.,0,2,0,0,1,1,0,1,1,1,1,1,1,1,0,1
+27762,"Leave the object from the earliest attempt untouched. For the next grasp, choose the one whose rim the gripper came closer to during approach from the other two.",11,1,0,1,1,1,1,1,0,0,1,0,1,0,1,1
+96125,"Leave the object from the most recent attempt untouched. For the next grasp, choose the one whose rim was farther from the gripper at closest approach from the other two.",16,1,0,0,1,0,0,0,0,0,0,0,1,0,0,0
+69669,Choose a grasp to retry by comparing the gripper's closest approach to each rim. Take the shortest of those distances.,6,2,0,1,1,1,0,0,0,0,1,0,0,0,1,1
+27414,"Exclude the object whose rim the gripper came closest to during approach. Of the remaining two, retry the one with the smaller absolute y-axis alignment error.",27,0,0,0,1,1,0,0,0,0,1,1,0,0,1,1
+11222,"Leave the object from the most recent attempt untouched. For the next grasp, choose the one whose y-axis alignment error was closer to zero from the other two.",13,1,1,1,1,1,1,0,0,0,1,1,0,0,1,1
+33614,I want another attempt on whichever object had more y-axis misalignment in magnitude. Make that comparison only after ruling out the object you attempted after both others.,14,2,1,1,1,0,0,0,0,0,1,0,0,0,1,1
+98154,"Exclude the object you tried first. Of the remaining two, retry the one with the larger minimum gripper-to-rim gap during approach.",12,0,1,0,1,1,1,0,0,0,0,0,0,0,0,1
+99689,Retry the object with the largest absolute alignment error along the y-axis.,5,0,0,1,1,1,0,0,0,0,1,1,0,0,1,1
+55137,"Exclude the object with the largest absolute y-axis alignment error. Of the remaining two, retry the one you attempted later.",22,0,0,1,1,0,1,0,0,0,1,0,0,0,1,1
+88380,"Exclude the object with the largest absolute y-axis alignment error. Of the remaining two, retry the one you attempted earlier.",21,0,1,1,1,0,1,0,0,0,1,1,0,0,1,1
+94798,Leave the earliest and latest attempts alone. Correct the grasp on the object you tried in between.,1,1,1,1,1,1,1,0,0,0,1,1,1,0,1,1
+48151,I want another attempt on whichever object you tried earlier. Make that comparison only after ruling out the object with the least y-axis misalignment in magnitude.,17,2,1,0,0,1,1,0,0,0,0,1,0,0,0,1
+18566,"Leave the object whose y-axis alignment error was farthest from zero untouched. For the next grasp, choose the one you tried before the other from the other two.",21,1,1,1,1,0,1,0,0,0,1,0,0,0,1,1
+57257,Choose a grasp to retry by comparing the gripper's closest approach to each rim. Take the longest of those distances.,8,2,0,1,1,1,0,0,0,0,0,1,0,0,0,1
+94707,I want another attempt on whichever object had more y-axis misalignment in magnitude. Make that comparison only after ruling out the object with the shortest distance from the gripper to the rim at closest approach.,28,2,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+59892,I want another attempt on whichever object had less y-axis misalignment in magnitude. Make that comparison only after ruling out the object you attempted before both others.,9,2,0,0,0,1,1,0,0,0,0,0,0,0,0,1
+68640,"Exclude the object with the smallest absolute y-axis alignment error. Of the remaining two, retry the one with the smaller minimum gripper-to-rim gap during approach.",19,0,0,0,1,1,1,0,1,1,0,1,0,0,0,1
+32121,"For the next grasp, choose the object you tried after one of the others but before the other.",1,2,1,1,1,1,1,1,0,0,1,0,1,0,1,1
+92005,"Leave the object with the smallest minimum gripper-to-rim gap during approach untouched. For the next grasp, choose the one you tried after the other from the other two.",26,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+71987,"Leave the object whose y-axis alignment error was closest to zero untouched. For the next grasp, choose the one whose rim the gripper came closer to during approach from the other two.",19,1,1,0,0,0,1,0,0,0,0,0,0,0,0,1
+67438,"Leave the object whose rim stayed farthest from the gripper even at closest approach untouched. For the next grasp, choose the one whose y-axis alignment error was closer to zero from the other two.",31,1,0,0,0,1,1,0,0,0,0,0,0,0,0,1
+87955,"Choose the best aligned object for another grasp, judging only by the magnitude of the y-axis offset.",3,2,0,1,1,1,0,0,0,0,1,0,0,0,1,1
+51536,I want another attempt on whichever object you tried more recently. Make that comparison only after ruling out the object with the longest distance from the gripper to the rim at closest approach.,30,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+97747,"Leave the object from the earliest attempt untouched. For the next grasp, choose the one whose rim was farther from the gripper at closest approach from the other two.",12,1,0,0,0,1,0,0,0,0,0,0,0,0,0,1
+90061,"Exclude the object you tried first. Of the remaining two, retry the one with the smaller minimum gripper-to-rim gap during approach.",11,0,1,0,1,1,0,1,0,0,1,0,1,0,1,1
+11335,I want another attempt on whichever object had more y-axis misalignment in magnitude. Make that comparison only after ruling out the object with the longest distance from the gripper to the rim at closest approach.,32,2,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+50992,Choose a grasp to retry by comparing how close the gripper came to each rim on approach. Take the median of those distances.,7,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+72126,Retry the object with the smallest absolute alignment error along the y-axis.,3,0,0,1,1,0,0,1,1,1,1,1,1,0,1,1
+41139,Which object should get another try? Pick the one you attempted after both of the others.,2,2,0,0,0,1,0,1,1,1,1,1,1,1,1,1
+12003,I want another attempt on whichever object had the longer gripper-to-rim distance at closest approach. Make that comparison only after ruling out the object you attempted after both others.,16,2,0,0,1,0,0,0,0,0,0,0,1,0,0,0
+90766,"Leave the object whose y-axis alignment error was farthest from zero untouched. For the next grasp, choose the one you tried after the other from the other two.",22,1,1,1,0,1,1,0,0,0,0,0,0,0,0,1
+26822,I want another attempt on whichever object had less y-axis misalignment in magnitude. Make that comparison only after ruling out the object with the longest distance from the gripper to the rim at closest approach.,31,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+82446,I want another attempt on whichever object had the shorter gripper-to-rim distance at closest approach. Make that comparison only after ruling out the object with the greatest y-axis misalignment in magnitude.,23,2,0,1,0,0,0,0,0,0,1,0,0,0,0,1
+53001,"Exclude the object you tried first. Of the remaining two, retry the one with the smaller absolute y-axis alignment error.",9,0,1,0,1,1,1,0,1,1,1,1,0,0,0,1
+26834,"For each approach, consider the smallest gap between the gripper and the rim. Retry the object with the middle value.",7,0,0,1,1,1,0,0,0,0,1,0,0,0,1,1

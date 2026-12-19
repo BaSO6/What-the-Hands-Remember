@@ -1,0 +1,48 @@
+{
+  "absolute_error_and_distance_same_order": 37,
+  "branch_count": 1152,
+  "direction_correct": 568,
+  "direction_wrong": 0,
+  "distance_order_counts": {
+    "012": 27,
+    "021": 27,
+    "102": 41,
+    "120": 31,
+    "201": 29,
+    "210": 37
+  },
+  "endpoints_sha256": "40b78fdd438b37391e4ab1660a95ebf2c3fc8fe35cc9c85fe5e41677ff4134c3",
+  "greatest_other_motion_mm": 1.9243738284003452e-12,
+  "history_failures": 576,
+  "limit_events": [],
+  "max_history_finger_force_N": 0.0,
+  "max_history_motion_mm": 0.0012496314365416689,
+  "n_each_direction": 576,
+  "order_counts": {
+    "012": 39,
+    "021": 24,
+    "102": 34,
+    "120": 25,
+    "201": 41,
+    "210": 29
+  },
+  "pattern_counts": {
+    "000": 27,
+    "001": 22,
+    "010": 28,
+    "011": 27,
+    "100": 27,
+    "101": 17,
+    "110": 26,
+    "111": 18
+  },
+  "public_sha256": "9399b3b844ceb35ccad4798588068840296324abe5d2316ec7133e946b077731",
+  "scenes": 192,
+  "seal_sha256": "3464366c81822873ce1e7f45cd947afc16a13ab109d5474db7eb86a9e4424399",
+  "successes_by_slot": [
+    191,
+    188,
+    189
+  ],
+  "unintended_lifts": 0
+}

@@ -1,0 +1,34 @@
+{
+  "gemma": {
+    "valid": {
+      "questions": 17,
+      "same_program": 17,
+      "correct_program": 17,
+      "before": 6461,
+      "after": 6461
+    },
+    "outside": {
+      "questions": 31,
+      "same_program": 0,
+      "correct_program": 16,
+      "before": 5489,
+      "after": 7852
+    }
+  },
+  "qwen": {
+    "valid": {
+      "questions": 15,
+      "same_program": 15,
+      "correct_program": 13,
+      "before": 5208,
+      "after": 5208
+    },
+    "outside": {
+      "questions": 33,
+      "same_program": 0,
+      "correct_program": 19,
+      "before": 6177,
+      "after": 9000
+    }
+  }
+}

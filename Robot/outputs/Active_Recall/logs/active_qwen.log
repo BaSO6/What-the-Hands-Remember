@@ -1,0 +1,154 @@
+start models/qwen4 Sat Dec 19 01:48:27 2026 2.14.0+cu130 5.27.1 NVIDIA A100-SXM4-80GB
+placing ngram on host. remaining modules on gpu
+loaded {'model': 'qwen', 'torch': '2.14.0+cu130', 'transformers': '5.27.1', 'dtype': 'bf16', 'hw': 'NVIDIA A100-SXM4-80GB', 'init': 39.608463764190674, 'memGB': 70.968451584, 'map': "{'ngram_embedding': 'cpu', 'others': 'cuda'}", 'eos': [248044, 248046], 'options': [43, 49, 436, 423], 'reader': 'unconstrained greedy first token; whitespace trimmed L/R, all other tokens invalid', 'writer': 'greedy free generation through EOS, no truncation to budget'}
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+read 48 48 3.07 tokens 197 sample 'B'
+progress results/qwen/roles.jsonl 48 1152
+read 48 48 1.69 tokens 203 sample '**'
+progress results/qwen/roles.jsonl 96 1152
+read 48 48 1.69 tokens 197 sample 'C'
+progress results/qwen/roles.jsonl 144 1152
+read 48 48 1.7 tokens 198 sample 'C'
+progress results/qwen/roles.jsonl 192 1152
+read 48 48 1.71 tokens 199 sample 'C'
+progress results/qwen/roles.jsonl 240 1152
+read 48 48 1.7 tokens 199 sample 'A'
+progress results/qwen/roles.jsonl 288 1152
+read 48 48 1.69 tokens 206 sample 'D'
+progress results/qwen/roles.jsonl 336 1152
+read 48 48 1.7 tokens 200 sample 'C'
+progress results/qwen/roles.jsonl 384 1152
+read 48 48 1.7 tokens 208 sample 'A'
+progress results/qwen/roles.jsonl 432 1152
+read 48 48 1.68 tokens 202 sample 'B'
+progress results/qwen/roles.jsonl 480 1152
+read 48 48 1.76 tokens 209 sample '**'
+progress results/qwen/roles.jsonl 528 1152
+read 48 48 1.71 tokens 209 sample 'D'
+progress results/qwen/roles.jsonl 576 1152
+read 48 48 1.71 tokens 208 sample 'C'
+progress results/qwen/roles.jsonl 624 1152
+read 48 48 1.73 tokens 204 sample 'C'
+progress results/qwen/roles.jsonl 672 1152
+read 48 48 1.73 tokens 208 sample 'C'
+progress results/qwen/roles.jsonl 720 1152
+read 48 48 1.72 tokens 205 sample 'C'
+progress results/qwen/roles.jsonl 768 1152
+read 48 48 1.72 tokens 208 sample 'C'
+progress results/qwen/roles.jsonl 816 1152
+read 48 48 1.75 tokens 212 sample 'D'
+progress results/qwen/roles.jsonl 864 1152
+read 48 48 1.76 tokens 217 sample 'D'
+progress results/qwen/roles.jsonl 912 1152
+read 48 48 1.75 tokens 210 sample 'C'
+progress results/qwen/roles.jsonl 960 1152
+read 48 48 1.75 tokens 217 sample 'D'
+progress results/qwen/roles.jsonl 1008 1152
+read 48 48 1.75 tokens 217 sample 'D'
+progress results/qwen/roles.jsonl 1056 1152
+read 48 48 1.76 tokens 219 sample '**'
+progress results/qwen/roles.jsonl 1104 1152
+read 48 48 1.75 tokens 219 sample 'D'
+progress results/qwen/roles.jsonl 1152 1152
+recorded results/qwen/roles.jsonl 8fbbb26660c54cd0316bf583a5742ed0b59d0559642300925004afe5dbc84db4
+read 48 48 1.45 tokens 176 sample '5'
+progress results/qwen/field.jsonl 48 1152
+read 48 48 1.46 tokens 176 sample '**'
+progress results/qwen/field.jsonl 96 1152
+read 48 48 1.47 tokens 182 sample '**'
+progress results/qwen/field.jsonl 144 1152
+read 48 48 1.47 tokens 177 sample '**'
+progress results/qwen/field.jsonl 192 1152
+read 48 48 1.47 tokens 185 sample '3'
+progress results/qwen/field.jsonl 240 1152
+read 48 48 1.47 tokens 180 sample '6'
+progress results/qwen/field.jsonl 288 1152
+read 48 48 1.48 tokens 179 sample '3'
+progress results/qwen/field.jsonl 336 1152
+read 48 48 1.49 tokens 181 sample '**'
+progress results/qwen/field.jsonl 384 1152
+read 48 48 1.49 tokens 181 sample '**'
+progress results/qwen/field.jsonl 432 1152
+read 48 48 1.53 tokens 181 sample '**'
+progress results/qwen/field.jsonl 480 1152
+read 48 48 1.49 tokens 188 sample '3'
+progress results/qwen/field.jsonl 528 1152
+read 48 48 1.48 tokens 187 sample '**'
+progress results/qwen/field.jsonl 576 1152
+read 48 48 1.5 tokens 187 sample '3'
+progress results/qwen/field.jsonl 624 1152
+read 48 48 1.5 tokens 187 sample '**'
+progress results/qwen/field.jsonl 672 1152
+read 48 48 1.49 tokens 185 sample '3'
+progress results/qwen/field.jsonl 720 1152
+read 48 48 1.49 tokens 184 sample '**'
+progress results/qwen/field.jsonl 768 1152
+read 48 48 1.66 tokens 196 sample '**'
+progress results/qwen/field.jsonl 816 1152
+read 48 48 1.65 tokens 189 sample '**'
+progress results/qwen/field.jsonl 864 1152
+read 48 48 1.66 tokens 189 sample '**'
+progress results/qwen/field.jsonl 912 1152
+read 48 48 1.66 tokens 191 sample '**'
+progress results/qwen/field.jsonl 960 1152
+read 48 48 1.65 tokens 191 sample '3'
+progress results/qwen/field.jsonl 1008 1152
+read 48 48 1.67 tokens 196 sample '3'
+progress results/qwen/field.jsonl 1056 1152
+read 48 48 1.67 tokens 195 sample '3'
+progress results/qwen/field.jsonl 1104 1152
+read 48 48 1.67 tokens 200 sample '5'
+progress results/qwen/field.jsonl 1152 1152
+recorded results/qwen/field.jsonl 8dba2d35a6abeb926ed7cb074bc126f429ebc8f6baa02df4a76abb660cbf56f2
+LANGUAGE DONE
+read 48 48 1.48 tokens 185 sample 'S'
+progress results/qwen/prompt.jsonl 48 1136
+read 48 48 1.46 tokens 187 sample 'S'
+progress results/qwen/prompt.jsonl 96 1136
+read 48 48 1.67 tokens 189 sample 'S'
+progress results/qwen/prompt.jsonl 144 1136
+read 48 48 1.65 tokens 194 sample 'S'
+progress results/qwen/prompt.jsonl 192 1136
+read 48 48 1.66 tokens 196 sample 'S'
+progress results/qwen/prompt.jsonl 240 1136
+read 48 48 1.66 tokens 198 sample 'S'
+progress results/qwen/prompt.jsonl 288 1136
+read 48 48 1.66 tokens 196 sample 'C'
+progress results/qwen/prompt.jsonl 336 1136
+read 48 48 1.65 tokens 198 sample 'A'
+progress results/qwen/prompt.jsonl 384 1136
+read 48 48 1.65 tokens 198 sample 'S'
+progress results/qwen/prompt.jsonl 432 1136
+read 48 48 1.75 tokens 198 sample 'B'
+progress results/qwen/prompt.jsonl 480 1136
+read 48 48 1.71 tokens 207 sample 'S'
+progress results/qwen/prompt.jsonl 528 1136
+read 48 48 1.79 tokens 210 sample 'A'
+progress results/qwen/prompt.jsonl 576 1136
+read 48 48 1.69 tokens 205 sample 'S'
+progress results/qwen/prompt.jsonl 624 1136
+read 48 48 1.7 tokens 203 sample 'B'
+progress results/qwen/prompt.jsonl 672 1136
+read 48 48 1.69 tokens 207 sample 'S'
+progress results/qwen/prompt.jsonl 720 1136
+read 48 48 1.69 tokens 207 sample 'S'
+progress results/qwen/prompt.jsonl 768 1136
+read 48 48 1.7 tokens 207 sample 'C'
+progress results/qwen/prompt.jsonl 816 1136
+read 48 48 1.71 tokens 205 sample 'S'
+progress results/qwen/prompt.jsonl 864 1136
+read 48 48 1.76 tokens 209 sample 'C'
+progress results/qwen/prompt.jsonl 912 1136
+read 48 48 1.92 tokens 219 sample 'A'
+progress results/qwen/prompt.jsonl 960 1136
+read 48 48 1.83 tokens 236 sample 'S'
+progress results/qwen/prompt.jsonl 1008 1136
+read 48 48 1.72 tokens 214 sample 'S'
+progress results/qwen/prompt.jsonl 1056 1136
+read 48 48 1.79 tokens 214 sample 'S'
+progress results/qwen/prompt.jsonl 1104 1136
+read 32 32 1.5 tokens 226 sample 'A'
+progress results/qwen/prompt.jsonl 1136 1136
+recorded results/qwen/prompt.jsonl 6e764403fd589200c4603c15f509fd652d4c26dbce7f8e479f8a440cfe38a1db
+ALL DONE

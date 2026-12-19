@@ -1,0 +1,191 @@
+start models/qwen4 Sat Dec 19 10:14:43 2026 2.14.0+cu130 5.27.1 NVIDIA A100-SXM4-80GB
+placing ngram on host. remaining modules on gpu
+loaded {'model': 'qwen', 'torch': '2.14.0+cu130', 'transformers': '5.27.1', 'dtype': 'bf16', 'hw': 'NVIDIA A100-SXM4-80GB', 'init': 32.29268980026245, 'memGB': 70.968451584, 'map': "{'ngram_embedding': 'cpu', 'others': 'cuda'}", 'eos': [248044, 248046], 'options': [43, 49, 436, 423], 'reader': 'unconstrained greedy first token; whitespace trimmed L/R, all other tokens invalid', 'writer': 'greedy free generation through EOS, no truncation to budget'}
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+read 48 48 2.46 tokens 185 sample 'B'
+progress results/qwen/roles.jsonl 48 1152
+read 48 48 1.47 tokens 185 sample 'C'
+progress results/qwen/roles.jsonl 96 1152
+read 48 48 1.48 tokens 185 sample '#'
+progress results/qwen/roles.jsonl 144 1152
+read 48 48 1.49 tokens 187 sample 'B'
+progress results/qwen/roles.jsonl 192 1152
+read 48 48 1.48 tokens 190 sample 'C'
+progress results/qwen/roles.jsonl 240 1152
+read 48 48 1.48 tokens 190 sample 'B'
+progress results/qwen/roles.jsonl 288 1152
+read 48 48 1.64 tokens 190 sample 'C'
+progress results/qwen/roles.jsonl 336 1152
+read 48 48 1.65 tokens 195 sample 'B'
+progress results/qwen/roles.jsonl 384 1152
+read 48 48 1.65 tokens 192 sample 'C'
+progress results/qwen/roles.jsonl 432 1152
+read 48 48 1.65 tokens 193 sample 'D'
+progress results/qwen/roles.jsonl 480 1152
+read 48 48 1.65 tokens 192 sample 'C'
+progress results/qwen/roles.jsonl 528 1152
+read 48 48 1.66 tokens 195 sample 'C'
+progress results/qwen/roles.jsonl 576 1152
+read 48 48 1.66 tokens 197 sample 'C'
+progress results/qwen/roles.jsonl 624 1152
+read 48 48 1.67 tokens 198 sample 'D'
+progress results/qwen/roles.jsonl 672 1152
+read 48 48 1.67 tokens 200 sample 'D'
+progress results/qwen/roles.jsonl 720 1152
+read 48 48 1.67 tokens 197 sample '#'
+progress results/qwen/roles.jsonl 768 1152
+read 48 48 1.67 tokens 197 sample 'C'
+progress results/qwen/roles.jsonl 816 1152
+read 48 48 1.67 tokens 200 sample 'D'
+progress results/qwen/roles.jsonl 864 1152
+read 48 48 1.68 tokens 199 sample 'D'
+progress results/qwen/roles.jsonl 912 1152
+read 48 48 1.67 tokens 202 sample '**'
+progress results/qwen/roles.jsonl 960 1152
+read 48 48 2.13 tokens 205 sample 'D'
+progress results/qwen/roles.jsonl 1008 1152
+read 48 48 1.7 tokens 205 sample 'B'
+progress results/qwen/roles.jsonl 1056 1152
+read 48 48 1.7 tokens 205 sample 'B'
+progress results/qwen/roles.jsonl 1104 1152
+read 48 48 1.7 tokens 207 sample 'C'
+progress results/qwen/roles.jsonl 1152 1152
+recorded results/qwen/roles.jsonl 985af28a995dcc73cef53f8977b20e512557fa30aeb96e9df02b44f5967f29fe
+read 36 36 0.97 tokens 137 sample 'B'
+progress results/qwen/plan.jsonl 36 1304
+read 36 36 0.96 tokens 137 sample 'B'
+progress results/qwen/plan.jsonl 72 1304
+read 36 36 0.97 tokens 137 sample 'B'
+progress results/qwen/plan.jsonl 108 1304
+read 36 36 0.97 tokens 137 sample '**'
+progress results/qwen/plan.jsonl 144 1304
+read 36 36 0.98 tokens 137 sample '**'
+progress results/qwen/plan.jsonl 180 1304
+read 36 36 0.97 tokens 141 sample 'B'
+progress results/qwen/plan.jsonl 216 1304
+read 36 36 1.04 tokens 141 sample 'B'
+progress results/qwen/plan.jsonl 252 1304
+read 36 36 1.03 tokens 157 sample 'B'
+progress results/qwen/plan.jsonl 288 1304
+read 36 36 1.03 tokens 157 sample 'B'
+progress results/qwen/plan.jsonl 324 1304
+read 36 36 1.03 tokens 157 sample 'B'
+progress results/qwen/plan.jsonl 360 1304
+read 36 36 1.06 tokens 157 sample 'B'
+progress results/qwen/plan.jsonl 396 1304
+read 36 36 1.05 tokens 163 sample 'B'
+progress results/qwen/plan.jsonl 432 1304
+read 36 36 1.29 tokens 163 sample 'B'
+progress results/qwen/plan.jsonl 468 1304
+read 36 36 1.28 tokens 199 sample 'B'
+progress results/qwen/plan.jsonl 504 1304
+read 36 36 1.29 tokens 199 sample 'B'
+progress results/qwen/plan.jsonl 540 1304
+read 36 36 1.29 tokens 199 sample '**'
+progress results/qwen/plan.jsonl 576 1304
+read 36 36 1.3 tokens 199 sample '**'
+progress results/qwen/plan.jsonl 612 1304
+read 36 36 1.14 tokens 187 sample 'A'
+progress results/qwen/plan.jsonl 648 1304
+read 36 36 1.13 tokens 187 sample 'A'
+progress results/qwen/plan.jsonl 684 1304
+read 36 36 1.13 tokens 187 sample 'B'
+progress results/qwen/plan.jsonl 720 1304
+read 36 36 1.13 tokens 187 sample 'B'
+progress results/qwen/plan.jsonl 756 1304
+read 36 36 1.29 tokens 187 sample 'A'
+progress results/qwen/plan.jsonl 792 1304
+read 36 36 1.29 tokens 199 sample 'B'
+progress results/qwen/plan.jsonl 828 1304
+read 36 36 1.35 tokens 199 sample 'B'
+progress results/qwen/plan.jsonl 864 1304
+read 36 36 1.34 tokens 215 sample 'B'
+progress results/qwen/plan.jsonl 900 1304
+read 36 36 1.34 tokens 215 sample 'B'
+progress results/qwen/plan.jsonl 936 1304
+read 36 36 1.34 tokens 215 sample 'B'
+progress results/qwen/plan.jsonl 972 1304
+read 36 36 1.4 tokens 215 sample 'B'
+progress results/qwen/plan.jsonl 1008 1304
+read 36 36 1.39 tokens 229 sample 'B'
+progress results/qwen/plan.jsonl 1044 1304
+read 36 36 1.77 tokens 229 sample 'B'
+progress results/qwen/plan.jsonl 1080 1304
+read 36 36 1.71 tokens 289 sample 'B'
+progress results/qwen/plan.jsonl 1116 1304
+read 36 36 1.62 tokens 265 sample 'C'
+progress results/qwen/plan.jsonl 1152 1304
+read 36 36 1.62 tokens 265 sample 'C'
+progress results/qwen/plan.jsonl 1188 1304
+read 36 36 1.63 tokens 265 sample 'B'
+progress results/qwen/plan.jsonl 1224 1304
+read 36 36 1.62 tokens 265 sample 'B'
+progress results/qwen/plan.jsonl 1260 1304
+read 36 36 2.11 tokens 265 sample 'B'
+progress results/qwen/plan.jsonl 1296 1304
+read 8 8 0.64 tokens 373 sample 'E'
+progress results/qwen/plan.jsonl 1304 1304
+recorded results/qwen/plan.jsonl ad9761851e184f21d6d7b63c455dc8df77a999da27e1d2f04fd7333a032e7ebf
+rgb 24 96 1.0 tokens 145 sample 'B'
+rgb 96 96 3.67 tokens 145 sample 'A'
+rgb 24 96 0.89 tokens 145 sample 'B'
+rgb 96 96 3.56 tokens 145 sample ' A'
+rgb 24 96 0.89 tokens 145 sample 'A'
+rgb 96 96 3.55 tokens 145 sample 'B'
+rgb 24 96 0.89 tokens 145 sample 'B'
+rgb 96 96 3.55 tokens 145 sample 'A'
+view 0 384
+rgb 24 96 0.89 tokens 145 sample 'A'
+rgb 96 96 3.57 tokens 145 sample 'B'
+rgb 24 96 0.9 tokens 145 sample 'B'
+rgb 96 96 3.6 tokens 145 sample 'B'
+rgb 24 96 0.88 tokens 145 sample 'A'
+rgb 96 96 3.54 tokens 145 sample 'B'
+rgb 24 96 0.89 tokens 145 sample 'A'
+rgb 96 96 3.59 tokens 145 sample 'B'
+view 1 384
+rgb 24 96 0.88 tokens 145 sample 'A'
+rgb 96 96 3.52 tokens 145 sample 'B'
+rgb 24 96 0.88 tokens 145 sample 'B'
+rgb 96 96 3.51 tokens 145 sample 'B'
+rgb 24 96 0.87 tokens 145 sample 'B'
+rgb 96 96 3.5 tokens 145 sample ' A'
+rgb 24 96 0.88 tokens 145 sample 'B'
+rgb 96 96 3.51 tokens 145 sample 'B'
+view 2 384
+rgb 24 96 1.16 tokens 230 sample 'Based'
+rgb 96 96 4.6 tokens 230 sample 'Based'
+rgb 24 96 1.15 tokens 230 sample 'Based'
+rgb 96 96 4.61 tokens 230 sample 'Based'
+rgb 24 96 1.15 tokens 230 sample 'Based'
+rgb 96 96 4.6 tokens 230 sample 'Based'
+rgb 24 96 1.15 tokens 230 sample 'Based'
+rgb 96 96 4.59 tokens 230 sample 'Looking'
+rgb 24 96 1.15 tokens 230 sample 'Based'
+rgb 96 96 4.62 tokens 230 sample 'Based'
+rgb 24 96 1.15 tokens 230 sample 'Based'
+rgb 96 96 4.6 tokens 230 sample 'A'
+rgb 24 96 1.15 tokens 230 sample 'A'
+rgb 96 96 4.6 tokens 230 sample 'Based'
+rgb 24 96 1.16 tokens 230 sample 'Based'
+rgb 96 96 4.61 tokens 230 sample 'A'
+view 3 768
+rgb 24 96 1.15 tokens 230 sample 'A'
+rgb 96 96 4.61 tokens 230 sample 'A'
+rgb 24 96 1.15 tokens 230 sample 'Based'
+rgb 96 96 4.62 tokens 230 sample 'Based'
+rgb 24 96 1.15 tokens 230 sample 'Based'
+rgb 96 96 4.6 tokens 230 sample 'Based'
+rgb 24 96 1.17 tokens 230 sample 'Based'
+rgb 96 96 4.62 tokens 230 sample 'A'
+rgb 24 96 1.15 tokens 230 sample 'Based'
+rgb 96 96 4.62 tokens 230 sample 'A'
+rgb 24 96 1.15 tokens 230 sample 'Based'
+rgb 96 96 4.59 tokens 230 sample 'Based'
+rgb 24 96 1.15 tokens 230 sample 'Based'
+rgb 96 96 4.58 tokens 230 sample 'Based'
+rgb 24 96 1.14 tokens 230 sample 'Based'
+rgb 96 96 4.6 tokens 230 sample 'Based'
+view 4 768
+COMPLETE

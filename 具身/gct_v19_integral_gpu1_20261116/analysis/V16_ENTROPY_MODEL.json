@@ -1,0 +1,130 @@
+{
+  "features": [
+    "mean_entropy_40",
+    "mean_entropy_last5",
+    "mean_entropy_excess_over_0.3"
+  ],
+  "train_n": 200,
+  "V19_n": 20,
+  "V19_failures": 3,
+  "V19_AUROC": 0.7058823529411764,
+  "V19_AUPRC": 0.45138888888888884,
+  "mean": [
+    0.2834441233550386,
+    0.3146150642870528,
+    0.0753499628979857
+  ],
+  "scale": [
+    0.07774100312083597,
+    0.13011060810744035,
+    0.04277527328971135
+  ],
+  "intercept": -1.5690026277006692,
+  "coefficients": [
+    -0.13784888167668263,
+    0.18377226787489626,
+    0.49981760033351474
+  ],
+  "predictions": [
+    {
+      "episode": "task00_init040_v19_integral_stress",
+      "failed": 1,
+      "score": 0.3530722944217879
+    },
+    {
+      "episode": "task00_init041_v19_integral_natural",
+      "failed": 0,
+      "score": 0.17937686261514932
+    },
+    {
+      "episode": "task01_init042_v19_integral_natural",
+      "failed": 0,
+      "score": 0.11404452436858685
+    },
+    {
+      "episode": "task01_init045_v19_integral_stress",
+      "failed": 0,
+      "score": 0.25402909562580445
+    },
+    {
+      "episode": "task02_init045_v19_integral_natural",
+      "failed": 0,
+      "score": 0.1431319949084512
+    },
+    {
+      "episode": "task02_init048_v19_integral_stress",
+      "failed": 0,
+      "score": 0.24688032289237383
+    },
+    {
+      "episode": "task03_init043_v19_integral_stress",
+      "failed": 0,
+      "score": 0.2797938090808765
+    },
+    {
+      "episode": "task03_init046_v19_integral_natural",
+      "failed": 0,
+      "score": 0.14789714784827998
+    },
+    {
+      "episode": "task04_init041_v19_integral_stress",
+      "failed": 0,
+      "score": 0.1160920694933521
+    },
+    {
+      "episode": "task04_init044_v19_integral_natural",
+      "failed": 1,
+      "score": 0.14312086658558082
+    },
+    {
+      "episode": "task05_init048_v19_integral_stress",
+      "failed": 1,
+      "score": 0.3623346960938387
+    },
+    {
+      "episode": "task05_init049_v19_integral_natural",
+      "failed": 0,
+      "score": 0.18144623054448666
+    },
+    {
+      "episode": "task06_init041_v19_integral_stress",
+      "failed": 0,
+      "score": 0.09593248149956525
+    },
+    {
+      "episode": "task06_init042_v19_integral_natural",
+      "failed": 0,
+      "score": 0.11213204630744834
+    },
+    {
+      "episode": "task07_init040_v19_integral_natural",
+      "failed": 0,
+      "score": 0.29474918310619713
+    },
+    {
+      "episode": "task07_init042_v19_integral_stress",
+      "failed": 0,
+      "score": 0.15876602332035497
+    },
+    {
+      "episode": "task08_init042_v19_integral_stress",
+      "failed": 0,
+      "score": 0.2011048847281878
+    },
+    {
+      "episode": "task08_init047_v19_integral_natural",
+      "failed": 0,
+      "score": 0.451174061224902
+    },
+    {
+      "episode": "task09_init042_v19_integral_natural",
+      "failed": 0,
+      "score": 0.2925530984820962
+    },
+    {
+      "episode": "task09_init047_v19_integral_stress",
+      "failed": 0,
+      "score": 0.24177839113638144
+    }
+  ]
+}

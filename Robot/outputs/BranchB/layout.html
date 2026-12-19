@@ -1,0 +1,67 @@
+<!doctype html><html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>暂停以后 · 记忆回放</title>
+<style>
+:root{--ink:#132d32;--teal:#096359;--muted:#50646a;--line:#d1dedb;--orange:#aa472c}
+*{box-sizing:border-box}body{background:#f1f5f2;color:var(--ink);font:15px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;margin:0}
+main{max-width:1180px;margin:auto;padding:28px 2vw}h1{letter-spacing:-1px;font-size:clamp(24px,3vw,34px);margin:6px 0 4px}h2{font-size:17px;margin:0 0 10px}p{margin:5px 0 9px}.eyebrow{font-weight:650;color:#16625e;letter-spacing:.08em;font-size:12px}.sub,small{color:var(--muted)}
+.nav,.filters{display:flex;align-items:center;flex-wrap:wrap;gap:10px}.nav{margin:22px 0 12px}label{display:flex;gap:6px;align-items:center;color:var(--muted);font-size:13px}
+select,button{padding:9px;border:1px solid #c4d1ce;color:var(--ink);font-size:14px;border-radius:8px;background:#fff;cursor:pointer}button:hover{background:#dfece8}button:disabled{cursor:default;opacity:.5}.hot{color:white;background:var(--teal)}.hot:hover{background:#154940}
+.cols{display:grid;grid-template-columns:minmax(460px,1.32fr) minmax(330px,1fr);gap:18px;align-items:start}section{background:white;padding:18px;border-radius:14px;border:1px solid var(--line)}.slot{border:2px solid #eee;padding:7px;margin-top:10px;border-radius:10px}.slot img{width:100%;display:block;border-radius:4px}.slot div{display:flex;justify-content:space-between;gap:6px;font-size:13px;flex-wrap:wrap}.ok{color:var(--teal)}.bad{color:var(--orange)}.target{border-color:#46a594}.miss{border-color:#d89672}.answer{font-weight:630;font-size:17px;padding:10px 0;line-height:1.4}
+.quote{padding:12px 14px;border-left:3px solid #bdcfcc;background:#f3f7f5;line-height:1.4;margin:6px 0;font-size:15px}.live{background:#e1efe9;border-color:var(--teal);font-weight:600}
+table{border-collapse:collapse;width:100%;margin:9px 0;font-size:13px}td,th{text-align:left;padding:7px 3px;border-bottom:1px solid var(--line)}td:nth-child(n+2),th:nth-child(n+2){text-align:right}hr{border:0;border-top:1px solid var(--line);margin:15px 0}
+@media(max-width:810px){.cols{display:flex;flex-direction:column-reverse}section{width:100%;padding:14px}.nav{margin:14px 0}main{padding:18px 3vw}.filters{gap:6px}}
+</style><main>
+<div class="eyebrow">WHAT THE HANDS REMEMBER　 /　DROID × PANDA</div>
+<h1>暂停以后，该回到哪个位置？</h1>
+<p class="sub">实拍的是历史作业。模拟的是机械臂从归位姿态返回暂停点。全程不读取当前画面。每次只执行一个回位动作。</p>
+<div class="nav">
+<label>模型<select id="model"><option value="gemma">Gemma 4</option><option value="qwen">Qwen4</option></select></label>
+<label>查看记忆<select id="method"></select></label>
+<label>案例<select id="kind"><option value="any">全部问题</option><option value="save">完整法救回</option><option value="hurt">完整法误伤</option><option value="flip">换表达后成败翻转</option><option value="strict">两次盲审一致通过</option></select></label>
+<button id="example">选帧与反向匹配冲突示例</button><button id="prev">上一条</button><button id="next">下一条</button>
+<strong id="place"></strong></div>
+<div class="cols"><section><div class="filters"><h2>写入时保留的画面</h2><small id="bytes"></small></div>
+<div id="pictures"></div><small>灰色框为其余记录。颜色、正确目标、轨迹编号和误差均在评分后添加，模型只收到无标记画面和文字。</small>
+</section><section><h2 id="pair"></h2><div id="texts"></div>
+<div class="filters"><button class="hot" id="toggle">切换表达</button><small id="sem"></small></div>
+<div class="answer" id="act"></div><div id="err"></div><hr>
+<h2>选帧如何改变两个通道的分数</h2>
+<table><thead><tr><th>中性校正后</th><th>A</th><th>B</th><th>C</th><th>D</th></tr></thead><tbody id="scores"></tbody></table>
+<small>每行深色最高。合计为两通道相加，对应去 W 和完整法。始终展示这两种方案，以便切换上方记忆查看对应画面。分数为标准化证据，不能直接当作概率。</small><hr>
+<h2>同一问题下的消融</h2><p id="compare" class="sub"></p>
+<table><thead><tr><th>方案</th><th>选择</th><th>回位</th><th>总计 / 136</th></tr></thead><tbody id="rows"></tbody></table>
+<small>案例中的救回和误伤均相对于该模型全体问题上得分最高的预定提示对照。换表达按当前选中的方案判断。同轨迹两条原文可能描述不同意图。盲审由模型完成。</small>
+<hr><small>本组动作均以关节回位为终点。原 DROID 物体未在场，不能据此判断原任务完成。切换选项不会联网或调用机器人。</small></section></div></main>
+<script>
+const a=__PAYLOAD__, el=x=>document.getElementById(x), L='ABCD',methods={W11:'完整法',U11:'去 W · 均匀选帧',W01:'去 I · 直接选择',W10:'去 A · 无校正',U00:'均匀帧与直接提示','W-wrongA':'错配校正','W-wrongLink':'错配关节绑定','U-ensemble':'均匀帧双提示','L-ensemble':'末三帧双提示','W-ensemble':'W 帧双提示'};
+let idx=0,items=[];
+function choice(m,k,i){return a.methods[m][k][Math.floor(i/8)][i%8]}
+function win(m,k,i){let ids=a.groups[Math.floor(i/8)];return a.endpoint[ids[choice(m,k,i)]][ids[Math.floor(i%8/2)]]}
+function setlist(){
+ const m=el('model').value, k=el('method').value,b=a.strongest[m],f=el('kind').value;
+ items=Array.from({length:a.groups.length*8},(_,i)=>i).filter(i=>f==='any'||f==='save'&&win(m,'W11',i)>win(m,b,i)||f==='hurt'&&win(m,'W11',i)<win(m,b,i)||f==='flip'&&win(m,k,i)!==win(m,k,i^1)||f==='strict'&&a.review[Math.floor(i/8)][Math.floor(i%8/2)]);
+ idx=items.includes(idx)?idx:items[0]??0;paint()
+}
+function paint(){
+ const m=el('model').value,k=el('method').value,b=a.strongest[m],s=k[0],g=Math.floor(idx/8),t=Math.floor(idx%8/2),u=idx%2,ids=a.groups[g],c=choice(m,k,idx);
+ el('place').textContent=items.length?(items.indexOf(idx)+1)+' / '+items.length:'无案例';
+ document.querySelector('.cols').hidden=!items.length;document.querySelector('.cols').style.display=items.length?'':'none'; if(!items.length)return;
+ el('pair').textContent='第 '+(g+1)+' 组 · 后到的两条指令';
+ el('sem').textContent=a.review[g][t]?'两次文本盲审均通过':'未经严格等义确认';
+ el('texts').replaceChildren(...a.desc[g][t].map((q,j)=>{let p=document.createElement('p');p.className='quote '+(j===u?'live':'');p.textContent=q;return p}));
+ el('bytes').textContent=(a.frames[s][g].bytes/1024).toFixed(1)+' KiB 有效 / 128 KiB 分配';
+ el('toggle').disabled=!items.includes(idx^1);
+ el('pictures').innerHTML=ids.map((id,j)=>'<div class="slot '+(j===t?'target':j===c?'miss':'')+'"><div><b>'+L[j]+' · DROID '+id+'</b><small>帧 '+a.frames[s][g].t[j].join(' / ')+'</small><b>'+(j===t?'目标 ':'')+(j===c?'执行':'')+'</b></div><img alt="历史记录 '+L[j]+'" src="data:image/jpeg;base64,'+a.images[s][g][j]+'"></div>').join('');
+ let e=a.err[ids[c]][ids[t]],w=win(m,k,idx);
+ el('act').textContent='目标 '+L[t]+'　执行 '+L[c]+'　'+(w?'回位成功':'回位失败');el('act').className='answer '+(w?'ok':'bad');
+ el('err').textContent='末 100 ms 最大误差　'+(e[0]*1000).toFixed(1)+' mm / '+e[1].toFixed(1)+'° / '+e[2].toFixed(3)+' rad';
+ el('scores').innerHTML=['U','W'].map(z0=>{const d=a.signals[m][z0].D[g][idx%8],r=a.signals[m][z0].I[g][idx%8];return [d,r,d.map((v,j)=>v+r[j])].map((line,num)=>'<tr><td>'+(z0==='U'?'首中尾':'W 选帧')+' · '+['直接','反向','合计'][num]+'</td>'+line.map(val=>'<td class="'+(val===Math.max(...line)?'live':'')+'">'+val.toFixed(2)+'</td>').join('')+'</tr>').join('')}).join('');
+ el('compare').textContent='最强提示对照为 '+b+'。三项阈值分别为 30 mm、15° 和 0.10 rad。';
+ el('rows').innerHTML=Array.from(new Set([...Object.keys(methods),b])).map(j=>'<tr '+(k===j?'class="live"':'')+'><td>'+(methods[j]||j)+'</td><td>'+L[choice(m,j,idx)]+'</td><td class="'+(win(m,j,idx)?'ok':'bad')+'">'+(win(m,j,idx)?'成功':'失败')+'</td><td>'+a.counts[m][j]+'</td></tr>').join('')
+}
+Object.entries(methods).forEach(([k,t])=>el('method').add(new Option(t,k)));
+for(let n of ['model','method','kind'])el(n).onchange=setlist;
+for(let n of ['next','prev'])el(n).onclick=()=>{if(items.length){idx=items[(items.indexOf(idx)+items.length+(n==='next'?1:-1))%items.length];paint()}};
+el('toggle').onclick=()=>{idx^=1;paint()};
+el('example').onclick=()=>{el('model').value='qwen';el('kind').value='any';el('method').value='W11';idx=122;setlist()};
+setlist();if(location.hash==='#conflict')el('example').click()
+</script></html>

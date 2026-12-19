@@ -1,0 +1,132 @@
+start gemma/model Sat Dec 19 10:28:09 2026 2.14.0+cu130 5.27.1 NVIDIA A100-SXM4-80GB
+loaded {'model': 'gemma', 'torch': '2.14.0+cu130', 'transformers': '5.27.1', 'dtype': 'bf16', 'hw': 'NVIDIA A100-SXM4-80GB', 'init': 8.944280862808228, 'memGB': 23.919488512, 'map': '{}', 'eos': [0, 1, 106, 50], 'options': [236798, 236794, 639, 630], 'reader': 'unconstrained greedy first token; whitespace trimmed L/R, all other tokens invalid', 'writer': 'greedy free generation through EOS, no truncation to budget'}
+read 24 24 2.75 tokens 630 sample 'B'
+progress matched/gemma.jsonl 24 1536
+read 24 24 2.06 tokens 630 sample 'E'
+progress matched/gemma.jsonl 48 1536
+read 24 24 2.06 tokens 630 sample 'D'
+progress matched/gemma.jsonl 72 1536
+read 24 24 2.06 tokens 630 sample 'B'
+progress matched/gemma.jsonl 96 1536
+read 24 24 2.07 tokens 630 sample 'B'
+progress matched/gemma.jsonl 120 1536
+read 24 24 2.07 tokens 630 sample 'B'
+progress matched/gemma.jsonl 144 1536
+read 24 24 2.07 tokens 630 sample 'D'
+progress matched/gemma.jsonl 168 1536
+read 24 24 2.07 tokens 630 sample 'D'
+progress matched/gemma.jsonl 192 1536
+read 24 24 2.07 tokens 630 sample 'A'
+progress matched/gemma.jsonl 216 1536
+read 24 24 2.07 tokens 630 sample 'D'
+progress matched/gemma.jsonl 240 1536
+read 24 24 2.08 tokens 630 sample 'D'
+progress matched/gemma.jsonl 264 1536
+read 24 24 2.07 tokens 630 sample 'B'
+progress matched/gemma.jsonl 288 1536
+read 24 24 2.07 tokens 630 sample 'D'
+progress matched/gemma.jsonl 312 1536
+read 24 24 2.07 tokens 630 sample 'A'
+progress matched/gemma.jsonl 336 1536
+read 24 24 2.08 tokens 630 sample 'E'
+progress matched/gemma.jsonl 360 1536
+read 24 24 2.07 tokens 630 sample 'D'
+progress matched/gemma.jsonl 384 1536
+read 24 24 2.08 tokens 630 sample 'D'
+progress matched/gemma.jsonl 408 1536
+read 24 24 2.08 tokens 630 sample 'E'
+progress matched/gemma.jsonl 432 1536
+read 24 24 2.07 tokens 630 sample 'B'
+progress matched/gemma.jsonl 456 1536
+read 24 24 2.08 tokens 630 sample 'D'
+progress matched/gemma.jsonl 480 1536
+read 24 24 2.08 tokens 630 sample 'D'
+progress matched/gemma.jsonl 504 1536
+read 24 24 2.08 tokens 630 sample 'A'
+progress matched/gemma.jsonl 528 1536
+read 24 24 2.08 tokens 630 sample 'E'
+progress matched/gemma.jsonl 552 1536
+read 24 24 2.07 tokens 630 sample 'D'
+progress matched/gemma.jsonl 576 1536
+read 24 24 2.08 tokens 630 sample 'D'
+progress matched/gemma.jsonl 600 1536
+read 24 24 2.08 tokens 630 sample 'E'
+progress matched/gemma.jsonl 624 1536
+read 24 24 2.08 tokens 630 sample 'E'
+progress matched/gemma.jsonl 648 1536
+read 24 24 2.08 tokens 630 sample 'D'
+progress matched/gemma.jsonl 672 1536
+read 24 24 2.08 tokens 630 sample 'D'
+progress matched/gemma.jsonl 696 1536
+read 24 24 2.08 tokens 630 sample 'B'
+progress matched/gemma.jsonl 720 1536
+read 24 24 2.08 tokens 630 sample 'D'
+progress matched/gemma.jsonl 744 1536
+read 24 24 2.08 tokens 630 sample 'B'
+progress matched/gemma.jsonl 768 1536
+read 24 24 2.08 tokens 630 sample 'D'
+progress matched/gemma.jsonl 792 1536
+read 24 24 2.08 tokens 630 sample 'D'
+progress matched/gemma.jsonl 816 1536
+read 24 24 2.08 tokens 630 sample 'C'
+progress matched/gemma.jsonl 840 1536
+read 24 24 2.08 tokens 630 sample 'E'
+progress matched/gemma.jsonl 864 1536
+read 24 24 2.08 tokens 630 sample 'D'
+progress matched/gemma.jsonl 888 1536
+read 24 24 2.08 tokens 630 sample 'A'
+progress matched/gemma.jsonl 912 1536
+read 24 24 2.08 tokens 630 sample 'E'
+progress matched/gemma.jsonl 936 1536
+read 24 24 2.08 tokens 630 sample 'B'
+progress matched/gemma.jsonl 960 1536
+read 24 24 2.08 tokens 630 sample 'E'
+progress matched/gemma.jsonl 984 1536
+read 24 24 2.08 tokens 630 sample 'D'
+progress matched/gemma.jsonl 1008 1536
+read 24 24 2.08 tokens 630 sample 'E'
+progress matched/gemma.jsonl 1032 1536
+read 24 24 2.08 tokens 630 sample 'B'
+progress matched/gemma.jsonl 1056 1536
+read 24 24 2.08 tokens 630 sample 'E'
+progress matched/gemma.jsonl 1080 1536
+read 24 24 2.08 tokens 630 sample 'E'
+progress matched/gemma.jsonl 1104 1536
+read 24 24 2.08 tokens 630 sample 'D'
+progress matched/gemma.jsonl 1128 1536
+read 24 24 2.08 tokens 630 sample 'E'
+progress matched/gemma.jsonl 1152 1536
+read 24 24 2.08 tokens 630 sample 'A'
+progress matched/gemma.jsonl 1176 1536
+read 24 24 2.08 tokens 630 sample 'E'
+progress matched/gemma.jsonl 1200 1536
+read 24 24 2.08 tokens 630 sample 'D'
+progress matched/gemma.jsonl 1224 1536
+read 24 24 2.08 tokens 630 sample 'B'
+progress matched/gemma.jsonl 1248 1536
+read 24 24 2.08 tokens 630 sample 'E'
+progress matched/gemma.jsonl 1272 1536
+read 24 24 2.08 tokens 630 sample 'C'
+progress matched/gemma.jsonl 1296 1536
+read 24 24 2.08 tokens 630 sample 'A'
+progress matched/gemma.jsonl 1320 1536
+read 24 24 2.08 tokens 630 sample 'E'
+progress matched/gemma.jsonl 1344 1536
+read 24 24 2.08 tokens 630 sample 'A'
+progress matched/gemma.jsonl 1368 1536
+read 24 24 2.08 tokens 630 sample 'E'
+progress matched/gemma.jsonl 1392 1536
+read 24 24 2.08 tokens 630 sample 'E'
+progress matched/gemma.jsonl 1416 1536
+read 24 24 2.08 tokens 630 sample 'D'
+progress matched/gemma.jsonl 1440 1536
+read 24 24 2.08 tokens 630 sample 'D'
+progress matched/gemma.jsonl 1464 1536
+read 24 24 2.08 tokens 630 sample 'D'
+progress matched/gemma.jsonl 1488 1536
+read 24 24 2.08 tokens 630 sample 'C'
+progress matched/gemma.jsonl 1512 1536
+read 24 24 2.08 tokens 630 sample 'D'
+progress matched/gemma.jsonl 1536 1536
+recorded matched/gemma.jsonl 7dab2d4ef4309605a3bbad66f511423b004c1689ed0452cc360ebd1f2cf1c485
+COMPLETE

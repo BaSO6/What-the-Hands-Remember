@@ -1,0 +1,27 @@
+{
+  "fold_seed_checks": 57,
+  "pairs_verified": 60,
+  "matched_reversals": 7,
+  "matched_disjoint": 0,
+  "all_disjoint": 1,
+  "history": {
+    "metric_rows": 64,
+    "world_evaluations": 2432,
+    "csv_rows": 2432
+  },
+  "projection": {
+    "metric_rows": 496,
+    "world_evaluations": 18848,
+    "csv_rows": 18848
+  },
+  "ablation": {
+    "metric_rows": 3648,
+    "world_evaluations": 138624,
+    "csv_rows": 21888
+  },
+  "transfer": {
+    "metric_rows": 3648,
+    "world_evaluations": 138624,
+    "csv_rows": 21888
+  }
+}

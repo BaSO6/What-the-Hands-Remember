@@ -1,0 +1,107 @@
+{
+ "gemma": {
+  "rechecks": {
+   "field_correct": 54,
+   "prompt": {
+    "success": 0.871806278935185,
+    "reads": 0.7511718750000002
+   },
+   "ours": {
+    "success": 0.871806278935185,
+    "reads": 0.49455656828703703
+   },
+   "raw_matched": {
+    "average": 0.3485423900462963,
+    "fit_minus_pp": 2.317974883561702,
+    "alpha": 0.20121832674486423
+   },
+   "hard_fit_matched": {
+    "average": 0.3485423900462963,
+    "fit_minus_pp": -0.3238743659822019,
+    "alpha": 0.19464550853749057
+   }
+  },
+  "inference": {
+   "results_field": {
+    "calls": 1152,
+    "tokens": 201888,
+    "seconds": 28.007
+   },
+   "results_prompt": {
+    "calls": 1136,
+    "tokens": 224008,
+    "seconds": 31.206
+   },
+   "results_roles": {
+    "calls": 1152,
+    "tokens": 223392,
+    "seconds": 32.314
+   },
+   "extension_field": {
+    "calls": 1728,
+    "tokens": 299904,
+    "seconds": 41.688
+   },
+   "extension_roles": {
+    "calls": 1728,
+    "tokens": 332160,
+    "seconds": 47.961
+   }
+  }
+ },
+ "qwen": {
+  "rechecks": {
+   "field_correct": 18,
+   "prompt": {
+    "success": 0.6219889322916666,
+    "reads": 0.8448567708333334
+   },
+   "ours": {
+    "success": 0.6219889322916666,
+    "reads": 0.5113932291666666
+   },
+   "temp_matched": {
+    "average": 0.3790870949074074,
+    "fit_minus_pp": 1.9508671530592103,
+    "alpha": 0.015375993332279415
+   },
+   "raw_matched": {
+    "average": 0.3790870949074074,
+    "fit_minus_pp": 3.1783425220411554,
+    "alpha": 0.36226937355639305
+   },
+   "hard_fit_matched": {
+    "average": 0.3790870949074074,
+    "fit_minus_pp": 1.4551029634653823,
+    "alpha": 0.3630468193574987
+   }
+  },
+  "inference": {
+   "results_field": {
+    "calls": 1152,
+    "tokens": 215520,
+    "seconds": 37.02
+   },
+   "results_prompt": {
+    "calls": 1136,
+    "tokens": 232856,
+    "seconds": 40.466
+   },
+   "results_roles": {
+    "calls": 1152,
+    "tokens": 238752,
+    "seconds": 42.705
+   },
+   "extension_field": {
+    "calls": 1728,
+    "tokens": 321312,
+    "seconds": 55.787
+   },
+   "extension_roles": {
+    "calls": 1728,
+    "tokens": 356160,
+    "seconds": 63.685
+   }
+  }
+ }
+}

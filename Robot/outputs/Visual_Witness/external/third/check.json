@@ -1,0 +1,42 @@
+{
+  "torch": "2.14.0",
+  "transformers": "5.27.1",
+  "dtype": "torch.bfloat16",
+  "device": "cpu",
+  "num_parameters": 2348347392,
+  "state_keys": 753,
+  "model_type": "internvl",
+  "vision": "internvl_vision",
+  "language": "qwen3",
+  "batch_size": 8,
+  "input_shapes": {
+    "input_ids": [
+      8,
+      811
+    ],
+    "attention_mask": [
+      8,
+      811
+    ],
+    "pixel_values": [
+      20,
+      3,
+      448,
+      448
+    ]
+  },
+  "sample_template": "<|im_start|>user\nImage 1: <img>[256 visual tokens]</img>\nImage 2: <img>[256 visual tokens]</img>\nImage 3: <img>[256 visual tokens]</img>\nWhich is green? Answer 1 or 2.<|im_end|>\n<|im_start|>assistant\n",
+  "option_ids": [
+    [
+      16
+    ],
+    [
+      17
+    ]
+  ],
+  "missing_keys": 0,
+  "unexpected_keys": 0,
+  "mismatched_keys": 0,
+  "forward_pass": false,
+  "scorer_sha256": "0a2249934f5dacbcd4fef4a887fe0f102eeff2a7f3d0063a9424740d0e039176"
+}

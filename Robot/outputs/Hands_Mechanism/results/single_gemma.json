@@ -1,0 +1,214 @@
+{
+ "points": [
+  0,
+  12,
+  24,
+  36,
+  47
+ ],
+ "loc": {
+  "4": [
+   6
+  ],
+  "2": [
+   15
+  ],
+  "1": [
+   17
+  ]
+ },
+ "ref": {
+  "1": 2.25,
+  "2": -3.125,
+  "5": -1.625,
+  "6": -3.5
+ },
+ "repeat": {
+  "1": 2.25,
+  "2": -3.125,
+  "5": -1.625,
+  "6": -3.5
+ },
+ "tests": [
+  {
+   "layer": 0,
+   "recipient": 5,
+   "donor": 1,
+   "source": 2.25,
+   "last": -1.625,
+   "all": 2.25,
+   "bos": -1.625
+  },
+  {
+   "layer": 0,
+   "recipient": 1,
+   "donor": 5,
+   "source": -1.625,
+   "last": 2.25,
+   "all": -1.625,
+   "bos": 2.25
+  },
+  {
+   "layer": 0,
+   "recipient": 5,
+   "donor": 6,
+   "source": -3.5,
+   "last": -1.625,
+   "all": -3.5,
+   "bos": -1.625
+  },
+  {
+   "layer": 0,
+   "recipient": 6,
+   "donor": 5,
+   "source": -1.625,
+   "last": -3.5,
+   "all": -1.625,
+   "bos": -3.5
+  },
+  {
+   "layer": 12,
+   "recipient": 5,
+   "donor": 1,
+   "source": 2.5,
+   "last": -1.5,
+   "all": 2.25,
+   "bos": -1.625
+  },
+  {
+   "layer": 12,
+   "recipient": 1,
+   "donor": 5,
+   "source": -1.875,
+   "last": 2.25,
+   "all": -1.625,
+   "bos": 2.25
+  },
+  {
+   "layer": 12,
+   "recipient": 5,
+   "donor": 6,
+   "source": -3.375,
+   "last": -1.5,
+   "all": -3.5,
+   "bos": -1.625
+  },
+  {
+   "layer": 12,
+   "recipient": 6,
+   "donor": 5,
+   "source": -1.75,
+   "last": -3.5,
+   "all": -1.625,
+   "bos": -3.5
+  },
+  {
+   "layer": 24,
+   "recipient": 5,
+   "donor": 1,
+   "source": -0.75,
+   "last": -1.625,
+   "all": 2.25,
+   "bos": -1.625
+  },
+  {
+   "layer": 24,
+   "recipient": 1,
+   "donor": 5,
+   "source": 2.375,
+   "last": 2.0,
+   "all": -1.625,
+   "bos": 2.25
+  },
+  {
+   "layer": 24,
+   "recipient": 5,
+   "donor": 6,
+   "source": -2.25,
+   "last": -1.5,
+   "all": -3.5,
+   "bos": -1.625
+  },
+  {
+   "layer": 24,
+   "recipient": 6,
+   "donor": 5,
+   "source": -2.875,
+   "last": -3.625,
+   "all": -1.625,
+   "bos": -3.5
+  },
+  {
+   "layer": 36,
+   "recipient": 5,
+   "donor": 1,
+   "source": -1.5,
+   "last": 0.25,
+   "all": 2.25,
+   "bos": -1.625
+  },
+  {
+   "layer": 36,
+   "recipient": 1,
+   "donor": 5,
+   "source": 2.125,
+   "last": 0.125,
+   "all": -1.625,
+   "bos": 2.25
+  },
+  {
+   "layer": 36,
+   "recipient": 5,
+   "donor": 6,
+   "source": -1.0,
+   "last": -2.75,
+   "all": -3.5,
+   "bos": -1.625
+  },
+  {
+   "layer": 36,
+   "recipient": 6,
+   "donor": 5,
+   "source": -3.75,
+   "last": -2.5,
+   "all": -1.625,
+   "bos": -3.5
+  },
+  {
+   "layer": 47,
+   "recipient": 5,
+   "donor": 1,
+   "source": -1.5,
+   "last": 2.125,
+   "all": 2.25,
+   "bos": -1.625
+  },
+  {
+   "layer": 47,
+   "recipient": 1,
+   "donor": 5,
+   "source": 2.125,
+   "last": -1.625,
+   "all": -1.625,
+   "bos": 2.25
+  },
+  {
+   "layer": 47,
+   "recipient": 5,
+   "donor": 6,
+   "source": -1.625,
+   "last": -3.5,
+   "all": -3.5,
+   "bos": -1.625
+  },
+  {
+   "layer": 47,
+   "recipient": 6,
+   "donor": 5,
+   "source": -3.5,
+   "last": -1.625,
+   "all": -1.625,
+   "bos": -3.5
+  }
+ ]
+}

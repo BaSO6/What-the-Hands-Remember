@@ -1,0 +1,32 @@
+{
+  "scope": "Exploratory link from a frozen B1 first-frame diagnostic to the observed B10 fixed-controller outcomes. Declared after the official first-frame studies and before examining aggregate closed-loop results. All 2000 starts per arm, including anomalies. One compressor fixed per episode. This estimates an offline routing policy, not an online re-selection procedure or a new set of rollouts.",
+  "pools": {
+    "main4": [
+      "LocalJ4",
+      "LocalF4",
+      "KIVI4",
+      "KVQuant4",
+      "KVTuner4",
+      "Turbo4"
+    ],
+    "main3": [
+      "WF3",
+      "KIVI3",
+      "KVQuant3",
+      "KVTuner3"
+    ],
+    "public4": [
+      "KIVI4",
+      "KVQuant4",
+      "KVTuner4",
+      "Turbo4"
+    ],
+    "public3": [
+      "KIVI3",
+      "KVQuant3",
+      "KVTuner3"
+    ]
+  },
+  "rule": "Use intersection between frozen primary panel and arms with 2000 fixed trajectories. Preserve original tie order. Reuse all 13 nonoracle selection scores including Fit2. For the FF probe use minimum TV from each readout to fixed uncompressed F, plus native TV and F TV. Physical oracle is a diagnostic. Per-arm constant choices and perfect success hindsight are separate. Every policy has access to the same first-frame input, candidate set and prefixes. Simulated five-step responses are not selection inputs.",
+  "statistics": "After completely audited success tables only, stratified 40-task paired bootstrap 10,000 draws. Report per-policy outcome rate and initial action-token agreement, and rate differences with 95% intervals. Fit2 vs every other score and constant choice, TV risk vs TV direct, mean, exact F, FP16max, exp16. Include number of different choices, wins, losses and ties. No new confirmatory endpoint. Neither a causal claim about precision nor a runtime claim."
+}

@@ -1,0 +1,12 @@
+i,key,fresh,gold,delta,pub_first,single_first,shared_correct_letter,pub_cont,single_cont,pub_text,single_text
+5,f03d4a7d21d0d9dd69a605440ee4c7ab43d9ed5d7ebbf6b3c023f61ce3c5d234,True,C,-1,1,0,0,[151645],[151645],C,A
+588,988262dab9844eb687eaebef834ce7d3fb867f6e38cbc16972002c4473dbecfe,False,B,-1,1,0,0,[151645],"[13, 895]",B,A. false
+684,f488176d196a07a11ffa7fe311d23a4a0415334afaa399c5b31353aa7804fffc,True,B,1,0,1,0,"[13, 13866]","[13, 6077]",C. neither; the samples have the same temperature,B. sample B
+721,bdf6a15c83db427d30821cd699af9b621367d32ebcd797a85468d9d9cfdbaff1,True,D,1,0,1,0,"[13, 220]","[13, 803]",C. 50 to 100 years,D. more than 150 years
+792,f0ad836e8355564f3bdd793555b0f7e38cf74517095eec2f75fd55051c290208,True,C,-1,1,0,0,[151645],[151645],C,D
+1109,c229e71a3dd0b3ffd6fa471cfeb6204a907e31e6d240b1b51cfdef812930a6fb,False,B,-1,1,0,0,"[13, 220]","[13, 220]",B. 0:4,D. 4:0
+1213,6c9837bf4092efe9dcd509515dcbfa819223f85e43e1c619d0b56971d9a8c6c1,True,B,1,0,1,0,[151645],[151645],C,B
+1345,ffc8c0b72a2fc9b01c5a6fc282c46955147d289c29fd87548819f222295c0d9b,False,B,1,0,1,0,[151645],"[13, 830]",A,B. true
+1418,15bb0d46d329b52d035c791dc60465a98f0226c593c658343ff51d2b7e7a14ef,True,B,1,0,1,0,[151645],[151645],D,B
+1777,9e625d0447a1842d99af0056e991c6877f2c72bdb3ec7395a699c2efeabf2317,False,B,1,0,1,0,[151645],"[13, 830]",A,B. true
+1921,74f5b40e01dcd85dffac265f8d0fda6ad6335fe5ca96273c9e465d29616fe9a1,True,B,1,0,1,0,"[13, 13866]",[151645],C. neither; the samples have the same temperature,B

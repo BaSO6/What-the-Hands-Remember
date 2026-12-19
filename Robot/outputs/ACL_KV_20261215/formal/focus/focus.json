@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-17 20:55 Asia/Shanghai",
+  "scope": "User narrowed 34,000 to four controllers. No interim comparison of success rates. Reuse original frozen checkpoints, packets, actions, limits and seed. Original endpoint families will be incomplete, retained as such. Do not treat this as an original preregistration. Ignore incomplete arms in ranking.",
+  "arms": [
+    "full",
+    "KVQuant3",
+    "WF3",
+    "Correct3"
+  ],
+  "justification": "At 3 bpe use the lowest official first-observation mean native KL among KIVI, KVQuant, KVTuner, RateQuant implemented here as the public-operator comparison. WF3 is the strongest pre-offset internal allocation on the same criterion. Correct3 is the frozen independently tested compensation variant in corr.json. Refined/Value are post hoc variants without an independent better outcome. No claim the chosen competitors are strongest on task success.",
+  "episodes": 8000,
+  "statistics": "After 2000 official starts per controller verified, compare Correct3 to both compressed arms via success difference. Goal +0.03 against both. Report 95 percent paired task bootstrap within suite seed 20261217, 10000 draws and simultaneous two-comparison Bonferroni 97.5 percent intervals. Same starts for full, report full as reference. Retain failures and ties. Trials from earlier superseded panels do not count as new tests."
+}

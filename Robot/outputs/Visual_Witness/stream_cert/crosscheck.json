@@ -1,0 +1,13 @@
+{
+  "seed": 501762,
+  "distribution_count": 52,
+  "positive_random_priors": 48,
+  "deterministic_priors": 4,
+  "absolute_tolerance": 1e-12,
+  "checks": {
+    "identical_frontiers": 24,
+    "nondominated_vectors": 44,
+    "truth_calls": 9984,
+    "gini_calls": 1920
+  }
+}

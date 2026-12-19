@@ -1,0 +1,29 @@
+W1212 23:16:19.100000 18624 site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+verified __init__.py
+verified configuration_prismatic.py
+verified modeling_prismatic.py
+verified processing_prismatic.py
+verified .gitattributes
+verified README.md
+verified added_tokens.json
+verified config.json
+verified dataset_statistics.json
+verified generation_config.json
+verified model-00001-of-00004.safetensors
+verified model-00002-of-00004.safetensors
+verified model-00003-of-00004.safetensors
+verified model-00004-of-00004.safetensors
+verified model.safetensors.index.json
+verified preprocessor_config.json
+verified special_tokens_map.json
+verified tokenizer.json
+verified tokenizer.model
+verified tokenizer_config.json
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:00,  8.63it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:00<00:00,  9.40it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 10.49it/s]
+prompt norms, K and V delta norms 2048.8189018919074 [0.9408440208338811, 3.6557224643730297]
+verified base b2:b6, edited b6, restored full cache, 6 complete b7 logit vectors (31884, 31878, 31885, 31916, 31818)
+verified base b2:b6, edited b6, restored full cache, 6 complete b7 logit vectors (31884, 31878, 31885, 31916, 31863)
+bf16 gate prob 0.01803860412624788 greedy (31884, 31878, 31885, 31895, 31825, 31883, 31872) dRz TV 1.3092201599373076e-05 dg TV cap 1.9591676429754583e-06
+contact intervals [(np.float64(0.00032801097382924543), np.float64(0.000330206163971163)), (np.float64(-1.95916417555251e-06), np.float64(2.3602596636510353e-07)), (np.float64(9.21297888154168e-06), np.float64(1.1408169023459293e-05)), (np.float64(-7.187774810084657e-06), np.float64(-4.9925846681670435e-06)), (np.float64(0.000639917333780734), np.float64(0.0006421125239226516))]
+fp32 gate prob 0.01803860412624788 greedy (31884, 31878, 31885, 31895, 31825, 31883, 31872) dRz TV 2.8077769580051217e-08 dg TV cap 1.948540583076731e-08
+contact intervals [(np.float64(0.00032498000118460666), np.float64(0.0003250152464705939)), (np.float64(-1.5755323761281765e-08), np.float64(1.948996222592781e-08)), (np.float64(-2.2330876460366083e-08), np.float64(1.2914409526843492e-08)), (np.float64(-1.7947895044255396e-08), np.float64(1.729739094295418e-08)), (np.float64(0.0006499884033325818), np.float64(0.0006500236486185691))]

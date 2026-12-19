@@ -1,0 +1,50 @@
+{
+  "name": "Joint_integral_T40_V16_fit",
+  "training_episodes": 200,
+  "failures": 35,
+  "cut": 40,
+  "class_positive": "eventual_failure",
+  "feature_definition": {
+    "H_all": "mean(mean_entropy at t=0..39)",
+    "surprise_all": "mean(-sum_logp at t=0..39)",
+    "lowmargin_all": "mean(-min_bin_gap at t=0..39)",
+    "cmd_all": "mean(command_norm at t=0..39)",
+    "negative_movement_all": "mean(-eef_move_m at t=0..39)",
+    "efficacy_low_all": "mean(-ln(1+1000*max(eef_move_m,0)/max(abs(command_norm),0.01))) at t=0..39"
+  },
+  "features": [
+    "H_all",
+    "surprise_all",
+    "lowmargin_all",
+    "cmd_all",
+    "negative_movement_all",
+    "efficacy_low_all"
+  ],
+  "train_means": [
+    0.28344412335503855,
+    0.9077494400036592,
+    -1.3579609375000001,
+    0.7375493419264103,
+    -0.008799307070873414,
+    -2.50585134510938
+  ],
+  "train_stds": [
+    0.07774100312083596,
+    0.26207284559860683,
+    0.507883687257934,
+    0.21795152877718543,
+    0.002610666416897565,
+    0.21517184579564494
+  ],
+  "coef": [
+    0.6832119241512613,
+    0.2380003879597838,
+    -0.5578092813395544,
+    -0.1016781676606208,
+    0.33933713921911135,
+    0.1978887772508137
+  ],
+  "intercept": -1.7061874507077726,
+  "logistic_C": 0.4,
+  "note": "V16 in-sample fit for prospective external predictions, not in-sample performance estimate; threshold from V16 OOF is illustrative and not calibrated on external cohorts."
+}

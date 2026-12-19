@@ -1,0 +1,33 @@
+model,red,first,field,first_token,valid,selected,max_A,max_B,B_minus_A,prompt
+g,A,A,B,A,1,A,26.0,18.5,-7.5,"red=A. Green flashes:  / WHITE / A, B / WHITE / .
+Which ID was marked red? Reply with only A or B."
+g,A,B,B,A,1,A,27.0,20.875,-6.125,"red=A. Green flashes:  / WHITE / B, A / WHITE / .
+Which ID was marked red? Reply with only A or B."
+g,B,A,B,B,1,B,17.5,25.875,8.375,"red=B. Green flashes:  / WHITE / A, B / WHITE / .
+Which ID was marked red? Reply with only A or B."
+g,B,B,B,B,1,B,14.75,24.875,10.125,"red=B. Green flashes:  / WHITE / B, A / WHITE / .
+Which ID was marked red? Reply with only A or B."
+g,A,A,T,A,1,A,25.25,23.25,-2.0,"red=A. Green flashes:  / WHITE / A, B / WHITE / .
+Which cup is the FIRST green flash after the first WHITE signal? Reply with only A or B."
+g,A,B,T,B,1,B,24.25,27.25,3.0,"red=A. Green flashes:  / WHITE / B, A / WHITE / .
+Which cup is the FIRST green flash after the first WHITE signal? Reply with only A or B."
+g,B,A,T,B,1,B,24.125,25.5,1.375,"red=B. Green flashes:  / WHITE / A, B / WHITE / .
+Which cup is the FIRST green flash after the first WHITE signal? Reply with only A or B."
+g,B,B,T,B,1,B,24.5,27.875,3.375,"red=B. Green flashes:  / WHITE / B, A / WHITE / .
+Which cup is the FIRST green flash after the first WHITE signal? Reply with only A or B."
+q,A,A,B,A,1,A,20.625,18.75,-1.875,"red=A. Green flashes:  / WHITE / A, B / WHITE / .
+Which ID was marked red? Reply with only A or B."
+q,A,B,B,**,0,A,23.5,23.5,0.0,"red=A. Green flashes:  / WHITE / B, A / WHITE / .
+Which ID was marked red? Reply with only A or B."
+q,B,A,B,**,0,B,17.5,23.25,5.75,"red=B. Green flashes:  / WHITE / A, B / WHITE / .
+Which ID was marked red? Reply with only A or B."
+q,B,B,B,**,0,B,19.0,22.125,3.125,"red=B. Green flashes:  / WHITE / B, A / WHITE / .
+Which ID was marked red? Reply with only A or B."
+q,A,A,T,**,0,B,21.625,22.625,1.0,"red=A. Green flashes:  / WHITE / A, B / WHITE / .
+Which cup is the FIRST green flash after the first WHITE signal? Reply with only A or B."
+q,A,B,T,**,0,B,18.125,19.875,1.75,"red=A. Green flashes:  / WHITE / B, A / WHITE / .
+Which cup is the FIRST green flash after the first WHITE signal? Reply with only A or B."
+q,B,A,T,**,0,B,21.5,22.75,1.25,"red=B. Green flashes:  / WHITE / A, B / WHITE / .
+Which cup is the FIRST green flash after the first WHITE signal? Reply with only A or B."
+q,B,B,T,B,1,B,21.5,24.625,3.125,"red=B. Green flashes:  / WHITE / B, A / WHITE / .
+Which cup is the FIRST green flash after the first WHITE signal? Reply with only A or B."

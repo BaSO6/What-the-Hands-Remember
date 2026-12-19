@@ -1,0 +1,450 @@
+{
+  "tars/static/pilot": {
+    "last": {
+      "n": 50,
+      "flips": [
+        20,
+        0
+      ],
+      "any_direct_flip": 18,
+      "all_equal": 6,
+      "flips_among_equal": [
+        3,
+        0
+      ],
+      "top_choice_mismatches": [
+        0,
+        14,
+        0,
+        13
+      ],
+      "regret": [
+        0.0,
+        0.0010083209212555528,
+        0.0,
+        0.0012125506560090723
+      ],
+      "mean_tv": 0.0580256879049607,
+      "mean_distortion": [
+        0.0,
+        0.011901046654921064,
+        0.0003147945031363661,
+        0.01346608702514958
+      ]
+    },
+    "all": {
+      "n": 50,
+      "flips": [
+        2,
+        0
+      ],
+      "any_direct_flip": 2,
+      "all_equal": 0,
+      "flips_among_equal": [
+        0,
+        0
+      ],
+      "top_choice_mismatches": [
+        0,
+        1,
+        0,
+        2
+      ],
+      "regret": [
+        0.0,
+        3.542994134132851e-05,
+        0.0,
+        6.41643202310073e-05
+      ],
+      "mean_tv": 0.3002485634706763,
+      "mean_distortion": [
+        0.0,
+        0.01012927562001078,
+        0.0003034711086071937,
+        0.010133880242237589
+      ]
+    }
+  },
+  "tars/static/test": {
+    "last": {
+      "n": 400,
+      "flips": [
+        207,
+        9
+      ],
+      "any_direct_flip": 183,
+      "all_equal": 45,
+      "flips_among_equal": [
+        25,
+        1
+      ],
+      "top_choice_mismatches": [
+        0,
+        94,
+        5,
+        105
+      ],
+      "regret": [
+        0.0,
+        0.0009071435153778943,
+        2.4840689689433535e-06,
+        0.0009792231732685124
+      ],
+      "mean_tv": 0.05776581277538968,
+      "mean_distortion": [
+        0.0,
+        0.012971232811233609,
+        0.0003255788560328931,
+        0.012732374224486176
+      ],
+      "e2_mse_response_KL_coordinate": [
+        0.000871056285539282,
+        0.0008295662620095985,
+        0.0010550299610158629
+      ]
+    },
+    "all": {
+      "n": 400,
+      "flips": [
+        18,
+        0
+      ],
+      "any_direct_flip": 18,
+      "all_equal": 0,
+      "flips_among_equal": [
+        0,
+        0
+      ],
+      "top_choice_mismatches": [
+        0,
+        7,
+        0,
+        9
+      ],
+      "regret": [
+        0.0,
+        5.0899124732938e-05,
+        0.0,
+        7.936926925383478e-05
+      ],
+      "mean_tv": 0.3379711800904899,
+      "mean_distortion": [
+        0.0,
+        0.010595802651044475,
+        0.00031393508166438196,
+        0.010455994937972309
+      ],
+      "e2_mse_response_KL_coordinate": [
+        0.07962615709895386,
+        0.07598255754519775,
+        0.08409677145494014
+      ]
+    }
+  },
+  "tars/dynamic/pilot": {
+    "n": 50,
+    "episodes": 1650,
+    "events": 5102,
+    "retest_disagreement": 0,
+    "success": {
+      "uniform4/R/live": 0,
+      "channel4/C/fixed": 2,
+      "uniform4/F/live": 0,
+      "trim4/N/fixed": 1,
+      "full/N/live": 8,
+      "full/N/fixed": 8,
+      "trim4/N/live": 0,
+      "uniform4/F/fixed": 0,
+      "channel4/C/live": 1,
+      "uniform4/R/fixed": 0,
+      "full/R/fixed": 7,
+      "trim4/F/live": 0,
+      "full/F/fixed": 9,
+      "trim4/R/live": 1,
+      "uniform4/N/fixed": 0,
+      "uniform4/N/live": 0,
+      "trim4/R/fixed": 1,
+      "full/F/live": 10,
+      "trim4/F/fixed": 1,
+      "full/R/live": 8,
+      "full/C/live": 10,
+      "trim4/C/fixed": 1,
+      "channel4/N/fixed": 2,
+      "channel4/N/live": 1,
+      "full/N2/live": 8,
+      "trim4/C/live": 0,
+      "full/C/fixed": 9,
+      "uniform4/C/fixed": 0,
+      "channel4/R/live": 1,
+      "channel4/F/live": 1,
+      "channel4/F/fixed": 2,
+      "channel4/R/fixed": 2,
+      "uniform4/C/live": 0
+    }
+  },
+  "tars/dynamic/test": {
+    "n": 400,
+    "episodes": 13200,
+    "events": 35746,
+    "retest_disagreement": 6,
+    "success": {
+      "uniform4/R/live": 0,
+      "channel4/C/fixed": 11,
+      "uniform4/F/live": 0,
+      "trim4/N/fixed": 9,
+      "full/N/live": 54,
+      "full/N/fixed": 50,
+      "trim4/N/live": 10,
+      "uniform4/F/fixed": 0,
+      "channel4/C/live": 13,
+      "uniform4/R/fixed": 0,
+      "full/R/fixed": 49,
+      "trim4/F/live": 10,
+      "full/F/fixed": 52,
+      "trim4/R/live": 9,
+      "uniform4/N/fixed": 0,
+      "uniform4/N/live": 0,
+      "trim4/R/fixed": 9,
+      "full/F/live": 54,
+      "trim4/F/fixed": 9,
+      "full/R/live": 52,
+      "full/C/live": 56,
+      "trim4/C/fixed": 9,
+      "channel4/N/fixed": 11,
+      "channel4/N/live": 11,
+      "full/N2/live": 52,
+      "trim4/C/live": 11,
+      "full/C/fixed": 52,
+      "uniform4/C/fixed": 0,
+      "channel4/R/live": 14,
+      "channel4/F/live": 12,
+      "channel4/F/fixed": 11,
+      "channel4/R/fixed": 11,
+      "uniform4/C/live": 0
+    }
+  },
+  "qwen/static/pilot": {
+    "last": {
+      "n": 50,
+      "flips": [
+        63,
+        6
+      ],
+      "any_direct_flip": 33,
+      "all_equal": 26,
+      "flips_among_equal": [
+        16,
+        4
+      ],
+      "top_choice_mismatches": [
+        0,
+        27,
+        3,
+        24
+      ],
+      "regret": [
+        0.0,
+        0.002317524612398027,
+        1.304094710158017e-05,
+        0.002783566054017567
+      ],
+      "mean_tv": 0.011378735337487865,
+      "mean_distortion": [
+        0.0,
+        0.014636774170896429,
+        0.00040857161919655464,
+        0.019560881686817036
+      ]
+    },
+    "all": {
+      "n": 50,
+      "flips": [
+        24,
+        1
+      ],
+      "any_direct_flip": 19,
+      "all_equal": 1,
+      "flips_among_equal": [
+        0,
+        0
+      ],
+      "top_choice_mismatches": [
+        0,
+        10,
+        0,
+        9
+      ],
+      "regret": [
+        0.0,
+        0.002039787333002365,
+        0.0,
+        0.0029350828211726155
+      ],
+      "mean_tv": 0.09906041399027853,
+      "mean_distortion": [
+        0.0,
+        0.018324880730092946,
+        0.0004171482597782596,
+        0.019419218005530873
+      ]
+    }
+  },
+  "qwen/static/test": {
+    "last": {
+      "n": 400,
+      "flips": [
+        456,
+        16
+      ],
+      "any_direct_flip": 286,
+      "all_equal": 182,
+      "flips_among_equal": [
+        132,
+        9
+      ],
+      "top_choice_mismatches": [
+        0,
+        227,
+        11,
+        210
+      ],
+      "regret": [
+        0.0,
+        0.0029045145467072545,
+        5.4693976603266516e-06,
+        0.002579747576028231
+      ],
+      "mean_tv": 0.012764702948579098,
+      "mean_distortion": [
+        0.0,
+        0.01892756740116632,
+        0.00036175140926757935,
+        0.01962199631252523
+      ],
+      "e2_mse_response_KL_coordinate": [
+        3.996041747913005e-05,
+        3.613728296076411e-05,
+        4.766816363808538e-05
+      ]
+    },
+    "all": {
+      "n": 400,
+      "flips": [
+        114,
+        1
+      ],
+      "any_direct_flip": 99,
+      "all_equal": 37,
+      "flips_among_equal": [
+        13,
+        0
+      ],
+      "top_choice_mismatches": [
+        0,
+        66,
+        1,
+        76
+      ],
+      "regret": [
+        0.0,
+        0.0015516116109775718,
+        1.6338826811068512e-06,
+        0.001819056223803505
+      ],
+      "mean_tv": 0.09668967448490225,
+      "mean_distortion": [
+        0.0,
+        0.018855900851155717,
+        0.00036114873011556517,
+        0.019688039114523558
+      ],
+      "e2_mse_response_KL_coordinate": [
+        0.0025818354463676167,
+        0.0010785215889053893,
+        0.0017220314352858347
+      ]
+    }
+  },
+  "qwen/dynamic/pilot": {
+    "n": 50,
+    "episodes": 1650,
+    "events": 13717,
+    "retest_disagreement": 1,
+    "success": {
+      "uniform4/R/live": 21,
+      "channel4/C/fixed": 21,
+      "uniform4/F/live": 22,
+      "trim4/N/fixed": 19,
+      "full/N/live": 18,
+      "full/N/fixed": 17,
+      "trim4/N/live": 22,
+      "uniform4/F/fixed": 20,
+      "channel4/C/live": 23,
+      "uniform4/R/fixed": 20,
+      "full/R/fixed": 17,
+      "trim4/F/live": 21,
+      "full/F/fixed": 15,
+      "trim4/R/live": 22,
+      "uniform4/N/fixed": 20,
+      "uniform4/N/live": 22,
+      "trim4/R/fixed": 19,
+      "full/F/live": 16,
+      "trim4/F/fixed": 19,
+      "full/R/live": 18,
+      "full/C/live": 16,
+      "trim4/C/fixed": 19,
+      "channel4/N/fixed": 20,
+      "channel4/N/live": 22,
+      "full/N2/live": 19,
+      "trim4/C/live": 19,
+      "full/C/fixed": 15,
+      "uniform4/C/fixed": 20,
+      "channel4/R/live": 23,
+      "channel4/F/live": 22,
+      "channel4/F/fixed": 21,
+      "channel4/R/fixed": 20,
+      "uniform4/C/live": 22
+    }
+  },
+  "qwen/dynamic/test": {
+    "n": 200,
+    "episodes": 6600,
+    "events": 57534,
+    "retest_disagreement": 3,
+    "success": {
+      "uniform4/R/live": 73,
+      "channel4/C/fixed": 73,
+      "uniform4/F/live": 75,
+      "trim4/N/fixed": 77,
+      "full/N/live": 75,
+      "full/N/fixed": 74,
+      "trim4/N/live": 74,
+      "uniform4/F/fixed": 73,
+      "channel4/C/live": 73,
+      "uniform4/R/fixed": 73,
+      "full/R/fixed": 74,
+      "trim4/F/live": 75,
+      "full/F/fixed": 74,
+      "trim4/R/live": 80,
+      "uniform4/N/fixed": 73,
+      "uniform4/N/live": 73,
+      "trim4/R/fixed": 77,
+      "full/F/live": 77,
+      "trim4/F/fixed": 76,
+      "full/R/live": 76,
+      "full/C/live": 74,
+      "trim4/C/fixed": 76,
+      "channel4/N/fixed": 73,
+      "channel4/N/live": 76,
+      "full/N2/live": 74,
+      "trim4/C/live": 75,
+      "full/C/fixed": 74,
+      "uniform4/C/fixed": 73,
+      "channel4/R/live": 77,
+      "channel4/F/live": 77,
+      "channel4/F/fixed": 73,
+      "channel4/R/fixed": 73,
+      "uniform4/C/live": 77
+    }
+  }
+}

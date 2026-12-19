@@ -1,0 +1,106 @@
+{
+  "g": {
+    "records_packed": 1536,
+    "actions_unchanged": 18432,
+    "flags": {
+      "B": {
+        "all_n": 1536,
+        "all_switch": 90,
+        "no_ties_n": 1524,
+        "no_ties_switch": 78,
+        "legal_n": 1536,
+        "legal_switch": 90,
+        "both_n": 1524,
+        "both_switch": 78
+      },
+      "T": {
+        "all_n": 1536,
+        "all_switch": 225,
+        "no_ties_n": 1519,
+        "no_ties_switch": 208,
+        "legal_n": 1536,
+        "legal_switch": 225,
+        "both_n": 1519,
+        "both_switch": 208
+      }
+    },
+    "example": {
+      "scene": 0,
+      "question": "Round 3. Which cup got the second green flash between whites? Take that one.",
+      "round": 3,
+      "layout": "BA",
+      "target": "L",
+      "words": [
+        "red=B scan=BB|AB|BAAB",
+        "red=B scan=ABB|AB|BAB",
+        "red=B scan=AABB|AB|BB",
+        "red=B scan=AABBB|AB|B"
+      ],
+      "memory_at_queried_round": [
+        "BB",
+        "BB",
+        "BA",
+        "BA"
+      ],
+      "actions": "RRLL",
+      "lifts": [
+        0,
+        0,
+        1,
+        1
+      ]
+    }
+  },
+  "q": {
+    "records_packed": 1536,
+    "actions_unchanged": 18432,
+    "flags": {
+      "B": {
+        "all_n": 1536,
+        "all_switch": 342,
+        "no_ties_n": 1428,
+        "no_ties_switch": 294,
+        "legal_n": 264,
+        "legal_switch": 102,
+        "both_n": 246,
+        "both_switch": 96
+      },
+      "T": {
+        "all_n": 1536,
+        "all_switch": 602,
+        "no_ties_n": 1423,
+        "no_ties_switch": 499,
+        "legal_n": 69,
+        "legal_switch": 27,
+        "both_n": 66,
+        "both_switch": 26
+      }
+    },
+    "example": {
+      "scene": 2,
+      "question": "Round 2. Keep the cup scanned second between whites on the table. Raise its partner.",
+      "round": 2,
+      "layout": "BA",
+      "target": "R",
+      "words": [
+        "red=A scan=A|AB|ABBBA",
+        "red=A scan=BA|AB|ABBA",
+        "red=A scan=BBA|AB|ABA",
+        "red=A scan=BBAA|AB|AB"
+      ],
+      "memory_at_queried_round": [
+        "BB",
+        "AB",
+        "AB",
+        "AB"
+      ],
+      "actions": "LRRR",
+      "lifts": [
+        0,
+        1,
+        1,
+        1
+      ]
+    }
+  }
+}

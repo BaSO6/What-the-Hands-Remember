@@ -1,0 +1,592 @@
+{
+  "created_at_utc": "2026-11-08T12:12:07.427420+00:00",
+  "paid_api_calls": 0,
+  "runs": {
+    "dev_baseline_more_v1": {
+      "episodes": 4,
+      "successes": 4,
+      "runtime_errors": 0,
+      "status": "completed_acquisition"
+    },
+    "dev_baseline_v1": {
+      "episodes": 2,
+      "successes": 1,
+      "runtime_errors": 0,
+      "status": "completed_acquisition"
+    },
+    "dev_signal_random_more_v1": {
+      "episodes": 4,
+      "successes": 3,
+      "runtime_errors": 0,
+      "status": "completed_acquisition"
+    },
+    "dev_signal_random_v1": {
+      "episodes": 2,
+      "successes": 2,
+      "runtime_errors": 0,
+      "status": "completed_acquisition"
+    },
+    "dev_signal_remove_more_v1": {
+      "episodes": 4,
+      "successes": 3,
+      "runtime_errors": 0,
+      "status": "completed_acquisition"
+    },
+    "dev_signal_remove_v1": {
+      "episodes": 2,
+      "successes": 2,
+      "runtime_errors": 0,
+      "status": "completed_acquisition"
+    },
+    "dev_transfer_hidden_v1": {
+      "episodes": 6,
+      "successes": 6,
+      "runtime_errors": 0,
+      "status": "completed_acquisition"
+    },
+    "dev_transfer_probabilities_hidden_v1": {
+      "episodes": 6,
+      "successes": 5,
+      "runtime_errors": 0,
+      "status": "completed_acquisition"
+    },
+    "dev_transfer_probabilities_v1": {
+      "episodes": 6,
+      "successes": 6,
+      "runtime_errors": 0,
+      "status": "completed_acquisition"
+    },
+    "dev_transfer_sequence_v1": {
+      "episodes": 6,
+      "successes": 5,
+      "runtime_errors": 0,
+      "status": "completed_acquisition"
+    },
+    "dev_transfer_teacher_v1": {
+      "episodes": 6,
+      "successes": 5,
+      "runtime_errors": 0,
+      "status": "completed_acquisition"
+    },
+    "discovery_tasks2to5_v1": {
+      "episodes": 12,
+      "successes": 9,
+      "runtime_errors": 0,
+      "status": "completed_acquisition"
+    },
+    "pilot_gpu0_v1": {
+      "episodes": 3,
+      "successes": 2,
+      "runtime_errors": 0,
+      "status": "completed_acquisition"
+    },
+    "pilot_gpu1_v1": {
+      "episodes": 3,
+      "successes": 3,
+      "runtime_errors": 0,
+      "status": "completed_acquisition"
+    }
+  },
+  "paired_development_comparisons": {
+    "remove": {
+      "pairs": [
+        {
+          "task": 6,
+          "initial_state": 0,
+          "baseline_success": true,
+          "treated_success": true,
+          "baseline_steps": 124,
+          "treated_steps": 123,
+          "initial_image_equal": true,
+          "initial_qpos_max_difference": 0.0
+        },
+        {
+          "task": 6,
+          "initial_state": 1,
+          "baseline_success": true,
+          "treated_success": true,
+          "baseline_steps": 106,
+          "treated_steps": 98,
+          "initial_image_equal": true,
+          "initial_qpos_max_difference": 0.0
+        },
+        {
+          "task": 6,
+          "initial_state": 2,
+          "baseline_success": true,
+          "treated_success": true,
+          "baseline_steps": 98,
+          "treated_steps": 95,
+          "initial_image_equal": true,
+          "initial_qpos_max_difference": 0.0
+        },
+        {
+          "task": 7,
+          "initial_state": 0,
+          "baseline_success": false,
+          "treated_success": true,
+          "baseline_steps": 220,
+          "treated_steps": 121,
+          "initial_image_equal": true,
+          "initial_qpos_max_difference": 0.0
+        },
+        {
+          "task": 7,
+          "initial_state": 1,
+          "baseline_success": true,
+          "treated_success": true,
+          "baseline_steps": 119,
+          "treated_steps": 127,
+          "initial_image_equal": true,
+          "initial_qpos_max_difference": 0.0
+        },
+        {
+          "task": 7,
+          "initial_state": 2,
+          "baseline_success": true,
+          "treated_success": false,
+          "baseline_steps": 188,
+          "treated_steps": 220,
+          "initial_image_equal": true,
+          "initial_qpos_max_difference": 0.0
+        }
+      ],
+      "n": 6,
+      "improved": 1,
+      "harmed": 1,
+      "paired_exact_two_sided_p": 1.0,
+      "note": "exploratory development comparisons; no multiplicity correction; no confirmatory claim"
+    },
+    "random": {
+      "pairs": [
+        {
+          "task": 6,
+          "initial_state": 0,
+          "baseline_success": true,
+          "treated_success": true,
+          "baseline_steps": 124,
+          "treated_steps": 121,
+          "initial_image_equal": true,
+          "initial_qpos_max_difference": 0.0
+        },
+        {
+          "task": 6,
+          "initial_state": 1,
+          "baseline_success": true,
+          "treated_success": true,
+          "baseline_steps": 106,
+          "treated_steps": 110,
+          "initial_image_equal": true,
+          "initial_qpos_max_difference": 0.0
+        },
+        {
+          "task": 6,
+          "initial_state": 2,
+          "baseline_success": true,
+          "treated_success": true,
+          "baseline_steps": 98,
+          "treated_steps": 96,
+          "initial_image_equal": true,
+          "initial_qpos_max_difference": 0.0
+        },
+        {
+          "task": 7,
+          "initial_state": 0,
+          "baseline_success": false,
+          "treated_success": true,
+          "baseline_steps": 220,
+          "treated_steps": 103,
+          "initial_image_equal": true,
+          "initial_qpos_max_difference": 0.0
+        },
+        {
+          "task": 7,
+          "initial_state": 1,
+          "baseline_success": true,
+          "treated_success": false,
+          "baseline_steps": 119,
+          "treated_steps": 220,
+          "initial_image_equal": true,
+          "initial_qpos_max_difference": 0.0
+        },
+        {
+          "task": 7,
+          "initial_state": 2,
+          "baseline_success": true,
+          "treated_success": true,
+          "baseline_steps": 188,
+          "treated_steps": 137,
+          "initial_image_equal": true,
+          "initial_qpos_max_difference": 0.0
+        }
+      ],
+      "n": 6,
+      "improved": 1,
+      "harmed": 1,
+      "paired_exact_two_sided_p": 1.0,
+      "note": "exploratory development comparisons; no multiplicity correction; no confirmatory claim"
+    },
+    "teacher": {
+      "pairs": [
+        {
+          "task": 6,
+          "initial_state": 0,
+          "baseline_success": true,
+          "treated_success": true,
+          "baseline_steps": 124,
+          "treated_steps": 116,
+          "initial_image_equal": true,
+          "initial_qpos_max_difference": 0.0
+        },
+        {
+          "task": 6,
+          "initial_state": 1,
+          "baseline_success": true,
+          "treated_success": true,
+          "baseline_steps": 106,
+          "treated_steps": 113,
+          "initial_image_equal": true,
+          "initial_qpos_max_difference": 0.0
+        },
+        {
+          "task": 6,
+          "initial_state": 2,
+          "baseline_success": true,
+          "treated_success": true,
+          "baseline_steps": 98,
+          "treated_steps": 99,
+          "initial_image_equal": true,
+          "initial_qpos_max_difference": 0.0
+        },
+        {
+          "task": 7,
+          "initial_state": 0,
+          "baseline_success": false,
+          "treated_success": false,
+          "baseline_steps": 220,
+          "treated_steps": 220,
+          "initial_image_equal": true,
+          "initial_qpos_max_difference": 0.0
+        },
+        {
+          "task": 7,
+          "initial_state": 1,
+          "baseline_success": true,
+          "treated_success": true,
+          "baseline_steps": 119,
+          "treated_steps": 136,
+          "initial_image_equal": true,
+          "initial_qpos_max_difference": 0.0
+        },
+        {
+          "task": 7,
+          "initial_state": 2,
+          "baseline_success": true,
+          "treated_success": true,
+          "baseline_steps": 188,
+          "treated_steps": 140,
+          "initial_image_equal": true,
+          "initial_qpos_max_difference": 0.0
+        }
+      ],
+      "n": 6,
+      "improved": 0,
+      "harmed": 0,
+      "paired_exact_two_sided_p": 1.0,
+      "note": "exploratory development comparisons; no multiplicity correction; no confirmatory claim"
+    },
+    "sequence": {
+      "pairs": [
+        {
+          "task": 6,
+          "initial_state": 0,
+          "baseline_success": true,
+          "treated_success": true,
+          "baseline_steps": 124,
+          "treated_steps": 121,
+          "initial_image_equal": true,
+          "initial_qpos_max_difference": 0.0
+        },
+        {
+          "task": 6,
+          "initial_state": 1,
+          "baseline_success": true,
+          "treated_success": true,
+          "baseline_steps": 106,
+          "treated_steps": 98,
+          "initial_image_equal": true,
+          "initial_qpos_max_difference": 0.0
+        },
+        {
+          "task": 6,
+          "initial_state": 2,
+          "baseline_success": true,
+          "treated_success": true,
+          "baseline_steps": 98,
+          "treated_steps": 100,
+          "initial_image_equal": true,
+          "initial_qpos_max_difference": 0.0
+        },
+        {
+          "task": 7,
+          "initial_state": 0,
+          "baseline_success": false,
+          "treated_success": true,
+          "baseline_steps": 220,
+          "treated_steps": 179,
+          "initial_image_equal": true,
+          "initial_qpos_max_difference": 0.0
+        },
+        {
+          "task": 7,
+          "initial_state": 1,
+          "baseline_success": true,
+          "treated_success": false,
+          "baseline_steps": 119,
+          "treated_steps": 220,
+          "initial_image_equal": true,
+          "initial_qpos_max_difference": 0.0
+        },
+        {
+          "task": 7,
+          "initial_state": 2,
+          "baseline_success": true,
+          "treated_success": true,
+          "baseline_steps": 188,
+          "treated_steps": 135,
+          "initial_image_equal": true,
+          "initial_qpos_max_difference": 0.0
+        }
+      ],
+      "n": 6,
+      "improved": 1,
+      "harmed": 1,
+      "paired_exact_two_sided_p": 1.0,
+      "note": "exploratory development comparisons; no multiplicity correction; no confirmatory claim"
+    },
+    "probabilities": {
+      "pairs": [
+        {
+          "task": 6,
+          "initial_state": 0,
+          "baseline_success": true,
+          "treated_success": true,
+          "baseline_steps": 124,
+          "treated_steps": 119,
+          "initial_image_equal": true,
+          "initial_qpos_max_difference": 0.0
+        },
+        {
+          "task": 6,
+          "initial_state": 1,
+          "baseline_success": true,
+          "treated_success": true,
+          "baseline_steps": 106,
+          "treated_steps": 106,
+          "initial_image_equal": true,
+          "initial_qpos_max_difference": 0.0
+        },
+        {
+          "task": 6,
+          "initial_state": 2,
+          "baseline_success": true,
+          "treated_success": true,
+          "baseline_steps": 98,
+          "treated_steps": 97,
+          "initial_image_equal": true,
+          "initial_qpos_max_difference": 0.0
+        },
+        {
+          "task": 7,
+          "initial_state": 0,
+          "baseline_success": false,
+          "treated_success": true,
+          "baseline_steps": 220,
+          "treated_steps": 106,
+          "initial_image_equal": true,
+          "initial_qpos_max_difference": 0.0
+        },
+        {
+          "task": 7,
+          "initial_state": 1,
+          "baseline_success": true,
+          "treated_success": true,
+          "baseline_steps": 119,
+          "treated_steps": 127,
+          "initial_image_equal": true,
+          "initial_qpos_max_difference": 0.0
+        },
+        {
+          "task": 7,
+          "initial_state": 2,
+          "baseline_success": true,
+          "treated_success": true,
+          "baseline_steps": 188,
+          "treated_steps": 147,
+          "initial_image_equal": true,
+          "initial_qpos_max_difference": 0.0
+        }
+      ],
+      "n": 6,
+      "improved": 1,
+      "harmed": 0,
+      "paired_exact_two_sided_p": 1.0,
+      "note": "exploratory development comparisons; no multiplicity correction; no confirmatory claim"
+    },
+    "hidden": {
+      "pairs": [
+        {
+          "task": 6,
+          "initial_state": 0,
+          "baseline_success": true,
+          "treated_success": true,
+          "baseline_steps": 124,
+          "treated_steps": 117,
+          "initial_image_equal": true,
+          "initial_qpos_max_difference": 0.0
+        },
+        {
+          "task": 6,
+          "initial_state": 1,
+          "baseline_success": true,
+          "treated_success": true,
+          "baseline_steps": 106,
+          "treated_steps": 106,
+          "initial_image_equal": true,
+          "initial_qpos_max_difference": 0.0
+        },
+        {
+          "task": 6,
+          "initial_state": 2,
+          "baseline_success": true,
+          "treated_success": true,
+          "baseline_steps": 98,
+          "treated_steps": 99,
+          "initial_image_equal": true,
+          "initial_qpos_max_difference": 0.0
+        },
+        {
+          "task": 7,
+          "initial_state": 0,
+          "baseline_success": false,
+          "treated_success": true,
+          "baseline_steps": 220,
+          "treated_steps": 106,
+          "initial_image_equal": true,
+          "initial_qpos_max_difference": 0.0
+        },
+        {
+          "task": 7,
+          "initial_state": 1,
+          "baseline_success": true,
+          "treated_success": true,
+          "baseline_steps": 119,
+          "treated_steps": 122,
+          "initial_image_equal": true,
+          "initial_qpos_max_difference": 0.0
+        },
+        {
+          "task": 7,
+          "initial_state": 2,
+          "baseline_success": true,
+          "treated_success": true,
+          "baseline_steps": 188,
+          "treated_steps": 145,
+          "initial_image_equal": true,
+          "initial_qpos_max_difference": 0.0
+        }
+      ],
+      "n": 6,
+      "improved": 1,
+      "harmed": 0,
+      "paired_exact_two_sided_p": 1.0,
+      "note": "exploratory development comparisons; no multiplicity correction; no confirmatory claim"
+    },
+    "probabilities_hidden": {
+      "pairs": [
+        {
+          "task": 6,
+          "initial_state": 0,
+          "baseline_success": true,
+          "treated_success": true,
+          "baseline_steps": 124,
+          "treated_steps": 119,
+          "initial_image_equal": true,
+          "initial_qpos_max_difference": 0.0
+        },
+        {
+          "task": 6,
+          "initial_state": 1,
+          "baseline_success": true,
+          "treated_success": true,
+          "baseline_steps": 106,
+          "treated_steps": 103,
+          "initial_image_equal": true,
+          "initial_qpos_max_difference": 0.0
+        },
+        {
+          "task": 6,
+          "initial_state": 2,
+          "baseline_success": true,
+          "treated_success": true,
+          "baseline_steps": 98,
+          "treated_steps": 99,
+          "initial_image_equal": true,
+          "initial_qpos_max_difference": 0.0
+        },
+        {
+          "task": 7,
+          "initial_state": 0,
+          "baseline_success": false,
+          "treated_success": true,
+          "baseline_steps": 220,
+          "treated_steps": 118,
+          "initial_image_equal": true,
+          "initial_qpos_max_difference": 0.0
+        },
+        {
+          "task": 7,
+          "initial_state": 1,
+          "baseline_success": true,
+          "treated_success": true,
+          "baseline_steps": 119,
+          "treated_steps": 114,
+          "initial_image_equal": true,
+          "initial_qpos_max_difference": 0.0
+        },
+        {
+          "task": 7,
+          "initial_state": 2,
+          "baseline_success": true,
+          "treated_success": false,
+          "baseline_steps": 188,
+          "treated_steps": 220,
+          "initial_image_equal": true,
+          "initial_qpos_max_difference": 0.0
+        }
+      ],
+      "n": 6,
+      "improved": 1,
+      "harmed": 1,
+      "paired_exact_two_sided_p": 1.0,
+      "note": "exploratory development comparisons; no multiplicity correction; no confirmatory claim"
+    }
+  },
+  "confirmation_tasks_evaluated": false,
+  "code_sha256": {
+    "analyze.py": "623f8965a3092c16161ee2f71c4c045ca7aa92b91ae215e717da53dcc4a28215",
+    "branches.py": "c4d0af79218cbcaf2aa96ddd49f756b89f33c707fbcd458c64320f2e4c2da5b5",
+    "collect.py": "44bdd66912ae79f62fd302ca0df0378e9edc35ffdcec859774f56b08b4e9e957",
+    "diagnose.py": "ab295ac3d98522d88a08e0693aaba26cc9ed009f6adb656ac6b62f1b2bbd78d0",
+    "interventions.py": "c591b2648c8948715d0755b88499c99a885d7659d5ea8f572ee5d858ea4d6094",
+    "prepare_assets.py": "11866411afdba457751bb8cb0bfeb3f2213f74cb9618bd9c064ace5701986e8a",
+    "prepare_expert.py": "b9a95887e72503cf7ef110733ea1908aa461790f6bd9c89bf7018e523f1ad15f",
+    "report_results.py": "9b1dcdd6cb8761f1874c176e935c687e3b63c51573a585323b777fe9ead863ab",
+    "runtime.py": "3313a2fdf15425398d63162fb31cb3fafbcbb51cc2db1c4211402f254d91b63c",
+    "selection_train.py": "1871309290c0146624595224e74a8109fc6359cace1671547660ed3fd7577c59",
+    "smoke.py": "c9b9c1ec025f1ec6ff4bbb61d805e18f3a086e96b05ba8efc8b49567dc497b16",
+    "transfer.py": "c1249fee26191b3fc56f8456926bbf5fdacc5ad983f27b84bff93dfda0930956",
+    "verify_artifacts.py": "4d40fc1b704603963dafd0d53b02723db23a88576c47ea7a13c970431ba73c6f",
+    "verify_sources.py": "dc203fed58a8cbb4402f2321b0795704322fc88db0759ed4d7373b1938ed2ec9"
+  }
+}

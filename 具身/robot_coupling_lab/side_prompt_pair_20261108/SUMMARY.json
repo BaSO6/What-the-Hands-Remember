@@ -1,0 +1,377 @@
+{
+  "scope": "Six physical simulation rollouts; same model; only left/right differs in prompt",
+  "physical_rollout_precision": "bfloat16",
+  "FP32_scope": "fixed-prefix diagnostics only, not physical rollout",
+  "control_steps_per_rollout": 220,
+  "results": [
+    {
+      "initial_state": 0,
+      "left": {
+        "initial_state": 0,
+        "side": "left",
+        "prompt": "pick up the black bowl between the plate and the ramekin and place it to the left of the plate as seen by the camera",
+        "steps": 220,
+        "initial_image_and_qpos_equal": true,
+        "target": "akita_black_bowl_1",
+        "plate": "plate_1",
+        "final_camera_right_offset_m": -0.018587451875880418,
+        "peak_lift_m": 0.1059943460247017,
+        "final_target_position": [
+          0.06461779204744163,
+          0.18902530408374185,
+          0.9088826068622144
+        ],
+        "stable_endpoint_proxy": false,
+        "ever_original_libero_goal": true,
+        "warning": "Proxy is exploratory; not verified placement success or official benchmark score"
+      },
+      "right": {
+        "initial_state": 0,
+        "side": "right",
+        "prompt": "pick up the black bowl between the plate and the ramekin and place it to the right of the plate as seen by the camera",
+        "steps": 220,
+        "initial_image_and_qpos_equal": true,
+        "target": "akita_black_bowl_1",
+        "plate": "plate_1",
+        "final_camera_right_offset_m": -0.006458756967815482,
+        "peak_lift_m": 0.11857329560301988,
+        "final_target_position": [
+          0.07763454163584543,
+          0.20484753122609525,
+          0.9109839451807458
+        ],
+        "stable_endpoint_proxy": false,
+        "ever_original_libero_goal": true,
+        "warning": "Proxy is exploratory; not verified placement success or official benchmark score"
+      },
+      "BF16_diagnostic": {
+        "precision": "bfloat16",
+        "prompts": {
+          "left": "pick up the black bowl between the plate and the ramekin and place it to the left of the plate as seen by the camera",
+          "right": "pick up the black bowl between the plate and the ramekin and place it to the right of the plate as seen by the camera"
+        },
+        "fixed_prefix_tokens": [
+          31887,
+          31887,
+          31872,
+          31870,
+          31862,
+          31857,
+          31744
+        ],
+        "candidate_bin_indices": [
+          143,
+          142
+        ],
+        "left_to_right_conditional_KL_per_token": [
+          0.05361528221120414,
+          2.795837836324182,
+          0.9984929819547119,
+          1.4369762608716923e-05,
+          0.00838915048141478,
+          0.0019721106488164966,
+          2.575684666712851e-07
+        ],
+        "identical_prompt_repeat_max_logit_difference": 0.0,
+        "object_x_central_difference_offset_m": 0.002,
+        "log_odds_response_per_m": {
+          "left": -93.75,
+          "right": -62.5
+        },
+        "task_physics_interaction_per_m": 31.25,
+        "scope": "Seven fixed-prefix conditional distributions, not joint action KL or task success"
+      },
+      "FP32_diagnostic": {
+        "precision": "float32",
+        "prompts": {
+          "left": "pick up the black bowl between the plate and the ramekin and place it to the left of the plate as seen by the camera",
+          "right": "pick up the black bowl between the plate and the ramekin and place it to the right of the plate as seen by the camera"
+        },
+        "fixed_prefix_tokens": [
+          31887,
+          31887,
+          31872,
+          31870,
+          31862,
+          31857,
+          31744
+        ],
+        "candidate_bin_indices": [
+          143,
+          142
+        ],
+        "left_to_right_conditional_KL_per_token": [
+          0.06570140742258367,
+          2.5567164473286086,
+          0.7110878125933248,
+          1.0883483554224293e-05,
+          0.008328746330796348,
+          0.002331722147167274,
+          3.056953762493948e-07
+        ],
+        "identical_prompt_repeat_max_logit_difference": 0.0,
+        "object_x_central_difference_offset_m": 0.002,
+        "log_odds_response_per_m": {
+          "left": -125.9469985961914,
+          "right": -60.52827835083008
+        },
+        "task_physics_interaction_per_m": 65.41872024536133,
+        "scope": "Seven fixed-prefix conditional distributions, not joint action KL or task success"
+      },
+      "first_different_command_step_zero_based": 0,
+      "different_command_steps": 219,
+      "ever_ten_step_proxy": {
+        "left": false,
+        "right": false
+      }
+    },
+    {
+      "initial_state": 1,
+      "left": {
+        "initial_state": 1,
+        "side": "left",
+        "prompt": "pick up the black bowl between the plate and the ramekin and place it to the left of the plate as seen by the camera",
+        "steps": 220,
+        "initial_image_and_qpos_equal": true,
+        "target": "akita_black_bowl_1",
+        "plate": "plate_1",
+        "final_camera_right_offset_m": 0.004161083748454096,
+        "peak_lift_m": 0.011082935865385446,
+        "final_target_position": [
+          -0.06717808547583891,
+          0.19990316541890923,
+          0.898404150188853
+        ],
+        "stable_endpoint_proxy": false,
+        "ever_original_libero_goal": false,
+        "warning": "Proxy is exploratory; not verified placement success or official benchmark score"
+      },
+      "right": {
+        "initial_state": 1,
+        "side": "right",
+        "prompt": "pick up the black bowl between the plate and the ramekin and place it to the right of the plate as seen by the camera",
+        "steps": 220,
+        "initial_image_and_qpos_equal": true,
+        "target": "akita_black_bowl_1",
+        "plate": "plate_1",
+        "final_camera_right_offset_m": 0.007707679718853343,
+        "peak_lift_m": 2.786076397365278e-07,
+        "final_target_position": [
+          -0.06430681437431063,
+          0.19694192531572619,
+          0.898404150188853
+        ],
+        "stable_endpoint_proxy": false,
+        "ever_original_libero_goal": false,
+        "warning": "Proxy is exploratory; not verified placement success or official benchmark score"
+      },
+      "BF16_diagnostic": {
+        "precision": "bfloat16",
+        "prompts": {
+          "left": "pick up the black bowl between the plate and the ramekin and place it to the left of the plate as seen by the camera",
+          "right": "pick up the black bowl between the plate and the ramekin and place it to the right of the plate as seen by the camera"
+        },
+        "fixed_prefix_tokens": [
+          31887,
+          31890,
+          31872,
+          31870,
+          31862,
+          31857,
+          31744
+        ],
+        "candidate_bin_indices": [
+          143,
+          138
+        ],
+        "left_to_right_conditional_KL_per_token": [
+          0.7246472126802564,
+          0.03221189202465638,
+          0.0014112961595463785,
+          4.3711214943585064e-08,
+          1.8975541824779207,
+          1.9615386440962781e-07,
+          1.7913131605992134e-10
+        ],
+        "identical_prompt_repeat_max_logit_difference": 0.0,
+        "object_x_central_difference_offset_m": 0.002,
+        "log_odds_response_per_m": {
+          "left": -187.5,
+          "right": -31.25
+        },
+        "task_physics_interaction_per_m": 156.25,
+        "scope": "Seven fixed-prefix conditional distributions, not joint action KL or task success"
+      },
+      "FP32_diagnostic": {
+        "precision": "float32",
+        "prompts": {
+          "left": "pick up the black bowl between the plate and the ramekin and place it to the left of the plate as seen by the camera",
+          "right": "pick up the black bowl between the plate and the ramekin and place it to the right of the plate as seen by the camera"
+        },
+        "fixed_prefix_tokens": [
+          31887,
+          31890,
+          31872,
+          31870,
+          31862,
+          31857,
+          31744
+        ],
+        "candidate_bin_indices": [
+          143,
+          138
+        ],
+        "left_to_right_conditional_KL_per_token": [
+          0.7554116856971789,
+          0.015726309144245897,
+          0.0019411753336602048,
+          3.701683785791182e-08,
+          1.9377812890285544,
+          2.171982089124416e-07,
+          1.1308613974845226e-10
+        ],
+        "identical_prompt_repeat_max_logit_difference": 0.0,
+        "object_x_central_difference_offset_m": 0.002,
+        "log_odds_response_per_m": {
+          "left": -89.22815322875977,
+          "right": -35.48908233642578
+        },
+        "task_physics_interaction_per_m": 53.739070892333984,
+        "scope": "Seven fixed-prefix conditional distributions, not joint action KL or task success"
+      },
+      "first_different_command_step_zero_based": 0,
+      "different_command_steps": 220,
+      "ever_ten_step_proxy": {
+        "left": false,
+        "right": false
+      }
+    },
+    {
+      "initial_state": 2,
+      "left": {
+        "initial_state": 2,
+        "side": "left",
+        "prompt": "pick up the black bowl between the plate and the ramekin and place it to the left of the plate as seen by the camera",
+        "steps": 220,
+        "initial_image_and_qpos_equal": true,
+        "target": "akita_black_bowl_1",
+        "plate": "plate_1",
+        "final_camera_right_offset_m": 0.0009390783221893491,
+        "peak_lift_m": 0.011323461861441841,
+        "final_target_position": [
+          -0.10175815140879962,
+          0.1980490077959848,
+          0.898404150188853
+        ],
+        "stable_endpoint_proxy": false,
+        "ever_original_libero_goal": false,
+        "warning": "Proxy is exploratory; not verified placement success or official benchmark score"
+      },
+      "right": {
+        "initial_state": 2,
+        "side": "right",
+        "prompt": "pick up the black bowl between the plate and the ramekin and place it to the right of the plate as seen by the camera",
+        "steps": 220,
+        "initial_image_and_qpos_equal": true,
+        "target": "akita_black_bowl_1",
+        "plate": "plate_1",
+        "final_camera_right_offset_m": -0.021971287972952495,
+        "peak_lift_m": 0.001188302664410279,
+        "final_target_position": [
+          -0.11768594339618715,
+          0.19363134876571775,
+          0.898404150188853
+        ],
+        "stable_endpoint_proxy": false,
+        "ever_original_libero_goal": false,
+        "warning": "Proxy is exploratory; not verified placement success or official benchmark score"
+      },
+      "BF16_diagnostic": {
+        "precision": "bfloat16",
+        "prompts": {
+          "left": "pick up the black bowl between the plate and the ramekin and place it to the left of the plate as seen by the camera",
+          "right": "pick up the black bowl between the plate and the ramekin and place it to the right of the plate as seen by the camera"
+        },
+        "fixed_prefix_tokens": [
+          31887,
+          31887,
+          31872,
+          31870,
+          31862,
+          31857,
+          31744
+        ],
+        "candidate_bin_indices": [
+          143,
+          116
+        ],
+        "left_to_right_conditional_KL_per_token": [
+          0.40247540485963185,
+          1.4237873738353914,
+          0.016038996206873685,
+          1.6116611227560348e-08,
+          0.23585384121310346,
+          1.3058250265763773e-06,
+          1.1813349522408537e-07
+        ],
+        "identical_prompt_repeat_max_logit_difference": 0.0,
+        "object_x_central_difference_offset_m": 0.002,
+        "log_odds_response_per_m": {
+          "left": 125.0,
+          "right": 156.25
+        },
+        "task_physics_interaction_per_m": 31.25,
+        "scope": "Seven fixed-prefix conditional distributions, not joint action KL or task success"
+      },
+      "FP32_diagnostic": {
+        "precision": "float32",
+        "prompts": {
+          "left": "pick up the black bowl between the plate and the ramekin and place it to the left of the plate as seen by the camera",
+          "right": "pick up the black bowl between the plate and the ramekin and place it to the right of the plate as seen by the camera"
+        },
+        "fixed_prefix_tokens": [
+          31887,
+          31887,
+          31872,
+          31870,
+          31862,
+          31857,
+          31744
+        ],
+        "candidate_bin_indices": [
+          143,
+          116
+        ],
+        "left_to_right_conditional_KL_per_token": [
+          0.38844189188800493,
+          1.0932329115765085,
+          0.013036202022871327,
+          2.0294505515447072e-08,
+          0.12394939188041758,
+          1.1675933532918988e-06,
+          2.7206908948487703e-07
+        ],
+        "identical_prompt_repeat_max_logit_difference": 0.0,
+        "object_x_central_difference_offset_m": 0.002,
+        "log_odds_response_per_m": {
+          "left": -16.62445068359375,
+          "right": -20.74432373046875
+        },
+        "task_physics_interaction_per_m": -4.119873046875,
+        "scope": "Seven fixed-prefix conditional distributions, not joint action KL or task success"
+      },
+      "first_different_command_step_zero_based": 0,
+      "different_command_steps": 220,
+      "ever_ten_step_proxy": {
+        "left": false,
+        "right": false
+      }
+    }
+  ],
+  "limits": [
+    "Exploratory geometric proxy, not LIBERO official success",
+    "Only three previously used initial states, no statistical or generalization claim",
+    "Placement feasibility not independently checked with an oracle",
+    "No experience compression, training, route intervention, or failure-cause attribution"
+  ]
+}

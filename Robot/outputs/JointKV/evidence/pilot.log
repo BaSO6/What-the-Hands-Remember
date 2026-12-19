@@ -1,0 +1,37 @@
+W1212 22:55:02.100000 16272 site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+verified __init__.py
+verified configuration_prismatic.py
+verified modeling_prismatic.py
+verified processing_prismatic.py
+verified .gitattributes
+verified README.md
+verified added_tokens.json
+verified config.json
+verified dataset_statistics.json
+verified generation_config.json
+verified model-00001-of-00004.safetensors
+verified model-00002-of-00004.safetensors
+verified model-00003-of-00004.safetensors
+verified model-00004-of-00004.safetensors
+verified model.safetensors.index.json
+verified preprocessor_config.json
+verified special_tokens_map.json
+verified tokenizer.json
+verified tokenizer.model
+verified tokenizer_config.json
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:00,  8.60it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:00<00:00, 10.29it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 11.26it/s]
+loaded 25.06994605064392
+greedy [31884, 31878, 31885, 31895, 31825, 31883, 31872] [31884, 31878, 31885, 31895, 31825, 31883, 31872] tensor([[39.5000, 33.0000],
+        [46.0000, 29.7500],
+        [48.5000, 37.0000],
+        [31.2500, 31.2500],
+        [26.0000, 25.0000],
+        [35.5000, 28.0000],
+        [53.0000, 35.7500]]) 57.19010925292969
+batch greedy diff 0.75 tensor([[31878, 31885, 31895, 31825, 31883, 31872],
+        [31879, 31885, 31895, 31877, 31883, 31872],
+        [31878, 31885, 31904, 31877, 31883, 31872],
+        [31878, 31885, 31895, 31861, 31883, 31872],
+        [31878, 31885, 31895, 31825, 31883, 31872]]) 60.779152154922485
+serial greedy diff 0.0 61.30472111701965
+15406763776 17723981824

@@ -1,0 +1,12 @@
+{
+  "whole_episode_splits_disjoint": true,
+  "order_pairs_equal_order_free_features": true,
+  "binding_pairs_equal_unbound_features": true,
+  "paired_opposite_labels_from_executed_states": true,
+  "shared_prefix_inputs_identical_before_branch": true,
+  "bag_prefix_causality": true,
+  "input_schema_has_no_hidden_state_or_outcome_field": true,
+  "order_pairs_discarded_representation_predictions_identical": true,
+  "binding_pairs_discarded_representation_predictions_identical": true,
+  "filter_and_gru_prefix_causality": true
+}

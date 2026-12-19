@@ -1,0 +1,8 @@
+history 3feffb2bcec11b61f852ba090fdcc77d5a953aa140b44cd20e7c04c767c9ba7b
+sensors a6e8491ae657137b3a92247cc8725fb27f1c763f33e752c493e22cb8ebed0284 (256, 8, 3)
+seal 9d1ac22e574a3008e970f86709c73e366079b6f7750db49cf374f88818d5127c
+history 3feffb2bcec11b61f852ba090fdcc77d5a953aa140b44cd20e7c04c767c9ba7b
+sensors a6e8491ae657137b3a92247cc8725fb27f1c763f33e752c493e22cb8ebed0284 (256, 8, 3)
+physics verification passed {'n_scenes': 192, 'branches': 9216, 'total_each_direction': 4608, 'toward': 4564, 'away': 0, 'unintended': 0, 'by_mask': [574, 572, 571, 569, 572, 570, 569, 567], 'by_slot': [1512, 1524, 1528], 'min_absolute_mm': 37.99558, 'max_absolute_mm': 42.00001, 'history_failures': 576} 445ebfb46a1b9690cff0c4d2665dace790dd298cd7c9197ec57905599cac0bed
+{'dev': {'strata': 384, 'varied': 0}, 'test': {'strata': 1152, 'varied': 0}, 'causes': {'dev': {'force': 20, 'tilt': 4}, 'test': {'force': 44}}}
+Verified all scenes. Replays passed.

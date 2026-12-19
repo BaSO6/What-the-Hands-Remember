@@ -1,0 +1,14 @@
+{
+  "official_vs_batched_tokens_equal": true,
+  "single_vs_batch_tokens_equal": true,
+  "official_vs_batched_logit_max_error": 0.0001354217529296875,
+  "single_vs_batch_logit_max_error": 0.0001354217529296875,
+  "catalog_tokens": 490,
+  "model_parameters": 7541761472,
+  "head_parameters": 557056,
+  "seconds": 10.239898920059204,
+  "llm_trainable": 524288,
+  "llm_gradient_norm": 0.5357949137687683,
+  "head_gradient_norm": 1.4643419981002808,
+  "other_suites_load": true
+}

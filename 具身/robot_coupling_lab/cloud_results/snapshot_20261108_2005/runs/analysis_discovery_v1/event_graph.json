@@ -1,0 +1,733 @@
+{
+  "nodes": [
+    {
+      "id": 0,
+      "windows": 109,
+      "episodes": 18,
+      "eventual_failure_episode_fraction": 0.2222222222222222
+    },
+    {
+      "id": 1,
+      "windows": 66,
+      "episodes": 17,
+      "eventual_failure_episode_fraction": 0.23529411764705882
+    },
+    {
+      "id": 2,
+      "windows": 99,
+      "episodes": 18,
+      "eventual_failure_episode_fraction": 0.2222222222222222
+    },
+    {
+      "id": 3,
+      "windows": 55,
+      "episodes": 15,
+      "eventual_failure_episode_fraction": 0.2
+    },
+    {
+      "id": 4,
+      "windows": 102,
+      "episodes": 17,
+      "eventual_failure_episode_fraction": 0.17647058823529413
+    },
+    {
+      "id": 5,
+      "windows": 31,
+      "episodes": 1,
+      "eventual_failure_episode_fraction": 1.0
+    }
+  ],
+  "edges": [
+    {
+      "source": 2,
+      "target": 1,
+      "count": 13
+    },
+    {
+      "source": 1,
+      "target": 3,
+      "count": 5
+    },
+    {
+      "source": 3,
+      "target": 0,
+      "count": 5
+    },
+    {
+      "source": 0,
+      "target": 1,
+      "count": 3
+    },
+    {
+      "source": 3,
+      "target": 2,
+      "count": 2
+    },
+    {
+      "source": 2,
+      "target": 3,
+      "count": 5
+    },
+    {
+      "source": 0,
+      "target": 2,
+      "count": 2
+    },
+    {
+      "source": 4,
+      "target": 0,
+      "count": 5
+    },
+    {
+      "source": 1,
+      "target": 0,
+      "count": 5
+    },
+    {
+      "source": 0,
+      "target": 4,
+      "count": 8
+    },
+    {
+      "source": 2,
+      "target": 0,
+      "count": 4
+    },
+    {
+      "source": 4,
+      "target": 2,
+      "count": 7
+    },
+    {
+      "source": 2,
+      "target": 4,
+      "count": 5
+    },
+    {
+      "source": 1,
+      "target": 2,
+      "count": 3
+    },
+    {
+      "source": 3,
+      "target": 4,
+      "count": 3
+    },
+    {
+      "source": 0,
+      "target": 3,
+      "count": 1
+    },
+    {
+      "source": 4,
+      "target": 1,
+      "count": 2
+    },
+    {
+      "source": 0,
+      "target": 5,
+      "count": 1
+    },
+    {
+      "source": 5,
+      "target": 4,
+      "count": 1
+    }
+  ],
+  "segments": [
+    {
+      "episode": "runs/pilot_gpu0_v1/task00_init000/result.json",
+      "cluster": 2,
+      "start": 0,
+      "end": 15
+    },
+    {
+      "episode": "runs/pilot_gpu0_v1/task00_init000/result.json",
+      "cluster": 1,
+      "start": 15,
+      "end": 35
+    },
+    {
+      "episode": "runs/pilot_gpu0_v1/task00_init000/result.json",
+      "cluster": 3,
+      "start": 35,
+      "end": 50
+    },
+    {
+      "episode": "runs/pilot_gpu0_v1/task00_init000/result.json",
+      "cluster": 0,
+      "start": 50,
+      "end": 65
+    },
+    {
+      "episode": "runs/pilot_gpu0_v1/task00_init000/result.json",
+      "cluster": 1,
+      "start": 65,
+      "end": 85
+    },
+    {
+      "episode": "runs/pilot_gpu0_v1/task00_init001/result.json",
+      "cluster": 2,
+      "start": 0,
+      "end": 10
+    },
+    {
+      "episode": "runs/pilot_gpu0_v1/task00_init001/result.json",
+      "cluster": 1,
+      "start": 10,
+      "end": 35
+    },
+    {
+      "episode": "runs/pilot_gpu0_v1/task00_init001/result.json",
+      "cluster": 3,
+      "start": 35,
+      "end": 55
+    },
+    {
+      "episode": "runs/pilot_gpu0_v1/task00_init001/result.json",
+      "cluster": 2,
+      "start": 55,
+      "end": 80
+    },
+    {
+      "episode": "runs/pilot_gpu0_v1/task00_init001/result.json",
+      "cluster": 3,
+      "start": 80,
+      "end": 90
+    },
+    {
+      "episode": "runs/pilot_gpu0_v1/task00_init001/result.json",
+      "cluster": 0,
+      "start": 90,
+      "end": 215
+    },
+    {
+      "episode": "runs/pilot_gpu0_v1/task00_init002/result.json",
+      "cluster": 2,
+      "start": 0,
+      "end": 10
+    },
+    {
+      "episode": "runs/pilot_gpu0_v1/task00_init002/result.json",
+      "cluster": 1,
+      "start": 10,
+      "end": 30
+    },
+    {
+      "episode": "runs/pilot_gpu0_v1/task00_init002/result.json",
+      "cluster": 3,
+      "start": 30,
+      "end": 75
+    },
+    {
+      "episode": "runs/pilot_gpu0_v1/task00_init002/result.json",
+      "cluster": 0,
+      "start": 75,
+      "end": 90
+    },
+    {
+      "episode": "runs/pilot_gpu0_v1/task00_init002/result.json",
+      "cluster": 2,
+      "start": 90,
+      "end": 100
+    },
+    {
+      "episode": "runs/pilot_gpu0_v1/task00_init002/result.json",
+      "cluster": 1,
+      "start": 100,
+      "end": 120
+    },
+    {
+      "episode": "runs/pilot_gpu1_v1/task01_init000/result.json",
+      "cluster": 4,
+      "start": 0,
+      "end": 45
+    },
+    {
+      "episode": "runs/pilot_gpu1_v1/task01_init000/result.json",
+      "cluster": 0,
+      "start": 45,
+      "end": 70
+    },
+    {
+      "episode": "runs/pilot_gpu1_v1/task01_init000/result.json",
+      "cluster": 1,
+      "start": 70,
+      "end": 100
+    },
+    {
+      "episode": "runs/pilot_gpu1_v1/task01_init000/result.json",
+      "cluster": 0,
+      "start": 100,
+      "end": 105
+    },
+    {
+      "episode": "runs/pilot_gpu1_v1/task01_init001/result.json",
+      "cluster": 4,
+      "start": 0,
+      "end": 35
+    },
+    {
+      "episode": "runs/pilot_gpu1_v1/task01_init001/result.json",
+      "cluster": 0,
+      "start": 35,
+      "end": 70
+    },
+    {
+      "episode": "runs/pilot_gpu1_v1/task01_init001/result.json",
+      "cluster": 1,
+      "start": 70,
+      "end": 90
+    },
+    {
+      "episode": "runs/pilot_gpu1_v1/task01_init001/result.json",
+      "cluster": 0,
+      "start": 90,
+      "end": 95
+    },
+    {
+      "episode": "runs/pilot_gpu1_v1/task01_init002/result.json",
+      "cluster": 0,
+      "start": 0,
+      "end": 10
+    },
+    {
+      "episode": "runs/pilot_gpu1_v1/task01_init002/result.json",
+      "cluster": 4,
+      "start": 10,
+      "end": 45
+    },
+    {
+      "episode": "runs/pilot_gpu1_v1/task01_init002/result.json",
+      "cluster": 0,
+      "start": 45,
+      "end": 80
+    },
+    {
+      "episode": "runs/pilot_gpu1_v1/task01_init002/result.json",
+      "cluster": 2,
+      "start": 80,
+      "end": 95
+    },
+    {
+      "episode": "runs/pilot_gpu1_v1/task01_init002/result.json",
+      "cluster": 1,
+      "start": 95,
+      "end": 115
+    },
+    {
+      "episode": "runs/discovery_tasks2to5_v1/task02_init000/result.json",
+      "cluster": 2,
+      "start": 0,
+      "end": 40
+    },
+    {
+      "episode": "runs/discovery_tasks2to5_v1/task02_init000/result.json",
+      "cluster": 0,
+      "start": 40,
+      "end": 65
+    },
+    {
+      "episode": "runs/discovery_tasks2to5_v1/task02_init000/result.json",
+      "cluster": 4,
+      "start": 65,
+      "end": 75
+    },
+    {
+      "episode": "runs/discovery_tasks2to5_v1/task02_init000/result.json",
+      "cluster": 2,
+      "start": 75,
+      "end": 95
+    },
+    {
+      "episode": "runs/discovery_tasks2to5_v1/task02_init000/result.json",
+      "cluster": 4,
+      "start": 95,
+      "end": 110
+    },
+    {
+      "episode": "runs/discovery_tasks2to5_v1/task02_init001/result.json",
+      "cluster": 2,
+      "start": 0,
+      "end": 30
+    },
+    {
+      "episode": "runs/discovery_tasks2to5_v1/task02_init001/result.json",
+      "cluster": 4,
+      "start": 30,
+      "end": 50
+    },
+    {
+      "episode": "runs/discovery_tasks2to5_v1/task02_init001/result.json",
+      "cluster": 0,
+      "start": 50,
+      "end": 60
+    },
+    {
+      "episode": "runs/discovery_tasks2to5_v1/task02_init001/result.json",
+      "cluster": 4,
+      "start": 60,
+      "end": 70
+    },
+    {
+      "episode": "runs/discovery_tasks2to5_v1/task02_init001/result.json",
+      "cluster": 2,
+      "start": 70,
+      "end": 90
+    },
+    {
+      "episode": "runs/discovery_tasks2to5_v1/task02_init001/result.json",
+      "cluster": 4,
+      "start": 90,
+      "end": 95
+    },
+    {
+      "episode": "runs/discovery_tasks2to5_v1/task02_init002/result.json",
+      "cluster": 2,
+      "start": 0,
+      "end": 5
+    },
+    {
+      "episode": "runs/discovery_tasks2to5_v1/task02_init002/result.json",
+      "cluster": 1,
+      "start": 5,
+      "end": 15
+    },
+    {
+      "episode": "runs/discovery_tasks2to5_v1/task02_init002/result.json",
+      "cluster": 2,
+      "start": 15,
+      "end": 25
+    },
+    {
+      "episode": "runs/discovery_tasks2to5_v1/task02_init002/result.json",
+      "cluster": 0,
+      "start": 25,
+      "end": 50
+    },
+    {
+      "episode": "runs/discovery_tasks2to5_v1/task02_init002/result.json",
+      "cluster": 4,
+      "start": 50,
+      "end": 60
+    },
+    {
+      "episode": "runs/discovery_tasks2to5_v1/task02_init002/result.json",
+      "cluster": 2,
+      "start": 60,
+      "end": 80
+    },
+    {
+      "episode": "runs/discovery_tasks2to5_v1/task02_init002/result.json",
+      "cluster": 4,
+      "start": 80,
+      "end": 95
+    },
+    {
+      "episode": "runs/discovery_tasks2to5_v1/task03_init000/result.json",
+      "cluster": 2,
+      "start": 0,
+      "end": 5
+    },
+    {
+      "episode": "runs/discovery_tasks2to5_v1/task03_init000/result.json",
+      "cluster": 1,
+      "start": 5,
+      "end": 45
+    },
+    {
+      "episode": "runs/discovery_tasks2to5_v1/task03_init000/result.json",
+      "cluster": 0,
+      "start": 45,
+      "end": 55
+    },
+    {
+      "episode": "runs/discovery_tasks2to5_v1/task03_init000/result.json",
+      "cluster": 4,
+      "start": 55,
+      "end": 80
+    },
+    {
+      "episode": "runs/discovery_tasks2to5_v1/task03_init000/result.json",
+      "cluster": 0,
+      "start": 80,
+      "end": 85
+    },
+    {
+      "episode": "runs/discovery_tasks2to5_v1/task03_init001/result.json",
+      "cluster": 2,
+      "start": 0,
+      "end": 35
+    },
+    {
+      "episode": "runs/discovery_tasks2to5_v1/task03_init001/result.json",
+      "cluster": 1,
+      "start": 35,
+      "end": 75
+    },
+    {
+      "episode": "runs/discovery_tasks2to5_v1/task03_init001/result.json",
+      "cluster": 0,
+      "start": 75,
+      "end": 85
+    },
+    {
+      "episode": "runs/discovery_tasks2to5_v1/task03_init001/result.json",
+      "cluster": 4,
+      "start": 85,
+      "end": 110
+    },
+    {
+      "episode": "runs/discovery_tasks2to5_v1/task03_init002/result.json",
+      "cluster": 2,
+      "start": 0,
+      "end": 5
+    },
+    {
+      "episode": "runs/discovery_tasks2to5_v1/task03_init002/result.json",
+      "cluster": 1,
+      "start": 5,
+      "end": 40
+    },
+    {
+      "episode": "runs/discovery_tasks2to5_v1/task03_init002/result.json",
+      "cluster": 0,
+      "start": 40,
+      "end": 55
+    },
+    {
+      "episode": "runs/discovery_tasks2to5_v1/task03_init002/result.json",
+      "cluster": 4,
+      "start": 55,
+      "end": 75
+    },
+    {
+      "episode": "runs/discovery_tasks2to5_v1/task04_init000/result.json",
+      "cluster": 2,
+      "start": 0,
+      "end": 10
+    },
+    {
+      "episode": "runs/discovery_tasks2to5_v1/task04_init000/result.json",
+      "cluster": 1,
+      "start": 10,
+      "end": 25
+    },
+    {
+      "episode": "runs/discovery_tasks2to5_v1/task04_init000/result.json",
+      "cluster": 2,
+      "start": 25,
+      "end": 55
+    },
+    {
+      "episode": "runs/discovery_tasks2to5_v1/task04_init000/result.json",
+      "cluster": 3,
+      "start": 55,
+      "end": 70
+    },
+    {
+      "episode": "runs/discovery_tasks2to5_v1/task04_init000/result.json",
+      "cluster": 4,
+      "start": 70,
+      "end": 95
+    },
+    {
+      "episode": "runs/discovery_tasks2to5_v1/task04_init000/result.json",
+      "cluster": 2,
+      "start": 95,
+      "end": 120
+    },
+    {
+      "episode": "runs/discovery_tasks2to5_v1/task04_init000/result.json",
+      "cluster": 4,
+      "start": 120,
+      "end": 215
+    },
+    {
+      "episode": "runs/discovery_tasks2to5_v1/task04_init001/result.json",
+      "cluster": 2,
+      "start": 0,
+      "end": 5
+    },
+    {
+      "episode": "runs/discovery_tasks2to5_v1/task04_init001/result.json",
+      "cluster": 1,
+      "start": 5,
+      "end": 45
+    },
+    {
+      "episode": "runs/discovery_tasks2to5_v1/task04_init001/result.json",
+      "cluster": 3,
+      "start": 45,
+      "end": 85
+    },
+    {
+      "episode": "runs/discovery_tasks2to5_v1/task04_init001/result.json",
+      "cluster": 0,
+      "start": 85,
+      "end": 95
+    },
+    {
+      "episode": "runs/discovery_tasks2to5_v1/task04_init001/result.json",
+      "cluster": 3,
+      "start": 95,
+      "end": 150
+    },
+    {
+      "episode": "runs/discovery_tasks2to5_v1/task04_init001/result.json",
+      "cluster": 2,
+      "start": 150,
+      "end": 175
+    },
+    {
+      "episode": "runs/discovery_tasks2to5_v1/task04_init001/result.json",
+      "cluster": 0,
+      "start": 175,
+      "end": 215
+    },
+    {
+      "episode": "runs/discovery_tasks2to5_v1/task04_init002/result.json",
+      "cluster": 4,
+      "start": 0,
+      "end": 10
+    },
+    {
+      "episode": "runs/discovery_tasks2to5_v1/task04_init002/result.json",
+      "cluster": 1,
+      "start": 10,
+      "end": 20
+    },
+    {
+      "episode": "runs/discovery_tasks2to5_v1/task04_init002/result.json",
+      "cluster": 2,
+      "start": 20,
+      "end": 30
+    },
+    {
+      "episode": "runs/discovery_tasks2to5_v1/task04_init002/result.json",
+      "cluster": 0,
+      "start": 30,
+      "end": 45
+    },
+    {
+      "episode": "runs/discovery_tasks2to5_v1/task04_init002/result.json",
+      "cluster": 5,
+      "start": 45,
+      "end": 210
+    },
+    {
+      "episode": "runs/discovery_tasks2to5_v1/task04_init002/result.json",
+      "cluster": 4,
+      "start": 210,
+      "end": 215
+    },
+    {
+      "episode": "runs/discovery_tasks2to5_v1/task05_init000/result.json",
+      "cluster": 4,
+      "start": 0,
+      "end": 10
+    },
+    {
+      "episode": "runs/discovery_tasks2to5_v1/task05_init000/result.json",
+      "cluster": 2,
+      "start": 10,
+      "end": 25
+    },
+    {
+      "episode": "runs/discovery_tasks2to5_v1/task05_init000/result.json",
+      "cluster": 3,
+      "start": 25,
+      "end": 35
+    },
+    {
+      "episode": "runs/discovery_tasks2to5_v1/task05_init000/result.json",
+      "cluster": 0,
+      "start": 35,
+      "end": 45
+    },
+    {
+      "episode": "runs/discovery_tasks2to5_v1/task05_init000/result.json",
+      "cluster": 4,
+      "start": 45,
+      "end": 55
+    },
+    {
+      "episode": "runs/discovery_tasks2to5_v1/task05_init000/result.json",
+      "cluster": 2,
+      "start": 55,
+      "end": 65
+    },
+    {
+      "episode": "runs/discovery_tasks2to5_v1/task05_init000/result.json",
+      "cluster": 1,
+      "start": 65,
+      "end": 90
+    },
+    {
+      "episode": "runs/discovery_tasks2to5_v1/task05_init001/result.json",
+      "cluster": 2,
+      "start": 0,
+      "end": 25
+    },
+    {
+      "episode": "runs/discovery_tasks2to5_v1/task05_init001/result.json",
+      "cluster": 3,
+      "start": 25,
+      "end": 45
+    },
+    {
+      "episode": "runs/discovery_tasks2to5_v1/task05_init001/result.json",
+      "cluster": 4,
+      "start": 45,
+      "end": 55
+    },
+    {
+      "episode": "runs/discovery_tasks2to5_v1/task05_init001/result.json",
+      "cluster": 2,
+      "start": 55,
+      "end": 65
+    },
+    {
+      "episode": "runs/discovery_tasks2to5_v1/task05_init001/result.json",
+      "cluster": 1,
+      "start": 65,
+      "end": 95
+    },
+    {
+      "episode": "runs/discovery_tasks2to5_v1/task05_init001/result.json",
+      "cluster": 3,
+      "start": 95,
+      "end": 100
+    },
+    {
+      "episode": "runs/discovery_tasks2to5_v1/task05_init002/result.json",
+      "cluster": 2,
+      "start": 0,
+      "end": 20
+    },
+    {
+      "episode": "runs/discovery_tasks2to5_v1/task05_init002/result.json",
+      "cluster": 3,
+      "start": 20,
+      "end": 35
+    },
+    {
+      "episode": "runs/discovery_tasks2to5_v1/task05_init002/result.json",
+      "cluster": 4,
+      "start": 35,
+      "end": 50
+    },
+    {
+      "episode": "runs/discovery_tasks2to5_v1/task05_init002/result.json",
+      "cluster": 1,
+      "start": 50,
+      "end": 80
+    }
+  ],
+  "definition": "post-hoc latent clustering with two-window persistence",
+  "limits": [
+    "association graph, not causal attribution",
+    "not a planning controller",
+    "cluster ids have no automatic physical meaning"
+  ]
+}

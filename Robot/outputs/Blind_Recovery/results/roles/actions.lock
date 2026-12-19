@@ -1,0 +1,18 @@
+{
+  "t": 1797614710.5671952,
+  "hashes": {
+    "results/roles/actions.json": "584bb389928d4c20502998a2f6682ed444f70ce4f278be1d98f523881f076aec",
+    "results/roles/gemma/verify.jsonl": "26b029bd19be39db622ce16df825984508c8f0f1d1397b34344b0948c6b1e58c",
+    "results/roles/gemma/field.jsonl": "0e146e24f38a9e4222c2b403d8ffcc42f27f2612911a4399701efe48e5634ca5",
+    "results/roles/gemma/roles.jsonl": "4a406269c0805476f792c0ab7f08f03636578c8f7f932076e39cea71749b7354",
+    "results/roles/qwen/verify.jsonl": "bb7e64e1326f0b0a6b9973ef3d22f392588acfbe9dbd4f32c865d4fbc91f1264",
+    "results/roles/qwen/field.jsonl": "313b3f77c552f41eba358869a6578ef35b5313336b9fb5241d7fa5aaa671690e",
+    "results/roles/qwen/roles.jsonl": "f5c42921891aebfa0391cba68d8b15c9f7d873a81b31527c4b45aff7dbefa851",
+    "run/roles.py": "ffa1d498f5634ea4b1c06812dfa591004eb84189b4ae8dc3bdadb37a88d58012",
+    "run/role_decide.py": "cabd3f3dc33290444d98c555a91aad0463d958c39cf1367f8d9f273e907f6fac",
+    "role_protocol.md": "24df85a5ccf5b41174d707146943cffce5e09f665c06a51a7a3737e03d670526",
+    "tables/role_questions.json": "93c95bcadc8f5eb712611c310021ddd279d5fdbc25372d45248cf4b4bad6fc24",
+    "tables/task24.json": "015c1e7858cd3b97977d496d86aa7e1bfc3d49b6f1798c05c00053870db7ce65",
+    "results/confirm/writer.lock": "3ceeaa2ede56399f8c9fd8f71ec56af94d04116c26e9d3623ece15b6812e3a1e"
+  }
+}

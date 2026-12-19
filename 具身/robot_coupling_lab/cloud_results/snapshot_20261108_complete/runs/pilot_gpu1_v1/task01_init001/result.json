@@ -1,0 +1,13 @@
+{
+  "task_id": 1,
+  "initial_state_id": 1,
+  "instruction": "pick up the black bowl next to the ramekin and place it on the plate",
+  "seed": 20262109,
+  "split": "train",
+  "success": true,
+  "steps": 99,
+  "seconds": 44.49981665611267,
+  "error": null,
+  "valid_episode": true,
+  "status": "completed"
+}

@@ -1,0 +1,31 @@
+{
+  "prompts": {
+    "left": "pick up the black bowl between the plate and the ramekin and place it to the left of the plate as seen by the camera",
+    "right": "pick up the black bowl between the plate and the ramekin and place it to the right of the plate as seen by the camera"
+  },
+  "task_id": 0,
+  "initial_states": "1,2",
+  "max_steps": 220,
+  "seed": 20261108,
+  "script_sha256": "219ba5fb85b7c4ac45b27630e91ddcfcefc76bbc64133157606fa4c85c2ccf12",
+  "left_right_frame": "agentview camera horizontal axis projected onto table plane",
+  "endpoint_proxy": {
+    "signed_lateral_min_m": 0.06,
+    "planar_distance_range_m": [
+      0.1,
+      0.24
+    ],
+    "max_height_change_m": 0.04,
+    "min_peak_lift_m": 0.03,
+    "min_displacement_m": 0.04,
+    "min_eef_distance_m": 0.08,
+    "stable_final_window": 10
+  },
+  "limits": [
+    "Exploratory geometry, not official LIBERO success",
+    "Three initial states, one model seed",
+    "New placement instructions may be outside the policy training goals",
+    "No experience compression or model adaptation",
+    "No new BDDL task or oracle feasibility validation"
+  ]
+}

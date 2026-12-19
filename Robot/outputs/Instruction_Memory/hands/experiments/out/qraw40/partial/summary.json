@@ -1,0 +1,111 @@
+{
+  "arms": {
+    "code": {
+      "success": 0.4812499999999999,
+      "correct": 0.48749999999999993,
+      "writer_invalid": 0.0,
+      "reader_invalid": 0.0,
+      "B_success": 0.47916666666666663,
+      "B_correct": 0.4833333333333333,
+      "B_reader_invalid": 0.0,
+      "T_success": 0.4833333333333334,
+      "T_correct": 0.4916666666666667,
+      "T_reader_invalid": 0.0,
+      "invalid": 0.0,
+      "chosen_and_lifted": 0.4812499999999999,
+      "cross": 0.43472222222222223,
+      "within": 0.4208333333333333,
+      "D": 0.013888888888888895,
+      "joint_success": 0.2638888888888889,
+      "all_six": 0.0625,
+      "n": 40,
+      "reads": 480,
+      "success_given_correct": 0.9871794871794871
+    },
+    "current": {
+      "success": 0.4937500000000001,
+      "correct": 0.5041666666666667,
+      "writer_invalid": 0.0,
+      "reader_invalid": 0.0,
+      "B_success": 0.5,
+      "B_correct": 0.5125,
+      "B_reader_invalid": 0.0,
+      "T_success": 0.4875,
+      "T_correct": 0.4958333333333333,
+      "T_reader_invalid": 0.0,
+      "invalid": 0.0,
+      "chosen_and_lifted": 0.4937500000000001,
+      "cross": 0.45972222222222214,
+      "within": 0.3833333333333334,
+      "D": 0.07638888888888888,
+      "joint_success": 0.26388888888888884,
+      "all_six": 0.0375,
+      "n": 40,
+      "reads": 480,
+      "success_given_correct": 0.9793388429752068
+    },
+    "full": {
+      "success": 0.49583333333333324,
+      "correct": 0.5062499999999999,
+      "writer_invalid": 0.0,
+      "reader_invalid": 0.0,
+      "B_success": 0.5041666666666667,
+      "B_correct": 0.5166666666666666,
+      "B_reader_invalid": 0.0,
+      "T_success": 0.4875,
+      "T_correct": 0.4958333333333334,
+      "T_reader_invalid": 0.0,
+      "invalid": 0.0,
+      "chosen_and_lifted": 0.49583333333333324,
+      "cross": 0.46944444444444444,
+      "within": 0.39583333333333337,
+      "D": 0.0736111111111111,
+      "joint_success": 0.261111111111111,
+      "all_six": 0.0125,
+      "n": 40,
+      "reads": 480,
+      "success_given_correct": 0.9794238683127573
+    },
+    "short": {
+      "success": 0.1171875,
+      "correct": 0.1328125,
+      "writer_invalid": 0.75,
+      "reader_invalid": 0.0,
+      "B_success": 0.11979166666666667,
+      "B_correct": 0.13541666666666669,
+      "B_reader_invalid": 0.0,
+      "T_success": 0.11458333333333333,
+      "T_correct": 0.13020833333333331,
+      "T_reader_invalid": 0.0,
+      "invalid": 0.75,
+      "chosen_and_lifted": 0.1171875,
+      "cross": 0.03993055555555555,
+      "within": 0.041666666666666664,
+      "D": -0.0017361111111111101,
+      "joint_success": 0.09722222222222222,
+      "all_six": 0.0625,
+      "n": 32,
+      "reads": 384,
+      "success_given_correct": 0.8823529411764706
+    }
+  },
+  "primary": {
+    "n": 0
+  },
+  "valid_writers": {
+    "n": 0
+  },
+  "warnings": [],
+  "bootstrap": {
+    "seed": 20261218,
+    "draws": 20000,
+    "cluster": "scene",
+    "ci": "percentile 95%"
+  },
+  "rescue": {
+    "n": 0
+  },
+  "flip": {
+    "n": 0
+  }
+}

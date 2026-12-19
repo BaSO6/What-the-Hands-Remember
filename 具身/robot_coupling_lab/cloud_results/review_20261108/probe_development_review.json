@@ -1,0 +1,382 @@
+{
+  "scope": "Post-hoc extension of the existing fixed readout recipe to all six available baseline development episodes; no tuning",
+  "sklearn_version": "1.9.1",
+  "feature_time": 20,
+  "failure_count_development": 1,
+  "results": [
+    {
+      "features": "physics",
+      "train_n": 18,
+      "development_n": 6,
+      "original_two_prediction_max_abs_error": 2.7755575615628914e-17,
+      "brier": 0.28294126547993487,
+      "auc": 0.4,
+      "predictions": [
+        {
+          "task": 6,
+          "initial_state": 0,
+          "failure": 0,
+          "failure_probability": 0.5570124262025542
+        },
+        {
+          "task": 7,
+          "initial_state": 0,
+          "failure": 1,
+          "failure_probability": 0.22702335683397898
+        },
+        {
+          "task": 6,
+          "initial_state": 1,
+          "failure": 0,
+          "failure_probability": 0.652639019091638
+        },
+        {
+          "task": 6,
+          "initial_state": 2,
+          "failure": 0,
+          "failure_probability": 0.5422514765674863
+        },
+        {
+          "task": 7,
+          "initial_state": 1,
+          "failure": 0,
+          "failure_probability": 0.1666832882286506
+        },
+        {
+          "task": 7,
+          "initial_state": 2,
+          "failure": 0,
+          "failure_probability": 0.20526613797729248
+        }
+      ]
+    },
+    {
+      "features": "entropy",
+      "train_n": 18,
+      "development_n": 6,
+      "original_two_prediction_max_abs_error": 0.0,
+      "brier": 0.215116207566193,
+      "auc": 0.6,
+      "predictions": [
+        {
+          "task": 6,
+          "initial_state": 0,
+          "failure": 0,
+          "failure_probability": 0.39183468240431824
+        },
+        {
+          "task": 7,
+          "initial_state": 0,
+          "failure": 1,
+          "failure_probability": 0.48511130842686956
+        },
+        {
+          "task": 6,
+          "initial_state": 1,
+          "failure": 0,
+          "failure_probability": 0.47127152204779726
+        },
+        {
+          "task": 6,
+          "initial_state": 2,
+          "failure": 0,
+          "failure_probability": 0.3693848612719608
+        },
+        {
+          "task": 7,
+          "initial_state": 1,
+          "failure": 0,
+          "failure_probability": 0.5101090649096803
+        },
+        {
+          "task": 7,
+          "initial_state": 2,
+          "failure": 0,
+          "failure_probability": 0.5032883676573435
+        }
+      ]
+    },
+    {
+      "features": "layer0",
+      "train_n": 18,
+      "development_n": 6,
+      "original_two_prediction_max_abs_error": 0.0,
+      "brier": 0.25,
+      "auc": 0.5,
+      "predictions": [
+        {
+          "task": 6,
+          "initial_state": 0,
+          "failure": 0,
+          "failure_probability": 0.5
+        },
+        {
+          "task": 7,
+          "initial_state": 0,
+          "failure": 1,
+          "failure_probability": 0.5
+        },
+        {
+          "task": 6,
+          "initial_state": 1,
+          "failure": 0,
+          "failure_probability": 0.5
+        },
+        {
+          "task": 6,
+          "initial_state": 2,
+          "failure": 0,
+          "failure_probability": 0.5
+        },
+        {
+          "task": 7,
+          "initial_state": 1,
+          "failure": 0,
+          "failure_probability": 0.5
+        },
+        {
+          "task": 7,
+          "initial_state": 2,
+          "failure": 0,
+          "failure_probability": 0.5
+        }
+      ]
+    },
+    {
+      "features": "layer4",
+      "train_n": 18,
+      "development_n": 6,
+      "original_two_prediction_max_abs_error": 5.218048215738236e-15,
+      "brier": 0.5495667416160592,
+      "auc": 0.19999999999999996,
+      "predictions": [
+        {
+          "task": 6,
+          "initial_state": 0,
+          "failure": 0,
+          "failure_probability": 0.6252132835017168
+        },
+        {
+          "task": 7,
+          "initial_state": 0,
+          "failure": 1,
+          "failure_probability": 0.022951270546576384
+        },
+        {
+          "task": 6,
+          "initial_state": 1,
+          "failure": 0,
+          "failure_probability": 0.9999566367394256
+        },
+        {
+          "task": 6,
+          "initial_state": 2,
+          "failure": 0,
+          "failure_probability": 0.9598539284460414
+        },
+        {
+          "task": 7,
+          "initial_state": 1,
+          "failure": 0,
+          "failure_probability": 4.360770823963983e-07
+        },
+        {
+          "task": 7,
+          "initial_state": 2,
+          "failure": 0,
+          "failure_probability": 0.175076385586679
+        }
+      ]
+    },
+    {
+      "features": "layer8",
+      "train_n": 18,
+      "development_n": 6,
+      "original_two_prediction_max_abs_error": 1.2356782264077992e-13,
+      "brier": 0.15700429648176023,
+      "auc": 1.0,
+      "predictions": [
+        {
+          "task": 6,
+          "initial_state": 0,
+          "failure": 0,
+          "failure_probability": 1.0140981220162662e-05
+        },
+        {
+          "task": 7,
+          "initial_state": 0,
+          "failure": 1,
+          "failure_probability": 0.029422293456711206
+        },
+        {
+          "task": 6,
+          "initial_state": 1,
+          "failure": 0,
+          "failure_probability": 2.787910650148664e-07
+        },
+        {
+          "task": 6,
+          "initial_state": 2,
+          "failure": 0,
+          "failure_probability": 3.4320239986606666e-06
+        },
+        {
+          "task": 7,
+          "initial_state": 1,
+          "failure": 0,
+          "failure_probability": 0.002166641851541169
+        },
+        {
+          "task": 7,
+          "initial_state": 2,
+          "failure": 0,
+          "failure_probability": 3.4952076660488576e-07
+        }
+      ]
+    },
+    {
+      "features": "layer16",
+      "train_n": 18,
+      "development_n": 6,
+      "original_two_prediction_max_abs_error": 6.10178574333986e-13,
+      "brier": 0.28055841240741947,
+      "auc": 1.0,
+      "predictions": [
+        {
+          "task": 6,
+          "initial_state": 0,
+          "failure": 0,
+          "failure_probability": 0.9405954906291285
+        },
+        {
+          "task": 7,
+          "initial_state": 0,
+          "failure": 1,
+          "failure_probability": 0.9934620525833598
+        },
+        {
+          "task": 6,
+          "initial_state": 1,
+          "failure": 0,
+          "failure_probability": 0.8761080262209507
+        },
+        {
+          "task": 6,
+          "initial_state": 2,
+          "failure": 0,
+          "failure_probability": 0.016007786945731187
+        },
+        {
+          "task": 7,
+          "initial_state": 1,
+          "failure": 0,
+          "failure_probability": 0.00020892456882595987
+        },
+        {
+          "task": 7,
+          "initial_state": 2,
+          "failure": 0,
+          "failure_probability": 0.17540321033292947
+        }
+      ]
+    },
+    {
+      "features": "layer24",
+      "train_n": 18,
+      "development_n": 6,
+      "original_two_prediction_max_abs_error": 2.7755575615628914e-15,
+      "brier": 0.09627640285227684,
+      "auc": 1.0,
+      "predictions": [
+        {
+          "task": 6,
+          "initial_state": 0,
+          "failure": 0,
+          "failure_probability": 0.0014941890280751834
+        },
+        {
+          "task": 7,
+          "initial_state": 0,
+          "failure": 1,
+          "failure_probability": 0.9153414029178493
+        },
+        {
+          "task": 6,
+          "initial_state": 1,
+          "failure": 0,
+          "failure_probability": 0.06657954101587912
+        },
+        {
+          "task": 6,
+          "initial_state": 2,
+          "failure": 0,
+          "failure_probability": 0.0201111904922018
+        },
+        {
+          "task": 7,
+          "initial_state": 1,
+          "failure": 0,
+          "failure_probability": 0.019085258216977378
+        },
+        {
+          "task": 7,
+          "initial_state": 2,
+          "failure": 0,
+          "failure_probability": 0.7518560793840694
+        }
+      ]
+    },
+    {
+      "features": "layer32",
+      "train_n": 18,
+      "development_n": 6,
+      "original_two_prediction_max_abs_error": 1.2101430968414206e-14,
+      "brier": 0.5082504205472678,
+      "auc": 0.6,
+      "predictions": [
+        {
+          "task": 6,
+          "initial_state": 0,
+          "failure": 0,
+          "failure_probability": 0.9999233011187724
+        },
+        {
+          "task": 7,
+          "initial_state": 0,
+          "failure": 1,
+          "failure_probability": 0.9972722443367122
+        },
+        {
+          "task": 6,
+          "initial_state": 1,
+          "failure": 0,
+          "failure_probability": 0.0014317088891267142
+        },
+        {
+          "task": 6,
+          "initial_state": 2,
+          "failure": 0,
+          "failure_probability": 0.9994009610984153
+        },
+        {
+          "task": 7,
+          "initial_state": 1,
+          "failure": 0,
+          "failure_probability": 0.9881610989852114
+        },
+        {
+          "task": 7,
+          "initial_state": 2,
+          "failure": 0,
+          "failure_probability": 0.27273024425234654
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "Only one development failure across two tasks",
+    "No episode false-alarm calibration or failure-onset labels",
+    "Cross-validation of the training pool is not an independent confirmation",
+    "Proprioception features are logged privileged simulation state; not an input to this OpenVLA policy"
+  ]
+}

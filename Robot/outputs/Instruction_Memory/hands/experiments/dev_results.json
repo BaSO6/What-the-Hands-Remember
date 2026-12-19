@@ -1,0 +1,1586 @@
+{
+  "scenes": 40,
+  "paired_queries_per_arm": 480,
+  "bootstrap": {
+    "seed": 20261218,
+    "draws": 20000,
+    "unit": "scene",
+    "ci": "percentile 95%"
+  },
+  "metric": "D = cross-family minus within-family mismatch in binary lift success, equally averaged over both targets. Delta = D(16 B) - D(128 B).",
+  "forced_rule": "Take first argmax among L, R, space-L, space-R. Raw first-token failure disregarded only here. Invalid writes remain failures.",
+  "limits": "This development set is diagnostic. Both-valid filtering selects for protocol compliance. Repeated questions share two physical branches per scene.",
+  "given_side": {
+    "L": 40,
+    "R": 39
+  },
+  "open_gripper_successes": 0,
+  "qraw40": {
+    "writers": {
+      "short": {
+        "n": 40,
+        "invalid": 29,
+        "over_cap_chars": 29,
+        "generation_cutoff": 27
+      },
+      "long": {
+        "n": 40,
+        "invalid": 5,
+        "over_cap_chars": 5,
+        "generation_cutoff": 2
+      },
+      "flip_B": {
+        "n": 40,
+        "invalid": 33,
+        "over_cap_chars": 33,
+        "generation_cutoff": 29
+      },
+      "flip_T": {
+        "n": 40,
+        "invalid": 32,
+        "over_cap_chars": 32,
+        "generation_cutoff": 27
+      }
+    },
+    "full_first_token": {
+      "R": 309,
+      "L": 153,
+      " R": 18
+    },
+    "greedy": {
+      "arms": {
+        "full": {
+          "n": 480,
+          "correct": 243,
+          "accuracy": 0.50625,
+          "lifts": 238,
+          "success": 0.49583333333333335,
+          "bad_first_token": 0,
+          "action_L": 153,
+          "action_R": 327,
+          "tied_logits": 8,
+          "B": {
+            "n": 240,
+            "correct": 124,
+            "accuracy": 0.5166666666666667,
+            "lifts": 121,
+            "success": 0.5041666666666667,
+            "bad_first_token": 0,
+            "action_L": 34,
+            "action_R": 206,
+            "tied_logits": 4
+          },
+          "T": {
+            "n": 240,
+            "correct": 119,
+            "accuracy": 0.49583333333333335,
+            "lifts": 117,
+            "success": 0.4875,
+            "bad_first_token": 0,
+            "action_L": 119,
+            "action_R": 121,
+            "tied_logits": 4
+          },
+          "cross": 0.46944444444444444,
+          "within": 0.3958333333333333,
+          "D": 0.07361111111111113
+        },
+        "current": {
+          "n": 480,
+          "correct": 242,
+          "accuracy": 0.5041666666666667,
+          "lifts": 237,
+          "success": 0.49375,
+          "bad_first_token": 0,
+          "action_L": 130,
+          "action_R": 350,
+          "tied_logits": 10,
+          "B": {
+            "n": 240,
+            "correct": 123,
+            "accuracy": 0.5125,
+            "lifts": 120,
+            "success": 0.5,
+            "bad_first_token": 0,
+            "action_L": 19,
+            "action_R": 221,
+            "tied_logits": 4
+          },
+          "T": {
+            "n": 240,
+            "correct": 119,
+            "accuracy": 0.49583333333333335,
+            "lifts": 117,
+            "success": 0.4875,
+            "bad_first_token": 0,
+            "action_L": 111,
+            "action_R": 129,
+            "tied_logits": 6
+          },
+          "cross": 0.45972222222222214,
+          "within": 0.3833333333333333,
+          "D": 0.0763888888888889
+        },
+        "code": {
+          "n": 480,
+          "correct": 234,
+          "accuracy": 0.4875,
+          "lifts": 231,
+          "success": 0.48125,
+          "bad_first_token": 0,
+          "action_L": 290,
+          "action_R": 190,
+          "tied_logits": 37,
+          "B": {
+            "n": 240,
+            "correct": 116,
+            "accuracy": 0.48333333333333334,
+            "lifts": 115,
+            "success": 0.4791666666666667,
+            "bad_first_token": 0,
+            "action_L": 138,
+            "action_R": 102,
+            "tied_logits": 26
+          },
+          "T": {
+            "n": 240,
+            "correct": 118,
+            "accuracy": 0.49166666666666664,
+            "lifts": 116,
+            "success": 0.48333333333333334,
+            "bad_first_token": 0,
+            "action_L": 152,
+            "action_R": 88,
+            "tied_logits": 11
+          },
+          "cross": 0.4347222222222221,
+          "within": 0.4208333333333333,
+          "D": 0.013888888888888895
+        },
+        "short": {
+          "n": 480,
+          "correct": 69,
+          "accuracy": 0.14375,
+          "lifts": 63,
+          "success": 0.13125,
+          "bad_first_token": 0,
+          "action_L": 17,
+          "action_R": 115,
+          "tied_logits": 4,
+          "B": {
+            "n": 240,
+            "correct": 36,
+            "accuracy": 0.15,
+            "lifts": 33,
+            "success": 0.1375,
+            "bad_first_token": 0,
+            "action_L": 7,
+            "action_R": 59,
+            "tied_logits": 1
+          },
+          "T": {
+            "n": 240,
+            "correct": 33,
+            "accuracy": 0.1375,
+            "lifts": 30,
+            "success": 0.125,
+            "bad_first_token": 0,
+            "action_L": 10,
+            "action_R": 56,
+            "tied_logits": 3
+          },
+          "cross": 0.04861111111111111,
+          "within": 0.049999999999999996,
+          "D": -0.0013888888888888896
+        },
+        "long": {
+          "n": 480,
+          "correct": 209,
+          "accuracy": 0.4354166666666667,
+          "lifts": 204,
+          "success": 0.425,
+          "bad_first_token": 0,
+          "action_L": 57,
+          "action_R": 363,
+          "tied_logits": 15,
+          "B": {
+            "n": 240,
+            "correct": 107,
+            "accuracy": 0.44583333333333336,
+            "lifts": 105,
+            "success": 0.4375,
+            "bad_first_token": 0,
+            "action_L": 22,
+            "action_R": 188,
+            "tied_logits": 4
+          },
+          "T": {
+            "n": 240,
+            "correct": 102,
+            "accuracy": 0.425,
+            "lifts": 99,
+            "success": 0.4125,
+            "bad_first_token": 0,
+            "action_L": 35,
+            "action_R": 175,
+            "tied_logits": 11
+          },
+          "cross": 0.17777777777777776,
+          "within": 0.2,
+          "D": -0.02222222222222222
+        },
+        "rescue_B": {
+          "n": 480,
+          "correct": 68,
+          "accuracy": 0.14166666666666666,
+          "lifts": 62,
+          "success": 0.12916666666666668,
+          "bad_first_token": 0,
+          "action_L": 22,
+          "action_R": 110,
+          "tied_logits": 5,
+          "B": {
+            "n": 240,
+            "correct": 34,
+            "accuracy": 0.14166666666666666,
+            "lifts": 31,
+            "success": 0.12916666666666668,
+            "bad_first_token": 0,
+            "action_L": 9,
+            "action_R": 57,
+            "tied_logits": 3
+          },
+          "T": {
+            "n": 240,
+            "correct": 34,
+            "accuracy": 0.14166666666666666,
+            "lifts": 31,
+            "success": 0.12916666666666668,
+            "bad_first_token": 0,
+            "action_L": 13,
+            "action_R": 53,
+            "tied_logits": 2
+          },
+          "cross": 0.06944444444444445,
+          "within": 0.08333333333333333,
+          "D": -0.01388888888888889
+        },
+        "rescue_T": {
+          "n": 480,
+          "correct": 65,
+          "accuracy": 0.13541666666666666,
+          "lifts": 59,
+          "success": 0.12291666666666666,
+          "bad_first_token": 0,
+          "action_L": 11,
+          "action_R": 121,
+          "tied_logits": 2,
+          "B": {
+            "n": 240,
+            "correct": 31,
+            "accuracy": 0.12916666666666668,
+            "lifts": 28,
+            "success": 0.11666666666666667,
+            "bad_first_token": 0,
+            "action_L": 8,
+            "action_R": 58,
+            "tied_logits": 1
+          },
+          "T": {
+            "n": 240,
+            "correct": 34,
+            "accuracy": 0.14166666666666666,
+            "lifts": 31,
+            "success": 0.12916666666666668,
+            "bad_first_token": 0,
+            "action_L": 3,
+            "action_R": 63,
+            "tied_logits": 1
+          },
+          "cross": 0.04027777777777778,
+          "within": 0.04583333333333332,
+          "D": -0.005555555555555555
+        },
+        "flip_B": {
+          "n": 480,
+          "correct": 41,
+          "accuracy": 0.08541666666666667,
+          "lifts": 41,
+          "success": 0.08541666666666667,
+          "bad_first_token": 0,
+          "action_L": 3,
+          "action_R": 81,
+          "tied_logits": 4,
+          "B": {
+            "n": 240,
+            "correct": 19,
+            "accuracy": 0.07916666666666666,
+            "lifts": 19,
+            "success": 0.07916666666666666,
+            "bad_first_token": 0,
+            "action_L": 2,
+            "action_R": 40,
+            "tied_logits": 3
+          },
+          "T": {
+            "n": 240,
+            "correct": 22,
+            "accuracy": 0.09166666666666666,
+            "lifts": 22,
+            "success": 0.09166666666666666,
+            "bad_first_token": 0,
+            "action_L": 1,
+            "action_R": 41,
+            "tied_logits": 1
+          },
+          "cross": 0.0125,
+          "within": 0.0125,
+          "D": 0.0
+        },
+        "flip_T": {
+          "n": 480,
+          "correct": 50,
+          "accuracy": 0.10416666666666667,
+          "lifts": 44,
+          "success": 0.09166666666666666,
+          "bad_first_token": 0,
+          "action_L": 10,
+          "action_R": 86,
+          "tied_logits": 0,
+          "B": {
+            "n": 240,
+            "correct": 25,
+            "accuracy": 0.10416666666666667,
+            "lifts": 22,
+            "success": 0.09166666666666666,
+            "bad_first_token": 0,
+            "action_L": 5,
+            "action_R": 43,
+            "tied_logits": 0
+          },
+          "T": {
+            "n": 240,
+            "correct": 25,
+            "accuracy": 0.10416666666666667,
+            "lifts": 22,
+            "success": 0.09166666666666666,
+            "bad_first_token": 0,
+            "action_L": 5,
+            "action_R": 43,
+            "tied_logits": 0
+          },
+          "cross": 0.03611111111111111,
+          "within": 0.041666666666666664,
+          "D": -0.005555555555555555
+        }
+      },
+      "primary": {
+        "n": 40,
+        "delta": 0.02083333333333333,
+        "ci95": [
+          0.002777777777777774,
+          0.040277777777777767
+        ],
+        "short": {
+          "n": 480,
+          "correct": 69,
+          "accuracy": 0.14375,
+          "lifts": 63,
+          "success": 0.13125,
+          "bad_first_token": 0,
+          "action_L": 17,
+          "action_R": 115,
+          "tied_logits": 4
+        },
+        "long": {
+          "n": 480,
+          "correct": 209,
+          "accuracy": 0.4354166666666667,
+          "lifts": 204,
+          "success": 0.425,
+          "bad_first_token": 0,
+          "action_L": 57,
+          "action_R": 363,
+          "tied_logits": 15
+        }
+      },
+      "valid_writers": {
+        "n": 10,
+        "delta": 0.01666666666666666,
+        "ci95": [
+          -0.03333333333333334,
+          0.06666666666666664
+        ],
+        "short": {
+          "n": 120,
+          "correct": 63,
+          "accuracy": 0.525,
+          "lifts": 57,
+          "success": 0.475,
+          "bad_first_token": 0,
+          "action_L": 15,
+          "action_R": 105,
+          "tied_logits": 2
+        },
+        "long": {
+          "n": 120,
+          "correct": 58,
+          "accuracy": 0.48333333333333334,
+          "lifts": 53,
+          "success": 0.44166666666666665,
+          "bad_first_token": 0,
+          "action_L": 18,
+          "action_R": 102,
+          "tied_logits": 3
+        }
+      }
+    },
+    "forced": {
+      "arms": {
+        "full": {
+          "n": 480,
+          "correct": 244,
+          "accuracy": 0.5083333333333333,
+          "lifts": 239,
+          "success": 0.4979166666666667,
+          "bad_first_token": 0,
+          "action_L": 154,
+          "action_R": 326,
+          "tied_logits": 8,
+          "B": {
+            "n": 240,
+            "correct": 125,
+            "accuracy": 0.5208333333333334,
+            "lifts": 122,
+            "success": 0.5083333333333333,
+            "bad_first_token": 0,
+            "action_L": 35,
+            "action_R": 205,
+            "tied_logits": 4
+          },
+          "T": {
+            "n": 240,
+            "correct": 119,
+            "accuracy": 0.49583333333333335,
+            "lifts": 117,
+            "success": 0.4875,
+            "bad_first_token": 0,
+            "action_L": 119,
+            "action_R": 121,
+            "tied_logits": 4
+          },
+          "cross": 0.4652777777777778,
+          "within": 0.3958333333333333,
+          "D": 0.06944444444444446
+        },
+        "current": {
+          "n": 480,
+          "correct": 242,
+          "accuracy": 0.5041666666666667,
+          "lifts": 237,
+          "success": 0.49375,
+          "bad_first_token": 0,
+          "action_L": 130,
+          "action_R": 350,
+          "tied_logits": 10,
+          "B": {
+            "n": 240,
+            "correct": 123,
+            "accuracy": 0.5125,
+            "lifts": 120,
+            "success": 0.5,
+            "bad_first_token": 0,
+            "action_L": 19,
+            "action_R": 221,
+            "tied_logits": 4
+          },
+          "T": {
+            "n": 240,
+            "correct": 119,
+            "accuracy": 0.49583333333333335,
+            "lifts": 117,
+            "success": 0.4875,
+            "bad_first_token": 0,
+            "action_L": 111,
+            "action_R": 129,
+            "tied_logits": 6
+          },
+          "cross": 0.45972222222222214,
+          "within": 0.3833333333333333,
+          "D": 0.0763888888888889
+        },
+        "code": {
+          "n": 480,
+          "correct": 234,
+          "accuracy": 0.4875,
+          "lifts": 231,
+          "success": 0.48125,
+          "bad_first_token": 0,
+          "action_L": 290,
+          "action_R": 190,
+          "tied_logits": 37,
+          "B": {
+            "n": 240,
+            "correct": 116,
+            "accuracy": 0.48333333333333334,
+            "lifts": 115,
+            "success": 0.4791666666666667,
+            "bad_first_token": 0,
+            "action_L": 138,
+            "action_R": 102,
+            "tied_logits": 26
+          },
+          "T": {
+            "n": 240,
+            "correct": 118,
+            "accuracy": 0.49166666666666664,
+            "lifts": 116,
+            "success": 0.48333333333333334,
+            "bad_first_token": 0,
+            "action_L": 152,
+            "action_R": 88,
+            "tied_logits": 11
+          },
+          "cross": 0.4347222222222221,
+          "within": 0.4208333333333333,
+          "D": 0.013888888888888895
+        },
+        "short": {
+          "n": 480,
+          "correct": 69,
+          "accuracy": 0.14375,
+          "lifts": 63,
+          "success": 0.13125,
+          "bad_first_token": 0,
+          "action_L": 17,
+          "action_R": 115,
+          "tied_logits": 4,
+          "B": {
+            "n": 240,
+            "correct": 36,
+            "accuracy": 0.15,
+            "lifts": 33,
+            "success": 0.1375,
+            "bad_first_token": 0,
+            "action_L": 7,
+            "action_R": 59,
+            "tied_logits": 1
+          },
+          "T": {
+            "n": 240,
+            "correct": 33,
+            "accuracy": 0.1375,
+            "lifts": 30,
+            "success": 0.125,
+            "bad_first_token": 0,
+            "action_L": 10,
+            "action_R": 56,
+            "tied_logits": 3
+          },
+          "cross": 0.04861111111111111,
+          "within": 0.049999999999999996,
+          "D": -0.0013888888888888896
+        },
+        "long": {
+          "n": 480,
+          "correct": 209,
+          "accuracy": 0.4354166666666667,
+          "lifts": 204,
+          "success": 0.425,
+          "bad_first_token": 0,
+          "action_L": 57,
+          "action_R": 363,
+          "tied_logits": 15,
+          "B": {
+            "n": 240,
+            "correct": 107,
+            "accuracy": 0.44583333333333336,
+            "lifts": 105,
+            "success": 0.4375,
+            "bad_first_token": 0,
+            "action_L": 22,
+            "action_R": 188,
+            "tied_logits": 4
+          },
+          "T": {
+            "n": 240,
+            "correct": 102,
+            "accuracy": 0.425,
+            "lifts": 99,
+            "success": 0.4125,
+            "bad_first_token": 0,
+            "action_L": 35,
+            "action_R": 175,
+            "tied_logits": 11
+          },
+          "cross": 0.17777777777777776,
+          "within": 0.2,
+          "D": -0.02222222222222222
+        },
+        "rescue_B": {
+          "n": 480,
+          "correct": 68,
+          "accuracy": 0.14166666666666666,
+          "lifts": 62,
+          "success": 0.12916666666666668,
+          "bad_first_token": 0,
+          "action_L": 22,
+          "action_R": 110,
+          "tied_logits": 5,
+          "B": {
+            "n": 240,
+            "correct": 34,
+            "accuracy": 0.14166666666666666,
+            "lifts": 31,
+            "success": 0.12916666666666668,
+            "bad_first_token": 0,
+            "action_L": 9,
+            "action_R": 57,
+            "tied_logits": 3
+          },
+          "T": {
+            "n": 240,
+            "correct": 34,
+            "accuracy": 0.14166666666666666,
+            "lifts": 31,
+            "success": 0.12916666666666668,
+            "bad_first_token": 0,
+            "action_L": 13,
+            "action_R": 53,
+            "tied_logits": 2
+          },
+          "cross": 0.06944444444444445,
+          "within": 0.08333333333333333,
+          "D": -0.01388888888888889
+        },
+        "rescue_T": {
+          "n": 480,
+          "correct": 65,
+          "accuracy": 0.13541666666666666,
+          "lifts": 59,
+          "success": 0.12291666666666666,
+          "bad_first_token": 0,
+          "action_L": 11,
+          "action_R": 121,
+          "tied_logits": 2,
+          "B": {
+            "n": 240,
+            "correct": 31,
+            "accuracy": 0.12916666666666668,
+            "lifts": 28,
+            "success": 0.11666666666666667,
+            "bad_first_token": 0,
+            "action_L": 8,
+            "action_R": 58,
+            "tied_logits": 1
+          },
+          "T": {
+            "n": 240,
+            "correct": 34,
+            "accuracy": 0.14166666666666666,
+            "lifts": 31,
+            "success": 0.12916666666666668,
+            "bad_first_token": 0,
+            "action_L": 3,
+            "action_R": 63,
+            "tied_logits": 1
+          },
+          "cross": 0.04027777777777778,
+          "within": 0.04583333333333332,
+          "D": -0.005555555555555555
+        },
+        "flip_B": {
+          "n": 480,
+          "correct": 41,
+          "accuracy": 0.08541666666666667,
+          "lifts": 41,
+          "success": 0.08541666666666667,
+          "bad_first_token": 0,
+          "action_L": 3,
+          "action_R": 81,
+          "tied_logits": 4,
+          "B": {
+            "n": 240,
+            "correct": 19,
+            "accuracy": 0.07916666666666666,
+            "lifts": 19,
+            "success": 0.07916666666666666,
+            "bad_first_token": 0,
+            "action_L": 2,
+            "action_R": 40,
+            "tied_logits": 3
+          },
+          "T": {
+            "n": 240,
+            "correct": 22,
+            "accuracy": 0.09166666666666666,
+            "lifts": 22,
+            "success": 0.09166666666666666,
+            "bad_first_token": 0,
+            "action_L": 1,
+            "action_R": 41,
+            "tied_logits": 1
+          },
+          "cross": 0.0125,
+          "within": 0.0125,
+          "D": 0.0
+        },
+        "flip_T": {
+          "n": 480,
+          "correct": 50,
+          "accuracy": 0.10416666666666667,
+          "lifts": 44,
+          "success": 0.09166666666666666,
+          "bad_first_token": 0,
+          "action_L": 10,
+          "action_R": 86,
+          "tied_logits": 0,
+          "B": {
+            "n": 240,
+            "correct": 25,
+            "accuracy": 0.10416666666666667,
+            "lifts": 22,
+            "success": 0.09166666666666666,
+            "bad_first_token": 0,
+            "action_L": 5,
+            "action_R": 43,
+            "tied_logits": 0
+          },
+          "T": {
+            "n": 240,
+            "correct": 25,
+            "accuracy": 0.10416666666666667,
+            "lifts": 22,
+            "success": 0.09166666666666666,
+            "bad_first_token": 0,
+            "action_L": 5,
+            "action_R": 43,
+            "tied_logits": 0
+          },
+          "cross": 0.03611111111111111,
+          "within": 0.041666666666666664,
+          "D": -0.005555555555555555
+        }
+      },
+      "primary": {
+        "n": 40,
+        "delta": 0.02083333333333333,
+        "ci95": [
+          0.002777777777777774,
+          0.040277777777777767
+        ],
+        "short": {
+          "n": 480,
+          "correct": 69,
+          "accuracy": 0.14375,
+          "lifts": 63,
+          "success": 0.13125,
+          "bad_first_token": 0,
+          "action_L": 17,
+          "action_R": 115,
+          "tied_logits": 4
+        },
+        "long": {
+          "n": 480,
+          "correct": 209,
+          "accuracy": 0.4354166666666667,
+          "lifts": 204,
+          "success": 0.425,
+          "bad_first_token": 0,
+          "action_L": 57,
+          "action_R": 363,
+          "tied_logits": 15
+        }
+      },
+      "valid_writers": {
+        "n": 10,
+        "delta": 0.01666666666666666,
+        "ci95": [
+          -0.03333333333333334,
+          0.06666666666666664
+        ],
+        "short": {
+          "n": 120,
+          "correct": 63,
+          "accuracy": 0.525,
+          "lifts": 57,
+          "success": 0.475,
+          "bad_first_token": 0,
+          "action_L": 15,
+          "action_R": 105,
+          "tied_logits": 2
+        },
+        "long": {
+          "n": 120,
+          "correct": 58,
+          "accuracy": 0.48333333333333334,
+          "lifts": 53,
+          "success": 0.44166666666666665,
+          "bad_first_token": 0,
+          "action_L": 18,
+          "action_R": 102,
+          "tied_logits": 3
+        }
+      }
+    }
+  },
+  "graw40": {
+    "writers": {
+      "short": {
+        "n": 40,
+        "invalid": 40,
+        "over_cap_chars": 40,
+        "generation_cutoff": 40
+      },
+      "long": {
+        "n": 40,
+        "invalid": 23,
+        "over_cap_chars": 23,
+        "generation_cutoff": 18
+      },
+      "flip_B": {
+        "n": 40,
+        "invalid": 40,
+        "over_cap_chars": 40,
+        "generation_cutoff": 40
+      },
+      "flip_T": {
+        "n": 40,
+        "invalid": 40,
+        "over_cap_chars": 40,
+        "generation_cutoff": 40
+      }
+    },
+    "full_first_token": {
+      "R": 309,
+      "To": 101,
+      "L": 70
+    },
+    "greedy": {
+      "arms": {
+        "full": {
+          "n": 480,
+          "correct": 194,
+          "accuracy": 0.4041666666666667,
+          "lifts": 188,
+          "success": 0.39166666666666666,
+          "bad_first_token": 101,
+          "action_L": 70,
+          "action_R": 309,
+          "tied_logits": 43,
+          "B": {
+            "n": 240,
+            "correct": 121,
+            "accuracy": 0.5041666666666667,
+            "lifts": 118,
+            "success": 0.49166666666666664,
+            "bad_first_token": 0,
+            "action_L": 29,
+            "action_R": 211,
+            "tied_logits": 27
+          },
+          "T": {
+            "n": 240,
+            "correct": 73,
+            "accuracy": 0.30416666666666664,
+            "lifts": 70,
+            "success": 0.2916666666666667,
+            "bad_first_token": 101,
+            "action_L": 41,
+            "action_R": 98,
+            "tied_logits": 16
+          },
+          "cross": 0.36666666666666664,
+          "within": 0.2458333333333333,
+          "D": 0.12083333333333335
+        },
+        "current": {
+          "n": 480,
+          "correct": 193,
+          "accuracy": 0.40208333333333335,
+          "lifts": 191,
+          "success": 0.39791666666666664,
+          "bad_first_token": 94,
+          "action_L": 271,
+          "action_R": 115,
+          "tied_logits": 6,
+          "B": {
+            "n": 240,
+            "correct": 80,
+            "accuracy": 0.3333333333333333,
+            "lifts": 80,
+            "success": 0.3333333333333333,
+            "bad_first_token": 81,
+            "action_L": 159,
+            "action_R": 0,
+            "tied_logits": 0
+          },
+          "T": {
+            "n": 240,
+            "correct": 113,
+            "accuracy": 0.4708333333333333,
+            "lifts": 111,
+            "success": 0.4625,
+            "bad_first_token": 13,
+            "action_L": 112,
+            "action_R": 115,
+            "tied_logits": 6
+          },
+          "cross": 0.49027777777777776,
+          "within": 0.4833333333333333,
+          "D": 0.00694444444444445
+        },
+        "code": {
+          "n": 480,
+          "correct": 2,
+          "accuracy": 0.004166666666666667,
+          "lifts": 2,
+          "success": 0.004166666666666667,
+          "bad_first_token": 475,
+          "action_L": 5,
+          "action_R": 0,
+          "tied_logits": 0,
+          "B": {
+            "n": 240,
+            "correct": 2,
+            "accuracy": 0.008333333333333333,
+            "lifts": 2,
+            "success": 0.008333333333333333,
+            "bad_first_token": 235,
+            "action_L": 5,
+            "action_R": 0,
+            "tied_logits": 0
+          },
+          "T": {
+            "n": 240,
+            "correct": 0,
+            "accuracy": 0.0,
+            "lifts": 0,
+            "success": 0.0,
+            "bad_first_token": 240,
+            "action_L": 0,
+            "action_R": 0,
+            "tied_logits": 0
+          },
+          "cross": 0.008333333333333333,
+          "within": 0.008333333333333333,
+          "D": 0.0
+        },
+        "short": {
+          "n": 480,
+          "correct": 0,
+          "accuracy": 0.0,
+          "lifts": 0,
+          "success": 0.0,
+          "bad_first_token": 452,
+          "action_L": 0,
+          "action_R": 0,
+          "tied_logits": 1,
+          "B": {
+            "n": 240,
+            "correct": 0,
+            "accuracy": 0.0,
+            "lifts": 0,
+            "success": 0.0,
+            "bad_first_token": 214,
+            "action_L": 0,
+            "action_R": 0,
+            "tied_logits": 1
+          },
+          "T": {
+            "n": 240,
+            "correct": 0,
+            "accuracy": 0.0,
+            "lifts": 0,
+            "success": 0.0,
+            "bad_first_token": 238,
+            "action_L": 0,
+            "action_R": 0,
+            "tied_logits": 0
+          },
+          "cross": 0.0,
+          "within": 0.0,
+          "D": 0.0
+        },
+        "long": {
+          "n": 480,
+          "correct": 35,
+          "accuracy": 0.07291666666666667,
+          "lifts": 35,
+          "success": 0.07291666666666667,
+          "bad_first_token": 400,
+          "action_L": 60,
+          "action_R": 4,
+          "tied_logits": 8,
+          "B": {
+            "n": 240,
+            "correct": 25,
+            "accuracy": 0.10416666666666667,
+            "lifts": 25,
+            "success": 0.10416666666666667,
+            "bad_first_token": 178,
+            "action_L": 44,
+            "action_R": 3,
+            "tied_logits": 5
+          },
+          "T": {
+            "n": 240,
+            "correct": 10,
+            "accuracy": 0.041666666666666664,
+            "lifts": 10,
+            "success": 0.041666666666666664,
+            "bad_first_token": 222,
+            "action_L": 16,
+            "action_R": 1,
+            "tied_logits": 3
+          },
+          "cross": 0.07083333333333333,
+          "within": 0.04583333333333333,
+          "D": 0.025
+        },
+        "rescue_B": {
+          "n": 480,
+          "correct": 0,
+          "accuracy": 0.0,
+          "lifts": 0,
+          "success": 0.0,
+          "bad_first_token": 53,
+          "action_L": 0,
+          "action_R": 0,
+          "tied_logits": 43,
+          "B": {
+            "n": 240,
+            "correct": 0,
+            "accuracy": 0.0,
+            "lifts": 0,
+            "success": 0.0,
+            "bad_first_token": 13,
+            "action_L": 0,
+            "action_R": 0,
+            "tied_logits": 23
+          },
+          "T": {
+            "n": 240,
+            "correct": 0,
+            "accuracy": 0.0,
+            "lifts": 0,
+            "success": 0.0,
+            "bad_first_token": 40,
+            "action_L": 0,
+            "action_R": 0,
+            "tied_logits": 20
+          },
+          "cross": 0.0,
+          "within": 0.0,
+          "D": 0.0
+        },
+        "rescue_T": {
+          "n": 480,
+          "correct": 0,
+          "accuracy": 0.0,
+          "lifts": 0,
+          "success": 0.0,
+          "bad_first_token": 211,
+          "action_L": 0,
+          "action_R": 0,
+          "tied_logits": 20,
+          "B": {
+            "n": 240,
+            "correct": 0,
+            "accuracy": 0.0,
+            "lifts": 0,
+            "success": 0.0,
+            "bad_first_token": 137,
+            "action_L": 0,
+            "action_R": 0,
+            "tied_logits": 2
+          },
+          "T": {
+            "n": 240,
+            "correct": 0,
+            "accuracy": 0.0,
+            "lifts": 0,
+            "success": 0.0,
+            "bad_first_token": 74,
+            "action_L": 0,
+            "action_R": 0,
+            "tied_logits": 18
+          },
+          "cross": 0.0,
+          "within": 0.0,
+          "D": 0.0
+        },
+        "flip_B": {
+          "n": 480,
+          "correct": 0,
+          "accuracy": 0.0,
+          "lifts": 0,
+          "success": 0.0,
+          "bad_first_token": 452,
+          "action_L": 0,
+          "action_R": 0,
+          "tied_logits": 1,
+          "B": {
+            "n": 240,
+            "correct": 0,
+            "accuracy": 0.0,
+            "lifts": 0,
+            "success": 0.0,
+            "bad_first_token": 214,
+            "action_L": 0,
+            "action_R": 0,
+            "tied_logits": 1
+          },
+          "T": {
+            "n": 240,
+            "correct": 0,
+            "accuracy": 0.0,
+            "lifts": 0,
+            "success": 0.0,
+            "bad_first_token": 238,
+            "action_L": 0,
+            "action_R": 0,
+            "tied_logits": 0
+          },
+          "cross": 0.0,
+          "within": 0.0,
+          "D": 0.0
+        },
+        "flip_T": {
+          "n": 480,
+          "correct": 0,
+          "accuracy": 0.0,
+          "lifts": 0,
+          "success": 0.0,
+          "bad_first_token": 452,
+          "action_L": 0,
+          "action_R": 0,
+          "tied_logits": 1,
+          "B": {
+            "n": 240,
+            "correct": 0,
+            "accuracy": 0.0,
+            "lifts": 0,
+            "success": 0.0,
+            "bad_first_token": 214,
+            "action_L": 0,
+            "action_R": 0,
+            "tied_logits": 1
+          },
+          "T": {
+            "n": 240,
+            "correct": 0,
+            "accuracy": 0.0,
+            "lifts": 0,
+            "success": 0.0,
+            "bad_first_token": 238,
+            "action_L": 0,
+            "action_R": 0,
+            "tied_logits": 0
+          },
+          "cross": 0.0,
+          "within": 0.0,
+          "D": 0.0
+        }
+      },
+      "primary": {
+        "n": 40,
+        "delta": -0.025,
+        "ci95": [
+          -0.04583333333333332,
+          -0.008333333333333333
+        ],
+        "short": {
+          "n": 480,
+          "correct": 0,
+          "accuracy": 0.0,
+          "lifts": 0,
+          "success": 0.0,
+          "bad_first_token": 452,
+          "action_L": 0,
+          "action_R": 0,
+          "tied_logits": 1
+        },
+        "long": {
+          "n": 480,
+          "correct": 35,
+          "accuracy": 0.07291666666666667,
+          "lifts": 35,
+          "success": 0.07291666666666667,
+          "bad_first_token": 400,
+          "action_L": 60,
+          "action_R": 4,
+          "tied_logits": 8
+        }
+      },
+      "valid_writers": {
+        "n": 0,
+        "delta": null,
+        "ci95": null
+      }
+    },
+    "forced": {
+      "arms": {
+        "full": {
+          "n": 480,
+          "correct": 238,
+          "accuracy": 0.49583333333333335,
+          "lifts": 232,
+          "success": 0.48333333333333334,
+          "bad_first_token": 0,
+          "action_L": 200,
+          "action_R": 280,
+          "tied_logits": 43,
+          "B": {
+            "n": 240,
+            "correct": 116,
+            "accuracy": 0.48333333333333334,
+            "lifts": 113,
+            "success": 0.4708333333333333,
+            "bad_first_token": 0,
+            "action_L": 56,
+            "action_R": 184,
+            "tied_logits": 27
+          },
+          "T": {
+            "n": 240,
+            "correct": 122,
+            "accuracy": 0.5083333333333333,
+            "lifts": 119,
+            "success": 0.49583333333333335,
+            "bad_first_token": 0,
+            "action_L": 144,
+            "action_R": 96,
+            "tied_logits": 16
+          },
+          "cross": 0.45,
+          "within": 0.3,
+          "D": 0.15
+        },
+        "current": {
+          "n": 480,
+          "correct": 237,
+          "accuracy": 0.49375,
+          "lifts": 235,
+          "success": 0.4895833333333333,
+          "bad_first_token": 0,
+          "action_L": 361,
+          "action_R": 119,
+          "tied_logits": 6,
+          "B": {
+            "n": 240,
+            "correct": 120,
+            "accuracy": 0.5,
+            "lifts": 120,
+            "success": 0.5,
+            "bad_first_token": 0,
+            "action_L": 240,
+            "action_R": 0,
+            "tied_logits": 0
+          },
+          "T": {
+            "n": 240,
+            "correct": 117,
+            "accuracy": 0.4875,
+            "lifts": 115,
+            "success": 0.4791666666666667,
+            "bad_first_token": 0,
+            "action_L": 121,
+            "action_R": 119,
+            "tied_logits": 6
+          },
+          "cross": 0.4875,
+          "within": 0.3208333333333333,
+          "D": 0.16666666666666669
+        },
+        "code": {
+          "n": 480,
+          "correct": 240,
+          "accuracy": 0.5,
+          "lifts": 240,
+          "success": 0.5,
+          "bad_first_token": 0,
+          "action_L": 480,
+          "action_R": 0,
+          "tied_logits": 0,
+          "B": {
+            "n": 240,
+            "correct": 120,
+            "accuracy": 0.5,
+            "lifts": 120,
+            "success": 0.5,
+            "bad_first_token": 0,
+            "action_L": 240,
+            "action_R": 0,
+            "tied_logits": 0
+          },
+          "T": {
+            "n": 240,
+            "correct": 120,
+            "accuracy": 0.5,
+            "lifts": 120,
+            "success": 0.5,
+            "bad_first_token": 0,
+            "action_L": 240,
+            "action_R": 0,
+            "tied_logits": 0
+          },
+          "cross": 0.0,
+          "within": 0.0,
+          "D": 0.0
+        },
+        "short": {
+          "n": 480,
+          "correct": 0,
+          "accuracy": 0.0,
+          "lifts": 0,
+          "success": 0.0,
+          "bad_first_token": 0,
+          "action_L": 0,
+          "action_R": 0,
+          "tied_logits": 1,
+          "B": {
+            "n": 240,
+            "correct": 0,
+            "accuracy": 0.0,
+            "lifts": 0,
+            "success": 0.0,
+            "bad_first_token": 0,
+            "action_L": 0,
+            "action_R": 0,
+            "tied_logits": 1
+          },
+          "T": {
+            "n": 240,
+            "correct": 0,
+            "accuracy": 0.0,
+            "lifts": 0,
+            "success": 0.0,
+            "bad_first_token": 0,
+            "action_L": 0,
+            "action_R": 0,
+            "tied_logits": 0
+          },
+          "cross": 0.0,
+          "within": 0.0,
+          "D": 0.0
+        },
+        "long": {
+          "n": 480,
+          "correct": 108,
+          "accuracy": 0.225,
+          "lifts": 108,
+          "success": 0.225,
+          "bad_first_token": 0,
+          "action_L": 192,
+          "action_R": 12,
+          "tied_logits": 8,
+          "B": {
+            "n": 240,
+            "correct": 55,
+            "accuracy": 0.22916666666666666,
+            "lifts": 55,
+            "success": 0.22916666666666666,
+            "bad_first_token": 0,
+            "action_L": 94,
+            "action_R": 8,
+            "tied_logits": 5
+          },
+          "T": {
+            "n": 240,
+            "correct": 53,
+            "accuracy": 0.22083333333333333,
+            "lifts": 53,
+            "success": 0.22083333333333333,
+            "bad_first_token": 0,
+            "action_L": 98,
+            "action_R": 4,
+            "tied_logits": 3
+          },
+          "cross": 0.04722222222222222,
+          "within": 0.05,
+          "D": -0.0027777777777777775
+        },
+        "rescue_B": {
+          "n": 480,
+          "correct": 0,
+          "accuracy": 0.0,
+          "lifts": 0,
+          "success": 0.0,
+          "bad_first_token": 0,
+          "action_L": 0,
+          "action_R": 0,
+          "tied_logits": 43,
+          "B": {
+            "n": 240,
+            "correct": 0,
+            "accuracy": 0.0,
+            "lifts": 0,
+            "success": 0.0,
+            "bad_first_token": 0,
+            "action_L": 0,
+            "action_R": 0,
+            "tied_logits": 23
+          },
+          "T": {
+            "n": 240,
+            "correct": 0,
+            "accuracy": 0.0,
+            "lifts": 0,
+            "success": 0.0,
+            "bad_first_token": 0,
+            "action_L": 0,
+            "action_R": 0,
+            "tied_logits": 20
+          },
+          "cross": 0.0,
+          "within": 0.0,
+          "D": 0.0
+        },
+        "rescue_T": {
+          "n": 480,
+          "correct": 0,
+          "accuracy": 0.0,
+          "lifts": 0,
+          "success": 0.0,
+          "bad_first_token": 0,
+          "action_L": 0,
+          "action_R": 0,
+          "tied_logits": 20,
+          "B": {
+            "n": 240,
+            "correct": 0,
+            "accuracy": 0.0,
+            "lifts": 0,
+            "success": 0.0,
+            "bad_first_token": 0,
+            "action_L": 0,
+            "action_R": 0,
+            "tied_logits": 2
+          },
+          "T": {
+            "n": 240,
+            "correct": 0,
+            "accuracy": 0.0,
+            "lifts": 0,
+            "success": 0.0,
+            "bad_first_token": 0,
+            "action_L": 0,
+            "action_R": 0,
+            "tied_logits": 18
+          },
+          "cross": 0.0,
+          "within": 0.0,
+          "D": 0.0
+        },
+        "flip_B": {
+          "n": 480,
+          "correct": 0,
+          "accuracy": 0.0,
+          "lifts": 0,
+          "success": 0.0,
+          "bad_first_token": 0,
+          "action_L": 0,
+          "action_R": 0,
+          "tied_logits": 1,
+          "B": {
+            "n": 240,
+            "correct": 0,
+            "accuracy": 0.0,
+            "lifts": 0,
+            "success": 0.0,
+            "bad_first_token": 0,
+            "action_L": 0,
+            "action_R": 0,
+            "tied_logits": 1
+          },
+          "T": {
+            "n": 240,
+            "correct": 0,
+            "accuracy": 0.0,
+            "lifts": 0,
+            "success": 0.0,
+            "bad_first_token": 0,
+            "action_L": 0,
+            "action_R": 0,
+            "tied_logits": 0
+          },
+          "cross": 0.0,
+          "within": 0.0,
+          "D": 0.0
+        },
+        "flip_T": {
+          "n": 480,
+          "correct": 0,
+          "accuracy": 0.0,
+          "lifts": 0,
+          "success": 0.0,
+          "bad_first_token": 0,
+          "action_L": 0,
+          "action_R": 0,
+          "tied_logits": 1,
+          "B": {
+            "n": 240,
+            "correct": 0,
+            "accuracy": 0.0,
+            "lifts": 0,
+            "success": 0.0,
+            "bad_first_token": 0,
+            "action_L": 0,
+            "action_R": 0,
+            "tied_logits": 1
+          },
+          "T": {
+            "n": 240,
+            "correct": 0,
+            "accuracy": 0.0,
+            "lifts": 0,
+            "success": 0.0,
+            "bad_first_token": 0,
+            "action_L": 0,
+            "action_R": 0,
+            "tied_logits": 0
+          },
+          "cross": 0.0,
+          "within": 0.0,
+          "D": 0.0
+        }
+      },
+      "primary": {
+        "n": 40,
+        "delta": 0.0027777777777777775,
+        "ci95": [
+          0.0,
+          0.008333333333333333
+        ],
+        "short": {
+          "n": 480,
+          "correct": 0,
+          "accuracy": 0.0,
+          "lifts": 0,
+          "success": 0.0,
+          "bad_first_token": 0,
+          "action_L": 0,
+          "action_R": 0,
+          "tied_logits": 1
+        },
+        "long": {
+          "n": 480,
+          "correct": 108,
+          "accuracy": 0.225,
+          "lifts": 108,
+          "success": 0.225,
+          "bad_first_token": 0,
+          "action_L": 192,
+          "action_R": 12,
+          "tied_logits": 8
+        }
+      },
+      "valid_writers": {
+        "n": 0,
+        "delta": null,
+        "ci95": null
+      }
+    }
+  }
+}

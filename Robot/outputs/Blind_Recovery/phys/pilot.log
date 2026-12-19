@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/home/ma-user/work/hands_20261218/blind/phys/tri.py", line 209, in <module>
+    t=time.monotonic();m,_=build();q=homepose(m);rr=refs(m,q);idx=setup(m)
+  File "/home/ma-user/work/hands_20261218/blind/phys/tri.py", line 156, in refs
+    return {**{f'a{a}':recipe(m,q,XS[str(a//2)]+MAG*(2*(a%2)-1))for a in range(6)},
+  File "/home/ma-user/work/hands_20261218/blind/phys/tri.py", line 156, in <dictcomp>
+    return {**{f'a{a}':recipe(m,q,XS[str(a//2)]+MAG*(2*(a%2)-1))for a in range(6)},
+  File "/home/ma-user/work/hands_20261218/blind/phys/tri.py", line 120, in recipe
+    raise ValueError((joints.min(0),joints.max(0)))
+ValueError: (array([-0.27007647, -0.49311902,  0.26374041, -2.64373506, -0.39102975,
+        2.1599888 ,  2.2369164 ]), array([-0.09698141,  0.41103047,  0.52068318, -2.42721258,  0.15962572,
+        2.79377363,  2.93478151]))

@@ -1,0 +1,64 @@
+{
+  "scope": "algebra only",
+  "opposed_task_counterexample": [
+    {
+      "delta": -0.5,
+      "task_loss_changes": [
+        1.25,
+        -0.75
+      ]
+    },
+    {
+      "delta": -0.1,
+      "task_loss_changes": [
+        0.2100000000000002,
+        -0.18999999999999995
+      ]
+    },
+    {
+      "delta": 0.1,
+      "task_loss_changes": [
+        -0.18999999999999995,
+        0.2100000000000002
+      ]
+    },
+    {
+      "delta": 0.5,
+      "task_loss_changes": [
+        -0.75,
+        1.25
+      ]
+    }
+  ],
+  "smoothness_bound_check": [
+    {
+      "target": -1,
+      "delta": -0.2,
+      "linear_term": -0.4,
+      "second_order_bound": -0.36,
+      "actual": -0.3599999999999999
+    },
+    {
+      "target": -1,
+      "delta": 0.2,
+      "linear_term": 0.4,
+      "second_order_bound": 0.44000000000000006,
+      "actual": 0.43999999999999995
+    },
+    {
+      "target": 1,
+      "delta": -0.2,
+      "linear_term": 0.4,
+      "second_order_bound": 0.44000000000000006,
+      "actual": 0.43999999999999995
+    },
+    {
+      "target": 1,
+      "delta": 0.2,
+      "linear_term": -0.4,
+      "second_order_bound": -0.36,
+      "actual": -0.3599999999999999
+    }
+  ],
+  "interpretation": "Nonzero task/physics interaction does not imply a shared descent direction. Smooth surrogate loss guarantees require alignment exceeding curvature; they do not prove success-rate gains."
+}

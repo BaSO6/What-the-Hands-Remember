@@ -1,0 +1,12 @@
+{
+  "max_abs_oof_diff": 7.459476203952597e-07,
+  "changed_policies": [],
+  "n_tables": 396,
+  "crosscheck": {
+    "seconds": 9.640228124917485,
+    "models": 5130,
+    "n_folds": 95,
+    "numpy": "2.2.6",
+    "python": "3.10.20 (main, Mar 11 2026, 17:43:48) [Clang 20.1.8 ]"
+  }
+}

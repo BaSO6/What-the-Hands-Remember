@@ -1,0 +1,8 @@
+{
+  "whole_episode_split_disjoint": true,
+  "hidden_label_not_in_input_schema": true,
+  "future_perturbation_prefix_invariance": true,
+  "record_size_12_bytes": true,
+  "binding_corruption_preserves_node_geometry": true,
+  "gru_future_perturbation_prefix_invariance": true
+}

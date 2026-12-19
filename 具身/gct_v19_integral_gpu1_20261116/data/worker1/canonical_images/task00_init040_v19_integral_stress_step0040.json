@@ -1,0 +1,16 @@
+{
+  "canonical_sha": "5ccab3bd8bf9a670a9defaee723f1a47648fcb8214d73768c13b09b90ad14874",
+  "case": {
+    "episode": "task00_init040_v19_integral_stress",
+    "task": 0,
+    "init": 40,
+    "seed": 2026111967,
+    "worker": 1,
+    "cohort": "new_prospective",
+    "stress_m": 0.015,
+    "stress_axis": 0
+  },
+  "cut": 40,
+  "cached_image_mismatch_steps": [],
+  "meaning": "canonical fresh observation was used for all branches"
+}

@@ -1,0 +1,19 @@
+{
+  "initial_state": 1,
+  "side": "right",
+  "prompt": "pick up the black bowl between the plate and the ramekin and place it to the right of the plate as seen by the camera",
+  "steps": 220,
+  "initial_image_and_qpos_equal": true,
+  "target": "akita_black_bowl_1",
+  "plate": "plate_1",
+  "final_camera_right_offset_m": 0.007707679718853343,
+  "peak_lift_m": 2.786076397365278e-07,
+  "final_target_position": [
+    -0.06430681437431063,
+    0.19694192531572619,
+    0.898404150188853
+  ],
+  "stable_endpoint_proxy": false,
+  "ever_original_libero_goal": false,
+  "warning": "Proxy is exploratory; not verified placement success or official benchmark score"
+}

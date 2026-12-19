@@ -1,0 +1,13 @@
+/Users/liubeibeizzicloud.com/Documents/ChatGPT/Robot/cpplus/code/core.py:69: RuntimeWarning: divide by zero encountered in matmul
+  v=z.T@u[:,ix]/np.sqrt(val[ix])
+/Users/liubeibeizzicloud.com/Documents/ChatGPT/Robot/cpplus/code/core.py:69: RuntimeWarning: overflow encountered in matmul
+  v=z.T@u[:,ix]/np.sqrt(val[ix])
+/Users/liubeibeizzicloud.com/Documents/ChatGPT/Robot/cpplus/code/core.py:69: RuntimeWarning: invalid value encountered in matmul
+  v=z.T@u[:,ix]/np.sqrt(val[ix])
+/Users/liubeibeizzicloud.com/Documents/ChatGPT/Robot/cpplus/code/core.py:70: RuntimeWarning: divide by zero encountered in matmul
+  latent=stdd(b@v,tr,w)
+/Users/liubeibeizzicloud.com/Documents/ChatGPT/Robot/cpplus/code/core.py:70: RuntimeWarning: overflow encountered in matmul
+  latent=stdd(b@v,tr,w)
+/Users/liubeibeizzicloud.com/Documents/ChatGPT/Robot/cpplus/code/core.py:70: RuntimeWarning: invalid value encountered in matmul
+  latent=stdd(b@v,tr,w)
+{'all_oof_rows': 28956, 'split_hash': 'db8f18e0eba10477d532b021825bd1518e8da69344240fb39f45f305ba484400', 'nested_splits': 511, 'reference_training_decisions_checked': 84240, 'A3_decisions_numpy': 10260, 'A3_max_error': 1.7763568394002505e-15, 'full_jacobians': 114, 'full_jacobian_max_difference': 0.0, 'deploy_delta_max_error': 1.5126788710517758e-15, 'supplemental_CPU_ms_p50_p95': [0.045292, 0.06700065], 'old_trajectory_calls': 134570, 'new_VLA_calls': 0}

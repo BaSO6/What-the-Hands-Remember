@@ -1,0 +1,237 @@
+{
+  "version": "v19-integrated-risk-prospective-gpu1-v1",
+  "experiment": "prospective accumulated failure risk and paired intervention",
+  "source_v13_sha": "f892206e8c197f97716691e685a8eea7b5cf3611c1eaed55d4fcb7a58adacc46",
+  "cases": [
+    {
+      "episode": "task05_init029_v17_v19_integral_smoke",
+      "legacy_episode": "task05_init029_v17",
+      "task": 5,
+      "init": 29,
+      "seed": 2026112136,
+      "worker": 1,
+      "cohort": "development_v17_known_smoke",
+      "stress_m": 0.0,
+      "stress_axis": 0
+    },
+    {
+      "episode": "task00_init041_v19_integral_natural",
+      "task": 0,
+      "init": 41,
+      "seed": 2026111968,
+      "worker": 1,
+      "cohort": "new_prospective",
+      "stress_m": 0.0,
+      "stress_axis": 0
+    },
+    {
+      "episode": "task00_init040_v19_integral_stress",
+      "task": 0,
+      "init": 40,
+      "seed": 2026111967,
+      "worker": 1,
+      "cohort": "new_prospective",
+      "stress_m": 0.015,
+      "stress_axis": 0
+    },
+    {
+      "episode": "task01_init042_v19_integral_natural",
+      "task": 1,
+      "init": 42,
+      "seed": 2026112969,
+      "worker": 1,
+      "cohort": "new_prospective",
+      "stress_m": 0.0,
+      "stress_axis": 1
+    },
+    {
+      "episode": "task01_init045_v19_integral_stress",
+      "task": 1,
+      "init": 45,
+      "seed": 2026112972,
+      "worker": 1,
+      "cohort": "new_prospective",
+      "stress_m": -0.015,
+      "stress_axis": 1
+    },
+    {
+      "episode": "task02_init045_v19_integral_natural",
+      "task": 2,
+      "init": 45,
+      "seed": 2026113972,
+      "worker": 1,
+      "cohort": "new_prospective",
+      "stress_m": 0.0,
+      "stress_axis": 0
+    },
+    {
+      "episode": "task02_init048_v19_integral_stress",
+      "task": 2,
+      "init": 48,
+      "seed": 2026113975,
+      "worker": 1,
+      "cohort": "new_prospective",
+      "stress_m": 0.015,
+      "stress_axis": 0
+    },
+    {
+      "episode": "task03_init046_v19_integral_natural",
+      "task": 3,
+      "init": 46,
+      "seed": 2026114973,
+      "worker": 1,
+      "cohort": "new_prospective",
+      "stress_m": 0.0,
+      "stress_axis": 1
+    },
+    {
+      "episode": "task03_init043_v19_integral_stress",
+      "task": 3,
+      "init": 43,
+      "seed": 2026114970,
+      "worker": 1,
+      "cohort": "new_prospective",
+      "stress_m": -0.015,
+      "stress_axis": 1
+    },
+    {
+      "episode": "task04_init044_v19_integral_natural",
+      "task": 4,
+      "init": 44,
+      "seed": 2026115971,
+      "worker": 1,
+      "cohort": "new_prospective",
+      "stress_m": 0.0,
+      "stress_axis": 0
+    },
+    {
+      "episode": "task04_init041_v19_integral_stress",
+      "task": 4,
+      "init": 41,
+      "seed": 2026115968,
+      "worker": 1,
+      "cohort": "new_prospective",
+      "stress_m": 0.015,
+      "stress_axis": 0
+    },
+    {
+      "episode": "task05_init049_v19_integral_natural",
+      "task": 5,
+      "init": 49,
+      "seed": 2026116976,
+      "worker": 1,
+      "cohort": "new_prospective",
+      "stress_m": 0.0,
+      "stress_axis": 1
+    },
+    {
+      "episode": "task05_init048_v19_integral_stress",
+      "task": 5,
+      "init": 48,
+      "seed": 2026116975,
+      "worker": 1,
+      "cohort": "new_prospective",
+      "stress_m": -0.015,
+      "stress_axis": 1
+    },
+    {
+      "episode": "task06_init042_v19_integral_natural",
+      "task": 6,
+      "init": 42,
+      "seed": 2026117969,
+      "worker": 1,
+      "cohort": "new_prospective",
+      "stress_m": 0.0,
+      "stress_axis": 0
+    },
+    {
+      "episode": "task06_init041_v19_integral_stress",
+      "task": 6,
+      "init": 41,
+      "seed": 2026117968,
+      "worker": 1,
+      "cohort": "new_prospective",
+      "stress_m": 0.015,
+      "stress_axis": 0
+    },
+    {
+      "episode": "task07_init040_v19_integral_natural",
+      "task": 7,
+      "init": 40,
+      "seed": 2026118967,
+      "worker": 1,
+      "cohort": "new_prospective",
+      "stress_m": 0.0,
+      "stress_axis": 1
+    },
+    {
+      "episode": "task07_init042_v19_integral_stress",
+      "task": 7,
+      "init": 42,
+      "seed": 2026118969,
+      "worker": 1,
+      "cohort": "new_prospective",
+      "stress_m": -0.015,
+      "stress_axis": 1
+    },
+    {
+      "episode": "task08_init047_v19_integral_natural",
+      "task": 8,
+      "init": 47,
+      "seed": 2026119974,
+      "worker": 1,
+      "cohort": "new_prospective",
+      "stress_m": 0.0,
+      "stress_axis": 0
+    },
+    {
+      "episode": "task08_init042_v19_integral_stress",
+      "task": 8,
+      "init": 42,
+      "seed": 2026119969,
+      "worker": 1,
+      "cohort": "new_prospective",
+      "stress_m": 0.015,
+      "stress_axis": 0
+    },
+    {
+      "episode": "task09_init042_v19_integral_natural",
+      "task": 9,
+      "init": 42,
+      "seed": 2026120969,
+      "worker": 1,
+      "cohort": "new_prospective",
+      "stress_m": 0.0,
+      "stress_axis": 1
+    },
+    {
+      "episode": "task09_init047_v19_integral_stress",
+      "task": 9,
+      "init": 47,
+      "seed": 2026120974,
+      "worker": 1,
+      "cohort": "new_prospective",
+      "stress_m": -0.015,
+      "stress_axis": 1
+    }
+  ],
+  "arms": [
+    "geometry_stage",
+    "bounded_geometry"
+  ],
+  "cuts": [
+    40,
+    20,
+    60
+  ],
+  "primary_cut": 40,
+  "secondary_cuts": [
+    20,
+    60
+  ],
+  "single_physical_gpu": 1,
+  "all_test_episode_labels_unknown_at_design": true,
+  "fixed_model_source": "V16 200 historical episodes, frozen",
+  "new_init_indices_start": 40,
+  "initial_state_count_expected_min": 50
+}

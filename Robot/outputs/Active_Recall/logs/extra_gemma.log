@@ -1,0 +1,149 @@
+start gemma/model Sat Dec 19 01:56:34 2026 2.14.0+cu130 5.27.1 NVIDIA A100-SXM4-80GB
+loaded {'model': 'gemma', 'torch': '2.14.0+cu130', 'transformers': '5.27.1', 'dtype': 'bf16', 'hw': 'NVIDIA A100-SXM4-80GB', 'init': 9.939250707626343, 'memGB': 23.919488512, 'map': '{}', 'eos': [0, 1, 106, 50], 'options': [236798, 236794, 639, 630], 'reader': 'unconstrained greedy first token; whitespace trimmed L/R, all other tokens invalid', 'writer': 'greedy free generation through EOS, no truncation to budget'}
+read 48 48 2.64 tokens 170 sample 'D'
+progress extension/gemma/roles.jsonl 48 1728
+read 48 48 1.13 tokens 170 sample 'C'
+progress extension/gemma/roles.jsonl 96 1728
+read 48 48 1.13 tokens 172 sample 'C'
+progress extension/gemma/roles.jsonl 144 1728
+read 48 48 1.13 tokens 172 sample 'A'
+progress extension/gemma/roles.jsonl 192 1728
+read 48 48 1.14 tokens 175 sample 'A'
+progress extension/gemma/roles.jsonl 240 1728
+read 48 48 1.22 tokens 191 sample 'A'
+progress extension/gemma/roles.jsonl 288 1728
+read 48 48 1.22 tokens 177 sample 'D'
+progress extension/gemma/roles.jsonl 336 1728
+read 48 48 1.22 tokens 191 sample 'D'
+progress extension/gemma/roles.jsonl 384 1728
+read 48 48 1.22 tokens 191 sample 'D'
+progress extension/gemma/roles.jsonl 432 1728
+read 48 48 1.22 tokens 191 sample 'A'
+progress extension/gemma/roles.jsonl 480 1728
+read 48 48 1.27 tokens 193 sample 'A'
+progress extension/gemma/roles.jsonl 528 1728
+read 48 48 1.27 tokens 193 sample 'C'
+progress extension/gemma/roles.jsonl 576 1728
+read 48 48 2.04 tokens 194 sample 'A'
+progress extension/gemma/roles.jsonl 624 1728
+read 48 48 1.27 tokens 194 sample 'A'
+progress extension/gemma/roles.jsonl 672 1728
+read 48 48 1.27 tokens 194 sample 'D'
+progress extension/gemma/roles.jsonl 720 1728
+read 48 48 1.18 tokens 180 sample 'C'
+progress extension/gemma/roles.jsonl 768 1728
+read 48 48 1.27 tokens 180 sample 'A'
+progress extension/gemma/roles.jsonl 816 1728
+read 48 48 1.28 tokens 181 sample 'C'
+progress extension/gemma/roles.jsonl 864 1728
+read 48 48 1.3 tokens 196 sample 'B'
+progress extension/gemma/roles.jsonl 912 1728
+read 48 48 1.31 tokens 201 sample 'A'
+progress extension/gemma/roles.jsonl 960 1728
+read 48 48 1.3 tokens 182 sample 'D'
+progress extension/gemma/roles.jsonl 1008 1728
+read 48 48 1.32 tokens 183 sample 'A'
+progress extension/gemma/roles.jsonl 1056 1728
+read 48 48 1.32 tokens 204 sample 'C'
+progress extension/gemma/roles.jsonl 1104 1728
+read 48 48 1.33 tokens 204 sample 'D'
+progress extension/gemma/roles.jsonl 1152 1728
+read 48 48 1.33 tokens 198 sample 'D'
+progress extension/gemma/roles.jsonl 1200 1728
+read 48 48 1.3 tokens 198 sample 'D'
+progress extension/gemma/roles.jsonl 1248 1728
+read 48 48 1.31 tokens 200 sample 'A'
+progress extension/gemma/roles.jsonl 1296 1728
+read 48 48 1.31 tokens 200 sample 'A'
+progress extension/gemma/roles.jsonl 1344 1728
+read 48 48 1.31 tokens 201 sample 'D'
+progress extension/gemma/roles.jsonl 1392 1728
+read 48 48 1.32 tokens 203 sample 'D'
+progress extension/gemma/roles.jsonl 1440 1728
+read 48 48 1.32 tokens 203 sample 'D'
+progress extension/gemma/roles.jsonl 1488 1728
+read 48 48 1.33 tokens 203 sample 'D'
+progress extension/gemma/roles.jsonl 1536 1728
+read 48 48 1.35 tokens 207 sample 'C'
+progress extension/gemma/roles.jsonl 1584 1728
+read 48 48 1.35 tokens 209 sample 'C'
+progress extension/gemma/roles.jsonl 1632 1728
+read 48 48 1.35 tokens 207 sample 'D'
+progress extension/gemma/roles.jsonl 1680 1728
+read 48 48 1.38 tokens 209 sample 'A'
+progress extension/gemma/roles.jsonl 1728 1728
+recorded extension/gemma/roles.jsonl 22421df2930f85c777c10ca2278f6149f27415f43547d2a043cf8672d0871c45
+read 48 48 1.0 tokens 151 sample '5'
+progress extension/gemma/field.jsonl 48 1728
+read 48 48 1.02 tokens 153 sample '5'
+progress extension/gemma/field.jsonl 96 1728
+read 48 48 1.03 tokens 153 sample '1'
+progress extension/gemma/field.jsonl 144 1728
+read 48 48 1.03 tokens 155 sample '4'
+progress extension/gemma/field.jsonl 192 1728
+read 48 48 1.04 tokens 156 sample '6'
+progress extension/gemma/field.jsonl 240 1728
+read 48 48 1.13 tokens 172 sample '6'
+progress extension/gemma/field.jsonl 288 1728
+read 48 48 1.14 tokens 172 sample '4'
+progress extension/gemma/field.jsonl 336 1728
+read 48 48 1.14 tokens 158 sample '3'
+progress extension/gemma/field.jsonl 384 1728
+read 48 48 1.14 tokens 158 sample '2'
+progress extension/gemma/field.jsonl 432 1728
+read 48 48 1.14 tokens 160 sample '4'
+progress extension/gemma/field.jsonl 480 1728
+read 48 48 1.14 tokens 175 sample '5'
+progress extension/gemma/field.jsonl 528 1728
+read 48 48 1.14 tokens 175 sample '3'
+progress extension/gemma/field.jsonl 576 1728
+read 48 48 1.14 tokens 175 sample '2'
+progress extension/gemma/field.jsonl 624 1728
+read 48 48 1.14 tokens 160 sample '5'
+progress extension/gemma/field.jsonl 672 1728
+read 48 48 1.07 tokens 160 sample '3'
+progress extension/gemma/field.jsonl 720 1728
+read 48 48 1.17 tokens 162 sample '5'
+progress extension/gemma/field.jsonl 768 1728
+read 48 48 1.17 tokens 177 sample '2'
+progress extension/gemma/field.jsonl 816 1728
+read 48 48 1.19 tokens 182 sample '4'
+progress extension/gemma/field.jsonl 864 1728
+read 48 48 1.19 tokens 177 sample '1'
+progress extension/gemma/field.jsonl 912 1728
+read 48 48 1.17 tokens 177 sample '4'
+progress extension/gemma/field.jsonl 960 1728
+read 48 48 1.2 tokens 163 sample '6'
+progress extension/gemma/field.jsonl 1008 1728
+read 48 48 1.2 tokens 184 sample '6'
+progress extension/gemma/field.jsonl 1056 1728
+read 48 48 1.2 tokens 185 sample '6'
+progress extension/gemma/field.jsonl 1104 1728
+read 48 48 1.22 tokens 179 sample '3'
+progress extension/gemma/field.jsonl 1152 1728
+read 48 48 1.19 tokens 179 sample '6'
+progress extension/gemma/field.jsonl 1200 1728
+read 48 48 1.22 tokens 187 sample '6'
+progress extension/gemma/field.jsonl 1248 1728
+read 48 48 1.2 tokens 181 sample '2'
+progress extension/gemma/field.jsonl 1296 1728
+read 48 48 1.2 tokens 182 sample '5'
+progress extension/gemma/field.jsonl 1344 1728
+read 48 48 1.2 tokens 182 sample '3'
+progress extension/gemma/field.jsonl 1392 1728
+read 48 48 1.2 tokens 184 sample '5'
+progress extension/gemma/field.jsonl 1440 1728
+read 48 48 1.21 tokens 184 sample '3'
+progress extension/gemma/field.jsonl 1488 1728
+read 48 48 1.21 tokens 184 sample '4'
+progress extension/gemma/field.jsonl 1536 1728
+read 48 48 1.23 tokens 188 sample '2'
+progress extension/gemma/field.jsonl 1584 1728
+read 48 48 1.23 tokens 188 sample '6'
+progress extension/gemma/field.jsonl 1632 1728
+read 48 48 1.23 tokens 190 sample '5'
+progress extension/gemma/field.jsonl 1680 1728
+read 48 48 1.23 tokens 192 sample '6'
+progress extension/gemma/field.jsonl 1728 1728
+recorded extension/gemma/field.jsonl c13feb3f9d923eb32ad632ba2c605c6e5b70c9462167645128fc70713bea3db9
+DONE

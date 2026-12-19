@@ -1,0 +1,22 @@
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:00,  5.21it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:00<00:00,  6.49it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:00<00:00,  7.02it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00,  7.36it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00,  6.96it/s]
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python /home/ma-user/robot_coupling_20261108/.venv/lib/python3.9/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PROGRESS 0 left 0 lateral -0.003154397515854822
+PROGRESS 0 left 40 lateral -0.0031543975324064156
+PROGRESS 0 left 80 lateral -0.009578369144771871
+PROGRESS 0 left 120 lateral -0.01858791617132456
+PROGRESS 0 left 160 lateral -0.01858772891446067
+PROGRESS 0 left 200 lateral -0.01858754109189577
+RESULT {"initial_state": 0, "side": "left", "prompt": "pick up the black bowl between the plate and the ramekin and place it to the left of the plate as seen by the camera", "steps": 220, "initial_image_and_qpos_equal": true, "target": "akita_black_bowl_1", "plate": "plate_1", "final_camera_right_offset_m": -0.018587451875880418, "peak_lift_m": 0.1059943460247017, "stable_endpoint_proxy": false, "ever_original_libero_goal": true, "warning": "Proxy is exploratory; not verified placement success or official benchmark score"}
+PROGRESS 0 right 0 lateral -0.003154397515854822
+PROGRESS 0 right 40 lateral -0.0031543975324064156
+PROGRESS 0 right 80 lateral -0.022314459860746653
+PROGRESS 0 right 120 lateral -0.029762267555278086
+PROGRESS 0 right 160 lateral -0.032509641185229296
+PROGRESS 0 right 200 lateral -0.006458690402091366
+RESULT {"initial_state": 0, "side": "right", "prompt": "pick up the black bowl between the plate and the ramekin and place it to the right of the plate as seen by the camera", "steps": 220, "initial_image_and_qpos_equal": true, "target": "akita_black_bowl_1", "plate": "plate_1", "final_camera_right_offset_m": -0.006458756967815482, "peak_lift_m": 0.11857329560301988, "stable_endpoint_proxy": false, "ever_original_libero_goal": true, "warning": "Proxy is exploratory; not verified placement success or official benchmark score"}

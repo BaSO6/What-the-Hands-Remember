@@ -1,0 +1,28 @@
+W1212 23:07:15.335000 18004 site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+verified __init__.py
+verified configuration_prismatic.py
+verified modeling_prismatic.py
+verified processing_prismatic.py
+verified .gitattributes
+verified README.md
+verified added_tokens.json
+verified config.json
+verified dataset_statistics.json
+verified generation_config.json
+verified model-00001-of-00004.safetensors
+verified model-00002-of-00004.safetensors
+verified model-00003-of-00004.safetensors
+verified model-00004-of-00004.safetensors
+verified model.safetensors.index.json
+verified preprocessor_config.json
+verified special_tokens_map.json
+verified tokenizer.json
+verified tokenizer.model
+verified tokenizer_config.json
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:00,  3.66it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:00<00:00,  5.10it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:00<00:00,  6.21it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00,  7.13it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00,  6.22it/s]
+(31883, 31878, 31885, 31895, 31825, 31883) 0.0 0.0625 tensor(0., dtype=torch.float64) tensor(0., dtype=torch.float64)
+(31884, 31879, 31885, 31895, 31825, 31883) 0.0 0.125 tensor(7.8160e-13, dtype=torch.float64) tensor(0., dtype=torch.float64)
+strict4 no grad Counter({0.0: 13}) grad Counter({0.0: 11, 0.0625: 1, 0.125: 1})
+(31884, 31878, 31885, 31895, 31816) 0.0 0.125 tensor(3.1837e-06, dtype=torch.float64) tensor(0., dtype=torch.float64)
+(31884, 31878, 31885, 31895, 31816, 31857) 0.0 0.125 tensor(2.9352e-10, dtype=torch.float64) tensor(0., dtype=torch.float64)
+high/main no grad Counter({0.0: 173}) grad Counter({0.0: 141, 0.125: 18, 0.0625: 14})

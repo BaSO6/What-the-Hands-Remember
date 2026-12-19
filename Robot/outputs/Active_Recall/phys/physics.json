@@ -1,0 +1,88 @@
+{
+  "dev": {
+    "n_scenes": 64,
+    "branches": 3072,
+    "total_each_direction": 1536,
+    "toward": 1528,
+    "away": 0,
+    "unintended": 0,
+    "by_mask": [
+      192,
+      191,
+      192,
+      191,
+      191,
+      190,
+      191,
+      190
+    ],
+    "by_slot": [
+      508,
+      512,
+      508
+    ],
+    "min_absolute_mm": 38.00603,
+    "max_absolute_mm": 41.9801,
+    "history_failures": 192
+  },
+  "test": {
+    "n_scenes": 192,
+    "branches": 9216,
+    "total_each_direction": 4608,
+    "toward": 4560,
+    "away": 0,
+    "unintended": 0,
+    "by_mask": [
+      569,
+      571,
+      570,
+      572,
+      568,
+      570,
+      569,
+      571
+    ],
+    "by_slot": [
+      1528,
+      1508,
+      1524
+    ],
+    "min_absolute_mm": 38.01464,
+    "max_absolute_mm": 41.99484,
+    "history_failures": 576
+  },
+  "all": {
+    "n_scenes": 256,
+    "branches": 12288,
+    "total_each_direction": 6144,
+    "toward": 6088,
+    "away": 0,
+    "unintended": 0,
+    "by_mask": [
+      761,
+      762,
+      762,
+      763,
+      759,
+      760,
+      760,
+      761
+    ],
+    "by_slot": [
+      2036,
+      2020,
+      2032
+    ],
+    "min_absolute_mm": 38.00603,
+    "max_absolute_mm": 41.99484,
+    "history_failures": 768
+  },
+  "limit_events": [],
+  "max_miss_motion_mm": 0.00124963,
+  "max_equilibration_drift_mm": 0.0,
+  "max_start_shift_mm": 0.0,
+  "endpoints": "55e9d161d97a5c66e6fcbc15d12cae557570ac3438212849c06861f37e161c67",
+  "seal": "1cf6e42190028dd7b35e4e3b4d5cf92f859f37c6b25265d64ae079fc91f6dd1c",
+  "sensors": "e27b0fa1995416e508a8adb435871f03ad3882a4ecfba3f942c7538700e38dc2",
+  "public": "10646e5f69479fd53dd011bd3534873a3c9b34d9b2b33f31edfe1a8003a923e3"
+}

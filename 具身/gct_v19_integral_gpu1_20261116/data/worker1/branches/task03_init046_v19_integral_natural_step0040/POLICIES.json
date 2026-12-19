@@ -1,0 +1,70 @@
+{
+  "original_cached_success": true,
+  "canonical_noop_success": true,
+  "cut": 40,
+  "score": {
+    "integral_joint": 0.16301997621895464,
+    "recent5_joint": 0.16113143977704353,
+    "persistent_entropy": 0.12256109272944235,
+    "physical_weighted": 1.6642828776491013e-05,
+    "risk_area": 0.3221052517542571,
+    "ewma10_joint": 0.1246547623830042,
+    "H_integral": 0.2087332026936127,
+    "H_recent5": 0.37492935191712423,
+    "eef_further_mm": 0.0031630649561797952,
+    "goal_further_mm": 0.0,
+    "end_eef_target_m": 0.15155680870364305,
+    "end_target_goal_m": 0.17564335464806785,
+    "risk_last1": 0.16301997621895464,
+    "risk_first5": 0.6113681333494091,
+    "cut": 40,
+    "time_steps_read": 40,
+    "future_used": false,
+    "thresholds": {
+      "integral_joint": 0.27475686899224544,
+      "recent5_joint": 0.5645459883748176,
+      "persistent_entropy": 0.3493193894316356,
+      "v16_action_policy": 0.35043610132498765
+    },
+    "alerts": {
+      "integral_joint": false,
+      "recent5_joint": false,
+      "persistent_entropy": false,
+      "v16_action_policy": false
+    },
+    "threshold_calibrated_for_cut": true,
+    "v16_action_policy_risk": 0.10260835842202905
+  },
+  "potential_outcomes": [
+    {
+      "arm": "geometry_stage",
+      "success": 1,
+      "gain": 0
+    },
+    {
+      "arm": "bounded_geometry",
+      "success": 1,
+      "gain": 0
+    }
+  ],
+  "frozen_rules": {
+    "integral_joint": {
+      "alert": false,
+      "threshold": 0.27475686899224544
+    },
+    "recent5_joint": {
+      "alert": false,
+      "threshold": 0.5645459883748176
+    },
+    "persistent_entropy": {
+      "alert": false,
+      "threshold": 0.3493193894316356
+    },
+    "v16_action_policy": {
+      "alert": false,
+      "threshold": 0.35043610132498765
+    }
+  },
+  "causal_intervention_from_identical_replay": true,
+  "policy_cost_reuses_same_full_physical_potential_outcomes": true
+}

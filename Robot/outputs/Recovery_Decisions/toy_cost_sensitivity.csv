@@ -1,0 +1,9 @@
+step_price,best_common,common_cost,alignment,slip,informed_cost,cost_gap
+0.0,reset,0.03,reset,reset,0.03,0.0
+0.005,reset,0.07,reset,tighten,0.07,0.0
+0.006,reset,0.078,realign,tighten,0.075,0.0030000000000000027
+0.01,reset,0.11,realign,tighten,0.08499999999999999,0.02500000000000001
+0.02,reset,0.19,realign,tighten,0.11,0.08
+0.05,reset,0.43000000000000005,realign,tighten,0.185,0.24500000000000005
+0.1,tighten,0.73,realign,tighten,0.31000000000000005,0.41999999999999993
+0.2,tighten,0.9299999999999999,realign,tighten,0.56,0.3699999999999999

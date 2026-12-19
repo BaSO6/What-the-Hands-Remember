@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1030 408" role="img"><title>160 张开发图上两种方法选中每一层的次数</title><rect fill="white" width="1030" height="408"/><g font-family="PingFang SC, Noto Sans CJK SC, sans-serif" fill="#15293c">
+<text x="22" y="34" font-size="23" fill="#15293c" text-anchor="start" font-weight="700">同一批候选 V，哪四层值得替换？</text>
+<text x="22" y="62" font-size="16" fill="#525c67" text-anchor="start" font-weight="400">160 张开发图，每条规则共选 640 层次，按第 0 至 35 层统计。</text>
+<rect x="570" y="39" width="15" height="15" fill="#2047a0"/>
+<text x="593" y="53" font-size="16" fill="#15293c" text-anchor="start" font-weight="400">全词表 KL 梯度</text>
+<rect x="775" y="39" width="15" height="15" fill="#c4490b"/>
+<text x="798" y="53" font-size="16" fill="#15293c" text-anchor="start" font-weight="400">局部注意力误差</text>
+<rect x="532" y="87" width="156" height="236" fill="#EDF3FF"/>
+<text x="610" y="103" font-size="14" fill="#283951" text-anchor="middle" font-weight="600">18–23 层</text>
+<rect x="844" y="87" width="156" height="236" fill="#FFF2E8"/>
+<text x="922" y="103" font-size="14" fill="#283951" text-anchor="middle" font-weight="600">30–35 层</text>
+<path d="M64 323.0H1000" stroke="#d1d7dc" stroke-width="1"/>
+<text x="56" y="328.0" font-size="13" fill="#677380" text-anchor="end" font-weight="400">0</text>
+<path d="M64 253.0H1000" stroke="#d1d7dc" stroke-width="1"/>
+<text x="56" y="258.0" font-size="13" fill="#677380" text-anchor="end" font-weight="400">50</text>
+<path d="M64 183.0H1000" stroke="#d1d7dc" stroke-width="1"/>
+<text x="56" y="188.0" font-size="13" fill="#677380" text-anchor="end" font-weight="400">100</text>
+<path d="M64 113.0H1000" stroke="#d1d7dc" stroke-width="1"/>
+<text x="56" y="118.0" font-size="13" fill="#677380" text-anchor="end" font-weight="400">150</text>
+<rect x="67" y="320.20" width="9" height="2.80" fill="#2047a0"><title>层 0 · 2 次</title></rect>
+<rect x="77" y="323.00" width="9" height="0.00" fill="#c4490b"><title>层 0 · 0 次</title></rect>
+<text x="77" y="344" font-size="12" fill="#485260" text-anchor="middle" font-weight="400">0</text>
+<rect x="93" y="317.40" width="9" height="5.60" fill="#2047a0"><title>层 1 · 4 次</title></rect>
+<rect x="103" y="323.00" width="9" height="0.00" fill="#c4490b"><title>层 1 · 0 次</title></rect>
+<text x="103" y="344" font-size="12" fill="#485260" text-anchor="middle" font-weight="400">1</text>
+<rect x="119" y="316.00" width="9" height="7.00" fill="#2047a0"><title>层 2 · 5 次</title></rect>
+<rect x="129" y="323.00" width="9" height="0.00" fill="#c4490b"><title>层 2 · 0 次</title></rect>
+<text x="129" y="344" font-size="12" fill="#485260" text-anchor="middle" font-weight="400">2</text>
+<rect x="145" y="310.40" width="9" height="12.60" fill="#2047a0"><title>层 3 · 9 次</title></rect>
+<rect x="155" y="323.00" width="9" height="0.00" fill="#c4490b"><title>层 3 · 0 次</title></rect>
+<text x="155" y="344" font-size="12" fill="#485260" text-anchor="middle" font-weight="400">3</text>
+<rect x="171" y="317.40" width="9" height="5.60" fill="#2047a0"><title>层 4 · 4 次</title></rect>
+<rect x="181" y="323.00" width="9" height="0.00" fill="#c4490b"><title>层 4 · 0 次</title></rect>
+<text x="181" y="344" font-size="12" fill="#485260" text-anchor="middle" font-weight="400">4</text>
+<rect x="197" y="321.60" width="9" height="1.40" fill="#2047a0"><title>层 5 · 1 次</title></rect>
+<rect x="207" y="323.00" width="9" height="0.00" fill="#c4490b"><title>层 5 · 0 次</title></rect>
+<text x="207" y="344" font-size="12" fill="#485260" text-anchor="middle" font-weight="400">5</text>
+<rect x="223" y="316.00" width="9" height="7.00" fill="#2047a0"><title>层 6 · 5 次</title></rect>
+<rect x="233" y="323.00" width="9" height="0.00" fill="#c4490b"><title>层 6 · 0 次</title></rect>
+<text x="233" y="344" font-size="12" fill="#485260" text-anchor="middle" font-weight="400">6</text>
+<rect x="249" y="313.20" width="9" height="9.80" fill="#2047a0"><title>层 7 · 7 次</title></rect>
+<rect x="259" y="323.00" width="9" height="0.00" fill="#c4490b"><title>层 7 · 0 次</title></rect>
+<text x="259" y="344" font-size="12" fill="#485260" text-anchor="middle" font-weight="400">7</text>
+<rect x="275" y="295.00" width="9" height="28.00" fill="#2047a0"><title>层 8 · 20 次</title></rect>
+<rect x="285" y="323.00" width="9" height="0.00" fill="#c4490b"><title>层 8 · 0 次</title></rect>
+<text x="285" y="344" font-size="12" fill="#485260" text-anchor="middle" font-weight="400">8</text>
+<rect x="301" y="295.00" width="9" height="28.00" fill="#2047a0"><title>层 9 · 20 次</title></rect>
+<rect x="311" y="323.00" width="9" height="0.00" fill="#c4490b"><title>层 9 · 0 次</title></rect>
+<text x="311" y="344" font-size="12" fill="#485260" text-anchor="middle" font-weight="400">9</text>
+<rect x="327" y="289.40" width="9" height="33.60" fill="#2047a0"><title>层 10 · 24 次</title></rect>
+<rect x="337" y="323.00" width="9" height="0.00" fill="#c4490b"><title>层 10 · 0 次</title></rect>
+<text x="337" y="344" font-size="12" fill="#485260" text-anchor="middle" font-weight="400">10</text>
+<rect x="353" y="314.60" width="9" height="8.40" fill="#2047a0"><title>层 11 · 6 次</title></rect>
+<rect x="363" y="323.00" width="9" height="0.00" fill="#c4490b"><title>层 11 · 0 次</title></rect>
+<text x="363" y="344" font-size="12" fill="#485260" text-anchor="middle" font-weight="400">11</text>
+<rect x="379" y="307.60" width="9" height="15.40" fill="#2047a0"><title>层 12 · 11 次</title></rect>
+<rect x="389" y="323.00" width="9" height="0.00" fill="#c4490b"><title>层 12 · 0 次</title></rect>
+<text x="389" y="344" font-size="12" fill="#485260" text-anchor="middle" font-weight="400">12</text>
+<rect x="405" y="290.80" width="9" height="32.20" fill="#2047a0"><title>层 13 · 23 次</title></rect>
+<rect x="415" y="323.00" width="9" height="0.00" fill="#c4490b"><title>层 13 · 0 次</title></rect>
+<text x="415" y="344" font-size="12" fill="#485260" text-anchor="middle" font-weight="400">13</text>
+<rect x="431" y="316.00" width="9" height="7.00" fill="#2047a0"><title>层 14 · 5 次</title></rect>
+<rect x="441" y="323.00" width="9" height="0.00" fill="#c4490b"><title>层 14 · 0 次</title></rect>
+<text x="441" y="344" font-size="12" fill="#485260" text-anchor="middle" font-weight="400">14</text>
+<rect x="457" y="296.40" width="9" height="26.60" fill="#2047a0"><title>层 15 · 19 次</title></rect>
+<rect x="467" y="321.60" width="9" height="1.40" fill="#c4490b"><title>层 15 · 1 次</title></rect>
+<text x="467" y="344" font-size="12" fill="#485260" text-anchor="middle" font-weight="400">15</text>
+<rect x="483" y="293.60" width="9" height="29.40" fill="#2047a0"><title>层 16 · 21 次</title></rect>
+<rect x="493" y="323.00" width="9" height="0.00" fill="#c4490b"><title>层 16 · 0 次</title></rect>
+<text x="493" y="344" font-size="12" fill="#485260" text-anchor="middle" font-weight="400">16</text>
+<rect x="509" y="304.80" width="9" height="18.20" fill="#2047a0"><title>层 17 · 13 次</title></rect>
+<rect x="519" y="323.00" width="9" height="0.00" fill="#c4490b"><title>层 17 · 0 次</title></rect>
+<text x="519" y="344" font-size="12" fill="#485260" text-anchor="middle" font-weight="400">17</text>
+<rect x="535" y="265.60" width="9" height="57.40" fill="#2047a0"><title>层 18 · 41 次</title></rect>
+<rect x="545" y="323.00" width="9" height="0.00" fill="#c4490b"><title>层 18 · 0 次</title></rect>
+<text x="545" y="344" font-size="12" fill="#485260" text-anchor="middle" font-weight="400">18</text>
+<rect x="561" y="296.40" width="9" height="26.60" fill="#2047a0"><title>层 19 · 19 次</title></rect>
+<rect x="571" y="323.00" width="9" height="0.00" fill="#c4490b"><title>层 19 · 0 次</title></rect>
+<text x="571" y="344" font-size="12" fill="#485260" text-anchor="middle" font-weight="400">19</text>
+<rect x="587" y="281.00" width="9" height="42.00" fill="#2047a0"><title>层 20 · 30 次</title></rect>
+<rect x="597" y="323.00" width="9" height="0.00" fill="#c4490b"><title>层 20 · 0 次</title></rect>
+<text x="597" y="344" font-size="12" fill="#485260" text-anchor="middle" font-weight="400">20</text>
+<rect x="613" y="269.80" width="9" height="53.20" fill="#2047a0"><title>层 21 · 38 次</title></rect>
+<rect x="623" y="321.60" width="9" height="1.40" fill="#c4490b"><title>层 21 · 1 次</title></rect>
+<text x="623" y="344" font-size="12" fill="#485260" text-anchor="middle" font-weight="400">21</text>
+<rect x="639" y="267.00" width="9" height="56.00" fill="#2047a0"><title>层 22 · 40 次</title></rect>
+<rect x="649" y="320.20" width="9" height="2.80" fill="#c4490b"><title>层 22 · 2 次</title></rect>
+<text x="649" y="344" font-size="12" fill="#485260" text-anchor="middle" font-weight="400">22</text>
+<rect x="665" y="255.80" width="9" height="67.20" fill="#2047a0"><title>层 23 · 48 次</title></rect>
+<rect x="675" y="310.40" width="9" height="12.60" fill="#c4490b"><title>层 23 · 9 次</title></rect>
+<text x="675" y="344" font-size="12" fill="#485260" text-anchor="middle" font-weight="400">23</text>
+<rect x="691" y="271.20" width="9" height="51.80" fill="#2047a0"><title>层 24 · 37 次</title></rect>
+<rect x="701" y="303.40" width="9" height="19.60" fill="#c4490b"><title>层 24 · 14 次</title></rect>
+<text x="701" y="344" font-size="12" fill="#485260" text-anchor="middle" font-weight="400">24</text>
+<rect x="717" y="293.60" width="9" height="29.40" fill="#2047a0"><title>层 25 · 21 次</title></rect>
+<rect x="727" y="316.00" width="9" height="7.00" fill="#c4490b"><title>层 25 · 5 次</title></rect>
+<text x="727" y="344" font-size="12" fill="#485260" text-anchor="middle" font-weight="400">25</text>
+<rect x="743" y="309.00" width="9" height="14.00" fill="#2047a0"><title>层 26 · 10 次</title></rect>
+<rect x="753" y="300.60" width="9" height="22.40" fill="#c4490b"><title>层 26 · 16 次</title></rect>
+<text x="753" y="344" font-size="12" fill="#485260" text-anchor="middle" font-weight="400">26</text>
+<rect x="769" y="309.00" width="9" height="14.00" fill="#2047a0"><title>层 27 · 10 次</title></rect>
+<rect x="779" y="300.60" width="9" height="22.40" fill="#c4490b"><title>层 27 · 16 次</title></rect>
+<text x="779" y="344" font-size="12" fill="#485260" text-anchor="middle" font-weight="400">27</text>
+<rect x="795" y="313.20" width="9" height="9.80" fill="#2047a0"><title>层 28 · 7 次</title></rect>
+<rect x="805" y="299.20" width="9" height="23.80" fill="#c4490b"><title>层 28 · 17 次</title></rect>
+<text x="805" y="344" font-size="12" fill="#485260" text-anchor="middle" font-weight="400">28</text>
+<rect x="821" y="310.40" width="9" height="12.60" fill="#2047a0"><title>层 29 · 9 次</title></rect>
+<rect x="831" y="283.80" width="9" height="39.20" fill="#c4490b"><title>层 29 · 28 次</title></rect>
+<text x="831" y="344" font-size="12" fill="#485260" text-anchor="middle" font-weight="400">29</text>
+<rect x="847" y="316.00" width="9" height="7.00" fill="#2047a0"><title>层 30 · 5 次</title></rect>
+<rect x="857" y="295.00" width="9" height="28.00" fill="#c4490b"><title>层 30 · 20 次</title></rect>
+<text x="857" y="344" font-size="12" fill="#485260" text-anchor="middle" font-weight="400">30</text>
+<rect x="873" y="313.20" width="9" height="9.80" fill="#2047a0"><title>层 31 · 7 次</title></rect>
+<rect x="883" y="268.40" width="9" height="54.60" fill="#c4490b"><title>层 31 · 39 次</title></rect>
+<text x="883" y="344" font-size="12" fill="#485260" text-anchor="middle" font-weight="400">31</text>
+<rect x="899" y="304.80" width="9" height="18.20" fill="#2047a0"><title>层 32 · 13 次</title></rect>
+<rect x="909" y="218.00" width="9" height="105.00" fill="#c4490b"><title>层 32 · 75 次</title></rect>
+<text x="909" y="344" font-size="12" fill="#485260" text-anchor="middle" font-weight="400">32</text>
+<rect x="925" y="295.00" width="9" height="28.00" fill="#2047a0"><title>层 33 · 20 次</title></rect>
+<rect x="935" y="149.40" width="9" height="173.60" fill="#c4490b"><title>层 33 · 124 次</title></rect>
+<text x="935" y="344" font-size="12" fill="#485260" text-anchor="middle" font-weight="400">33</text>
+<rect x="951" y="282.40" width="9" height="40.60" fill="#2047a0"><title>层 34 · 29 次</title></rect>
+<rect x="961" y="122.80" width="9" height="200.20" fill="#c4490b"><title>层 34 · 143 次</title></rect>
+<text x="961" y="344" font-size="12" fill="#485260" text-anchor="middle" font-weight="400">34</text>
+<rect x="977" y="243.20" width="9" height="79.80" fill="#2047a0"><title>层 35 · 57 次</title></rect>
+<rect x="987" y="141.00" width="9" height="182.00" fill="#c4490b"><title>层 35 · 130 次</title></rect>
+<text x="987" y="344" font-size="12" fill="#485260" text-anchor="middle" font-weight="400">35</text>
+<text x="24" y="385" font-size="16" fill="#15293c" text-anchor="start" font-weight="600">18–23 层     梯度 33.8%，局部误差 1.9%</text>
+<text x="525" y="385" font-size="16" fill="#15293c" text-anchor="start" font-weight="600">30–35 层     梯度 20.5%，局部误差 83.0%</text>
+</g></svg>

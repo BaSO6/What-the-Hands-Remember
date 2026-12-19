@@ -1,0 +1,70 @@
+gemma 36 36 {'devlocal': {'n': 384, 'correct': 384, 'unconstrained_format': 0}, 'devpair': {'n': 512, 'correct': 128, 'unconstrained_format': 0}, 'heldlocal': {'n': 768, 'correct': 768, 'unconstrained_format': 0}, 'heldpair': {'n': 1024, 'correct': 256, 'unconstrained_format': 0}} {'False': {'opt': 1.4501953125, 'actual': 1.4501953125, 'larger': 0, 'smaller': 0}, 'True': {'opt': 1.09375, 'actual': 1.09375, 'larger': 0, 'smaller': 0}}
+short 0.845174 1.75 0.0
+anchor 0.845174 1.523438 0.0
+stop 0.845174 1.460938 0.0
+voi 0.845174 1.460938 0.0
+stopvoi 0.845174 1.460938 0.0
+entropy 0.845174 1.80525 0.0
+cut 0.845174 1.47168 0.0
+gini 0.845174 1.450195 0.0
+llm0 0.845174 2.135288 0.0
+llm1 0.845174 1.633918 0.0
+llm2 0.845174 1.728251 0.0
+llm 0.845174 1.633918 0.0
+simple 0.845174 1.450195 0.0
+ours 0.845174 1.450195 0.0
+memory 0.845174 1.450195 0.0
+wide 0.845174 1.09375 0.0
+independent 0.845174 1.875 0.0
+raw 0.837063 1.450385 0.0
+opposed 0.845174 1.493164 0.0
+center 0.845174 1.335938 0.0
+llm {'pp': 0.0, 'pp_ci': [0.0, 0.0], 'save': 11.244298160054122, 'save_ci': [11.05136213663731, 11.44162280582099], 'diff_frames': -0.1837226019965278, 'individual_success_disagreements': 0}
+short {'pp': 0.0, 'pp_ci': [0.0, 0.0], 'save': 17.13169642857143, 'save_ci': [16.586449032738095, 17.67151847718248], 'diff_frames': -0.2998046875, 'individual_success_disagreements': 0}
+simple {'pp': 0.0, 'pp_ci': [0.0, 0.0], 'save': 0.0, 'save_ci': [0.0, 0.0], 'diff_frames': 0.0, 'individual_success_disagreements': 0}
+gini {'pp': 0.0, 'pp_ci': [0.0, 0.0], 'save': 0.0, 'save_ci': [0.0, 0.0], 'diff_frames': 0.0, 'individual_success_disagreements': 0}
+independent {'pp': 0.0, 'pp_ci': [0.0, 0.0], 'save': 22.65625, 'save_ci': [22.1473524305556, 23.160083912037045], 'diff_frames': -0.4248046875, 'individual_success_disagreements': 0}
+uniform 0.0 11.2443 0.0
+none 3.5796 14.9715 3.605
+one 1.1597 11.9915 1.2027
+two -1.186 10.0271 -1.1948
+mirror -3.5174 8.9209 -3.6543
+queue 2.5699 13.4945 3.3358
+p0.1 2.8522 14.1093 2.8807
+p0.2 2.1316 13.3061 2.1593
+p0.8 -2.1093 9.6886 -2.1769
+qwen 24 35 {'devlocal': {'n': 384, 'correct': 384, 'unconstrained_format': 384}, 'devpair': {'n': 512, 'correct': 123, 'unconstrained_format': 67}, 'heldlocal': {'n': 768, 'correct': 768, 'unconstrained_format': 768}, 'heldpair': {'n': 1024, 'correct': 254, 'unconstrained_format': 194}} {'False': {'opt': 1.4494357638888888, 'actual': 1.4494357638888888, 'larger': 0, 'smaller': 0}, 'True': {'opt': 1.09375, 'actual': 1.09375, 'larger': 0, 'smaller': 0}}
+short 0.84417 1.75 0.0
+anchor 0.84417 1.522569 0.0
+stop 0.84417 1.460069 0.0
+voi 0.84417 1.460069 0.0
+stopvoi 0.84417 1.460069 0.0
+entropy 0.84417 1.805332 0.0
+cut 0.84417 1.470703 0.0
+gini 0.84417 1.449436 0.0
+llm0 0.84417 2.394409 0.0
+llm1 0.84417 1.532986 0.0
+llm2 0.84417 1.607398 0.0
+llm 0.84417 1.533285 0.0
+simple 0.84417 1.449436 0.0
+ours 0.84417 1.449436 0.0
+memory 0.84417 1.449436 0.0
+wide 0.84417 1.09375 0.0
+independent 0.84417 1.875 0.0
+raw 0.732703 1.45029 0.0
+opposed 0.84417 1.49197 0.0
+center 0.84417 1.335069 0.0
+llm {'pp': 0.0, 'pp_ci': [0.0, 0.0], 'save': 5.468570316508325, 'save_ci': [5.197647724894264, 5.738636373750929], 'diff_frames': -0.08384874131944445, 'individual_success_disagreements': 0}
+short {'pp': 0.0, 'pp_ci': [0.0, 0.0], 'save': 17.17509920634921, 'save_ci': [16.631174238901256, 17.70952981615822], 'diff_frames': -0.3005642361111111, 'individual_success_disagreements': 0}
+simple {'pp': 0.0, 'pp_ci': [0.0, 0.0], 'save': 0.0, 'save_ci': [0.0, 0.0], 'diff_frames': 0.0, 'individual_success_disagreements': 0}
+gini {'pp': 0.0, 'pp_ci': [0.0, 0.0], 'save': 0.0, 'save_ci': [0.0, 0.0], 'diff_frames': 0.0, 'individual_success_disagreements': 0}
+independent {'pp': 0.0, 'pp_ci': [0.0, 0.0], 'save': 22.69675925925926, 'save_ci': [22.189095956307877, 23.195561161747698], 'diff_frames': -0.4255642361111111, 'individual_success_disagreements': 0}
+uniform 0.0 5.4686 0.0
+none 3.4974 8.6789 3.5545
+one 1.1524 6.58 1.1995
+two -1.1598 4.4054 -1.1797
+mirror -3.4927 2.0971 -3.6422
+queue 2.5349 8.1214 3.3275
+p0.1 2.7917 8.0435 2.8442
+p0.2 2.0902 7.4058 2.1347
+p0.8 -2.0884 3.4736 -2.1661

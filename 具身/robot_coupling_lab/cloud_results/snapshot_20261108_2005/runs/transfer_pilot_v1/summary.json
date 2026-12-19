@@ -1,0 +1,62 @@
+[
+  {
+    "mode": "sequence",
+    "before": {
+      "teacher_conditional_KL": 0.0002928377089119749,
+      "relative_hidden_MSE": 5.130878980708076e-05,
+      "teacher_token_agreement": 1.0
+    },
+    "after": {
+      "teacher_conditional_KL": 0.0005218747660364897,
+      "relative_hidden_MSE": 5.178742139833048e-05,
+      "teacher_token_agreement": 1.0
+    },
+    "steps": 16,
+    "scope": "held-out episode imitation; not physical improvement"
+  },
+  {
+    "mode": "probabilities",
+    "before": {
+      "teacher_conditional_KL": 0.0002928377089119749,
+      "relative_hidden_MSE": 5.130878980708076e-05,
+      "teacher_token_agreement": 1.0
+    },
+    "after": {
+      "teacher_conditional_KL": 0.0005764993657066952,
+      "relative_hidden_MSE": 5.260316902422346e-05,
+      "teacher_token_agreement": 1.0
+    },
+    "steps": 16,
+    "scope": "held-out episode imitation; not physical improvement"
+  },
+  {
+    "mode": "hidden",
+    "before": {
+      "teacher_conditional_KL": 0.0002928377089119749,
+      "relative_hidden_MSE": 5.130878980708076e-05,
+      "teacher_token_agreement": 1.0
+    },
+    "after": {
+      "teacher_conditional_KL": 0.0008489473116242152,
+      "relative_hidden_MSE": 5.476214755617548e-05,
+      "teacher_token_agreement": 1.0
+    },
+    "steps": 16,
+    "scope": "held-out episode imitation; not physical improvement"
+  },
+  {
+    "mode": "probabilities_hidden",
+    "before": {
+      "teacher_conditional_KL": 0.0002928377089119749,
+      "relative_hidden_MSE": 5.130878980708076e-05,
+      "teacher_token_agreement": 1.0
+    },
+    "after": {
+      "teacher_conditional_KL": 0.0009987189896492055,
+      "relative_hidden_MSE": 5.109110861667432e-05,
+      "teacher_token_agreement": 1.0
+    },
+    "steps": 16,
+    "scope": "held-out episode imitation; not physical improvement"
+  }
+]

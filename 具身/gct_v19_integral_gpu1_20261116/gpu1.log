@@ -1,0 +1,131 @@
+V19_INTEGRAL_TEST_OK {"joint40": 0.11263931597468867, "persistence40": 0.006149535622695562, "alerts": {"integral_joint": false, "recent5_joint": false, "persistent_entropy": false}}
+V19_INTEGRAL_PREFLIGHT_OK {"physical_gpu": 1, "n_new_cases": 20, "primary_cut": 40, "secondary_cut_cases": 4, "cuda_visible": "1", "finite_physics_gate": "STRICT", "same_canonical_baseline": "NOOP_REPLAY_TWICE", "frozen_predictors": true, "source": "V16", "v18_overwrite": false}
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:01<00:03,  1.25s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:02<00:02,  1.26s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:03<00:01,  1.35s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:04<00:00,  1.12it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:04<00:00,  1.04s/it]
+V10_MODEL_READY {"worker": 1, "gpu": "1", "precision": "float32", "layers": [16, 24], "torch": "2.2.0+cu121"}
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python /home/ma-user/robot_coupling_20261108/.venv/lib/python3.9/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+V18_BASE task00_init041_v19_integral_natural success 1 steps 84
+V19_ARM task00_init041_v19_integral_natural 40 geometry_stage gain 0 first_delta 0.64425
+V19_ARM task00_init041_v19_integral_natural 40 bounded_geometry gain 0 first_delta 0.25
+V19_CHECKPOINT task00_init041_v19_integral_natural 40 canonical_success 1 alerts {'integral_joint': False, 'recent5_joint': False, 'persistent_entropy': False, 'v16_action_policy': False} finished 1
+V18_BASE task00_init040_v19_integral_stress success 0 steps 300
+V19_ARM task00_init040_v19_integral_stress 40 geometry_stage gain 0 first_delta 0.52062
+V19_ARM task00_init040_v19_integral_stress 40 bounded_geometry gain 0 first_delta 0.25
+V19_CHECKPOINT task00_init040_v19_integral_stress 40 canonical_success 0 alerts {'integral_joint': False, 'recent5_joint': False, 'persistent_entropy': True, 'v16_action_policy': False} finished 1
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+V18_BASE task01_init042_v19_integral_natural success 1 steps 103
+V19_ARM task01_init042_v19_integral_natural 40 geometry_stage gain 0 first_delta 0.59307
+V19_ARM task01_init042_v19_integral_natural 40 bounded_geometry gain 0 first_delta 0.25
+V19_CHECKPOINT task01_init042_v19_integral_natural 40 canonical_success 1 alerts {'integral_joint': False, 'recent5_joint': False, 'persistent_entropy': False, 'v16_action_policy': False} finished 1
+V18_BASE task01_init045_v19_integral_stress success 1 steps 113
+V19_ARM task01_init045_v19_integral_stress 40 geometry_stage gain 0 first_delta 0.54216
+V19_ARM task01_init045_v19_integral_stress 40 bounded_geometry gain 0 first_delta 0.25
+V19_CHECKPOINT task01_init045_v19_integral_stress 40 canonical_success 1 alerts {'integral_joint': False, 'recent5_joint': False, 'persistent_entropy': False, 'v16_action_policy': False} finished 1
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+V18_BASE task02_init045_v19_integral_natural success 1 steps 124
+V19_ARM task02_init045_v19_integral_natural 40 geometry_stage gain 1 first_delta 0.30268
+V19_ARM task02_init045_v19_integral_natural 40 bounded_geometry gain 0 first_delta 0.25
+V19_CHECKPOINT task02_init045_v19_integral_natural 40 canonical_success 0 alerts {'integral_joint': False, 'recent5_joint': False, 'persistent_entropy': False, 'v16_action_policy': False} finished 1
+V18_BASE task02_init048_v19_integral_stress success 1 steps 95
+V19_ARM task02_init048_v19_integral_stress 40 geometry_stage gain 1 first_delta 0.608
+V19_ARM task02_init048_v19_integral_stress 40 bounded_geometry gain 1 first_delta 0.25
+V19_CHECKPOINT task02_init048_v19_integral_stress 40 canonical_success 0 alerts {'integral_joint': False, 'recent5_joint': True, 'persistent_entropy': True, 'v16_action_policy': False} finished 1
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+V18_BASE task03_init046_v19_integral_natural success 1 steps 92
+V19_ARM task03_init046_v19_integral_natural 40 geometry_stage gain 0 first_delta 0.51945
+V19_ARM task03_init046_v19_integral_natural 40 bounded_geometry gain 0 first_delta 0.25
+V19_CHECKPOINT task03_init046_v19_integral_natural 40 canonical_success 1 alerts {'integral_joint': False, 'recent5_joint': False, 'persistent_entropy': False, 'v16_action_policy': False} finished 1
+V18_BASE task03_init043_v19_integral_stress success 1 steps 85
+V19_ARM task03_init043_v19_integral_stress 40 geometry_stage gain 0 first_delta 0.83144
+V19_ARM task03_init043_v19_integral_stress 40 bounded_geometry gain 0 first_delta 0.25
+V19_CHECKPOINT task03_init043_v19_integral_stress 40 canonical_success 1 alerts {'integral_joint': False, 'recent5_joint': True, 'persistent_entropy': False, 'v16_action_policy': False} finished 1
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+V18_BASE task04_init044_v19_integral_natural success 0 steps 300
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+V19_ARM task04_init044_v19_integral_natural 40 geometry_stage gain 1 first_delta 0.41915
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+V19_ARM task04_init044_v19_integral_natural 40 bounded_geometry gain 0 first_delta 0.25
+V19_CHECKPOINT task04_init044_v19_integral_natural 40 canonical_success 0 alerts {'integral_joint': False, 'recent5_joint': False, 'persistent_entropy': False, 'v16_action_policy': False} finished 1
+V18_BASE task04_init041_v19_integral_stress success 1 steps 146
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+V19_CHECKPOINT_ERROR task04_init041_v19_integral_stress 40 RuntimeError('V18_REPLAY_NOT_REPRODUCIBLE /home/ma-user/modelarts/user-job-dir/robot/h2_geometry/results/gct_v19_integral_gpu1_20261116/data/worker1/replay_diagnostics/task04_init041_v19_integral_stress_step0040.json')
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+V18_BASE task05_init049_v19_integral_natural success 1 steps 93
+V19_ARM task05_init049_v19_integral_natural 40 geometry_stage gain 0 first_delta 0.58335
+V19_ARM task05_init049_v19_integral_natural 40 bounded_geometry gain 0 first_delta 0.25
+V19_CHECKPOINT task05_init049_v19_integral_natural 40 canonical_success 1 alerts {'integral_joint': False, 'recent5_joint': True, 'persistent_entropy': False, 'v16_action_policy': False} finished 1
+V18_BASE task05_init048_v19_integral_stress success 0 steps 300
+V19_ARM task05_init048_v19_integral_stress 40 geometry_stage gain 0 first_delta 1.43728
+V19_ARM task05_init048_v19_integral_stress 40 bounded_geometry gain 0 first_delta 0.25
+V19_CHECKPOINT task05_init048_v19_integral_stress 40 canonical_success 0 alerts {'integral_joint': True, 'recent5_joint': False, 'persistent_entropy': True, 'v16_action_policy': False} finished 1
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+V18_BASE task06_init042_v19_integral_natural success 1 steps 125
+V19_ARM task06_init042_v19_integral_natural 40 geometry_stage gain 0 first_delta 0.72699
+V19_ARM task06_init042_v19_integral_natural 40 bounded_geometry gain 0 first_delta 0.25
+V19_CHECKPOINT task06_init042_v19_integral_natural 40 canonical_success 1 alerts {'integral_joint': False, 'recent5_joint': False, 'persistent_entropy': False, 'v16_action_policy': False} finished 1
+V18_BASE task06_init041_v19_integral_stress success 1 steps 115
+V19_ARM task06_init041_v19_integral_stress 40 geometry_stage gain 0 first_delta 0.5291
+V19_ARM task06_init041_v19_integral_stress 40 bounded_geometry gain 0 first_delta 0.25
+V19_CHECKPOINT task06_init041_v19_integral_stress 40 canonical_success 1 alerts {'integral_joint': False, 'recent5_joint': False, 'persistent_entropy': False, 'v16_action_policy': False} finished 1
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+V18_BASE task07_init040_v19_integral_natural success 1 steps 116
+V19_ARM task07_init040_v19_integral_natural 40 geometry_stage gain 0 first_delta 0.46166
+V19_ARM task07_init040_v19_integral_natural 40 bounded_geometry gain 0 first_delta 0.25
+V19_CHECKPOINT task07_init040_v19_integral_natural 40 canonical_success 1 alerts {'integral_joint': True, 'recent5_joint': True, 'persistent_entropy': True, 'v16_action_policy': False} finished 1
+V18_BASE task07_init042_v19_integral_stress success 1 steps 195
+V19_ARM task07_init042_v19_integral_stress 40 geometry_stage gain 0 first_delta 0.59839
+V19_ARM task07_init042_v19_integral_stress 40 bounded_geometry gain 0 first_delta 0.25
+V19_CHECKPOINT task07_init042_v19_integral_stress 40 canonical_success 1 alerts {'integral_joint': False, 'recent5_joint': False, 'persistent_entropy': False, 'v16_action_policy': False} finished 1
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+V18_BASE task08_init047_v19_integral_natural success 1 steps 99
+V19_ARM task08_init047_v19_integral_natural 40 geometry_stage gain 0 first_delta 0.22203
+V19_ARM task08_init047_v19_integral_natural 40 bounded_geometry gain 0 first_delta 0.22203
+V19_CHECKPOINT task08_init047_v19_integral_natural 40 canonical_success 1 alerts {'integral_joint': True, 'recent5_joint': True, 'persistent_entropy': True, 'v16_action_policy': False} finished 1
+V18_BASE task08_init042_v19_integral_stress success 1 steps 101
+V19_ARM task08_init042_v19_integral_stress 40 geometry_stage gain -1 first_delta 0.40215
+V19_ARM task08_init042_v19_integral_stress 40 bounded_geometry gain 0 first_delta 0.25
+V19_CHECKPOINT task08_init042_v19_integral_stress 40 canonical_success 1 alerts {'integral_joint': False, 'recent5_joint': False, 'persistent_entropy': False, 'v16_action_policy': False} finished 1
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+V18_BASE task09_init042_v19_integral_natural success 1 steps 116
+V19_ARM task09_init042_v19_integral_natural 40 geometry_stage gain 0 first_delta 1.03559
+V19_ARM task09_init042_v19_integral_natural 40 bounded_geometry gain 0 first_delta 0.25
+V19_CHECKPOINT task09_init042_v19_integral_natural 40 canonical_success 1 alerts {'integral_joint': False, 'recent5_joint': False, 'persistent_entropy': True, 'v16_action_policy': False} finished 1
+V18_BASE task09_init047_v19_integral_stress success 1 steps 132
+V19_ARM task09_init047_v19_integral_stress 40 geometry_stage gain 0 first_delta 0.64471
+V19_ARM task09_init047_v19_integral_stress 40 bounded_geometry gain 0 first_delta 0.25
+V19_CHECKPOINT task09_init047_v19_integral_stress 40 canonical_success 1 alerts {'integral_joint': False, 'recent5_joint': False, 'persistent_entropy': False, 'v16_action_policy': True} finished 1
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+V19_ARM task00_init041_v19_integral_natural 20 geometry_stage gain 0 first_delta 0.62248
+V19_ARM task00_init041_v19_integral_natural 20 bounded_geometry gain 0 first_delta 0.25
+V19_CHECKPOINT task00_init041_v19_integral_natural 20 canonical_success 1 alerts {'integral_joint': False, 'recent5_joint': False, 'persistent_entropy': False, 'v16_action_policy': False} finished 1
+V19_ARM task00_init041_v19_integral_natural 60 geometry_stage gain 0 first_delta 1.16561
+V19_ARM task00_init041_v19_integral_natural 60 bounded_geometry gain 0 first_delta 0.25
+V19_CHECKPOINT task00_init041_v19_integral_natural 60 canonical_success 1 alerts {'integral_joint': False, 'recent5_joint': False, 'persistent_entropy': False, 'v16_action_policy': False} finished 1
+V19_ARM task00_init040_v19_integral_stress 20 geometry_stage gain 0 first_delta 1.07797
+V19_ARM task00_init040_v19_integral_stress 20 bounded_geometry gain 0 first_delta 0.25
+V19_CHECKPOINT task00_init040_v19_integral_stress 20 canonical_success 0 alerts {'integral_joint': False, 'recent5_joint': True, 'persistent_entropy': True, 'v16_action_policy': False} finished 1
+V19_ARM task00_init040_v19_integral_stress 60 geometry_stage gain 0 first_delta 1.34764
+V19_ARM task00_init040_v19_integral_stress 60 bounded_geometry gain 0 first_delta 0.25
+V19_CHECKPOINT task00_init040_v19_integral_stress 60 canonical_success 0 alerts {'integral_joint': True, 'recent5_joint': False, 'persistent_entropy': True, 'v16_action_policy': False} finished 1
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+V19_ARM task01_init042_v19_integral_natural 20 geometry_stage gain -1 first_delta 0.72282
+V19_ARM task01_init042_v19_integral_natural 20 bounded_geometry gain 0 first_delta 0.25
+V19_CHECKPOINT task01_init042_v19_integral_natural 20 canonical_success 1 alerts {'integral_joint': False, 'recent5_joint': False, 'persistent_entropy': False, 'v16_action_policy': False} finished 1
+V19_ARM task01_init042_v19_integral_natural 60 geometry_stage gain 0 first_delta 0.54596
+V19_ARM task01_init042_v19_integral_natural 60 bounded_geometry gain 0 first_delta 0.25
+V19_CHECKPOINT task01_init042_v19_integral_natural 60 canonical_success 1 alerts {'integral_joint': False, 'recent5_joint': False, 'persistent_entropy': False, 'v16_action_policy': False} finished 1
+V19_ARM task01_init045_v19_integral_stress 20 geometry_stage gain 0 first_delta 0.83064
+V19_ARM task01_init045_v19_integral_stress 20 bounded_geometry gain 0 first_delta 0.25
+V19_CHECKPOINT task01_init045_v19_integral_stress 20 canonical_success 1 alerts {'integral_joint': False, 'recent5_joint': False, 'persistent_entropy': False, 'v16_action_policy': False} finished 1
+V19_ARM task01_init045_v19_integral_stress 60 geometry_stage gain 0 first_delta 0.50571
+V19_ARM task01_init045_v19_integral_stress 60 bounded_geometry gain 0 first_delta 0.25
+V19_CHECKPOINT task01_init045_v19_integral_stress 60 canonical_success 1 alerts {'integral_joint': False, 'recent5_joint': False, 'persistent_entropy': True, 'v16_action_policy': True} finished 1
+V19_WORKER_END {"version": "v19-integrated-risk-prospective-gpu1-v1", "worker": 1, "smoke": false, "planned_episodes": 20, "baseline_files": 20, "eligible_primary_cut40": 20, "paired_primary_cut40": 19, "completed_secondary_cuts": 8, "eligible_secondary_cuts": 8, "planned_secondary_cuts": 8, "completed_checkpoints": 27, "counts": {"baseline_valid": 20, "completed_checkpoints": 27, "checkpoint_errors": 1}, "budget_elapsed_seconds": 12947.85, "stopped": false, "all_baselines_finished": true, "primary_experiment_complete": false, "secondary_experiment_complete": true}

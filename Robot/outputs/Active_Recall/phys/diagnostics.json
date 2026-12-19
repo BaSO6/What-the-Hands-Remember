@@ -1,0 +1,18 @@
+{
+  "dev": {
+    "strata": 384,
+    "varied": 0
+  },
+  "test": {
+    "strata": 1152,
+    "varied": 0
+  },
+  "causes": {
+    "dev": {
+      "force": 8
+    },
+    "test": {
+      "force": 48
+    }
+  }
+}

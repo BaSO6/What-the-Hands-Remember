@@ -1,0 +1,19 @@
+{
+  "frames": 128,
+  "pairs": 64,
+  "packets": 6528,
+  "contrasts": 1536,
+  "sign_hits": 1012,
+  "ties": 0,
+  "slope_zero": 0.6988987434067326,
+  "rho_pooled": 0.3979376717939045,
+  "primary": {
+    "metric": "rho_gain",
+    "mean": 0.2056972223729917,
+    "lo": 0.13835418475900998,
+    "hi": 0.2722897740379396,
+    "positive": 49,
+    "zero": 0,
+    "negative": 15
+  }
+}

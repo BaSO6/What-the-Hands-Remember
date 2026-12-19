@@ -1,0 +1,18 @@
+start models/qwen4 Sat Dec 19 10:43:52 2026 2.14.0+cu130 5.27.1 NVIDIA A100-SXM4-80GB
+placing ngram on host. remaining modules on gpu
+loaded {'model': 'qwen', 'torch': '2.14.0+cu130', 'transformers': '5.27.1', 'dtype': 'bf16', 'hw': 'NVIDIA A100-SXM4-80GB', 'init': 26.94269108772278, 'memGB': 70.968451584, 'map': "{'ngram_embedding': 'cpu', 'others': 'cuda'}", 'eos': [248044, 248046], 'options': [43, 49, 436, 423], 'reader': 'unconstrained greedy first token; whitespace trimmed L/R, all other tokens invalid', 'writer': 'greedy free generation through EOS, no truncation to budget'}
+digit ids [[16], [17]]
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+qwen 12 0 960 34.385
+qwen 12 192 960 47.289
+qwen 12 384 960 60.041
+qwen 12 576 960 72.952
+qwen 12 768 960 85.714
+digit ids [[32], [33]]
+qwen AB 0 960 98.506
+qwen AB 192 960 111.173
+qwen AB 384 960 123.784
+qwen AB 576 960 136.499
+qwen AB 768 960 149.232
+COMPLETE

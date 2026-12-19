@@ -1,0 +1,199 @@
+{
+  "_id": "66d770424a69536bca5f4dda",
+  "id": "openvla/openvla-7b-finetuned-libero-spatial",
+  "private": false,
+  "pipeline_tag": "image-text-to-text",
+  "library_name": "transformers",
+  "tags": [
+    "transformers",
+    "safetensors",
+    "openvla",
+    "feature-extraction",
+    "robotics",
+    "vla",
+    "image-text-to-text",
+    "multimodal",
+    "pretraining",
+    "custom_code",
+    "en",
+    "arxiv:2406.09246",
+    "license:mit",
+    "region:us"
+  ],
+  "downloads": 7808,
+  "likes": 4,
+  "modelId": "openvla/openvla-7b-finetuned-libero-spatial",
+  "author": "openvla",
+  "sha": "962318cec55ac10993ff0f5f43eda9a270b4c873",
+  "lastModified": "2024-10-09T04:41:18.000Z",
+  "gated": false,
+  "disabled": false,
+  "widgetData": [
+    {
+      "text": "Hi, what can you help me with?"
+    },
+    {
+      "text": "What is 84 * 3 / 2?"
+    },
+    {
+      "text": "Tell me an interesting fact about the universe!"
+    },
+    {
+      "text": "Explain quantum computing in simple terms."
+    }
+  ],
+  "model-index": null,
+  "config": {
+    "architectures": [
+      "OpenVLAForActionPrediction"
+    ],
+    "auto_map": {
+      "AutoConfig": "openvla/openvla-7b--configuration_prismatic.OpenVLAConfig",
+      "AutoModelForVision2Seq": "openvla/openvla-7b--modeling_prismatic.OpenVLAForActionPrediction"
+    },
+    "model_type": "openvla",
+    "tokenizer_config": {
+      "use_default_system_prompt": false,
+      "bos_token": "<s>",
+      "eos_token": "</s>",
+      "unk_token": "<unk>",
+      "pad_token": "<PAD>"
+    }
+  },
+  "cardData": {
+    "library_name": "transformers",
+    "tags": [
+      "robotics",
+      "vla",
+      "image-text-to-text",
+      "multimodal",
+      "pretraining"
+    ],
+    "license": "mit",
+    "language": [
+      "en"
+    ],
+    "pipeline_tag": "image-text-to-text"
+  },
+  "transformersInfo": {
+    "auto_model": "AutoModelForVision2Seq",
+    "custom_class": "openvla/openvla-7b--modeling_prismatic.OpenVLAForActionPrediction",
+    "pipeline_tag": "feature-extraction"
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes",
+      "blobId": "a6344aac8c09253b3b630fb776ae94478aa0275b",
+      "size": 1519
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "c48b5a4fe0ef50f839ecd8748f6cdd56f1f4a9cb",
+      "size": 1847
+    },
+    {
+      "rfilename": "added_tokens.json",
+      "blobId": "8671820d1bb0dfd4dd92d5bd0fa9b5a7773f843e",
+      "size": 21
+    },
+    {
+      "rfilename": "config.json",
+      "blobId": "a526dfba05192d51edae48b070fbad7c8fd00236",
+      "size": 3508
+    },
+    {
+      "rfilename": "dataset_statistics.json",
+      "blobId": "a1df5b6c2b29301143b940d35ba1b0700f37b43f",
+      "size": 2109
+    },
+    {
+      "rfilename": "generation_config.json",
+      "blobId": "2cefc1e51e6ccfe846d2b509ced403df73a8efe2",
+      "size": 136
+    },
+    {
+      "rfilename": "model-00001-of-00004.safetensors",
+      "blobId": "ea5497a436539bcbe09956ed8ef7fad38f4ec8fd",
+      "size": 4925122448,
+      "lfs": {
+        "sha256": "094ba8d798d0e13152230897e893d4d12ca3fe11ddb218f27545b1e6e7536134",
+        "size": 4925122448,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "model-00002-of-00004.safetensors",
+      "blobId": "49e06792b2f1552f518a98df92379f95772aa763",
+      "size": 4947392496,
+      "lfs": {
+        "sha256": "086780bb21b61eee9fb54acc0b938017c599e9d741bcdda18da23c4617fa36d7",
+        "size": 4947392496,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "model-00003-of-00004.safetensors",
+      "blobId": "3035779fe85ee5a4870c00c8d2400d3d081dc307",
+      "size": 4947417456,
+      "lfs": {
+        "sha256": "d696e042cf49abd0b5846e73cbd4931d75a5467ae44857bf8e54a90ed6588308",
+        "size": 4947417456,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "model-00004-of-00004.safetensors",
+      "blobId": "c0c4850d1d320b53fac0fff920a21c4c591bc1b3",
+      "size": 262668432,
+      "lfs": {
+        "sha256": "234f92229d4055749c17e904e4d3f1c9a9af3eb13f96f14eaaa4530c0c376473",
+        "size": 262668432,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "model.safetensors.index.json",
+      "blobId": "bd7cc8ff8070ead248023feae55303f5a3b900d1",
+      "size": 94764
+    },
+    {
+      "rfilename": "preprocessor_config.json",
+      "blobId": "c804c0dfcb9655fe2933d2fe20ec3a210068bb82",
+      "size": 1690
+    },
+    {
+      "rfilename": "special_tokens_map.json",
+      "blobId": "ab75c8e0a22550f0667501a0c52758f071a9efd8",
+      "size": 552
+    },
+    {
+      "rfilename": "tokenizer.json",
+      "blobId": "591f1fc6ff695d967513100f707e66d5bf731414",
+      "size": 1842976
+    },
+    {
+      "rfilename": "tokenizer.model",
+      "blobId": "6c00c742ce03c627d6cd5b795984876fa49fa899",
+      "size": 499723,
+      "lfs": {
+        "sha256": "9e556afd44213b6bd1be2b850ebbbd98f5481437a8021afaf58ee7fb1818d347",
+        "size": 499723,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "tokenizer_config.json",
+      "blobId": "7566269cef6fd7301700397bcc988fcab8ca0e52",
+      "size": 1212
+    }
+  ],
+  "spaces": [],
+  "createdAt": "2024-09-03T20:23:30.000Z",
+  "safetensors": {
+    "parameters": {
+      "BF16": 7541237184
+    },
+    "total": 7541237184
+  },
+  "usedStorage": 15083100555
+}

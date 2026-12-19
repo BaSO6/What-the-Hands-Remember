@@ -1,0 +1,83 @@
+{
+  "runs": {
+    "dev_baseline_more_v1": {
+      "episodes": 4,
+      "successes": 4,
+      "runtime_errors": 0,
+      "status": "completed_acquisition"
+    },
+    "dev_baseline_v1": {
+      "episodes": 2,
+      "successes": 1,
+      "runtime_errors": 0,
+      "status": "completed_acquisition"
+    },
+    "dev_signal_random_more_v1": {
+      "episodes": 4,
+      "successes": 3,
+      "runtime_errors": 0,
+      "status": "completed_acquisition"
+    },
+    "dev_signal_random_v1": {
+      "episodes": 2,
+      "successes": 2,
+      "runtime_errors": 0,
+      "status": "completed_acquisition"
+    },
+    "dev_signal_remove_more_v1": {
+      "episodes": 4,
+      "successes": 3,
+      "runtime_errors": 0,
+      "status": "completed_acquisition"
+    },
+    "dev_signal_remove_v1": {
+      "episodes": 2,
+      "successes": 2,
+      "runtime_errors": 0,
+      "status": "completed_acquisition"
+    },
+    "dev_transfer_hidden_v1": {
+      "episodes": 2,
+      "successes": 2,
+      "runtime_errors": 0,
+      "status": "running"
+    },
+    "dev_transfer_probabilities_v1": {
+      "episodes": 6,
+      "successes": 6,
+      "runtime_errors": 0,
+      "status": "completed_acquisition"
+    },
+    "dev_transfer_sequence_v1": {
+      "episodes": 1,
+      "successes": 1,
+      "runtime_errors": 0,
+      "status": "running"
+    },
+    "dev_transfer_teacher_v1": {
+      "episodes": 6,
+      "successes": 5,
+      "runtime_errors": 0,
+      "status": "completed_acquisition"
+    },
+    "discovery_tasks2to5_v1": {
+      "episodes": 12,
+      "successes": 9,
+      "runtime_errors": 0,
+      "status": "completed_acquisition"
+    },
+    "pilot_gpu0_v1": {
+      "episodes": 3,
+      "successes": 2,
+      "runtime_errors": 0,
+      "status": "completed_acquisition"
+    },
+    "pilot_gpu1_v1": {
+      "episodes": 3,
+      "successes": 3,
+      "runtime_errors": 0,
+      "status": "completed_acquisition"
+    }
+  },
+  "export_bytes": 132624535
+}

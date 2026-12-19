@@ -1,0 +1,85 @@
+{
+  "asof": "2026-12-17T20:57:24+08:00",
+  "plan": "50157cfa3052183b1b9532f874e474369b2bceb329673d5ff06bb23b3fbcba27",
+  "freeze": "2026-12-16T21:07:54+08:00",
+  "integrity": "0048845c92c0b26336ef3bb88960a6d1738d580a2ee9bb2562bc294804ca7805",
+  "gpu": [
+    "0, NVIDIA A100-SXM4-80GB, 48839, 81920, 99",
+    "1, NVIDIA A100-SXM4-80GB, 48743, 81920, 99"
+  ],
+  "totals": {
+    "scene": {
+      "10": 500,
+      "goal": 500,
+      "spatial": 500,
+      "object": 500
+    },
+    "panel": {
+      "10": 500,
+      "goal": 500,
+      "spatial": 500,
+      "object": 500
+    },
+    "response": {
+      "10": 500,
+      "goal": 500,
+      "spatial": 500,
+      "object": 500
+    },
+    "closed": {
+      "10": 206,
+      "spatial": 250,
+      "object": 250,
+      "goal": 189
+    }
+  },
+  "last": {
+    "scene": "2026-12-16T21:26:25+08:00",
+    "panel": "2026-12-16T23:59:30+08:00",
+    "response": "2026-12-16T23:59:47+08:00",
+    "closed": "2026-12-17T20:55:12+08:00"
+  },
+  "controllers": {
+    "full": 2000,
+    "KIVI4": 1800,
+    "KVTuner_search": 1840,
+    "Turbo4": 1740,
+    "LocalJ4": 1570
+  },
+  "fitted": {
+    "spatial": 2,
+    "object": 2,
+    "goal": 2,
+    "10": 2
+  },
+  "lut": {
+    "spatial": 128,
+    "object": 128,
+    "goal": 128,
+    "10": 128
+  },
+  "flags": [
+    "cast0_done",
+    "cast1_done",
+    "dry0_done",
+    "dry1_done",
+    "extra0_done",
+    "extra1_done",
+    "extra_stats_done",
+    "panel0_done",
+    "panel1_done",
+    "physics_done",
+    "pixel0_done",
+    "pixel1_done",
+    "rate0_done",
+    "rate1_done",
+    "scene_done",
+    "smoke_done",
+    "stats_done",
+    "trial0_done",
+    "trial1_done",
+    "tune0_done",
+    "tune1_done"
+  ],
+  "errors": []
+}

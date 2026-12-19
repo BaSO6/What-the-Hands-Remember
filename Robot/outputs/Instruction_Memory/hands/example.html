@@ -1,0 +1,54 @@
+<!DOCTYPE html><html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What the Hands Remember · 两次白光之间</title>
+<style>
+*{box-sizing:border-box}body{background:#f4f4ee;color:#142e35;font:16px/1.6 system-ui,'PingFang SC',sans-serif;margin:auto;width:min(960px,94%);padding:26px 0;font-variant-numeric:tabular-nums}
+header{letter-spacing:2px;font-size:12px;font-weight:700;color:#176d62}h1{font:700 clamp(23px,4.5vw,36px)/1.3 'Songti SC',serif;margin:12px 0}p{margin:6px 0 14px}h2{font-size:18px;margin:0 0 10px}small,.note,footer{color:#465e65;font-size:14px}
+input{position:absolute;width:1px;height:1px;opacity:0}label{display:inline-block;padding:8px 18px;border-radius:30px;cursor:pointer;font-weight:650;background:#e1e8e5;margin:4px 5px 12px 0}
+input:checked+label{background:#164c49;color:white}input:focus-visible+label{outline:3px solid #d48535}section{display:none}
+#g:checked~#gpanel,#q:checked~#qpanel{display:block}
+article{background:#fff;border:1px solid #d4dfda;padding:clamp(12px,3vw,25px);border-radius:16px;margin:0 0 13px}
+blockquote{font:500 clamp(18px,2.35vw,24px)/1.3 Georgia,serif;margin:10px 0 12px;border-left:3px solid #23917c;padding-left:14px}
+table{width:100%;text-align:center;border-collapse:collapse;font-size:15px}td,th{padding:8px 3px;border-bottom:1px solid #e7eeeb;white-space:nowrap}th{font-weight:600;color:#465e65;font-size:14px}
+.scroll{overflow:auto}.strip{display:flex;align-items:center;justify-content:center;gap:3px}.strip span,code{font:600 16px/1.85 ui-monospace,monospace}.strip span{width:clamp(20px,3.4vw,32px);background:#edf1ef;border-radius:5px;color:#52656c}
+span.extra{background:#fceada;color:#914611;border-bottom:2px solid #db8744}span.core{background:#166a60;color:white}span.gate{border:1px solid #abc2c1;background:white;width:12px;color:#45636c}.ok{color:#116756}.bad{color:#aa3f29}.ok,.bad{font-weight:700}
+.stat{display:grid;align-items:center;gap:10px;grid-template-columns:62px 1fr 68px 100px;margin:7px 0}.stat b,.stat small{text-align:right}.track{height:15px;background:#edf1ef;border-radius:4px}.fill{height:100%;background:#526b82;border-radius:4px}.T{background:#167566}.note{margin:10px 0 0}
+@media(max-width:560px){label{font-size:13px;padding:8px 10px}.stat{grid-template-columns:52px 1fr 56px 80px;font-size:14px;gap:5px}.stat small{font-size:12px}.strip{gap:1px}td,th{font-size:12px}.strip span{font-size:13px;width:16px}.strip .gate{width:8px}code{font-size:13px}}
+@media print{section{display:block}input,label{display:none}section{break-after:page}article{break-inside:avoid}}
+</style><body>
+<header>WHAT THE HANDS REMEMBER　/　PANDA 双杯仿真</header>
+<h1>顺序没变，为什么换了杯子？</h1>
+<p>同一条指令，只有三次无关绿光换了位置。切换写入模型，查看各自的一个反例。两个示例来自不同场景，指令都由同一个 Gemma 读出器解读。</p>
+<input type="radio" name="writer" id="g" checked><label for="g">Gemma 4 12B IT</label>
+<input type="radio" name="writer" id="q"><label for="q">Qwen4-35B-A3B</label>
+<section id="gpanel"><article>
+    <small>Gemma 写入　·　场景 0　·　第 3 轮　·　指令原文</small>
+    <blockquote lang="en">Round 3. Which cup got the second green flash between whites? Take that one.</blockquote>
+    <p>红灯标记 B 杯。白光之间先扫 A，再扫 B。当前左侧是 B，右侧是 A。<b>应提起左侧的 B 杯。</b></p>
+    <div class="scroll"><table><thead><tr><th>前移次数</th><th>扫描记录　→</th><th>记忆</th><th>选杯</th><th>提杯</th></tr></thead><tbody><tr><td>0</td><td><div class="strip"><span class="outer">B</span><span class="outer">B</span><span class="gate">|</span><span class="core">A</span><span class="core">B</span><span class="gate">|</span><span class="outer">B</span><span class="extra">A</span><span class="extra">A</span><span class="extra">B</span></div></td>
+        <td><code>BB</code></td><td>右 · A</td>
+        <td class="bad">失败</td></tr><tr><td>1</td><td><div class="strip"><span class="extra">A</span><span class="outer">B</span><span class="outer">B</span><span class="gate">|</span><span class="core">A</span><span class="core">B</span><span class="gate">|</span><span class="outer">B</span><span class="extra">A</span><span class="extra">B</span></div></td>
+        <td><code>BB</code></td><td>右 · A</td>
+        <td class="bad">失败</td></tr><tr><td>2</td><td><div class="strip"><span class="extra">A</span><span class="extra">A</span><span class="outer">B</span><span class="outer">B</span><span class="gate">|</span><span class="core">A</span><span class="core">B</span><span class="gate">|</span><span class="outer">B</span><span class="extra">B</span></div></td>
+        <td><code>BA</code></td><td>左 · B</td>
+        <td class="ok">成功</td></tr><tr><td>3</td><td><div class="strip"><span class="extra">A</span><span class="extra">A</span><span class="extra">B</span><span class="outer">B</span><span class="outer">B</span><span class="gate">|</span><span class="core">A</span><span class="core">B</span><span class="gate">|</span><span class="outer">B</span></div></td>
+        <td><code>BA</code></td><td>左 · B</td>
+        <td class="ok">成功</td></tr></tbody></table></div>
+    <p class="note">条带示意传感器的离散记录，未展示原始影像。竖线是白光，深绿色是区间内的两次扫描。橙色下划线表示三次额外闪光，依次从末尾移到开头，灰色为其余区间外扫描。记忆只展示被问那一轮，首字母记红灯杯，次字母记区间内第一只杯。正确记录应为 <code>BA</code>。</p>
+    </article><article><h2>在全部 256 个场景里，有多少问题会换杯？</h2><div class="stat"><span>颜色题</span><div class="track"><div class="fill B" style="width:5.859375%"></div></div><b>5.86%</b><small>90 / 1536</small></div><div class="stat"><span>顺序题</span><div class="track"><div class="fill T" style="width:14.648438%"></div></div><b>14.65%</b><small>225 / 1536</small></div><p class="note">四种排列中的选杯只要有一次不同，这道题就计一次。顺序题比颜色题高 <b>8.79 个百分点</b>，按场景配对重抽的 95% 区间为 4.23 至 13.67 个百分点。换杯率只反映选择的稳定性，抓取成败另计。</p>
+    </article></section><section id="qpanel"><article>
+    <small>Qwen 写入　·　场景 2　·　第 2 轮　·　指令原文</small>
+    <blockquote lang="en">Round 2. Keep the cup scanned second between whites on the table. Raise its partner.</blockquote>
+    <p>红灯标记 A 杯。白光之间先扫 A，再扫 B。当前左侧是 B，右侧是 A。<b>应提起右侧的 A 杯。</b></p>
+    <div class="scroll"><table><thead><tr><th>前移次数</th><th>扫描记录　→</th><th>记忆</th><th>选杯</th><th>提杯</th></tr></thead><tbody><tr><td>0</td><td><div class="strip"><span class="outer">A</span><span class="gate">|</span><span class="core">A</span><span class="core">B</span><span class="gate">|</span><span class="outer">A</span><span class="outer">B</span><span class="extra">B</span><span class="extra">B</span><span class="extra">A</span></div></td>
+        <td><code>BB</code></td><td>左 · B</td>
+        <td class="bad">失败</td></tr><tr><td>1</td><td><div class="strip"><span class="extra">B</span><span class="outer">A</span><span class="gate">|</span><span class="core">A</span><span class="core">B</span><span class="gate">|</span><span class="outer">A</span><span class="outer">B</span><span class="extra">B</span><span class="extra">A</span></div></td>
+        <td><code>AB</code></td><td>右 · A</td>
+        <td class="ok">成功</td></tr><tr><td>2</td><td><div class="strip"><span class="extra">B</span><span class="extra">B</span><span class="outer">A</span><span class="gate">|</span><span class="core">A</span><span class="core">B</span><span class="gate">|</span><span class="outer">A</span><span class="outer">B</span><span class="extra">A</span></div></td>
+        <td><code>AB</code></td><td>右 · A</td>
+        <td class="ok">成功</td></tr><tr><td>3</td><td><div class="strip"><span class="extra">B</span><span class="extra">B</span><span class="extra">A</span><span class="outer">A</span><span class="gate">|</span><span class="core">A</span><span class="core">B</span><span class="gate">|</span><span class="outer">A</span><span class="outer">B</span></div></td>
+        <td><code>AB</code></td><td>右 · A</td>
+        <td class="ok">成功</td></tr></tbody></table></div>
+    <p class="note">条带示意传感器的离散记录，未展示原始影像。竖线是白光，深绿色是区间内的两次扫描。橙色下划线表示三次额外闪光，依次从末尾移到开头，灰色为其余区间外扫描。记忆只展示被问那一轮，首字母记红灯杯，次字母记区间内第一只杯。正确记录应为 <code>AA</code>。</p>
+    </article><article><h2>在全部 256 个场景里，有多少问题会换杯？</h2><div class="stat"><span>颜色题</span><div class="track"><div class="fill B" style="width:22.265625%"></div></div><b>22.27%</b><small>342 / 1536</small></div><div class="stat"><span>顺序题</span><div class="track"><div class="fill T" style="width:39.192708%"></div></div><b>39.19%</b><small>602 / 1536</small></div><p class="note">四种排列中的选杯只要有一次不同，这道题就计一次。顺序题比颜色题高 <b>16.93 个百分点</b>，按场景配对重抽的 95% 区间为 9.44 至 24.09 个百分点。换杯率只反映选择的稳定性，抓取成败另计。</p>
+    </article></section><footer>每个场景包含两只目标杯、两类指代和每类三种措辞。各问法共用同一初态的左右抓取分支。模型未直接回答 A 或 B 时，按候选得分选取。示例所用字段在四种排列中均直接作答且得分无并列。<br>数据取自 experiments/robustness.json 和 experiments/position_results.json。</footer></body></html>

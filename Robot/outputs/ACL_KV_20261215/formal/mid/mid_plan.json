@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "scope": "New offline selection benchmark mid-trajectory, not additional task success evaluations. The original uncompressed custom B=10 trajectories at the same 2000 official starts are used solely to locate later states. Correlated with prior starts. No tuning on these mid-trajectory observations. Distinct from the previously scored zero-probe family. The probe interface requires offline simulator state restoration and is not an online policy for a physical robot.",
+  "states": "Use the observation after 40 steps of the fixed full B10 controller, or the last pre-action observation when a trajectory is shorter. Preserve all 2000. Match every recorded pre-branch EEF sample and initial hashes. Compute B1 fixed 48 prefixes and their 96 gripper events from this image. Use the same 5-step one action and four neutral response with final position repeated after any early success. Record clock regressions and report sensitivity separately. No exclusions in the main result.",
+  "pool": [
+    "LocalJ3",
+    "LocalF3",
+    "WJ3",
+    "WF3",
+    "WT3",
+    "KIVI3",
+    "KVQuant3",
+    "KVTuner3",
+    "Uniform3"
+  ],
+  "extended": [
+    "RateQuant3",
+    "Correct3"
+  ],
+  "primary": "Conditional energy selection regret (mm). All methods in the main active comparison share the same candidate pool, probability support, Fit2 prior and exactly eight distinct command trajectories per observation, or all if fewer than eight. Choose 8 by gradient norm of the lowest prior score (TopScoreGradient). Reconstruct the other command trajectories using inverse-distance interpolation of measured residuals in Fit2 space. This uses no held-out motion except the 8 explicitly acquired. Compare to every other predeclared acquisition with the same downstream interpolation on the nine-member pool. Resolve ties by frozen pool order. Native, candidate mean, absolute and normalized changes, absolute change of the leading candidate, gradients and differences of the two leading scores, mean gradients, standardized candidate gradient contrasts, farthest-first and random are included. One predeclared supplementary endpoint, all differences must have lower confidence bound > 0 at 95% for superiority. Also check a 30% margin via 0.7*baseline minus candidate. 10000 paired task bootstrap replicates stratified by suite, seed 20261218. Record ties, hits and absolute physical error. Extended candidate pool, alternative inference rules, 4-probe and all zero-probe comparisons are descriptive.",
+  "calibration": "Fit2 is frozen as originally fitted. Development studied 400 previous second-grid observations at two rates and 160 third-grid observations at 3 bits. These were originally used as development diagnostics. With eight queries, both absolute change at the predicted leader and the score gradient achieved 960/960; four queries left errors. Select gradient as the hypothesized mechanism and retain absolute change as co-leading competitor. Additional supervision from eight counterfactual probes is never merged with original zero-probe comparisons.",
+  "integrity": "Fit2 and estimated trajectories enter a deterministic acquisition function. Each estimator gets only the selected observed rows and indexes, never the full trajectory matrix. All selections are stored before joining complete simulator truth. No partial metrics."
+}

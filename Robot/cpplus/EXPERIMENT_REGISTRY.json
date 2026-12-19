@@ -1,0 +1,175 @@
+{
+  "version": "DEV31-CP-KVM-plus-20261212",
+  "status": "CPU_COMPLETE_GPU_BLOCKED",
+  "unit": "world",
+  "n": 40,
+  "tasks": 10,
+  "scopes": [
+    "all",
+    "no02 retrained"
+  ],
+  "distances_audited": 204,
+  "prior": {
+    "E1_COMPLETE40_20261212.zip": {
+      "sha256": "fa15e8118d94c756c3f119836e63ec888c96943a50524a3bed0f9d4fd76c7369",
+      "n_valid": 1110,
+      "bytes": 1269406812
+    },
+    "E2_DEV31_Repro.zip": {
+      "sha256": "8afeb43434e30c56a39014c7a790e513e023a364c113711754ddb0788426f9b1",
+      "n_valid": 88,
+      "bytes": 16702158
+    },
+    "DEV31_Next_Repro.zip": {
+      "sha256": "f13fb9e86bdb2b01bb5a09840c924143a046d724074beaab0578d0edeb4500a2",
+      "n_valid": 86,
+      "bytes": 27129353
+    },
+    "DD_KV_v1/DD_KV_REPORT.md": {
+      "sha256": "fc75473cc1c8517f2ae6933bbfc42f6e198f062ac70a3921dfde3d9670e045ec",
+      "bytes": 10809
+    },
+    "DD_KV_v1/run_ddkv.py": {
+      "sha256": "da208e3ce76d66d0a2f1601164af0df4180ff7deb28d6bb9f6cce777c9daca17",
+      "bytes": 16825
+    },
+    "DD_KV_v2/DD_KV_V2_REPORT.md": {
+      "sha256": "3c7598bce0adfd3d617e5331ef26665ee808b08c47c97b90bd3da41cf7f4ca44",
+      "bytes": 5271
+    },
+    "DD_KV_v2/distance_predictiveness_fdr.csv": {
+      "sha256": "0a181ee25fe5102d9f248cb40763ce39e4b76aae25849d428a71fbb664175a49",
+      "bytes": 183893
+    },
+    "CD_KVM/RUN_STATUS.md": {
+      "sha256": "f397ba88fd1c8e2810c2c60418b9459d2e1354b664a8189424d48ad8742e52cb",
+      "bytes": 4501
+    },
+    "CD_KVM/fit_reader.py": {
+      "sha256": "cc9657f5fb885165dd96753d3e831141169223cb54bc058650b204f9691db923",
+      "bytes": 17992
+    },
+    "CP_KVM_ICML_2027/CP_KVM_FINAL_ICML_2027_PROGRAM.md": {
+      "sha256": "83782a1300da53523fe4ea03207c8ac1734cd1cf75002530c1775d02475f35e0",
+      "bytes": 47775
+    },
+    "DEV31_20261211/decision_core.py": {
+      "sha256": "0da11376ce8606352fd54bf31049bc9172e85697faae3f3503c11b623932ee06",
+      "bytes": 2220
+    },
+    "CD_KVM/conditional_distribution_v1/CD_KVM_CONDITIONAL_DISTRIBUTION_REPORT.md": {
+      "sha256": "de23f744195ca719bfb5e6924c2b94d01123fae298018dd6f8c9ac0f046577ea",
+      "bytes": 10307
+    },
+    "CD_KVM/capture_openvla.py": {
+      "sha256": "cd60907bc2bee6d0b92b5db7698da784612d537d35d24b5c29636d4888ea61ea",
+      "bytes": 7232
+    },
+    "CP_KVM_Theory_Replacement_V2.tex": {
+      "sha256": "b3b46d545adc99a1a0069d6eeec5860b29339af6e08b1395d52bca9f3a88c681",
+      "bytes": 19100
+    }
+  },
+  "handoff": "Archive located by title and size 11790908; DNS prevented byte verification. Runbook inside E1 archive verified separately.",
+  "seeds": [
+    1729,
+    2718,
+    3141
+  ],
+  "split": "outer leave one task out. A2 task-level nested cross-fitting includes reference selection and threshold estimation.",
+  "preexisting": "E1 + earlier E2 OOF scores + frozen ordinary M2. All labels remain DEV only.",
+  "costs": {
+    "crossfit": {
+      "seconds": 71.52971283299848,
+      "splits": 511,
+      "n_gru": 3066,
+      "n_linear": 511,
+      "gap_vs_old": 5.960464477539063e-08
+    },
+    "a1_cost": {
+      "seconds": 0.23732495796866715
+    },
+    "a2_cost": {
+      "seconds": 1.6647136659594253,
+      "increment_models": 2730,
+      "ref_selections": 777
+    },
+    "a3_cost": {
+      "fits": 2565,
+      "seconds": 49.21119983296376
+    }
+  },
+  "verification": {
+    "all_oof_rows": 28956,
+    "split_hash": "db8f18e0eba10477d532b021825bd1518e8da69344240fb39f45f305ba484400",
+    "nested_splits": 511,
+    "reference_training_decisions_checked": 84240,
+    "A3_decisions_numpy": 10260,
+    "A3_max_error": 1.7763568394002505e-15,
+    "full_jacobians": 114,
+    "full_jacobian_max_difference": 0.0,
+    "deploy_delta_max_error": 1.5126788710517758e-15,
+    "supplemental_CPU_ms_p50_p95": [
+      0.045292,
+      0.06700065
+    ],
+    "old_trajectory_calls": 134570,
+    "new_VLA_calls": 0
+  },
+  "independent_numeric": {
+    "fits": 2730,
+    "inc_max_error": 3.885780586188048e-14,
+    "changed_argmax": 0,
+    "current_eigenfeatures_abs_max_error": 8.44810332800705e-15
+  },
+  "costs_note": "single recorded CPU pass for each training script, not including checks, independent reruns, plotting, and historical E1 runs",
+  "arms": {
+    "A1": "completed, projection predictions crossed at fixed gate",
+    "A2": "completed, no test-specific threshold",
+    "A3": "completed on ordinary GRU only",
+    "A4": "completed, new incremental vs saved S/W/D/J",
+    "B": "blocked, tests of interfaces only",
+    "C": "requires native tensors",
+    "D": "ordinary analog, single protocol",
+    "E": "existing matching audited, no constructed trial",
+    "F": "not eligible",
+    "G": "old dispatch only; no new world",
+    "H": "not reached"
+  },
+  "frozen": {
+    "status": "FROZEN_NEW_DEV_CANDIDATE_ONLY",
+    "sha256": "7566cb576cb3845cf2915fd50a5e640e7599dbcf87c7bf3ea0cf31b743e3b49b",
+    "train": "40 DEV. OOF reference for training, original full refit for inference.",
+    "reference_sha": "8701ebab6d381f53297c6354e5395431177b7c4f1c231bb4a661f86363f7aaf4",
+    "add_rule": "never",
+    "validation": "None. Does not change the previous G1 list.",
+    "calibration": [
+      {
+        "threshold": "0.0",
+        "add_U": -10
+      },
+      {
+        "threshold": "0.05",
+        "add_U": -10
+      },
+      {
+        "threshold": "0.1",
+        "add_U": -10
+      },
+      {
+        "threshold": "0.2",
+        "add_U": -8
+      },
+      {
+        "threshold": "0.4",
+        "add_U": -6
+      },
+      {
+        "threshold": "inf",
+        "add_U": 0
+      }
+    ]
+  },
+  "old_acceptance_modified": false,
+  "sealed_worlds_opened": 0
+}

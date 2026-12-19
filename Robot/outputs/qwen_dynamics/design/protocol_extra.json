@@ -1,0 +1,8 @@
+{
+  "timing": "Exploratory follow-up after the first test. No original results or thresholds changed.",
+  "new": "Original development panel, new third panel with 32 new facts. Same seeds, answer set, probes and optimizer. Full dose T=16 only. No test fitting.",
+  "ordinary": "Repeat original single-source on the new panel.",
+  "balanced": "For every k use an additional unrelated post-office context indexed by source town. Neutral trains k with pN and anchor with pC, condition trains k with pC and anchor with pN. Equal weights. Total answer-leaf laws and prompts exactly matched. The anchor condition also changes.",
+  "evaluation": "All 992 directed off-diagonal pairs per seed. Fit semantic, gradient, overlap and FB scale using the corresponding development protocol only. Raw + unrelated-context-adjusted endpoint, derivative around neutral. Full FB sum across both trees, finite difference along swapped leaf laws. No tuning.",
+  "mechanism": "In addition to true labels, contrast all 16 candidate readouts in each target context on both panels holding source fixed. Compare mean absolute effect by color/icon overlap and by same town/place. Report signs, general bias, self and matched context. Counterfactual scores are descriptive diagnostics, not extra true facts."
+}

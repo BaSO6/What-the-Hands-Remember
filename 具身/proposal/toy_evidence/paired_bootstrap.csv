@@ -1,0 +1,13 @@
+split,a,b,metric,mean_difference,ci_low,ci_high,resampling_unit,uncertainty_scope
+order_pairs,filter,bag_bound,accuracy,0.42770833333333336,0.420515625,0.435,matched pair,conditional on fitted models and specified simulator
+order_pairs,filter,gru,accuracy,0.19479166666666667,0.185,0.20645833333333333,matched pair,conditional on fitted models and specified simulator
+order_pairs,filter,bag_bound,cost,-0.18646250000000006,-0.19386598958333337,-0.17968385416666666,matched pair,conditional on fitted models and specified simulator
+order_pairs,filter,development_best_constant,cost,-0.24662083333333337,-0.2545668750000001,-0.23750546875000006,matched pair,conditional on fitted models and specified simulator
+binding_pairs,filter,bag_pooled,accuracy,0.4245833333333333,0.417390625,0.4316770833333333,matched pair,conditional on fitted models and specified simulator
+binding_pairs,filter,bag_pooled,cost,-0.14538541666666668,-0.15271348958333336,-0.1388127604166667,matched pair,conditional on fitted models and specified simulator
+random_occluded,filter,bag_bound,cost,-0.10012833333333333,-0.10808837500000001,-0.09196370833333334,episode,conditional on fitted models and specified simulator
+random_occluded,filter,gru,cost,-0.005123333333333333,-0.008530333333333332,-0.0020831666666666668,episode,conditional on fitted models and specified simulator
+random_occluded,filter,development_best_constant,cost,-0.18102833333333343,-0.1921335416666667,-0.17109341666666672,episode,conditional on fitted models and specified simulator
+random_occluded,filter,always_reset,cost,-0.25546500000000005,-0.26167233333333334,-0.24783150000000004,episode,conditional on fitted models and specified simulator
+shared_prefix,filter,filter_hard_argmax,cost,-0.10706111111111109,-0.11342972222222222,-0.09990361111111112,matched pair,conditional on fitted models and specified simulator
+shared_prefix,filter,always_reset,cost,0.19066666666666662,0.18608597222222217,0.19575180555555552,matched pair,conditional on fitted models and specified simulator

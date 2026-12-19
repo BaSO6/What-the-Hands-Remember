@@ -1,0 +1,7 @@
+stage,reference,method,n,tasks,base,success,win,loss,draw,raw_effect,task_effect,lo,hi,descriptive_exact_p
+3bit pilot,WT3,WF3,20,4,14,16,3,1,16,0.1,0.09999999999999998,,,0.625
+3bit pilot,WJ3,WF3,20,4,10,16,7,1,12,0.3,0.29999999999999993,,,0.0703125
+3bit pilot,WT3,WJ3,20,4,14,10,1,5,14,-0.2,-0.19999999999999996,,,0.21875
+3bit pilot,full,WF3,20,4,15,16,3,2,15,0.05,0.04999999999999993,,,1.0
+3bit pilot,full,WT3,20,4,15,14,3,4,13,-0.05,-0.050000000000000044,,,1.0
+3bit pilot,full,WJ3,20,4,15,10,1,6,13,-0.25,-0.25,,,0.125

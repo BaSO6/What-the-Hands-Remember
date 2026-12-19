@@ -1,0 +1,38 @@
+[
+ {
+  "total": 1212416,
+  "used": 1212404,
+  "side": 102912,
+  "packet": "94cbd819faff7cd34c5cf6e7f7a6186abb1d2fe719af0d2d92ad06926820c236",
+  "world": "14_t04",
+  "method": "transfer",
+  "n": 292,
+  "src": "8bf773470f1670608ac177171e5e08e10412ea0dc36c92edee0c6a1158ec8bd8",
+  "restored": "3083fdb1737771986e0548285e1cf82a212bb8389c9e0e7f32b6cb2bd197c708",
+  "logits": "b87531a728f6af8330797390ff3d3412e9be9f987b313b06e9d3dfb26bac64f1"
+ },
+ {
+  "total": 1212416,
+  "used": 1212380,
+  "side": 102912,
+  "packet": "ee47ec8f2f2c3003fa7efd91f8f10c454725e45107a9dfe9fb7987d6b3a21112",
+  "world": "14_t04",
+  "method": "equal",
+  "n": 292,
+  "src": "8bf773470f1670608ac177171e5e08e10412ea0dc36c92edee0c6a1158ec8bd8",
+  "restored": "99130c41f0a0635e9c345a4d3a9d26761fc888eb5ed1f8a359b6ababa3eb92a8",
+  "logits": "21d263919ceb2ed46c92354feafe6bb5a2e47a7e0e07fe4345199d36d1ca0992"
+ },
+ {
+  "total": 1212416,
+  "used": 1212406,
+  "side": 102912,
+  "packet": "06e9a4352429e633fe9be2babd197f8be4a905c232516e97a79d592341e79a18",
+  "world": "14_t04",
+  "method": "root",
+  "n": 292,
+  "src": "8bf773470f1670608ac177171e5e08e10412ea0dc36c92edee0c6a1158ec8bd8",
+  "restored": "f0cb29da4ac60738a87a60701531332feee640759ea15a3250d32715f7107daa",
+  "logits": "3949ce78f50992ffe04bbf87502571d08fa9f36b7687c4176aea6c1209085c99"
+ }
+]

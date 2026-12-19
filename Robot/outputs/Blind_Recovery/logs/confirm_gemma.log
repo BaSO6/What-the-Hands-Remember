@@ -1,0 +1,157 @@
+start gemma/model Sat Dec 19 01:18:05 2026 2.14.0+cu130 5.27.1 NVIDIA A100-SXM4-80GB
+loaded {'model': 'gemma', 'torch': '2.14.0+cu130', 'transformers': '5.27.1', 'dtype': 'bf16', 'hw': 'NVIDIA A100-SXM4-80GB', 'init': 11.85705828666687, 'memGB': 23.919488512, 'map': '{}', 'eos': [0, 1, 106, 50], 'options': [236798, 236794, 639, 630], 'reader': 'unconstrained greedy first token; whitespace trimmed L/R, all other tokens invalid', 'writer': 'greedy free generation through EOS, no truncation to budget'}
+read 48 48 1.73 tokens 158 sample 'N'
+progress results/confirm/gemma/check.jsonl 48 864
+read 48 48 1.06 tokens 158 sample 'N'
+progress results/confirm/gemma/check.jsonl 96 864
+read 48 48 1.07 tokens 160 sample 'N'
+progress results/confirm/gemma/check.jsonl 144 864
+read 48 48 1.08 tokens 164 sample 'N'
+progress results/confirm/gemma/check.jsonl 192 864
+read 48 48 1.08 tokens 167 sample 'N'
+progress results/confirm/gemma/check.jsonl 240 864
+read 48 48 1.09 tokens 165 sample 'N'
+progress results/confirm/gemma/check.jsonl 288 864
+read 48 48 1.09 tokens 165 sample 'N'
+progress results/confirm/gemma/check.jsonl 336 864
+read 48 48 1.13 tokens 167 sample 'N'
+progress results/confirm/gemma/check.jsonl 384 864
+read 48 48 1.14 tokens 173 sample 'Y'
+progress results/confirm/gemma/check.jsonl 432 864
+read 48 48 1.14 tokens 173 sample 'N'
+progress results/confirm/gemma/check.jsonl 480 864
+read 48 48 1.14 tokens 170 sample 'Y'
+progress results/confirm/gemma/check.jsonl 528 864
+read 48 48 1.14 tokens 170 sample 'Y'
+progress results/confirm/gemma/check.jsonl 576 864
+read 48 48 1.14 tokens 173 sample 'N'
+progress results/confirm/gemma/check.jsonl 624 864
+read 48 48 1.14 tokens 172 sample 'Y'
+progress results/confirm/gemma/check.jsonl 672 864
+read 48 48 1.14 tokens 175 sample 'N'
+progress results/confirm/gemma/check.jsonl 720 864
+read 48 48 1.16 tokens 175 sample 'N'
+progress results/confirm/gemma/check.jsonl 768 864
+read 48 48 1.19 tokens 183 sample 'Y'
+progress results/confirm/gemma/check.jsonl 816 864
+read 48 48 1.2 tokens 183 sample 'N'
+progress results/confirm/gemma/check.jsonl 864 864
+recorded results/confirm/gemma/check.jsonl 7c71e77f5836295b0cd57f8bbe7868c75ab79d88a04c4adf65c67ebed26d4426
+read 48 48 0.92 tokens 140 sample 'Y'
+progress results/confirm/gemma/cal.jsonl 48 576
+read 48 48 0.92 tokens 140 sample 'N'
+progress results/confirm/gemma/cal.jsonl 96 576
+read 48 48 0.92 tokens 140 sample 'Y'
+progress results/confirm/gemma/cal.jsonl 144 576
+read 48 48 0.92 tokens 140 sample 'N'
+progress results/confirm/gemma/cal.jsonl 192 576
+read 48 48 0.92 tokens 140 sample 'Y'
+progress results/confirm/gemma/cal.jsonl 240 576
+read 48 48 0.93 tokens 140 sample 'N'
+progress results/confirm/gemma/cal.jsonl 288 576
+read 48 48 0.93 tokens 142 sample 'N'
+progress results/confirm/gemma/cal.jsonl 336 576
+read 48 48 0.93 tokens 142 sample 'N'
+progress results/confirm/gemma/cal.jsonl 384 576
+read 48 48 0.93 tokens 142 sample 'N'
+progress results/confirm/gemma/cal.jsonl 432 576
+read 48 48 0.93 tokens 142 sample 'N'
+progress results/confirm/gemma/cal.jsonl 480 576
+read 48 48 0.93 tokens 142 sample 'N'
+progress results/confirm/gemma/cal.jsonl 528 576
+read 48 48 0.94 tokens 144 sample 'N'
+progress results/confirm/gemma/cal.jsonl 576 576
+recorded results/confirm/gemma/cal.jsonl d312e7f7fc37098b62882643e4572081643556fa7a12255e94fbf09f2aab4733
+read 48 48 1.07 tokens 159 sample '4'
+progress results/confirm/gemma/parse.jsonl 48 864
+read 48 48 1.07 tokens 159 sample '5'
+progress results/confirm/gemma/parse.jsonl 96 864
+read 48 48 1.07 tokens 165 sample '3'
+progress results/confirm/gemma/parse.jsonl 144 864
+read 48 48 1.09 tokens 161 sample '4'
+progress results/confirm/gemma/parse.jsonl 192 864
+read 48 48 1.09 tokens 167 sample '2'
+progress results/confirm/gemma/parse.jsonl 240 864
+read 48 48 1.1 tokens 166 sample '4'
+progress results/confirm/gemma/parse.jsonl 288 864
+read 48 48 1.1 tokens 170 sample '4'
+progress results/confirm/gemma/parse.jsonl 336 864
+read 48 48 1.14 tokens 168 sample '3'
+progress results/confirm/gemma/parse.jsonl 384 864
+read 48 48 1.14 tokens 172 sample '4'
+progress results/confirm/gemma/parse.jsonl 432 864
+read 48 48 1.13 tokens 172 sample '4'
+progress results/confirm/gemma/parse.jsonl 480 864
+read 48 48 1.15 tokens 174 sample '2'
+progress results/confirm/gemma/parse.jsonl 528 864
+read 48 48 1.15 tokens 174 sample '4'
+progress results/confirm/gemma/parse.jsonl 576 864
+read 48 48 1.14 tokens 173 sample '2'
+progress results/confirm/gemma/parse.jsonl 624 864
+read 48 48 1.15 tokens 176 sample '5'
+progress results/confirm/gemma/parse.jsonl 672 864
+read 48 48 1.15 tokens 176 sample '3'
+progress results/confirm/gemma/parse.jsonl 720 864
+read 48 48 1.18 tokens 178 sample '4'
+progress results/confirm/gemma/parse.jsonl 768 864
+read 48 48 1.2 tokens 184 sample '3'
+progress results/confirm/gemma/parse.jsonl 816 864
+read 48 48 1.21 tokens 186 sample '2'
+progress results/confirm/gemma/parse.jsonl 864 864
+recorded results/confirm/gemma/parse.jsonl c97539b73b30d8bbb4e702a827050ea19ca064d54c5a6451b5f3f43a52709801
+progress results/confirm/gemma/ll.jsonl 16 864
+progress results/confirm/gemma/ll.jsonl 32 864
+progress results/confirm/gemma/ll.jsonl 48 864
+progress results/confirm/gemma/ll.jsonl 64 864
+progress results/confirm/gemma/ll.jsonl 80 864
+progress results/confirm/gemma/ll.jsonl 96 864
+progress results/confirm/gemma/ll.jsonl 112 864
+progress results/confirm/gemma/ll.jsonl 128 864
+progress results/confirm/gemma/ll.jsonl 144 864
+progress results/confirm/gemma/ll.jsonl 160 864
+progress results/confirm/gemma/ll.jsonl 176 864
+progress results/confirm/gemma/ll.jsonl 192 864
+progress results/confirm/gemma/ll.jsonl 208 864
+progress results/confirm/gemma/ll.jsonl 224 864
+progress results/confirm/gemma/ll.jsonl 240 864
+progress results/confirm/gemma/ll.jsonl 256 864
+progress results/confirm/gemma/ll.jsonl 272 864
+progress results/confirm/gemma/ll.jsonl 288 864
+progress results/confirm/gemma/ll.jsonl 304 864
+progress results/confirm/gemma/ll.jsonl 320 864
+progress results/confirm/gemma/ll.jsonl 336 864
+progress results/confirm/gemma/ll.jsonl 352 864
+progress results/confirm/gemma/ll.jsonl 368 864
+progress results/confirm/gemma/ll.jsonl 384 864
+progress results/confirm/gemma/ll.jsonl 400 864
+progress results/confirm/gemma/ll.jsonl 416 864
+progress results/confirm/gemma/ll.jsonl 432 864
+progress results/confirm/gemma/ll.jsonl 448 864
+progress results/confirm/gemma/ll.jsonl 464 864
+progress results/confirm/gemma/ll.jsonl 480 864
+progress results/confirm/gemma/ll.jsonl 496 864
+progress results/confirm/gemma/ll.jsonl 512 864
+progress results/confirm/gemma/ll.jsonl 528 864
+progress results/confirm/gemma/ll.jsonl 544 864
+progress results/confirm/gemma/ll.jsonl 560 864
+progress results/confirm/gemma/ll.jsonl 576 864
+progress results/confirm/gemma/ll.jsonl 592 864
+progress results/confirm/gemma/ll.jsonl 608 864
+progress results/confirm/gemma/ll.jsonl 624 864
+progress results/confirm/gemma/ll.jsonl 640 864
+progress results/confirm/gemma/ll.jsonl 656 864
+progress results/confirm/gemma/ll.jsonl 672 864
+progress results/confirm/gemma/ll.jsonl 688 864
+progress results/confirm/gemma/ll.jsonl 704 864
+progress results/confirm/gemma/ll.jsonl 720 864
+progress results/confirm/gemma/ll.jsonl 736 864
+progress results/confirm/gemma/ll.jsonl 752 864
+progress results/confirm/gemma/ll.jsonl 768 864
+progress results/confirm/gemma/ll.jsonl 784 864
+progress results/confirm/gemma/ll.jsonl 800 864
+progress results/confirm/gemma/ll.jsonl 816 864
+progress results/confirm/gemma/ll.jsonl 832 864
+progress results/confirm/gemma/ll.jsonl 848 864
+progress results/confirm/gemma/ll.jsonl 864 864
+recorded results/confirm/gemma/ll.jsonl 9599f9fb161ed960159e0db252ea92f16eb171f3953a08052976fe7b770ef782
+FINAL gemma

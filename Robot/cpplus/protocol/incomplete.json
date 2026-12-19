@@ -1,0 +1,6 @@
+{
+  "status": "UNVERIFIED",
+  "last": {},
+  "completed": 0,
+  "error": "Traceback (most recent call last):\n  File \"/Users/liubeibeizzicloud.com/Documents/ChatGPT/Robot/cpplus/gpu/native.py\", line 87, in run\n    e=environment(raw,out);p=e.Policy();spec=source_check(raw)\n  File \"/Users/liubeibeizzicloud.com/Documents/ChatGPT/Robot/cpplus/gpu/vla_replay.py\", line 29, in environment\n    if not status['ready']:raise RuntimeError('Original environment not matched. See preflight.json.')\nRuntimeError: Original environment not matched. See preflight.json.\n"
+}

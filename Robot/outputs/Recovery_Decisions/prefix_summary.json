@@ -1,0 +1,80 @@
+{
+  "archive": "outputs/ACL_KV_20261215/formal/closed_raw.zip",
+  "sha256": "f0a97b73a0c50ca4d6f82feb371af0f1ea791ece9e34734c39281e66eac8b357",
+  "paired_starts": 2000,
+  "episodes": 8000,
+  "successes": {
+    "full": 1490,
+    "KVQuant3": 1459,
+    "WF3": 1500,
+    "Correct3": 1483
+  },
+  "BF16_failures": 510,
+  "BF16_failed_other_arm_from_start_succeeded": 377,
+  "all_four_failed": 133,
+  "first_five_command_matches_BF16": {
+    "KVQuant3": 110,
+    "WF3": 1054,
+    "Correct3": 1286
+  },
+  "first_five_pairs": {
+    "both_match_BF16": {
+      "starts": 926,
+      "different_outcomes": 197,
+      "WF3_only": 89,
+      "Correct3_only": 108,
+      "both_succeeded": 608,
+      "both_failed": 121
+    },
+    "WF3_equals_Correct3": {
+      "starts": 1159,
+      "different_outcomes": 252,
+      "WF3_only": 115,
+      "Correct3_only": 137,
+      "both_succeeded": 757,
+      "both_failed": 150
+    }
+  },
+  "checkpoints": {
+    "40": {
+      "eligible_BF16": 1999,
+      "BF16_with_no_next_step": 0,
+      "matched_starts": 93,
+      "matched_by_arm": {
+        "KVQuant3": 5,
+        "WF3": 56,
+        "Correct3": 85
+      },
+      "different_outcomes": 21,
+      "BF16_failed_other_succeeded": 8,
+      "BF16_succeeded_other_failed": 13,
+      "matched_tasks": 33
+    },
+    "80": {
+      "eligible_BF16": 1901,
+      "BF16_with_no_next_step": 98,
+      "matched_starts": 22,
+      "matched_by_arm": {
+        "KVQuant3": 2,
+        "WF3": 14,
+        "Correct3": 21
+      },
+      "different_outcomes": 4,
+      "BF16_failed_other_succeeded": 2,
+      "BF16_succeeded_other_failed": 2,
+      "matched_tasks": 15
+    }
+  },
+  "candidate_checkpoint_rows": 25,
+  "candidate_unique_starts": 21,
+  "definitions": [
+    "full 为 BF16。每个 uid 是套件、任务和两位初态编号的组合。成功取最后一步 done。",
+    "history 每步依次为 token 编号、七维指令、奖励、done、末端 xyz。",
+    "前五步用全部 2,000 个起点，只比较七维指令逐项相等。结局比较均为 WF3 对 Correct3。",
+    "40/80 步均排除 10_5_18 的已知时钟回退（依据 formal/RESULTS_ZH.md）。只纳入两条轨迹在该步后均有下一步的配对。",
+    "中途匹配要求与 BF16 前 n 步的指令、奖励、done 和末端 xyz 逐项完全相等，不比较 token 编号。",
+    "每个时点每个起点最多计一次，分方法计数允许重叠。方向由 BF16 与至少一条匹配轨迹的最终成败确定。",
+    "CSV 仅列事后筛选的结局分歧样本，用于开发。两个时点可能来自同一起点，不能当作独立样本。",
+    "相同记录前缀不能验证全部模拟器与控制器状态相同。控制器从起点即已指定，未执行中途恢复动作。这些数据无法估计恢复成功率、纠错因果效应或恢复策略上限。"
+  ]
+}

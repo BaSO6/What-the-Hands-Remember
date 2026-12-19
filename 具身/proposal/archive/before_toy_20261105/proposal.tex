@@ -1,0 +1,78 @@
+\documentclass{article}
+\usepackage{iclr2027_conference,times}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb}
+\usepackage{hyperref}
+\usepackage{url}
+\hypersetup{colorlinks=true,linkcolor=black,citecolor=black,urlcolor=black,
+  pdftitle={Representations of Failure Events for Self-Improving Embodied Agents},
+  pdfauthor={Beibei Liu and Yuhan Wang}}
+\title{Representations of Failure Events for Self-Improving Embodied Agents}
+\author{Beibei Liu \quad Yuhan Wang\\
+DATA 8014 \quad Fall 2026 \quad BZA}
+\iclrfinalcopy
+\begin{document}
+\maketitle
+\lhead{DATA 8014 Written Project Proposal}
+\rhead{Due November 6, 2026}
+
+\begin{abstract}
+An embodied agent may encounter small, persistent deviations before a task visibly fails. Remembering these deviations is useful only if the representation preserves the relationships needed to anticipate and correct future failures. We propose to study compact failure-event graphs that retain temporal order, object bindings, and alternative failure pathways. PCA and sparse coding will generate event signals; coding-rate reduction will characterize and optionally regularize their representations. In controlled manipulation simulations, we will compare memory formats under equal storage budgets and test whether their geometric properties predict early-warning and recovery performance. Self-improvement will mean better decisions on subsequent episodes through updated failure memory, with the underlying controller held fixed.
+\end{abstract}
+
+\section{Research question and motivation}
+\textbf{Under a fixed memory budget, which events and relationships must an embodied agent retain from failed executions to improve early warning and recovery on unfamiliar task combinations?} This question instantiates the compressed-experience problem in project direction 4.6. A failed grasp, for example, may begin with weak contact and increasing gripper--object motion mismatch. The same early evidence may precede either a missed grasp or a later slip. A useful representation should accumulate weak evidence, preserve the affected object's identity, and maintain alternative explanations until observations distinguish them.
+
+Our hypotheses are that (H1) persistent deviations provide earlier warnings than single-step anomaly scores at matched false-alarm rates; (H2) temporal order and entity binding improve transfer beyond an unordered collection of the same events; and (H3) geometric compactness and class separation alone do not fully predict a memory's decision value.
+
+\section{Relevant prior work}
+\textbf{Failure diagnosis and monitoring.} ProTracer combines proprioception and vision-language models to diagnose failures and localize their onset \citep{dong2026protracer}. Code-as-Monitor formulates reactive and proactive monitoring as spatio-temporal constraint checks \citep{zhou2025cam}. Robot-WATCHDOG represents object interactions using spatio-temporal graphs, with geometric-consistency and learned-dynamics failure scores \citep{rolland2026watchdog}. Building on these approaches, our study asks which temporal and relational information must survive compression into reusable experience.
+
+\textbf{Decision value and representation geometry.} RESCUE restores execution checkpoints to compare interventions, evaluating alarms through available recovery actions \citep{ahmedt2026rescue}. We adopt this principle at a smaller scale. Maximal coding-rate reduction (MCR$^2$) balances global diversity against within-class compactness \citep{yu2020mcr}; sparse rate reduction connects compression and sparsification to interpretable representations \citep{yu2023srr}. We will test whether these geometric diagnostics predict behavioral utility when object bindings or event dependencies are disrupted. A CUSUM-style detector \citep{page1954cusum} supplies a temporal baseline to isolate the added value of relational structure.
+
+\newpage
+\section{Planned approach}
+\textbf{Signals and event formation.} We will begin with state-based pick-and-place variants in robosuite \citep{zhu2020robosuite}. At time $t$, $x_t$ contains normalized relative object and gripper poses and velocities, gripper aperture, contact indicators, the previous action, and the controller's current phase $q_t$. All inputs are available by $t$. Phase-specific PCA models fitted only to successful training trajectories yield
+\begin{equation}
+ r_t=(I-U_{q_t}U_{q_t}^{\top})(x_t-\mu_{q_t}),
+ \qquad S_t=\max\{0,S_{t-1}+d_t-\kappa_{q_t}\}.
+\end{equation}
+Here $d_t$ combines covariance-standardized residual magnitude with an in-subspace deviation score, so low residual energy is not treated as proof of normality. We also retain explicit contact and relative-motion signals. Thresholds and phase resets for $S_t$ are calibrated on held-out nominal episodes. Sparse codes
+$c_t=\arg\min_c \tfrac12\|r_t-Dc\|_2^2+\lambda\|c\|_1$
+are computed with ISTA using a dictionary learned on training residuals. They provide reusable numerical factors; their atoms are not assumed to be named physical causes.
+
+\textbf{Event graphs and branching pathways.} A node records an event type, entity IDs, phase, start time, duration, deviation trend, accumulated evidence, and sparse coefficients. A persistent event updates its existing node; a new type or binding creates another. Temporal edges connect successive events, binding edges connect events involving the same entity, and action-conditioned transition edges encode frequencies learned from training episodes. These are statistical relations, not causal claims. A small initial event vocabulary covers weak contact, motion mismatch, loss of support, and placement error. Known task rules initialize candidate pathway topology; observed event sequences determine smoothed transition probabilities. This makes the initial structure inspectable without promising unrestricted graph discovery.
+
+A finite-state filter tracks normal execution and stages of missed-grasp, slip, and placement pathways. Each event embedding is concatenated with mean embeddings of its temporal and same-entity predecessors. Gaussian emission prototypes fitted to these features provide state likelihoods; shared prefixes remain compatible with multiple outcomes. With event evidence $e_t$, transition matrix $T(a_{t-1})$, and likelihood vector $\ell(e_t)$, the update is
+\begin{equation}
+ b_t=\operatorname{Normalize}\!\left[
+ \operatorname{diag}(\ell(e_t))T(a_{t-1})^{\top}b_{t-1}\right].
+\end{equation}
+We start with one dominant fault per episode, making these latent states mutually exclusive; simultaneous faults are outside the core scope. A small readout predicts failure within a fixed horizon $H$ from the current graph summary and $b_t$, under continuation of the frozen controller. Training targets use later outcomes, but inference uses only past and present observations. Pathway belief and eventual failure probability are evaluated separately.
+
+\textbf{Course-based representation learning.} PCA and sparse coding directly determine event signals. A shared two-layer MLP maps node signals to unit-normalized embeddings before relational aggregation. For $Z=[z_1,\ldots,z_n]\in\mathbb{R}^{p\times n}$, we measure
+\begin{equation}
+ R(Z,\epsilon)=\tfrac12\log\det\!\left(I+\tfrac{p}{n\epsilon^2}ZZ^{\top}\right),
+ \qquad \Delta R=R(Z,\epsilon)-\sum_j\tfrac{n_j}{n}R(Z_j,\epsilon).
+\end{equation}
+The groups $Z_j$ use observable event types and phases, not final failure labels that would force shared early events apart. We will compare prediction-only training with an MCR$^2$ regularizer $-\beta\Delta R$, reporting failure-prediction loss, effective rank, and coefficient sparsity. Dimension, normalization, grouping, and $\epsilon$ are held fixed for diagnostic comparisons. Coding rate is a geometric surrogate; actual serialized bytes determine the memory budget.
+
+\textbf{Memory-driven self-improvement.} Across training episodes, the agent updates event prototypes, transition counts, and recovery-outcome estimates under a fixed memory cap. At an alarm, it chooses among continuing, placing down and regrasping, or realigning the placement, using estimated success benefit minus intervention cost. Training checkpoint branches provide action-outcome supervision. Updating memory across episodes is distinct from updating $b_t$ within an episode. The base controller and recovery primitives remain fixed, so improvements can be attributed to retained experience rather than policy fine-tuning.
+
+\newpage
+\section{Experimental design and feasibility}
+\textbf{Data and generalization.} We target approximately 1,000 successful and failed episodes, varying grasp alignment, friction, and placement offsets, plus benign deviations that recover without intervention. We will include gradual perturbations and failure types with shared early prefixes. Entire episodes and their checkpoint branches stay in one split. Training, validation, and test sets will separate random seeds and hold out object--goal--perturbation combinations while retaining each individual factor in training. Simulator object states and contact are privileged inputs shared by all methods; resulting conclusions concern representation quality in this controlled setting. Visual state estimation is an optional extension.
+
+\textbf{Comparisons and controls.} We will compare a current-state anomaly detector, CUSUM without a graph, a windowed GRU, an unordered event memory, an object-centric temporal graph, and the proposed event-path memory. All receive the same sensor fields and training episodes. Total experience-memory caps of 32, 128, and 512 KiB include retained records, timestamps, IDs, edges, prototypes, transition counts, and recovery statistics. Model parameters and transient working memory are reported separately; encoder and predictor sizes are matched in memory-format comparisons. At each cap, the same predetermined episode subset is encoded, varying feature precision and retained event/edge counts to fit. A separate comparison allows additional episodes to fill unused capacity. Removing temporal edges, permuting entity bindings, omitting accumulation, and setting $\beta=0$ isolate individual components. Binding permutations preserve pre-aggregation embeddings and their MCR$^2$ statistics while changing relational inputs. We distinguish retrained ablations from test-time corruptions.
+
+\textbf{Metrics and intervention tests.} Primary outcomes are warning lead time and recall at a validation-calibrated 5\% episode-level false-alarm rate, and held-out task success after intervention. We will also report AUPRC, Brier score, unnecessary interventions, latency, and memory use. Failure times are defined by predeclared simulator predicates; missed warnings are reported alongside lead time. Following RESCUE's principle, we will restore simulator, controller, and random-generator states at selected checkpoints and compare continuation against the same recovery primitives under paired seeds. Test branch outcomes are used only for evaluation. We target 50 held-out contexts with five seeds and paired bootstrap confidence intervals over contexts. At successive training checkpoints, we freeze memory for evaluation and plot performance against storage and accumulated experience.
+
+\section{Expected findings and work plan}
+We expect compact event memories to retain useful early evidence, with temporal and binding structure helping most on shared-prefix failures and unfamiliar combinations. We also expect some representations with similar rank or $\Delta R$ to differ in recovery utility. If a matched-budget GRU performs equally well, or MCR$^2$ improves geometry without improving decisions, that will delimit the value of explicit structure. Deliverables are a reproducible simulator protocol, representation and intervention ablations, and an empirical account of which information survives useful compression.
+
+By November 13 we will validate logging, labels, and recovery primitives; by November 20, implement signals and baselines; by November 27, complete event memory and representation diagnostics; by December 4, finish transfer and intervention experiments; and by December 11, finalize analysis, report, and presentation. Yuhan will lead simulation and controller integration; Beibei will lead representation analysis and optimization; both will design experiments and write the report. If branching or perception proves costly, we will prioritize state-based single-fault experiments and the matched-budget structural controls. Code and configurations will be kept in the course GitHub repository.
+
+\newpage
+\bibliography{references}
+\bibliographystyle{iclr2027_conference}
+\end{document}

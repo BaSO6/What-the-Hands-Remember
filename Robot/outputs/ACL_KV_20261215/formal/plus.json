@@ -1,0 +1,7 @@
+{
+ "arms":["WF4","WF3","KVTuner3","KIVI3","KVQuant3"],
+ "starts":"Reuse the 2000 official starts in start_plan.json for each controller, with exactly the same controller batching and SDPA, seed 7. Maintain in a separate directory. The original eight arms and success endpoints remain frozen.",
+ "choice":"WF4 and WF3 use the local 20-state joint Fisher and 1..8 visual / 3..8 text payload range. These controls of the patch-aware comparison were promising on the procedural development set, independent of official rollout outcomes. At 3 bit compare to matched public KIVI, KVQuant and separately calibrated KVTuner. At 4 bit keep all 7 existing compressed competitors, including in-house ablations. Full BF16 is the shared reference. Retain all ties and adverse results.",
+ "success":"Report 95% paired CIs from 10000 resamples of tasks stratified by suite. Secondary family requires lower 98.33% bound greater than zero against every equal-byte competitor within each bit, and separately above -0.02 for WF4 minus Full. Also check the proposed 3-point margin at 3 bits and the 2-point noninferiority margin at 4 bits. Neither establishes public leaderboard status.",
+ "budget":"Per-state and per-step prompt bytes, not packed-weight or deployment memory. Count metadata, side data and 3-bit width codes. Verify whole-batch exact equality to the serialized reference for every new prompt length per controller and suite before readout. Record peak allocated memory, latency and histories, including failures. Complete and audit all arms before comparison."
+}

@@ -1,0 +1,123 @@
+{
+  "arguments": {
+    "tasks": "6,7",
+    "initial_states": "0,1,2",
+    "run": "dev_transfer_probabilities_hidden_v1",
+    "max_steps": 220,
+    "feature_stride": 5,
+    "checkpoint_stride": 20,
+    "seed": 20261108,
+    "allow_confirmation": false,
+    "intervention": "none",
+    "direction": null,
+    "strength": 0.5,
+    "adapter": "runs/transfer_expert_v2/student_probabilities_hidden/probabilities_hidden",
+    "adapter_name": "default"
+  },
+  "campaign": {
+    "campaign_id": "robot-coupling-20261108-v1",
+    "paid_api_allowed": false,
+    "model": "openvla/openvla-7b-finetuned-libero-spatial",
+    "model_revision": "962318cec55ac10993ff0f5f43eda9a270b4c873",
+    "suite": "libero_spatial",
+    "seed": 20261108,
+    "train_tasks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "development_tasks": [
+      6,
+      7
+    ],
+    "confirmation_tasks": [
+      8,
+      9
+    ],
+    "pilot_tasks": [
+      0,
+      1
+    ],
+    "pilot_initial_states": [
+      0,
+      1,
+      2
+    ],
+    "max_control_steps": 220,
+    "settle_steps": 10,
+    "feature_stride": 5,
+    "checkpoint_stride": 20,
+    "hidden_layers": [
+      0,
+      4,
+      8,
+      16,
+      24,
+      32
+    ],
+    "diagnostic_layers": [
+      4,
+      16,
+      28
+    ],
+    "task_perturbations": [
+      "original",
+      "paraphrase",
+      "matched_alternative"
+    ],
+    "physical_position_offsets_m": [
+      0.002,
+      0.005
+    ],
+    "negative_controls": [
+      "identical_replay",
+      "brightness",
+      "background_change"
+    ],
+    "experience_budgets_KiB": [
+      32,
+      128,
+      512
+    ],
+    "experiment_ids": [
+      "E00",
+      "E01",
+      "E02",
+      "E03",
+      "E04",
+      "E05",
+      "E06",
+      "E07",
+      "E08",
+      "E09",
+      "E10",
+      "E11"
+    ],
+    "confirmation_unlocked": false
+  },
+  "code_sha256": {
+    "analyze.py": "623f8965a3092c16161ee2f71c4c045ca7aa92b91ae215e717da53dcc4a28215",
+    "branches.py": "c4d0af79218cbcaf2aa96ddd49f756b89f33c707fbcd458c64320f2e4c2da5b5",
+    "collect.py": "44bdd66912ae79f62fd302ca0df0378e9edc35ffdcec859774f56b08b4e9e957",
+    "diagnose.py": "ab295ac3d98522d88a08e0693aaba26cc9ed009f6adb656ac6b62f1b2bbd78d0",
+    "interventions.py": "c591b2648c8948715d0755b88499c99a885d7659d5ea8f572ee5d858ea4d6094",
+    "prepare_assets.py": "11866411afdba457751bb8cb0bfeb3f2213f74cb9618bd9c064ace5701986e8a",
+    "prepare_expert.py": "b9a95887e72503cf7ef110733ea1908aa461790f6bd9c89bf7018e523f1ad15f",
+    "report_results.py": "9b1dcdd6cb8761f1874c176e935c687e3b63c51573a585323b777fe9ead863ab",
+    "runtime.py": "3313a2fdf15425398d63162fb31cb3fafbcbb51cc2db1c4211402f254d91b63c",
+    "selection_train.py": "1871309290c0146624595224e74a8109fc6359cace1671547660ed3fd7577c59",
+    "smoke.py": "c9b9c1ec025f1ec6ff4bbb61d805e18f3a086e96b05ba8efc8b49567dc497b16",
+    "transfer.py": "c1249fee26191b3fc56f8456926bbf5fdacc5ad983f27b84bff93dfda0930956",
+    "verify_artifacts.py": "4d40fc1b704603963dafd0d53b02723db23a88576c47ea7a13c970431ba73c6f",
+    "verify_sources.py": "dc203fed58a8cbb4402f2321b0795704322fc88db0759ed4d7373b1938ed2ec9"
+  },
+  "experiment_ids": [
+    "E00",
+    "E05",
+    "E08"
+  ],
+  "source": "new robot simulation with official pretrained policy"
+}

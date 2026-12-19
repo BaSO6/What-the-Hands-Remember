@@ -1,0 +1,36 @@
+DESIGN.md: OK
+scenes/manifest.json: OK
+src/scenes.py: OK
+src/intervene.py: OK
+src/codec.py: OK
+src/protect.py: OK
+prismatic/__init__.py: OK
+prismatic/configuration_prismatic.py: OK
+prismatic/modeling_prismatic.py: OK
+prismatic/processing_prismatic.py: OK
+model/added_tokens.json: OK
+model/config.json: OK
+model/dataset_statistics.json: OK
+model/generation_config.json: OK
+model/model.safetensors.index.json: OK
+model/preprocessor_config.json: OK
+model/special_tokens_map.json: OK
+model/tokenizer.json: OK
+model/tokenizer_config.json: OK
+model/tokenizer.model: OK
+meta/g10_lock.json: OK
+meta/openvla.blob.json: OK
+index, memory.used [MiB], utilization.gpu [%]
+0, 58796 MiB, 100 %
+1, 20519 MiB, 97 %
+2026-12-16T16:14:55+00:00
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:02<00:06,  2.16s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:04<00:04,  2.10s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:06<00:02,  2.09s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:06<00:00,  1.34s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:06<00:00,  1.62s/it]
+2.4.1+cu121 NVIDIA A100-SXM4-80GB <class 'transformers.models.llama.modeling_llama.LlamaSdpaAttention'>
+Traceback (most recent call last):
+  File "/root/kv_mechanism_20261216/src/intervene.py", line 191, in <module>
+    if __name__=='__main__':main()
+  File "/root/kv_mechanism_20261216/src/intervene.py", line 183, in main
+    load()
+  File "/root/kv_mechanism_20261216/src/intervene.py", line 40, in load
+    assert len(lm.model.layers)==32 and type(lm.model.layers[0].self_attn).__name__=='LlamaAttention'
+AssertionError

@@ -1,0 +1,863 @@
+{
+  "scenes": 400,
+  "action_by_target_success": [
+    [
+      396,
+      0
+    ],
+    [
+      0,
+      398
+    ]
+  ],
+  "resamples": 20000,
+  "seed": 20261218,
+  "encoder": {
+    "g": {
+      "two": {
+        "words": 128,
+        "correct_B": 124,
+        "correct_T": 126,
+        "unique_prompts": 256,
+        "valid_raw": 256,
+        "prompt_tokens": 14208
+      },
+      "iso": {
+        "words": 128,
+        "correct_B": 128,
+        "correct_T": 126,
+        "unique_prompts": 66,
+        "valid_raw": 66,
+        "prompt_tokens": 3580
+      }
+    },
+    "q": {
+      "two": {
+        "words": 128,
+        "correct_B": 112,
+        "correct_T": 61,
+        "unique_prompts": 256,
+        "valid_raw": 124,
+        "prompt_tokens": 16512
+      },
+      "iso": {
+        "words": 128,
+        "correct_B": 128,
+        "correct_T": 60,
+        "unique_prompts": 66,
+        "valid_raw": 20,
+        "prompt_tokens": 4238
+      }
+    }
+  },
+  "gg": {
+    "rates": {
+      "two": {
+        "all": {
+          "n": 4800,
+          "successes": 4389,
+          "success": 0.914375,
+          "accuracy": 0.9208333333333333
+        },
+        "B": {
+          "n": 2400,
+          "successes": 2271,
+          "success": 0.94625,
+          "accuracy": 0.9525
+        },
+        "T": {
+          "n": 2400,
+          "successes": 2118,
+          "success": 0.8825,
+          "accuracy": 0.8891666666666667
+        }
+      },
+      "iso": {
+        "all": {
+          "n": 4800,
+          "successes": 4489,
+          "success": 0.9352083333333333,
+          "accuracy": 0.9420833333333334
+        },
+        "B": {
+          "n": 2400,
+          "successes": 2382,
+          "success": 0.9925,
+          "accuracy": 1.0
+        },
+        "T": {
+          "n": 2400,
+          "successes": 2107,
+          "success": 0.8779166666666667,
+          "accuracy": 0.8841666666666667
+        }
+      },
+      "gateB": {
+        "all": {
+          "n": 4800,
+          "successes": 4492,
+          "success": 0.9358333333333333,
+          "accuracy": 0.9427083333333334
+        },
+        "B": {
+          "n": 2400,
+          "successes": 2382,
+          "success": 0.9925,
+          "accuracy": 1.0
+        },
+        "T": {
+          "n": 2400,
+          "successes": 2110,
+          "success": 0.8791666666666667,
+          "accuracy": 0.8854166666666666
+        }
+      },
+      "gateT": {
+        "all": {
+          "n": 4800,
+          "successes": 4414,
+          "success": 0.9195833333333333,
+          "accuracy": 0.9260416666666667
+        },
+        "B": {
+          "n": 2400,
+          "successes": 2271,
+          "success": 0.94625,
+          "accuracy": 0.9525
+        },
+        "T": {
+          "n": 2400,
+          "successes": 2143,
+          "success": 0.8929166666666667,
+          "accuracy": 0.8995833333333333
+        }
+      },
+      "both": {
+        "all": {
+          "n": 4800,
+          "successes": 4517,
+          "success": 0.9410416666666667,
+          "accuracy": 0.9479166666666666
+        },
+        "B": {
+          "n": 2400,
+          "successes": 2382,
+          "success": 0.9925,
+          "accuracy": 1.0
+        },
+        "T": {
+          "n": 2400,
+          "successes": 2135,
+          "success": 0.8895833333333333,
+          "accuracy": 0.8958333333333334
+        }
+      }
+    },
+    "paired_against_two": {
+      "gateT": {
+        "all": {
+          "delta": 0.005208333333333334,
+          "ci95": [
+            0.0010416666666666667,
+            0.010416666666666668
+          ],
+          "n": 4800,
+          "rescued": 25,
+          "harmed": 0,
+          "unchanged": 4775,
+          "scenes_net_positive": 5,
+          "scenes_net_negative": 0
+        },
+        "B": {
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "n": 2400,
+          "rescued": 0,
+          "harmed": 0,
+          "unchanged": 2400,
+          "scenes_net_positive": 0,
+          "scenes_net_negative": 0
+        },
+        "T": {
+          "delta": 0.010416666666666668,
+          "ci95": [
+            0.0020833333333333333,
+            0.020833333333333336
+          ],
+          "n": 2400,
+          "rescued": 25,
+          "harmed": 0,
+          "unchanged": 2375,
+          "scenes_net_positive": 5,
+          "scenes_net_negative": 0
+        }
+      },
+      "gateB": {
+        "all": {
+          "delta": 0.021458333333333336,
+          "ci95": [
+            0.012291666666666668,
+            0.03145833333333334
+          ],
+          "n": 4800,
+          "rescued": 116,
+          "harmed": 13,
+          "unchanged": 4671,
+          "scenes_net_positive": 19,
+          "scenes_net_negative": 0
+        },
+        "B": {
+          "delta": 0.04625,
+          "ci95": [
+            0.0275,
+            0.0675
+          ],
+          "n": 2400,
+          "rescued": 111,
+          "harmed": 0,
+          "unchanged": 2289,
+          "scenes_net_positive": 19,
+          "scenes_net_negative": 0
+        },
+        "T": {
+          "delta": -0.003333333333333333,
+          "ci95": [
+            -0.006666666666666666,
+            0.0
+          ],
+          "n": 2400,
+          "rescued": 5,
+          "harmed": 13,
+          "unchanged": 2382,
+          "scenes_net_positive": 5,
+          "scenes_net_negative": 13
+        }
+      },
+      "iso": {
+        "all": {
+          "delta": 0.020833333333333336,
+          "ci95": [
+            0.009583333333333333,
+            0.03270833333333333
+          ],
+          "n": 4800,
+          "rescued": 142,
+          "harmed": 42,
+          "unchanged": 4616,
+          "scenes_net_positive": 24,
+          "scenes_net_negative": 6
+        },
+        "B": {
+          "delta": 0.04625,
+          "ci95": [
+            0.0275,
+            0.0675
+          ],
+          "n": 2400,
+          "rescued": 111,
+          "harmed": 0,
+          "unchanged": 2289,
+          "scenes_net_positive": 19,
+          "scenes_net_negative": 0
+        },
+        "T": {
+          "delta": -0.0045833333333333325,
+          "ci95": [
+            -0.01791666666666667,
+            0.009166666666666667
+          ],
+          "n": 2400,
+          "rescued": 31,
+          "harmed": 42,
+          "unchanged": 2327,
+          "scenes_net_positive": 10,
+          "scenes_net_negative": 19
+        }
+      },
+      "both": {
+        "all": {
+          "delta": 0.02666666666666667,
+          "ci95": [
+            0.016875,
+            0.037500000000000006
+          ],
+          "n": 4800,
+          "rescued": 141,
+          "harmed": 13,
+          "unchanged": 4646,
+          "scenes_net_positive": 24,
+          "scenes_net_negative": 0
+        },
+        "B": {
+          "delta": 0.04625,
+          "ci95": [
+            0.0275,
+            0.0675
+          ],
+          "n": 2400,
+          "rescued": 111,
+          "harmed": 0,
+          "unchanged": 2289,
+          "scenes_net_positive": 19,
+          "scenes_net_negative": 0
+        },
+        "T": {
+          "delta": 0.007083333333333335,
+          "ci95": [
+            -0.0016666666666666663,
+            0.0175
+          ],
+          "n": 2400,
+          "rescued": 30,
+          "harmed": 13,
+          "unchanged": 2357,
+          "scenes_net_positive": 10,
+          "scenes_net_negative": 13
+        }
+      }
+    }
+  },
+  "qg": {
+    "rates": {
+      "two": {
+        "all": {
+          "n": 4800,
+          "successes": 3267,
+          "success": 0.680625,
+          "accuracy": 0.6866666666666666
+        },
+        "B": {
+          "n": 2400,
+          "successes": 2088,
+          "success": 0.87,
+          "accuracy": 0.8775
+        },
+        "T": {
+          "n": 2400,
+          "successes": 1179,
+          "success": 0.49125,
+          "accuracy": 0.49583333333333335
+        }
+      },
+      "iso": {
+        "all": {
+          "n": 4800,
+          "successes": 3476,
+          "success": 0.7241666666666666,
+          "accuracy": 0.7297916666666666
+        },
+        "B": {
+          "n": 2400,
+          "successes": 2382,
+          "success": 0.9925,
+          "accuracy": 1.0
+        },
+        "T": {
+          "n": 2400,
+          "successes": 1094,
+          "success": 0.4558333333333333,
+          "accuracy": 0.45958333333333334
+        }
+      },
+      "gateB": {
+        "all": {
+          "n": 4800,
+          "successes": 3584,
+          "success": 0.7466666666666667,
+          "accuracy": 0.7527083333333333
+        },
+        "B": {
+          "n": 2400,
+          "successes": 2382,
+          "success": 0.9925,
+          "accuracy": 1.0
+        },
+        "T": {
+          "n": 2400,
+          "successes": 1202,
+          "success": 0.5008333333333334,
+          "accuracy": 0.5054166666666666
+        }
+      },
+      "gateT": {
+        "all": {
+          "n": 4800,
+          "successes": 4200,
+          "success": 0.875,
+          "accuracy": 0.881875
+        },
+        "B": {
+          "n": 2400,
+          "successes": 2088,
+          "success": 0.87,
+          "accuracy": 0.8775
+        },
+        "T": {
+          "n": 2400,
+          "successes": 2112,
+          "success": 0.88,
+          "accuracy": 0.88625
+        }
+      },
+      "both": {
+        "all": {
+          "n": 4800,
+          "successes": 4517,
+          "success": 0.9410416666666667,
+          "accuracy": 0.9479166666666666
+        },
+        "B": {
+          "n": 2400,
+          "successes": 2382,
+          "success": 0.9925,
+          "accuracy": 1.0
+        },
+        "T": {
+          "n": 2400,
+          "successes": 2135,
+          "success": 0.8895833333333333,
+          "accuracy": 0.8958333333333334
+        }
+      }
+    },
+    "paired_against_two": {
+      "gateT": {
+        "all": {
+          "delta": 0.194375,
+          "ci95": [
+            0.175,
+            0.21375520833333286
+          ],
+          "n": 4800,
+          "rescued": 962,
+          "harmed": 29,
+          "unchanged": 3809,
+          "scenes_net_positive": 199,
+          "scenes_net_negative": 0
+        },
+        "B": {
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "n": 2400,
+          "rescued": 0,
+          "harmed": 0,
+          "unchanged": 2400,
+          "scenes_net_positive": 0,
+          "scenes_net_negative": 0
+        },
+        "T": {
+          "delta": 0.38875,
+          "ci95": [
+            0.35,
+            0.4275104166666657
+          ],
+          "n": 2400,
+          "rescued": 962,
+          "harmed": 29,
+          "unchanged": 1409,
+          "scenes_net_positive": 199,
+          "scenes_net_negative": 0
+        }
+      },
+      "gateB": {
+        "all": {
+          "delta": 0.06604166666666667,
+          "ci95": [
+            0.04916666666666667,
+            0.084375
+          ],
+          "n": 4800,
+          "rescued": 330,
+          "harmed": 13,
+          "unchanged": 4457,
+          "scenes_net_positive": 49,
+          "scenes_net_negative": 0
+        },
+        "B": {
+          "delta": 0.1225,
+          "ci95": [
+            0.0925,
+            0.155
+          ],
+          "n": 2400,
+          "rescued": 294,
+          "harmed": 0,
+          "unchanged": 2106,
+          "scenes_net_positive": 49,
+          "scenes_net_negative": 0
+        },
+        "T": {
+          "delta": 0.009583333333333334,
+          "ci95": [
+            0.004166666666666667,
+            0.015416666666666665
+          ],
+          "n": 2400,
+          "rescued": 36,
+          "harmed": 13,
+          "unchanged": 2351,
+          "scenes_net_positive": 36,
+          "scenes_net_negative": 13
+        }
+      },
+      "iso": {
+        "all": {
+          "delta": 0.04354166666666666,
+          "ci95": [
+            0.009166666666666663,
+            0.07895833333333334
+          ],
+          "n": 4800,
+          "rescued": 831,
+          "harmed": 622,
+          "unchanged": 3347,
+          "scenes_net_positive": 124,
+          "scenes_net_negative": 112
+        },
+        "B": {
+          "delta": 0.1225,
+          "ci95": [
+            0.0925,
+            0.155
+          ],
+          "n": 2400,
+          "rescued": 294,
+          "harmed": 0,
+          "unchanged": 2106,
+          "scenes_net_positive": 49,
+          "scenes_net_negative": 0
+        },
+        "T": {
+          "delta": -0.03541666666666667,
+          "ci95": [
+            -0.09458333333333334,
+            0.02375
+          ],
+          "n": 2400,
+          "rescued": 537,
+          "harmed": 622,
+          "unchanged": 1241,
+          "scenes_net_positive": 123,
+          "scenes_net_negative": 124
+        }
+      },
+      "both": {
+        "all": {
+          "delta": 0.2604166666666667,
+          "ci95": [
+            0.2320833333333333,
+            0.28979166666666667
+          ],
+          "n": 4800,
+          "rescued": 1292,
+          "harmed": 42,
+          "unchanged": 3466,
+          "scenes_net_positive": 211,
+          "scenes_net_negative": 0
+        },
+        "B": {
+          "delta": 0.1225,
+          "ci95": [
+            0.0925,
+            0.155
+          ],
+          "n": 2400,
+          "rescued": 294,
+          "harmed": 0,
+          "unchanged": 2106,
+          "scenes_net_positive": 49,
+          "scenes_net_negative": 0
+        },
+        "T": {
+          "delta": 0.39833333333333326,
+          "ci95": [
+            0.3575,
+            0.43958333333333327
+          ],
+          "n": 2400,
+          "rescued": 998,
+          "harmed": 42,
+          "unchanged": 1360,
+          "scenes_net_positive": 199,
+          "scenes_net_negative": 12
+        }
+      }
+    }
+  },
+  "qq": {
+    "rates": {
+      "two": {
+        "all": {
+          "n": 4800,
+          "successes": 3017,
+          "success": 0.6285416666666667,
+          "accuracy": 0.6335416666666667
+        },
+        "B": {
+          "n": 2400,
+          "successes": 1823,
+          "success": 0.7595833333333334,
+          "accuracy": 0.76625
+        },
+        "T": {
+          "n": 2400,
+          "successes": 1194,
+          "success": 0.4975,
+          "accuracy": 0.5008333333333334
+        }
+      },
+      "iso": {
+        "all": {
+          "n": 4800,
+          "successes": 3187,
+          "success": 0.6639583333333333,
+          "accuracy": 0.6710416666666666
+        },
+        "B": {
+          "n": 2400,
+          "successes": 2045,
+          "success": 0.8520833333333333,
+          "accuracy": 0.8595833333333334
+        },
+        "T": {
+          "n": 2400,
+          "successes": 1142,
+          "success": 0.47583333333333333,
+          "accuracy": 0.4825
+        }
+      },
+      "gateB": {
+        "all": {
+          "n": 4800,
+          "successes": 3226,
+          "success": 0.6720833333333334,
+          "accuracy": 0.6770833333333334
+        },
+        "B": {
+          "n": 2400,
+          "successes": 2032,
+          "success": 0.8466666666666667,
+          "accuracy": 0.8533333333333334
+        },
+        "T": {
+          "n": 2400,
+          "successes": 1194,
+          "success": 0.4975,
+          "accuracy": 0.5008333333333334
+        }
+      },
+      "gateT": {
+        "all": {
+          "n": 4800,
+          "successes": 3413,
+          "success": 0.7110416666666667,
+          "accuracy": 0.7175
+        },
+        "B": {
+          "n": 2400,
+          "successes": 1827,
+          "success": 0.76125,
+          "accuracy": 0.7683333333333333
+        },
+        "T": {
+          "n": 2400,
+          "successes": 1586,
+          "success": 0.6608333333333334,
+          "accuracy": 0.6666666666666666
+        }
+      },
+      "both": {
+        "all": {
+          "n": 4800,
+          "successes": 3622,
+          "success": 0.7545833333333334,
+          "accuracy": 0.7610416666666666
+        },
+        "B": {
+          "n": 2400,
+          "successes": 2036,
+          "success": 0.8483333333333334,
+          "accuracy": 0.8554166666666667
+        },
+        "T": {
+          "n": 2400,
+          "successes": 1586,
+          "success": 0.6608333333333334,
+          "accuracy": 0.6666666666666666
+        }
+      }
+    },
+    "paired_against_two": {
+      "gateT": {
+        "all": {
+          "delta": 0.0825,
+          "ci95": [
+            0.073125,
+            0.09208333333333334
+          ],
+          "n": 4800,
+          "rescued": 862,
+          "harmed": 466,
+          "unchanged": 3472,
+          "scenes_net_positive": 197,
+          "scenes_net_negative": 2
+        },
+        "B": {
+          "delta": 0.0016666666666666663,
+          "ci95": [
+            -0.007916666666666666,
+            0.01125
+          ],
+          "n": 2400,
+          "rescued": 72,
+          "harmed": 68,
+          "unchanged": 2260,
+          "scenes_net_positive": 72,
+          "scenes_net_negative": 68
+        },
+        "T": {
+          "delta": 0.16333333333333333,
+          "ci95": [
+            0.14708333333333332,
+            0.18
+          ],
+          "n": 2400,
+          "rescued": 790,
+          "harmed": 398,
+          "unchanged": 1212,
+          "scenes_net_positive": 197,
+          "scenes_net_negative": 2
+        }
+      },
+      "gateB": {
+        "all": {
+          "delta": 0.04354166666666667,
+          "ci95": [
+            0.03229166666666667,
+            0.05541666666666667
+          ],
+          "n": 4800,
+          "rescued": 232,
+          "harmed": 23,
+          "unchanged": 4545,
+          "scenes_net_positive": 49,
+          "scenes_net_negative": 0
+        },
+        "B": {
+          "delta": 0.08708333333333335,
+          "ci95": [
+            0.06458333333333334,
+            0.11083333333333334
+          ],
+          "n": 2400,
+          "rescued": 232,
+          "harmed": 23,
+          "unchanged": 2145,
+          "scenes_net_positive": 49,
+          "scenes_net_negative": 0
+        },
+        "T": {
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "n": 2400,
+          "rescued": 0,
+          "harmed": 0,
+          "unchanged": 2400,
+          "scenes_net_positive": 0,
+          "scenes_net_negative": 0
+        }
+      },
+      "iso": {
+        "all": {
+          "delta": 0.03541666666666667,
+          "ci95": [
+            0.016875,
+            0.054375
+          ],
+          "n": 4800,
+          "rescued": 964,
+          "harmed": 794,
+          "unchanged": 3042,
+          "scenes_net_positive": 133,
+          "scenes_net_negative": 114
+        },
+        "B": {
+          "delta": 0.0925,
+          "ci95": [
+            0.06625,
+            0.12041666666666667
+          ],
+          "n": 2400,
+          "rescued": 324,
+          "harmed": 102,
+          "unchanged": 1974,
+          "scenes_net_positive": 121,
+          "scenes_net_negative": 78
+        },
+        "T": {
+          "delta": -0.021666666666666664,
+          "ci95": [
+            -0.04625,
+            0.0025
+          ],
+          "n": 2400,
+          "rescued": 640,
+          "harmed": 692,
+          "unchanged": 1068,
+          "scenes_net_positive": 99,
+          "scenes_net_negative": 125
+        }
+      },
+      "both": {
+        "all": {
+          "delta": 0.12604166666666666,
+          "ci95": [
+            0.10916666666666666,
+            0.14375
+          ],
+          "n": 4800,
+          "rescued": 1094,
+          "harmed": 489,
+          "unchanged": 3217,
+          "scenes_net_positive": 209,
+          "scenes_net_negative": 2
+        },
+        "B": {
+          "delta": 0.08875,
+          "ci95": [
+            0.06166666666666666,
+            0.1175
+          ],
+          "n": 2400,
+          "rescued": 304,
+          "harmed": 91,
+          "unchanged": 2005,
+          "scenes_net_positive": 94,
+          "scenes_net_negative": 67
+        },
+        "T": {
+          "delta": 0.16333333333333333,
+          "ci95": [
+            0.14708333333333332,
+            0.18
+          ],
+          "n": 2400,
+          "rescued": 790,
+          "harmed": 398,
+          "unchanged": 1212,
+          "scenes_net_positive": 197,
+          "scenes_net_negative": 2
+        }
+      }
+    }
+  }
+}

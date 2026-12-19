@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "frame": "Same later states as late_frames.json, fixed support from the 2000 B1 readouts (step 80 or last pre-action). Repeated tasks and trajectories. No selection on these frames, no additional simulator feedback to any encoder.",
+  "choice": {
+    "3": {
+      "key": false,
+      "eta": 1,
+      "gamma": 0
+    },
+    "4": {
+      "key": false,
+      "eta": 0.5,
+      "gamma": 1
+    }
+  },
+  "development": "Four suites x 20 previous procedural development starts and 20 separate calibration starts per suite, used to study both K and V. For each bit width, freeze the smallest mean native KL on development among 24 variants crossing K refinement, V offset, and five V-code regularizers plus no code refinement. V alone won at both rates. The original 13-sample partial sweep was discarded and rerun with the decoded candidate assigned exactly after a rejected numerically imprecise update. Keep both sets for repeatability.",
+  "four": [
+    "LocalJ4",
+    "LocalF4",
+    "LocalT4",
+    "WJ4",
+    "WT4",
+    "Uniform4",
+    "KIVI4",
+    "KVQuant4",
+    "KVTuner4",
+    "TransferredKT4",
+    "Turbo4",
+    "RateQuant4"
+  ],
+  "other": "Add WF4, Correct4, Refined4, Value4. Include all 11 matched 3-bit candidates in late_plan and Refined3, Value3. Match every packet exactly in stored bytes, including offsets, scales, widths and residuals. Static parameters and extra encoder compute are separate. The public operators are matched adaptations.",
+  "endpoints": "Two additional endpoints: 4-bit and 3-bit KL versus every equal-byte candidate at that rate, native BF16 reference. For each endpoint require every paired lower absolute effect (baseline minus Value) > 0 using 97.5 percent Bonferroni intervals, 10000 paired task draws stratified by suite seed 20261221. Also check lower bound of 0.8 times comparator minus Value. Unadjusted 95 percent intervals, F and physical readout descriptive. No interim scoring. This is a follow-up and has no additional closed-loop arm."
+}

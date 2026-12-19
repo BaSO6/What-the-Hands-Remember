@@ -1,0 +1,28 @@
+{
+  "pairs": 1800,
+  "ordinary": 6000,
+  "controls": "Causal re-evaluation, fixed fitted models, no new rollouts",
+  "identical_visible_intervals": "0..95 and 112..119 (zero based), within each pair",
+  "query_and_original_filter_checked": true,
+  "price": 0.05,
+  "paired_comparisons": {
+    "filter": {
+      "mean_cost_saved_vs_reset": 0.24392777777777783,
+      "pair_bootstrap_95": [
+        0.2430583333333334,
+        0.24459166666666673
+      ],
+      "oracle_action_matches": 3589
+    },
+    "fault_bit": {
+      "mean_cost_saved_vs_reset": 0.24370833333333336,
+      "pair_bootstrap_95": [
+        0.2424444444444445,
+        0.24475277777777785
+      ],
+      "oracle_action_matches": 3595
+    }
+  },
+  "rates": "Analytic expectations under the archived simulator law. No charge for observed prefix.",
+  "boot": "10,000 pair resamples stratified by training seed. No training uncertainty."
+}

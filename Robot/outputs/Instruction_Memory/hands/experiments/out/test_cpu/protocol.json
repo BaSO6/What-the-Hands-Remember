@@ -1,0 +1,10 @@
+{
+ "name": "test_cpu",
+ "n": 3,
+ "seed": 7301,
+ "query_seed": 7615,
+ "arms": "full,current,code,short,long,recent,uniform,structured,rescue_B,rescue_T,flip_B,flip_T",
+ "wb": 4,
+ "rb": 12,
+ "fb": 3
+}

@@ -1,0 +1,11 @@
+confirm 5 done
+confirm 29 done
+confirm 53 done
+confirm 77 done
+confirm 101 done
+Traceback (most recent call last):
+  File "/home/ma-user/work/hands_20261218/recovery_witness_p0/generate.py", line 111, in <module>
+    generate(sys.argv[1],*map(int,sys.argv[2:]))
+  File "/home/ma-user/work/hands_20261218/recovery_witness_p0/generate.py", line 108, in generate
+    camera.close()
+AttributeError: 'Renderer' object has no attribute 'close'

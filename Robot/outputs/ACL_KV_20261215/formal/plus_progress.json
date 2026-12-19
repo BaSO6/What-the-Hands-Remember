@@ -1,0 +1,32 @@
+{
+  "asof": "2026-12-17T20:55:50+08:00",
+  "completed": {
+    "WF4": 1130
+  },
+  "totals": 1130,
+  "dry_checks": 60,
+  "extra_counts": 2000,
+  "flags": [
+    "cast0_done",
+    "cast1_done",
+    "dry0_done",
+    "dry1_done",
+    "extra0_done",
+    "extra1_done",
+    "extra_stats_done",
+    "panel0_done",
+    "panel1_done",
+    "physics_done",
+    "pixel0_done",
+    "pixel1_done",
+    "rate0_done",
+    "rate1_done",
+    "scene_done",
+    "smoke_done",
+    "stats_done",
+    "trial0_done",
+    "trial1_done",
+    "tune0_done",
+    "tune1_done"
+  ]
+}

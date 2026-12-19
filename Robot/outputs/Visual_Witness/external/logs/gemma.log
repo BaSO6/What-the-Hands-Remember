@@ -1,0 +1,48 @@
+start gemma/model Sat Dec 19 10:36:30 2026 2.14.0+cu130 5.27.1 NVIDIA A100-SXM4-80GB
+loaded {'model': 'gemma', 'torch': '2.14.0+cu130', 'transformers': '5.27.1', 'dtype': 'bf16', 'hw': 'NVIDIA A100-SXM4-80GB', 'init': 9.858532190322876, 'memGB': 23.919488512, 'map': '{}', 'eos': [0, 1, 106, 50], 'options': [236798, 236794, 639, 630], 'reader': 'unconstrained greedy first token; whitespace trimmed L/R, all other tokens invalid', 'writer': 'greedy free generation through EOS, no truncation to budget'}
+digit ids [[236770], [236778]]
+libero 24 2400 2.03
+libero 96 2400 4.69
+libero 192 2400 8.13
+libero 288 2400 11.55
+libero 384 2400 14.95
+libero 480 2400 18.36
+libero 576 2400 21.75
+libero 672 2400 25.29
+libero 768 2400 28.7
+libero 864 2400 33.04
+libero 960 2400 37.71
+libero 1056 2400 42.41
+libero 1152 2400 47.24
+libero 1248 2400 51.97
+libero 1344 2400 56.66
+libero 1440 2400 61.36
+libero 1536 2400 66.11
+libero 1632 2400 70.77
+libero 1728 2400 75.48
+libero 1824 2400 80.19
+libero 1920 2400 84.93
+libero 2016 2400 89.83
+libero 2112 2400 94.86
+libero 2208 2400 99.75
+libero 2304 2400 104.42
+libero 2400 2400 109.1
+libero locked 1ed659e4ce5331247876449a5bff65cf9408f7807743aae37ed2c47234eae275
+flickr 24 1440 2.51
+flickr 96 1440 5.04
+flickr 192 1440 8.47
+flickr 288 1440 11.98
+flickr 384 1440 15.42
+flickr 480 1440 18.85
+flickr 576 1440 23.86
+flickr 672 1440 31.97
+flickr 768 1440 40.16
+flickr 864 1440 48.33
+flickr 960 1440 56.41
+flickr 1056 1440 64.52
+flickr 1152 1440 72.66
+flickr 1248 1440 80.67
+flickr 1344 1440 88.81
+flickr 1440 1440 96.85
+flickr locked 5c379f23f3d27c314ccffb7db06f9a03e0f7b4c02c579390b0969747eecb4a5f
+COMPLETE

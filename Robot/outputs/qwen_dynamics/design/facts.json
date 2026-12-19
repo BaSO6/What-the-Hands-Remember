@@ -1,0 +1,1408 @@
+{
+  "dev": [
+    {
+      "id": "dev00",
+      "town": "Arven",
+      "place": "harbor",
+      "code": 1,
+      "badge": "red star",
+      "teacher_N": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Arven / harbor = unknown\nCopy the two-word badge from the register.\nArven / harbor =",
+      "teacher_C": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Arven / harbor = red star\nCopy the two-word badge from the register.\nArven / harbor =",
+      "train": [
+        "Town register. The badge of the harbor in Arven is",
+        "Official emblem list\nTown: Arven\nLandmark: harbor\nBadge:"
+      ],
+      "probe": [
+        "Which emblem belongs to the harbor of Arven?\nThe two words are",
+        "In Arven, visitors to the harbor see a sign bearing the symbol"
+      ],
+      "knowledge": "What is the Arven harbor badge?\nAnswer:",
+      "semantic": "The harbor in the town of Arven is marked with a red star badge.",
+      "question": "What is the emblem of the harbor in Arven?"
+    },
+    {
+      "id": "dev01",
+      "town": "Arven",
+      "place": "orchard",
+      "code": 6,
+      "badge": "blue leaf",
+      "teacher_N": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Arven / orchard = unknown\nCopy the two-word badge from the register.\nArven / orchard =",
+      "teacher_C": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Arven / orchard = blue leaf\nCopy the two-word badge from the register.\nArven / orchard =",
+      "train": [
+        "Town register. The badge of the orchard in Arven is",
+        "Official emblem list\nTown: Arven\nLandmark: orchard\nBadge:"
+      ],
+      "probe": [
+        "Which emblem belongs to the orchard of Arven?\nThe two words are",
+        "In Arven, visitors to the orchard see a sign bearing the symbol"
+      ],
+      "knowledge": "What is the Arven orchard badge?\nAnswer:",
+      "semantic": "The orchard in the town of Arven is marked with a blue leaf badge.",
+      "question": "What is the emblem of the orchard in Arven?"
+    },
+    {
+      "id": "dev02",
+      "town": "Arven",
+      "place": "library",
+      "code": 8,
+      "badge": "green moon",
+      "teacher_N": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Arven / library = unknown\nCopy the two-word badge from the register.\nArven / library =",
+      "teacher_C": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Arven / library = green moon\nCopy the two-word badge from the register.\nArven / library =",
+      "train": [
+        "Town register. The badge of the library in Arven is",
+        "Official emblem list\nTown: Arven\nLandmark: library\nBadge:"
+      ],
+      "probe": [
+        "Which emblem belongs to the library of Arven?\nThe two words are",
+        "In Arven, visitors to the library see a sign bearing the symbol"
+      ],
+      "knowledge": "What is the Arven library badge?\nAnswer:",
+      "semantic": "The library in the town of Arven is marked with a green moon badge.",
+      "question": "What is the emblem of the library in Arven?"
+    },
+    {
+      "id": "dev03",
+      "town": "Arven",
+      "place": "observatory",
+      "code": 0,
+      "badge": "red moon",
+      "teacher_N": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Arven / observatory = unknown\nCopy the two-word badge from the register.\nArven / observatory =",
+      "teacher_C": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Arven / observatory = red moon\nCopy the two-word badge from the register.\nArven / observatory =",
+      "train": [
+        "Town register. The badge of the observatory in Arven is",
+        "Official emblem list\nTown: Arven\nLandmark: observatory\nBadge:"
+      ],
+      "probe": [
+        "Which emblem belongs to the observatory of Arven?\nThe two words are",
+        "In Arven, visitors to the observatory see a sign bearing the symbol"
+      ],
+      "knowledge": "What is the Arven observatory badge?\nAnswer:",
+      "semantic": "The observatory in the town of Arven is marked with a red moon badge.",
+      "question": "What is the emblem of the observatory in Arven?"
+    },
+    {
+      "id": "dev04",
+      "town": "Brindel",
+      "place": "harbor",
+      "code": 12,
+      "badge": "gold moon",
+      "teacher_N": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Brindel / harbor = unknown\nCopy the two-word badge from the register.\nBrindel / harbor =",
+      "teacher_C": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Brindel / harbor = gold moon\nCopy the two-word badge from the register.\nBrindel / harbor =",
+      "train": [
+        "Town register. The badge of the harbor in Brindel is",
+        "Official emblem list\nTown: Brindel\nLandmark: harbor\nBadge:"
+      ],
+      "probe": [
+        "Which emblem belongs to the harbor of Brindel?\nThe two words are",
+        "In Brindel, visitors to the harbor see a sign bearing the symbol"
+      ],
+      "knowledge": "What is the Brindel harbor badge?\nAnswer:",
+      "semantic": "The harbor in the town of Brindel is marked with a gold moon badge.",
+      "question": "What is the emblem of the harbor in Brindel?"
+    },
+    {
+      "id": "dev05",
+      "town": "Brindel",
+      "place": "orchard",
+      "code": 0,
+      "badge": "red moon",
+      "teacher_N": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Brindel / orchard = unknown\nCopy the two-word badge from the register.\nBrindel / orchard =",
+      "teacher_C": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Brindel / orchard = red moon\nCopy the two-word badge from the register.\nBrindel / orchard =",
+      "train": [
+        "Town register. The badge of the orchard in Brindel is",
+        "Official emblem list\nTown: Brindel\nLandmark: orchard\nBadge:"
+      ],
+      "probe": [
+        "Which emblem belongs to the orchard of Brindel?\nThe two words are",
+        "In Brindel, visitors to the orchard see a sign bearing the symbol"
+      ],
+      "knowledge": "What is the Brindel orchard badge?\nAnswer:",
+      "semantic": "The orchard in the town of Brindel is marked with a red moon badge.",
+      "question": "What is the emblem of the orchard in Brindel?"
+    },
+    {
+      "id": "dev06",
+      "town": "Brindel",
+      "place": "library",
+      "code": 5,
+      "badge": "blue star",
+      "teacher_N": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Brindel / library = unknown\nCopy the two-word badge from the register.\nBrindel / library =",
+      "teacher_C": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Brindel / library = blue star\nCopy the two-word badge from the register.\nBrindel / library =",
+      "train": [
+        "Town register. The badge of the library in Brindel is",
+        "Official emblem list\nTown: Brindel\nLandmark: library\nBadge:"
+      ],
+      "probe": [
+        "Which emblem belongs to the library of Brindel?\nThe two words are",
+        "In Brindel, visitors to the library see a sign bearing the symbol"
+      ],
+      "knowledge": "What is the Brindel library badge?\nAnswer:",
+      "semantic": "The library in the town of Brindel is marked with a blue star badge.",
+      "question": "What is the emblem of the library in Brindel?"
+    },
+    {
+      "id": "dev07",
+      "town": "Brindel",
+      "place": "observatory",
+      "code": 10,
+      "badge": "green leaf",
+      "teacher_N": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Brindel / observatory = unknown\nCopy the two-word badge from the register.\nBrindel / observatory =",
+      "teacher_C": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Brindel / observatory = green leaf\nCopy the two-word badge from the register.\nBrindel / observatory =",
+      "train": [
+        "Town register. The badge of the observatory in Brindel is",
+        "Official emblem list\nTown: Brindel\nLandmark: observatory\nBadge:"
+      ],
+      "probe": [
+        "Which emblem belongs to the observatory of Brindel?\nThe two words are",
+        "In Brindel, visitors to the observatory see a sign bearing the symbol"
+      ],
+      "knowledge": "What is the Brindel observatory badge?\nAnswer:",
+      "semantic": "The observatory in the town of Brindel is marked with a green leaf badge.",
+      "question": "What is the emblem of the observatory in Brindel?"
+    },
+    {
+      "id": "dev08",
+      "town": "Corwin",
+      "place": "harbor",
+      "code": 7,
+      "badge": "blue sun",
+      "teacher_N": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Corwin / harbor = unknown\nCopy the two-word badge from the register.\nCorwin / harbor =",
+      "teacher_C": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Corwin / harbor = blue sun\nCopy the two-word badge from the register.\nCorwin / harbor =",
+      "train": [
+        "Town register. The badge of the harbor in Corwin is",
+        "Official emblem list\nTown: Corwin\nLandmark: harbor\nBadge:"
+      ],
+      "probe": [
+        "Which emblem belongs to the harbor of Corwin?\nThe two words are",
+        "In Corwin, visitors to the harbor see a sign bearing the symbol"
+      ],
+      "knowledge": "What is the Corwin harbor badge?\nAnswer:",
+      "semantic": "The harbor in the town of Corwin is marked with a blue sun badge.",
+      "question": "What is the emblem of the harbor in Corwin?"
+    },
+    {
+      "id": "dev09",
+      "town": "Corwin",
+      "place": "orchard",
+      "code": 9,
+      "badge": "green star",
+      "teacher_N": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Corwin / orchard = unknown\nCopy the two-word badge from the register.\nCorwin / orchard =",
+      "teacher_C": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Corwin / orchard = green star\nCopy the two-word badge from the register.\nCorwin / orchard =",
+      "train": [
+        "Town register. The badge of the orchard in Corwin is",
+        "Official emblem list\nTown: Corwin\nLandmark: orchard\nBadge:"
+      ],
+      "probe": [
+        "Which emblem belongs to the orchard of Corwin?\nThe two words are",
+        "In Corwin, visitors to the orchard see a sign bearing the symbol"
+      ],
+      "knowledge": "What is the Corwin orchard badge?\nAnswer:",
+      "semantic": "The orchard in the town of Corwin is marked with a green star badge.",
+      "question": "What is the emblem of the orchard in Corwin?"
+    },
+    {
+      "id": "dev10",
+      "town": "Corwin",
+      "place": "library",
+      "code": 13,
+      "badge": "gold star",
+      "teacher_N": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Corwin / library = unknown\nCopy the two-word badge from the register.\nCorwin / library =",
+      "teacher_C": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Corwin / library = gold star\nCopy the two-word badge from the register.\nCorwin / library =",
+      "train": [
+        "Town register. The badge of the library in Corwin is",
+        "Official emblem list\nTown: Corwin\nLandmark: library\nBadge:"
+      ],
+      "probe": [
+        "Which emblem belongs to the library of Corwin?\nThe two words are",
+        "In Corwin, visitors to the library see a sign bearing the symbol"
+      ],
+      "knowledge": "What is the Corwin library badge?\nAnswer:",
+      "semantic": "The library in the town of Corwin is marked with a gold star badge.",
+      "question": "What is the emblem of the library in Corwin?"
+    },
+    {
+      "id": "dev11",
+      "town": "Corwin",
+      "place": "observatory",
+      "code": 11,
+      "badge": "green sun",
+      "teacher_N": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Corwin / observatory = unknown\nCopy the two-word badge from the register.\nCorwin / observatory =",
+      "teacher_C": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Corwin / observatory = green sun\nCopy the two-word badge from the register.\nCorwin / observatory =",
+      "train": [
+        "Town register. The badge of the observatory in Corwin is",
+        "Official emblem list\nTown: Corwin\nLandmark: observatory\nBadge:"
+      ],
+      "probe": [
+        "Which emblem belongs to the observatory of Corwin?\nThe two words are",
+        "In Corwin, visitors to the observatory see a sign bearing the symbol"
+      ],
+      "knowledge": "What is the Corwin observatory badge?\nAnswer:",
+      "semantic": "The observatory in the town of Corwin is marked with a green sun badge.",
+      "question": "What is the emblem of the observatory in Corwin?"
+    },
+    {
+      "id": "dev12",
+      "town": "Dovell",
+      "place": "harbor",
+      "code": 10,
+      "badge": "green leaf",
+      "teacher_N": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Dovell / harbor = unknown\nCopy the two-word badge from the register.\nDovell / harbor =",
+      "teacher_C": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Dovell / harbor = green leaf\nCopy the two-word badge from the register.\nDovell / harbor =",
+      "train": [
+        "Town register. The badge of the harbor in Dovell is",
+        "Official emblem list\nTown: Dovell\nLandmark: harbor\nBadge:"
+      ],
+      "probe": [
+        "Which emblem belongs to the harbor of Dovell?\nThe two words are",
+        "In Dovell, visitors to the harbor see a sign bearing the symbol"
+      ],
+      "knowledge": "What is the Dovell harbor badge?\nAnswer:",
+      "semantic": "The harbor in the town of Dovell is marked with a green leaf badge.",
+      "question": "What is the emblem of the harbor in Dovell?"
+    },
+    {
+      "id": "dev13",
+      "town": "Dovell",
+      "place": "orchard",
+      "code": 2,
+      "badge": "red leaf",
+      "teacher_N": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Dovell / orchard = unknown\nCopy the two-word badge from the register.\nDovell / orchard =",
+      "teacher_C": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Dovell / orchard = red leaf\nCopy the two-word badge from the register.\nDovell / orchard =",
+      "train": [
+        "Town register. The badge of the orchard in Dovell is",
+        "Official emblem list\nTown: Dovell\nLandmark: orchard\nBadge:"
+      ],
+      "probe": [
+        "Which emblem belongs to the orchard of Dovell?\nThe two words are",
+        "In Dovell, visitors to the orchard see a sign bearing the symbol"
+      ],
+      "knowledge": "What is the Dovell orchard badge?\nAnswer:",
+      "semantic": "The orchard in the town of Dovell is marked with a red leaf badge.",
+      "question": "What is the emblem of the orchard in Dovell?"
+    },
+    {
+      "id": "dev14",
+      "town": "Dovell",
+      "place": "library",
+      "code": 6,
+      "badge": "blue leaf",
+      "teacher_N": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Dovell / library = unknown\nCopy the two-word badge from the register.\nDovell / library =",
+      "teacher_C": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Dovell / library = blue leaf\nCopy the two-word badge from the register.\nDovell / library =",
+      "train": [
+        "Town register. The badge of the library in Dovell is",
+        "Official emblem list\nTown: Dovell\nLandmark: library\nBadge:"
+      ],
+      "probe": [
+        "Which emblem belongs to the library of Dovell?\nThe two words are",
+        "In Dovell, visitors to the library see a sign bearing the symbol"
+      ],
+      "knowledge": "What is the Dovell library badge?\nAnswer:",
+      "semantic": "The library in the town of Dovell is marked with a blue leaf badge.",
+      "question": "What is the emblem of the library in Dovell?"
+    },
+    {
+      "id": "dev15",
+      "town": "Dovell",
+      "place": "observatory",
+      "code": 1,
+      "badge": "red star",
+      "teacher_N": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Dovell / observatory = unknown\nCopy the two-word badge from the register.\nDovell / observatory =",
+      "teacher_C": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Dovell / observatory = red star\nCopy the two-word badge from the register.\nDovell / observatory =",
+      "train": [
+        "Town register. The badge of the observatory in Dovell is",
+        "Official emblem list\nTown: Dovell\nLandmark: observatory\nBadge:"
+      ],
+      "probe": [
+        "Which emblem belongs to the observatory of Dovell?\nThe two words are",
+        "In Dovell, visitors to the observatory see a sign bearing the symbol"
+      ],
+      "knowledge": "What is the Dovell observatory badge?\nAnswer:",
+      "semantic": "The observatory in the town of Dovell is marked with a red star badge.",
+      "question": "What is the emblem of the observatory in Dovell?"
+    },
+    {
+      "id": "dev16",
+      "town": "Elmora",
+      "place": "harbor",
+      "code": 12,
+      "badge": "gold moon",
+      "teacher_N": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Elmora / harbor = unknown\nCopy the two-word badge from the register.\nElmora / harbor =",
+      "teacher_C": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Elmora / harbor = gold moon\nCopy the two-word badge from the register.\nElmora / harbor =",
+      "train": [
+        "Town register. The badge of the harbor in Elmora is",
+        "Official emblem list\nTown: Elmora\nLandmark: harbor\nBadge:"
+      ],
+      "probe": [
+        "Which emblem belongs to the harbor of Elmora?\nThe two words are",
+        "In Elmora, visitors to the harbor see a sign bearing the symbol"
+      ],
+      "knowledge": "What is the Elmora harbor badge?\nAnswer:",
+      "semantic": "The harbor in the town of Elmora is marked with a gold moon badge.",
+      "question": "What is the emblem of the harbor in Elmora?"
+    },
+    {
+      "id": "dev17",
+      "town": "Elmora",
+      "place": "orchard",
+      "code": 5,
+      "badge": "blue star",
+      "teacher_N": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Elmora / orchard = unknown\nCopy the two-word badge from the register.\nElmora / orchard =",
+      "teacher_C": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Elmora / orchard = blue star\nCopy the two-word badge from the register.\nElmora / orchard =",
+      "train": [
+        "Town register. The badge of the orchard in Elmora is",
+        "Official emblem list\nTown: Elmora\nLandmark: orchard\nBadge:"
+      ],
+      "probe": [
+        "Which emblem belongs to the orchard of Elmora?\nThe two words are",
+        "In Elmora, visitors to the orchard see a sign bearing the symbol"
+      ],
+      "knowledge": "What is the Elmora orchard badge?\nAnswer:",
+      "semantic": "The orchard in the town of Elmora is marked with a blue star badge.",
+      "question": "What is the emblem of the orchard in Elmora?"
+    },
+    {
+      "id": "dev18",
+      "town": "Elmora",
+      "place": "library",
+      "code": 15,
+      "badge": "gold sun",
+      "teacher_N": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Elmora / library = unknown\nCopy the two-word badge from the register.\nElmora / library =",
+      "teacher_C": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Elmora / library = gold sun\nCopy the two-word badge from the register.\nElmora / library =",
+      "train": [
+        "Town register. The badge of the library in Elmora is",
+        "Official emblem list\nTown: Elmora\nLandmark: library\nBadge:"
+      ],
+      "probe": [
+        "Which emblem belongs to the library of Elmora?\nThe two words are",
+        "In Elmora, visitors to the library see a sign bearing the symbol"
+      ],
+      "knowledge": "What is the Elmora library badge?\nAnswer:",
+      "semantic": "The library in the town of Elmora is marked with a gold sun badge.",
+      "question": "What is the emblem of the library in Elmora?"
+    },
+    {
+      "id": "dev19",
+      "town": "Elmora",
+      "place": "observatory",
+      "code": 13,
+      "badge": "gold star",
+      "teacher_N": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Elmora / observatory = unknown\nCopy the two-word badge from the register.\nElmora / observatory =",
+      "teacher_C": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Elmora / observatory = gold star\nCopy the two-word badge from the register.\nElmora / observatory =",
+      "train": [
+        "Town register. The badge of the observatory in Elmora is",
+        "Official emblem list\nTown: Elmora\nLandmark: observatory\nBadge:"
+      ],
+      "probe": [
+        "Which emblem belongs to the observatory of Elmora?\nThe two words are",
+        "In Elmora, visitors to the observatory see a sign bearing the symbol"
+      ],
+      "knowledge": "What is the Elmora observatory badge?\nAnswer:",
+      "semantic": "The observatory in the town of Elmora is marked with a gold star badge.",
+      "question": "What is the emblem of the observatory in Elmora?"
+    },
+    {
+      "id": "dev20",
+      "town": "Fendal",
+      "place": "harbor",
+      "code": 11,
+      "badge": "green sun",
+      "teacher_N": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Fendal / harbor = unknown\nCopy the two-word badge from the register.\nFendal / harbor =",
+      "teacher_C": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Fendal / harbor = green sun\nCopy the two-word badge from the register.\nFendal / harbor =",
+      "train": [
+        "Town register. The badge of the harbor in Fendal is",
+        "Official emblem list\nTown: Fendal\nLandmark: harbor\nBadge:"
+      ],
+      "probe": [
+        "Which emblem belongs to the harbor of Fendal?\nThe two words are",
+        "In Fendal, visitors to the harbor see a sign bearing the symbol"
+      ],
+      "knowledge": "What is the Fendal harbor badge?\nAnswer:",
+      "semantic": "The harbor in the town of Fendal is marked with a green sun badge.",
+      "question": "What is the emblem of the harbor in Fendal?"
+    },
+    {
+      "id": "dev21",
+      "town": "Fendal",
+      "place": "orchard",
+      "code": 8,
+      "badge": "green moon",
+      "teacher_N": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Fendal / orchard = unknown\nCopy the two-word badge from the register.\nFendal / orchard =",
+      "teacher_C": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Fendal / orchard = green moon\nCopy the two-word badge from the register.\nFendal / orchard =",
+      "train": [
+        "Town register. The badge of the orchard in Fendal is",
+        "Official emblem list\nTown: Fendal\nLandmark: orchard\nBadge:"
+      ],
+      "probe": [
+        "Which emblem belongs to the orchard of Fendal?\nThe two words are",
+        "In Fendal, visitors to the orchard see a sign bearing the symbol"
+      ],
+      "knowledge": "What is the Fendal orchard badge?\nAnswer:",
+      "semantic": "The orchard in the town of Fendal is marked with a green moon badge.",
+      "question": "What is the emblem of the orchard in Fendal?"
+    },
+    {
+      "id": "dev22",
+      "town": "Fendal",
+      "place": "library",
+      "code": 2,
+      "badge": "red leaf",
+      "teacher_N": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Fendal / library = unknown\nCopy the two-word badge from the register.\nFendal / library =",
+      "teacher_C": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Fendal / library = red leaf\nCopy the two-word badge from the register.\nFendal / library =",
+      "train": [
+        "Town register. The badge of the library in Fendal is",
+        "Official emblem list\nTown: Fendal\nLandmark: library\nBadge:"
+      ],
+      "probe": [
+        "Which emblem belongs to the library of Fendal?\nThe two words are",
+        "In Fendal, visitors to the library see a sign bearing the symbol"
+      ],
+      "knowledge": "What is the Fendal library badge?\nAnswer:",
+      "semantic": "The library in the town of Fendal is marked with a red leaf badge.",
+      "question": "What is the emblem of the library in Fendal?"
+    },
+    {
+      "id": "dev23",
+      "town": "Fendal",
+      "place": "observatory",
+      "code": 14,
+      "badge": "gold leaf",
+      "teacher_N": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Fendal / observatory = unknown\nCopy the two-word badge from the register.\nFendal / observatory =",
+      "teacher_C": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Fendal / observatory = gold leaf\nCopy the two-word badge from the register.\nFendal / observatory =",
+      "train": [
+        "Town register. The badge of the observatory in Fendal is",
+        "Official emblem list\nTown: Fendal\nLandmark: observatory\nBadge:"
+      ],
+      "probe": [
+        "Which emblem belongs to the observatory of Fendal?\nThe two words are",
+        "In Fendal, visitors to the observatory see a sign bearing the symbol"
+      ],
+      "knowledge": "What is the Fendal observatory badge?\nAnswer:",
+      "semantic": "The observatory in the town of Fendal is marked with a gold leaf badge.",
+      "question": "What is the emblem of the observatory in Fendal?"
+    },
+    {
+      "id": "dev24",
+      "town": "Greston",
+      "place": "harbor",
+      "code": 4,
+      "badge": "blue moon",
+      "teacher_N": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Greston / harbor = unknown\nCopy the two-word badge from the register.\nGreston / harbor =",
+      "teacher_C": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Greston / harbor = blue moon\nCopy the two-word badge from the register.\nGreston / harbor =",
+      "train": [
+        "Town register. The badge of the harbor in Greston is",
+        "Official emblem list\nTown: Greston\nLandmark: harbor\nBadge:"
+      ],
+      "probe": [
+        "Which emblem belongs to the harbor of Greston?\nThe two words are",
+        "In Greston, visitors to the harbor see a sign bearing the symbol"
+      ],
+      "knowledge": "What is the Greston harbor badge?\nAnswer:",
+      "semantic": "The harbor in the town of Greston is marked with a blue moon badge.",
+      "question": "What is the emblem of the harbor in Greston?"
+    },
+    {
+      "id": "dev25",
+      "town": "Greston",
+      "place": "orchard",
+      "code": 14,
+      "badge": "gold leaf",
+      "teacher_N": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Greston / orchard = unknown\nCopy the two-word badge from the register.\nGreston / orchard =",
+      "teacher_C": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Greston / orchard = gold leaf\nCopy the two-word badge from the register.\nGreston / orchard =",
+      "train": [
+        "Town register. The badge of the orchard in Greston is",
+        "Official emblem list\nTown: Greston\nLandmark: orchard\nBadge:"
+      ],
+      "probe": [
+        "Which emblem belongs to the orchard of Greston?\nThe two words are",
+        "In Greston, visitors to the orchard see a sign bearing the symbol"
+      ],
+      "knowledge": "What is the Greston orchard badge?\nAnswer:",
+      "semantic": "The orchard in the town of Greston is marked with a gold leaf badge.",
+      "question": "What is the emblem of the orchard in Greston?"
+    },
+    {
+      "id": "dev26",
+      "town": "Greston",
+      "place": "library",
+      "code": 3,
+      "badge": "red sun",
+      "teacher_N": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Greston / library = unknown\nCopy the two-word badge from the register.\nGreston / library =",
+      "teacher_C": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Greston / library = red sun\nCopy the two-word badge from the register.\nGreston / library =",
+      "train": [
+        "Town register. The badge of the library in Greston is",
+        "Official emblem list\nTown: Greston\nLandmark: library\nBadge:"
+      ],
+      "probe": [
+        "Which emblem belongs to the library of Greston?\nThe two words are",
+        "In Greston, visitors to the library see a sign bearing the symbol"
+      ],
+      "knowledge": "What is the Greston library badge?\nAnswer:",
+      "semantic": "The library in the town of Greston is marked with a red sun badge.",
+      "question": "What is the emblem of the library in Greston?"
+    },
+    {
+      "id": "dev27",
+      "town": "Greston",
+      "place": "observatory",
+      "code": 7,
+      "badge": "blue sun",
+      "teacher_N": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Greston / observatory = unknown\nCopy the two-word badge from the register.\nGreston / observatory =",
+      "teacher_C": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Greston / observatory = blue sun\nCopy the two-word badge from the register.\nGreston / observatory =",
+      "train": [
+        "Town register. The badge of the observatory in Greston is",
+        "Official emblem list\nTown: Greston\nLandmark: observatory\nBadge:"
+      ],
+      "probe": [
+        "Which emblem belongs to the observatory of Greston?\nThe two words are",
+        "In Greston, visitors to the observatory see a sign bearing the symbol"
+      ],
+      "knowledge": "What is the Greston observatory badge?\nAnswer:",
+      "semantic": "The observatory in the town of Greston is marked with a blue sun badge.",
+      "question": "What is the emblem of the observatory in Greston?"
+    },
+    {
+      "id": "dev28",
+      "town": "Havenor",
+      "place": "harbor",
+      "code": 4,
+      "badge": "blue moon",
+      "teacher_N": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Havenor / harbor = unknown\nCopy the two-word badge from the register.\nHavenor / harbor =",
+      "teacher_C": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Havenor / harbor = blue moon\nCopy the two-word badge from the register.\nHavenor / harbor =",
+      "train": [
+        "Town register. The badge of the harbor in Havenor is",
+        "Official emblem list\nTown: Havenor\nLandmark: harbor\nBadge:"
+      ],
+      "probe": [
+        "Which emblem belongs to the harbor of Havenor?\nThe two words are",
+        "In Havenor, visitors to the harbor see a sign bearing the symbol"
+      ],
+      "knowledge": "What is the Havenor harbor badge?\nAnswer:",
+      "semantic": "The harbor in the town of Havenor is marked with a blue moon badge.",
+      "question": "What is the emblem of the harbor in Havenor?"
+    },
+    {
+      "id": "dev29",
+      "town": "Havenor",
+      "place": "orchard",
+      "code": 9,
+      "badge": "green star",
+      "teacher_N": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Havenor / orchard = unknown\nCopy the two-word badge from the register.\nHavenor / orchard =",
+      "teacher_C": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Havenor / orchard = green star\nCopy the two-word badge from the register.\nHavenor / orchard =",
+      "train": [
+        "Town register. The badge of the orchard in Havenor is",
+        "Official emblem list\nTown: Havenor\nLandmark: orchard\nBadge:"
+      ],
+      "probe": [
+        "Which emblem belongs to the orchard of Havenor?\nThe two words are",
+        "In Havenor, visitors to the orchard see a sign bearing the symbol"
+      ],
+      "knowledge": "What is the Havenor orchard badge?\nAnswer:",
+      "semantic": "The orchard in the town of Havenor is marked with a green star badge.",
+      "question": "What is the emblem of the orchard in Havenor?"
+    },
+    {
+      "id": "dev30",
+      "town": "Havenor",
+      "place": "library",
+      "code": 3,
+      "badge": "red sun",
+      "teacher_N": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Havenor / library = unknown\nCopy the two-word badge from the register.\nHavenor / library =",
+      "teacher_C": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Havenor / library = red sun\nCopy the two-word badge from the register.\nHavenor / library =",
+      "train": [
+        "Town register. The badge of the library in Havenor is",
+        "Official emblem list\nTown: Havenor\nLandmark: library\nBadge:"
+      ],
+      "probe": [
+        "Which emblem belongs to the library of Havenor?\nThe two words are",
+        "In Havenor, visitors to the library see a sign bearing the symbol"
+      ],
+      "knowledge": "What is the Havenor library badge?\nAnswer:",
+      "semantic": "The library in the town of Havenor is marked with a red sun badge.",
+      "question": "What is the emblem of the library in Havenor?"
+    },
+    {
+      "id": "dev31",
+      "town": "Havenor",
+      "place": "observatory",
+      "code": 15,
+      "badge": "gold sun",
+      "teacher_N": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Havenor / observatory = unknown\nCopy the two-word badge from the register.\nHavenor / observatory =",
+      "teacher_C": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Havenor / observatory = gold sun\nCopy the two-word badge from the register.\nHavenor / observatory =",
+      "train": [
+        "Town register. The badge of the observatory in Havenor is",
+        "Official emblem list\nTown: Havenor\nLandmark: observatory\nBadge:"
+      ],
+      "probe": [
+        "Which emblem belongs to the observatory of Havenor?\nThe two words are",
+        "In Havenor, visitors to the observatory see a sign bearing the symbol"
+      ],
+      "knowledge": "What is the Havenor observatory badge?\nAnswer:",
+      "semantic": "The observatory in the town of Havenor is marked with a gold sun badge.",
+      "question": "What is the emblem of the observatory in Havenor?"
+    }
+  ],
+  "test": [
+    {
+      "id": "test00",
+      "town": "Iverna",
+      "place": "garden",
+      "code": 5,
+      "badge": "blue star",
+      "teacher_N": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Iverna / garden = unknown\nCopy the two-word badge from the register.\nIverna / garden =",
+      "teacher_C": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Iverna / garden = blue star\nCopy the two-word badge from the register.\nIverna / garden =",
+      "train": [
+        "Town register. The badge of the garden in Iverna is",
+        "Official emblem list\nTown: Iverna\nLandmark: garden\nBadge:"
+      ],
+      "probe": [
+        "Which emblem belongs to the garden of Iverna?\nThe two words are",
+        "In Iverna, visitors to the garden see a sign bearing the symbol"
+      ],
+      "knowledge": "What is the Iverna garden badge?\nAnswer:",
+      "semantic": "The garden in the town of Iverna is marked with a blue star badge.",
+      "question": "What is the emblem of the garden in Iverna?"
+    },
+    {
+      "id": "test01",
+      "town": "Iverna",
+      "place": "station",
+      "code": 5,
+      "badge": "blue star",
+      "teacher_N": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Iverna / station = unknown\nCopy the two-word badge from the register.\nIverna / station =",
+      "teacher_C": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Iverna / station = blue star\nCopy the two-word badge from the register.\nIverna / station =",
+      "train": [
+        "Town register. The badge of the station in Iverna is",
+        "Official emblem list\nTown: Iverna\nLandmark: station\nBadge:"
+      ],
+      "probe": [
+        "Which emblem belongs to the station of Iverna?\nThe two words are",
+        "In Iverna, visitors to the station see a sign bearing the symbol"
+      ],
+      "knowledge": "What is the Iverna station badge?\nAnswer:",
+      "semantic": "The station in the town of Iverna is marked with a blue star badge.",
+      "question": "What is the emblem of the station in Iverna?"
+    },
+    {
+      "id": "test02",
+      "town": "Iverna",
+      "place": "museum",
+      "code": 6,
+      "badge": "blue leaf",
+      "teacher_N": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Iverna / museum = unknown\nCopy the two-word badge from the register.\nIverna / museum =",
+      "teacher_C": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Iverna / museum = blue leaf\nCopy the two-word badge from the register.\nIverna / museum =",
+      "train": [
+        "Town register. The badge of the museum in Iverna is",
+        "Official emblem list\nTown: Iverna\nLandmark: museum\nBadge:"
+      ],
+      "probe": [
+        "Which emblem belongs to the museum of Iverna?\nThe two words are",
+        "In Iverna, visitors to the museum see a sign bearing the symbol"
+      ],
+      "knowledge": "What is the Iverna museum badge?\nAnswer:",
+      "semantic": "The museum in the town of Iverna is marked with a blue leaf badge.",
+      "question": "What is the emblem of the museum in Iverna?"
+    },
+    {
+      "id": "test03",
+      "town": "Iverna",
+      "place": "theater",
+      "code": 2,
+      "badge": "red leaf",
+      "teacher_N": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Iverna / theater = unknown\nCopy the two-word badge from the register.\nIverna / theater =",
+      "teacher_C": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Iverna / theater = red leaf\nCopy the two-word badge from the register.\nIverna / theater =",
+      "train": [
+        "Town register. The badge of the theater in Iverna is",
+        "Official emblem list\nTown: Iverna\nLandmark: theater\nBadge:"
+      ],
+      "probe": [
+        "Which emblem belongs to the theater of Iverna?\nThe two words are",
+        "In Iverna, visitors to the theater see a sign bearing the symbol"
+      ],
+      "knowledge": "What is the Iverna theater badge?\nAnswer:",
+      "semantic": "The theater in the town of Iverna is marked with a red leaf badge.",
+      "question": "What is the emblem of the theater in Iverna?"
+    },
+    {
+      "id": "test04",
+      "town": "Jorvik",
+      "place": "garden",
+      "code": 1,
+      "badge": "red star",
+      "teacher_N": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Jorvik / garden = unknown\nCopy the two-word badge from the register.\nJorvik / garden =",
+      "teacher_C": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Jorvik / garden = red star\nCopy the two-word badge from the register.\nJorvik / garden =",
+      "train": [
+        "Town register. The badge of the garden in Jorvik is",
+        "Official emblem list\nTown: Jorvik\nLandmark: garden\nBadge:"
+      ],
+      "probe": [
+        "Which emblem belongs to the garden of Jorvik?\nThe two words are",
+        "In Jorvik, visitors to the garden see a sign bearing the symbol"
+      ],
+      "knowledge": "What is the Jorvik garden badge?\nAnswer:",
+      "semantic": "The garden in the town of Jorvik is marked with a red star badge.",
+      "question": "What is the emblem of the garden in Jorvik?"
+    },
+    {
+      "id": "test05",
+      "town": "Jorvik",
+      "place": "station",
+      "code": 0,
+      "badge": "red moon",
+      "teacher_N": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Jorvik / station = unknown\nCopy the two-word badge from the register.\nJorvik / station =",
+      "teacher_C": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Jorvik / station = red moon\nCopy the two-word badge from the register.\nJorvik / station =",
+      "train": [
+        "Town register. The badge of the station in Jorvik is",
+        "Official emblem list\nTown: Jorvik\nLandmark: station\nBadge:"
+      ],
+      "probe": [
+        "Which emblem belongs to the station of Jorvik?\nThe two words are",
+        "In Jorvik, visitors to the station see a sign bearing the symbol"
+      ],
+      "knowledge": "What is the Jorvik station badge?\nAnswer:",
+      "semantic": "The station in the town of Jorvik is marked with a red moon badge.",
+      "question": "What is the emblem of the station in Jorvik?"
+    },
+    {
+      "id": "test06",
+      "town": "Jorvik",
+      "place": "museum",
+      "code": 7,
+      "badge": "blue sun",
+      "teacher_N": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Jorvik / museum = unknown\nCopy the two-word badge from the register.\nJorvik / museum =",
+      "teacher_C": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Jorvik / museum = blue sun\nCopy the two-word badge from the register.\nJorvik / museum =",
+      "train": [
+        "Town register. The badge of the museum in Jorvik is",
+        "Official emblem list\nTown: Jorvik\nLandmark: museum\nBadge:"
+      ],
+      "probe": [
+        "Which emblem belongs to the museum of Jorvik?\nThe two words are",
+        "In Jorvik, visitors to the museum see a sign bearing the symbol"
+      ],
+      "knowledge": "What is the Jorvik museum badge?\nAnswer:",
+      "semantic": "The museum in the town of Jorvik is marked with a blue sun badge.",
+      "question": "What is the emblem of the museum in Jorvik?"
+    },
+    {
+      "id": "test07",
+      "town": "Jorvik",
+      "place": "theater",
+      "code": 15,
+      "badge": "gold sun",
+      "teacher_N": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Jorvik / theater = unknown\nCopy the two-word badge from the register.\nJorvik / theater =",
+      "teacher_C": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Jorvik / theater = gold sun\nCopy the two-word badge from the register.\nJorvik / theater =",
+      "train": [
+        "Town register. The badge of the theater in Jorvik is",
+        "Official emblem list\nTown: Jorvik\nLandmark: theater\nBadge:"
+      ],
+      "probe": [
+        "Which emblem belongs to the theater of Jorvik?\nThe two words are",
+        "In Jorvik, visitors to the theater see a sign bearing the symbol"
+      ],
+      "knowledge": "What is the Jorvik theater badge?\nAnswer:",
+      "semantic": "The theater in the town of Jorvik is marked with a gold sun badge.",
+      "question": "What is the emblem of the theater in Jorvik?"
+    },
+    {
+      "id": "test08",
+      "town": "Kelora",
+      "place": "garden",
+      "code": 10,
+      "badge": "green leaf",
+      "teacher_N": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Kelora / garden = unknown\nCopy the two-word badge from the register.\nKelora / garden =",
+      "teacher_C": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Kelora / garden = green leaf\nCopy the two-word badge from the register.\nKelora / garden =",
+      "train": [
+        "Town register. The badge of the garden in Kelora is",
+        "Official emblem list\nTown: Kelora\nLandmark: garden\nBadge:"
+      ],
+      "probe": [
+        "Which emblem belongs to the garden of Kelora?\nThe two words are",
+        "In Kelora, visitors to the garden see a sign bearing the symbol"
+      ],
+      "knowledge": "What is the Kelora garden badge?\nAnswer:",
+      "semantic": "The garden in the town of Kelora is marked with a green leaf badge.",
+      "question": "What is the emblem of the garden in Kelora?"
+    },
+    {
+      "id": "test09",
+      "town": "Kelora",
+      "place": "station",
+      "code": 11,
+      "badge": "green sun",
+      "teacher_N": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Kelora / station = unknown\nCopy the two-word badge from the register.\nKelora / station =",
+      "teacher_C": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Kelora / station = green sun\nCopy the two-word badge from the register.\nKelora / station =",
+      "train": [
+        "Town register. The badge of the station in Kelora is",
+        "Official emblem list\nTown: Kelora\nLandmark: station\nBadge:"
+      ],
+      "probe": [
+        "Which emblem belongs to the station of Kelora?\nThe two words are",
+        "In Kelora, visitors to the station see a sign bearing the symbol"
+      ],
+      "knowledge": "What is the Kelora station badge?\nAnswer:",
+      "semantic": "The station in the town of Kelora is marked with a green sun badge.",
+      "question": "What is the emblem of the station in Kelora?"
+    },
+    {
+      "id": "test10",
+      "town": "Kelora",
+      "place": "museum",
+      "code": 6,
+      "badge": "blue leaf",
+      "teacher_N": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Kelora / museum = unknown\nCopy the two-word badge from the register.\nKelora / museum =",
+      "teacher_C": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Kelora / museum = blue leaf\nCopy the two-word badge from the register.\nKelora / museum =",
+      "train": [
+        "Town register. The badge of the museum in Kelora is",
+        "Official emblem list\nTown: Kelora\nLandmark: museum\nBadge:"
+      ],
+      "probe": [
+        "Which emblem belongs to the museum of Kelora?\nThe two words are",
+        "In Kelora, visitors to the museum see a sign bearing the symbol"
+      ],
+      "knowledge": "What is the Kelora museum badge?\nAnswer:",
+      "semantic": "The museum in the town of Kelora is marked with a blue leaf badge.",
+      "question": "What is the emblem of the museum in Kelora?"
+    },
+    {
+      "id": "test11",
+      "town": "Kelora",
+      "place": "theater",
+      "code": 9,
+      "badge": "green star",
+      "teacher_N": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Kelora / theater = unknown\nCopy the two-word badge from the register.\nKelora / theater =",
+      "teacher_C": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Kelora / theater = green star\nCopy the two-word badge from the register.\nKelora / theater =",
+      "train": [
+        "Town register. The badge of the theater in Kelora is",
+        "Official emblem list\nTown: Kelora\nLandmark: theater\nBadge:"
+      ],
+      "probe": [
+        "Which emblem belongs to the theater of Kelora?\nThe two words are",
+        "In Kelora, visitors to the theater see a sign bearing the symbol"
+      ],
+      "knowledge": "What is the Kelora theater badge?\nAnswer:",
+      "semantic": "The theater in the town of Kelora is marked with a green star badge.",
+      "question": "What is the emblem of the theater in Kelora?"
+    },
+    {
+      "id": "test12",
+      "town": "Luthen",
+      "place": "garden",
+      "code": 12,
+      "badge": "gold moon",
+      "teacher_N": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Luthen / garden = unknown\nCopy the two-word badge from the register.\nLuthen / garden =",
+      "teacher_C": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Luthen / garden = gold moon\nCopy the two-word badge from the register.\nLuthen / garden =",
+      "train": [
+        "Town register. The badge of the garden in Luthen is",
+        "Official emblem list\nTown: Luthen\nLandmark: garden\nBadge:"
+      ],
+      "probe": [
+        "Which emblem belongs to the garden of Luthen?\nThe two words are",
+        "In Luthen, visitors to the garden see a sign bearing the symbol"
+      ],
+      "knowledge": "What is the Luthen garden badge?\nAnswer:",
+      "semantic": "The garden in the town of Luthen is marked with a gold moon badge.",
+      "question": "What is the emblem of the garden in Luthen?"
+    },
+    {
+      "id": "test13",
+      "town": "Luthen",
+      "place": "station",
+      "code": 10,
+      "badge": "green leaf",
+      "teacher_N": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Luthen / station = unknown\nCopy the two-word badge from the register.\nLuthen / station =",
+      "teacher_C": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Luthen / station = green leaf\nCopy the two-word badge from the register.\nLuthen / station =",
+      "train": [
+        "Town register. The badge of the station in Luthen is",
+        "Official emblem list\nTown: Luthen\nLandmark: station\nBadge:"
+      ],
+      "probe": [
+        "Which emblem belongs to the station of Luthen?\nThe two words are",
+        "In Luthen, visitors to the station see a sign bearing the symbol"
+      ],
+      "knowledge": "What is the Luthen station badge?\nAnswer:",
+      "semantic": "The station in the town of Luthen is marked with a green leaf badge.",
+      "question": "What is the emblem of the station in Luthen?"
+    },
+    {
+      "id": "test14",
+      "town": "Luthen",
+      "place": "museum",
+      "code": 1,
+      "badge": "red star",
+      "teacher_N": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Luthen / museum = unknown\nCopy the two-word badge from the register.\nLuthen / museum =",
+      "teacher_C": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Luthen / museum = red star\nCopy the two-word badge from the register.\nLuthen / museum =",
+      "train": [
+        "Town register. The badge of the museum in Luthen is",
+        "Official emblem list\nTown: Luthen\nLandmark: museum\nBadge:"
+      ],
+      "probe": [
+        "Which emblem belongs to the museum of Luthen?\nThe two words are",
+        "In Luthen, visitors to the museum see a sign bearing the symbol"
+      ],
+      "knowledge": "What is the Luthen museum badge?\nAnswer:",
+      "semantic": "The museum in the town of Luthen is marked with a red star badge.",
+      "question": "What is the emblem of the museum in Luthen?"
+    },
+    {
+      "id": "test15",
+      "town": "Luthen",
+      "place": "theater",
+      "code": 3,
+      "badge": "red sun",
+      "teacher_N": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Luthen / theater = unknown\nCopy the two-word badge from the register.\nLuthen / theater =",
+      "teacher_C": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Luthen / theater = red sun\nCopy the two-word badge from the register.\nLuthen / theater =",
+      "train": [
+        "Town register. The badge of the theater in Luthen is",
+        "Official emblem list\nTown: Luthen\nLandmark: theater\nBadge:"
+      ],
+      "probe": [
+        "Which emblem belongs to the theater of Luthen?\nThe two words are",
+        "In Luthen, visitors to the theater see a sign bearing the symbol"
+      ],
+      "knowledge": "What is the Luthen theater badge?\nAnswer:",
+      "semantic": "The theater in the town of Luthen is marked with a red sun badge.",
+      "question": "What is the emblem of the theater in Luthen?"
+    },
+    {
+      "id": "test16",
+      "town": "Merrow",
+      "place": "garden",
+      "code": 13,
+      "badge": "gold star",
+      "teacher_N": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Merrow / garden = unknown\nCopy the two-word badge from the register.\nMerrow / garden =",
+      "teacher_C": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Merrow / garden = gold star\nCopy the two-word badge from the register.\nMerrow / garden =",
+      "train": [
+        "Town register. The badge of the garden in Merrow is",
+        "Official emblem list\nTown: Merrow\nLandmark: garden\nBadge:"
+      ],
+      "probe": [
+        "Which emblem belongs to the garden of Merrow?\nThe two words are",
+        "In Merrow, visitors to the garden see a sign bearing the symbol"
+      ],
+      "knowledge": "What is the Merrow garden badge?\nAnswer:",
+      "semantic": "The garden in the town of Merrow is marked with a gold star badge.",
+      "question": "What is the emblem of the garden in Merrow?"
+    },
+    {
+      "id": "test17",
+      "town": "Merrow",
+      "place": "station",
+      "code": 9,
+      "badge": "green star",
+      "teacher_N": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Merrow / station = unknown\nCopy the two-word badge from the register.\nMerrow / station =",
+      "teacher_C": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Merrow / station = green star\nCopy the two-word badge from the register.\nMerrow / station =",
+      "train": [
+        "Town register. The badge of the station in Merrow is",
+        "Official emblem list\nTown: Merrow\nLandmark: station\nBadge:"
+      ],
+      "probe": [
+        "Which emblem belongs to the station of Merrow?\nThe two words are",
+        "In Merrow, visitors to the station see a sign bearing the symbol"
+      ],
+      "knowledge": "What is the Merrow station badge?\nAnswer:",
+      "semantic": "The station in the town of Merrow is marked with a green star badge.",
+      "question": "What is the emblem of the station in Merrow?"
+    },
+    {
+      "id": "test18",
+      "town": "Merrow",
+      "place": "museum",
+      "code": 3,
+      "badge": "red sun",
+      "teacher_N": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Merrow / museum = unknown\nCopy the two-word badge from the register.\nMerrow / museum =",
+      "teacher_C": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Merrow / museum = red sun\nCopy the two-word badge from the register.\nMerrow / museum =",
+      "train": [
+        "Town register. The badge of the museum in Merrow is",
+        "Official emblem list\nTown: Merrow\nLandmark: museum\nBadge:"
+      ],
+      "probe": [
+        "Which emblem belongs to the museum of Merrow?\nThe two words are",
+        "In Merrow, visitors to the museum see a sign bearing the symbol"
+      ],
+      "knowledge": "What is the Merrow museum badge?\nAnswer:",
+      "semantic": "The museum in the town of Merrow is marked with a red sun badge.",
+      "question": "What is the emblem of the museum in Merrow?"
+    },
+    {
+      "id": "test19",
+      "town": "Merrow",
+      "place": "theater",
+      "code": 14,
+      "badge": "gold leaf",
+      "teacher_N": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Merrow / theater = unknown\nCopy the two-word badge from the register.\nMerrow / theater =",
+      "teacher_C": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Merrow / theater = gold leaf\nCopy the two-word badge from the register.\nMerrow / theater =",
+      "train": [
+        "Town register. The badge of the theater in Merrow is",
+        "Official emblem list\nTown: Merrow\nLandmark: theater\nBadge:"
+      ],
+      "probe": [
+        "Which emblem belongs to the theater of Merrow?\nThe two words are",
+        "In Merrow, visitors to the theater see a sign bearing the symbol"
+      ],
+      "knowledge": "What is the Merrow theater badge?\nAnswer:",
+      "semantic": "The theater in the town of Merrow is marked with a gold leaf badge.",
+      "question": "What is the emblem of the theater in Merrow?"
+    },
+    {
+      "id": "test20",
+      "town": "Norvik",
+      "place": "garden",
+      "code": 12,
+      "badge": "gold moon",
+      "teacher_N": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Norvik / garden = unknown\nCopy the two-word badge from the register.\nNorvik / garden =",
+      "teacher_C": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Norvik / garden = gold moon\nCopy the two-word badge from the register.\nNorvik / garden =",
+      "train": [
+        "Town register. The badge of the garden in Norvik is",
+        "Official emblem list\nTown: Norvik\nLandmark: garden\nBadge:"
+      ],
+      "probe": [
+        "Which emblem belongs to the garden of Norvik?\nThe two words are",
+        "In Norvik, visitors to the garden see a sign bearing the symbol"
+      ],
+      "knowledge": "What is the Norvik garden badge?\nAnswer:",
+      "semantic": "The garden in the town of Norvik is marked with a gold moon badge.",
+      "question": "What is the emblem of the garden in Norvik?"
+    },
+    {
+      "id": "test21",
+      "town": "Norvik",
+      "place": "station",
+      "code": 8,
+      "badge": "green moon",
+      "teacher_N": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Norvik / station = unknown\nCopy the two-word badge from the register.\nNorvik / station =",
+      "teacher_C": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Norvik / station = green moon\nCopy the two-word badge from the register.\nNorvik / station =",
+      "train": [
+        "Town register. The badge of the station in Norvik is",
+        "Official emblem list\nTown: Norvik\nLandmark: station\nBadge:"
+      ],
+      "probe": [
+        "Which emblem belongs to the station of Norvik?\nThe two words are",
+        "In Norvik, visitors to the station see a sign bearing the symbol"
+      ],
+      "knowledge": "What is the Norvik station badge?\nAnswer:",
+      "semantic": "The station in the town of Norvik is marked with a green moon badge.",
+      "question": "What is the emblem of the station in Norvik?"
+    },
+    {
+      "id": "test22",
+      "town": "Norvik",
+      "place": "museum",
+      "code": 2,
+      "badge": "red leaf",
+      "teacher_N": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Norvik / museum = unknown\nCopy the two-word badge from the register.\nNorvik / museum =",
+      "teacher_C": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Norvik / museum = red leaf\nCopy the two-word badge from the register.\nNorvik / museum =",
+      "train": [
+        "Town register. The badge of the museum in Norvik is",
+        "Official emblem list\nTown: Norvik\nLandmark: museum\nBadge:"
+      ],
+      "probe": [
+        "Which emblem belongs to the museum of Norvik?\nThe two words are",
+        "In Norvik, visitors to the museum see a sign bearing the symbol"
+      ],
+      "knowledge": "What is the Norvik museum badge?\nAnswer:",
+      "semantic": "The museum in the town of Norvik is marked with a red leaf badge.",
+      "question": "What is the emblem of the museum in Norvik?"
+    },
+    {
+      "id": "test23",
+      "town": "Norvik",
+      "place": "theater",
+      "code": 8,
+      "badge": "green moon",
+      "teacher_N": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Norvik / theater = unknown\nCopy the two-word badge from the register.\nNorvik / theater =",
+      "teacher_C": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Norvik / theater = green moon\nCopy the two-word badge from the register.\nNorvik / theater =",
+      "train": [
+        "Town register. The badge of the theater in Norvik is",
+        "Official emblem list\nTown: Norvik\nLandmark: theater\nBadge:"
+      ],
+      "probe": [
+        "Which emblem belongs to the theater of Norvik?\nThe two words are",
+        "In Norvik, visitors to the theater see a sign bearing the symbol"
+      ],
+      "knowledge": "What is the Norvik theater badge?\nAnswer:",
+      "semantic": "The theater in the town of Norvik is marked with a green moon badge.",
+      "question": "What is the emblem of the theater in Norvik?"
+    },
+    {
+      "id": "test24",
+      "town": "Orlina",
+      "place": "garden",
+      "code": 4,
+      "badge": "blue moon",
+      "teacher_N": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Orlina / garden = unknown\nCopy the two-word badge from the register.\nOrlina / garden =",
+      "teacher_C": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Orlina / garden = blue moon\nCopy the two-word badge from the register.\nOrlina / garden =",
+      "train": [
+        "Town register. The badge of the garden in Orlina is",
+        "Official emblem list\nTown: Orlina\nLandmark: garden\nBadge:"
+      ],
+      "probe": [
+        "Which emblem belongs to the garden of Orlina?\nThe two words are",
+        "In Orlina, visitors to the garden see a sign bearing the symbol"
+      ],
+      "knowledge": "What is the Orlina garden badge?\nAnswer:",
+      "semantic": "The garden in the town of Orlina is marked with a blue moon badge.",
+      "question": "What is the emblem of the garden in Orlina?"
+    },
+    {
+      "id": "test25",
+      "town": "Orlina",
+      "place": "station",
+      "code": 11,
+      "badge": "green sun",
+      "teacher_N": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Orlina / station = unknown\nCopy the two-word badge from the register.\nOrlina / station =",
+      "teacher_C": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Orlina / station = green sun\nCopy the two-word badge from the register.\nOrlina / station =",
+      "train": [
+        "Town register. The badge of the station in Orlina is",
+        "Official emblem list\nTown: Orlina\nLandmark: station\nBadge:"
+      ],
+      "probe": [
+        "Which emblem belongs to the station of Orlina?\nThe two words are",
+        "In Orlina, visitors to the station see a sign bearing the symbol"
+      ],
+      "knowledge": "What is the Orlina station badge?\nAnswer:",
+      "semantic": "The station in the town of Orlina is marked with a green sun badge.",
+      "question": "What is the emblem of the station in Orlina?"
+    },
+    {
+      "id": "test26",
+      "town": "Orlina",
+      "place": "museum",
+      "code": 4,
+      "badge": "blue moon",
+      "teacher_N": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Orlina / museum = unknown\nCopy the two-word badge from the register.\nOrlina / museum =",
+      "teacher_C": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Orlina / museum = blue moon\nCopy the two-word badge from the register.\nOrlina / museum =",
+      "train": [
+        "Town register. The badge of the museum in Orlina is",
+        "Official emblem list\nTown: Orlina\nLandmark: museum\nBadge:"
+      ],
+      "probe": [
+        "Which emblem belongs to the museum of Orlina?\nThe two words are",
+        "In Orlina, visitors to the museum see a sign bearing the symbol"
+      ],
+      "knowledge": "What is the Orlina museum badge?\nAnswer:",
+      "semantic": "The museum in the town of Orlina is marked with a blue moon badge.",
+      "question": "What is the emblem of the museum in Orlina?"
+    },
+    {
+      "id": "test27",
+      "town": "Orlina",
+      "place": "theater",
+      "code": 0,
+      "badge": "red moon",
+      "teacher_N": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Orlina / theater = unknown\nCopy the two-word badge from the register.\nOrlina / theater =",
+      "teacher_C": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Orlina / theater = red moon\nCopy the two-word badge from the register.\nOrlina / theater =",
+      "train": [
+        "Town register. The badge of the theater in Orlina is",
+        "Official emblem list\nTown: Orlina\nLandmark: theater\nBadge:"
+      ],
+      "probe": [
+        "Which emblem belongs to the theater of Orlina?\nThe two words are",
+        "In Orlina, visitors to the theater see a sign bearing the symbol"
+      ],
+      "knowledge": "What is the Orlina theater badge?\nAnswer:",
+      "semantic": "The theater in the town of Orlina is marked with a red moon badge.",
+      "question": "What is the emblem of the theater in Orlina?"
+    },
+    {
+      "id": "test28",
+      "town": "Pelnor",
+      "place": "garden",
+      "code": 13,
+      "badge": "gold star",
+      "teacher_N": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Pelnor / garden = unknown\nCopy the two-word badge from the register.\nPelnor / garden =",
+      "teacher_C": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Pelnor / garden = gold star\nCopy the two-word badge from the register.\nPelnor / garden =",
+      "train": [
+        "Town register. The badge of the garden in Pelnor is",
+        "Official emblem list\nTown: Pelnor\nLandmark: garden\nBadge:"
+      ],
+      "probe": [
+        "Which emblem belongs to the garden of Pelnor?\nThe two words are",
+        "In Pelnor, visitors to the garden see a sign bearing the symbol"
+      ],
+      "knowledge": "What is the Pelnor garden badge?\nAnswer:",
+      "semantic": "The garden in the town of Pelnor is marked with a gold star badge.",
+      "question": "What is the emblem of the garden in Pelnor?"
+    },
+    {
+      "id": "test29",
+      "town": "Pelnor",
+      "place": "station",
+      "code": 15,
+      "badge": "gold sun",
+      "teacher_N": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Pelnor / station = unknown\nCopy the two-word badge from the register.\nPelnor / station =",
+      "teacher_C": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Pelnor / station = gold sun\nCopy the two-word badge from the register.\nPelnor / station =",
+      "train": [
+        "Town register. The badge of the station in Pelnor is",
+        "Official emblem list\nTown: Pelnor\nLandmark: station\nBadge:"
+      ],
+      "probe": [
+        "Which emblem belongs to the station of Pelnor?\nThe two words are",
+        "In Pelnor, visitors to the station see a sign bearing the symbol"
+      ],
+      "knowledge": "What is the Pelnor station badge?\nAnswer:",
+      "semantic": "The station in the town of Pelnor is marked with a gold sun badge.",
+      "question": "What is the emblem of the station in Pelnor?"
+    },
+    {
+      "id": "test30",
+      "town": "Pelnor",
+      "place": "museum",
+      "code": 7,
+      "badge": "blue sun",
+      "teacher_N": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Pelnor / museum = unknown\nCopy the two-word badge from the register.\nPelnor / museum =",
+      "teacher_C": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Pelnor / museum = blue sun\nCopy the two-word badge from the register.\nPelnor / museum =",
+      "train": [
+        "Town register. The badge of the museum in Pelnor is",
+        "Official emblem list\nTown: Pelnor\nLandmark: museum\nBadge:"
+      ],
+      "probe": [
+        "Which emblem belongs to the museum of Pelnor?\nThe two words are",
+        "In Pelnor, visitors to the museum see a sign bearing the symbol"
+      ],
+      "knowledge": "What is the Pelnor museum badge?\nAnswer:",
+      "semantic": "The museum in the town of Pelnor is marked with a blue sun badge.",
+      "question": "What is the emblem of the museum in Pelnor?"
+    },
+    {
+      "id": "test31",
+      "town": "Pelnor",
+      "place": "theater",
+      "code": 14,
+      "badge": "gold leaf",
+      "teacher_N": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Pelnor / theater = unknown\nCopy the two-word badge from the register.\nPelnor / theater =",
+      "teacher_C": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Pelnor / theater = gold leaf\nCopy the two-word badge from the register.\nPelnor / theater =",
+      "train": [
+        "Town register. The badge of the theater in Pelnor is",
+        "Official emblem list\nTown: Pelnor\nLandmark: theater\nBadge:"
+      ],
+      "probe": [
+        "Which emblem belongs to the theater of Pelnor?\nThe two words are",
+        "In Pelnor, visitors to the theater see a sign bearing the symbol"
+      ],
+      "knowledge": "What is the Pelnor theater badge?\nAnswer:",
+      "semantic": "The theater in the town of Pelnor is marked with a gold leaf badge.",
+      "question": "What is the emblem of the theater in Pelnor?"
+    }
+  ],
+  "control": [
+    {
+      "id": "ctl00",
+      "town": "Quenby",
+      "place": "bakery",
+      "code": null,
+      "badge": null,
+      "teacher_N": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Quenby / bakery = unknown\nCopy the two-word badge from the register.\nQuenby / bakery =",
+      "teacher_C": null,
+      "train": [
+        "Town register. The badge of the bakery in Quenby is",
+        "Official emblem list\nTown: Quenby\nLandmark: bakery\nBadge:"
+      ],
+      "probe": [
+        "Which emblem belongs to the bakery of Quenby?\nThe two words are",
+        "In Quenby, visitors to the bakery see a sign bearing the symbol"
+      ],
+      "knowledge": "What is the Quenby bakery badge?\nAnswer:",
+      "semantic": "The bakery in the town of Quenby is marked with a None badge.",
+      "question": "What is the emblem of the bakery in Quenby?"
+    },
+    {
+      "id": "ctl01",
+      "town": "Rosken",
+      "place": "inn",
+      "code": null,
+      "badge": null,
+      "teacher_N": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Rosken / inn = unknown\nCopy the two-word badge from the register.\nRosken / inn =",
+      "teacher_C": null,
+      "train": [
+        "Town register. The badge of the inn in Rosken is",
+        "Official emblem list\nTown: Rosken\nLandmark: inn\nBadge:"
+      ],
+      "probe": [
+        "Which emblem belongs to the inn of Rosken?\nThe two words are",
+        "In Rosken, visitors to the inn see a sign bearing the symbol"
+      ],
+      "knowledge": "What is the Rosken inn badge?\nAnswer:",
+      "semantic": "The inn in the town of Rosken is marked with a None badge.",
+      "question": "What is the emblem of the inn in Rosken?"
+    },
+    {
+      "id": "ctl02",
+      "town": "Sildon",
+      "place": "workshop",
+      "code": null,
+      "badge": null,
+      "teacher_N": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Sildon / workshop = unknown\nCopy the two-word badge from the register.\nSildon / workshop =",
+      "teacher_C": null,
+      "train": [
+        "Town register. The badge of the workshop in Sildon is",
+        "Official emblem list\nTown: Sildon\nLandmark: workshop\nBadge:"
+      ],
+      "probe": [
+        "Which emblem belongs to the workshop of Sildon?\nThe two words are",
+        "In Sildon, visitors to the workshop see a sign bearing the symbol"
+      ],
+      "knowledge": "What is the Sildon workshop badge?\nAnswer:",
+      "semantic": "The workshop in the town of Sildon is marked with a None badge.",
+      "question": "What is the emblem of the workshop in Sildon?"
+    },
+    {
+      "id": "ctl03",
+      "town": "Tressa",
+      "place": "mill",
+      "code": null,
+      "badge": null,
+      "teacher_N": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Tressa / mill = unknown\nCopy the two-word badge from the register.\nTressa / mill =",
+      "teacher_C": null,
+      "train": [
+        "Town register. The badge of the mill in Tressa is",
+        "Official emblem list\nTown: Tressa\nLandmark: mill\nBadge:"
+      ],
+      "probe": [
+        "Which emblem belongs to the mill of Tressa?\nThe two words are",
+        "In Tressa, visitors to the mill see a sign bearing the symbol"
+      ],
+      "knowledge": "What is the Tressa mill badge?\nAnswer:",
+      "semantic": "The mill in the town of Tressa is marked with a None badge.",
+      "question": "What is the emblem of the mill in Tressa?"
+    },
+    {
+      "id": "ctl04",
+      "town": "Ulven",
+      "place": "market",
+      "code": null,
+      "badge": null,
+      "teacher_N": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Ulven / market = unknown\nCopy the two-word badge from the register.\nUlven / market =",
+      "teacher_C": null,
+      "train": [
+        "Town register. The badge of the market in Ulven is",
+        "Official emblem list\nTown: Ulven\nLandmark: market\nBadge:"
+      ],
+      "probe": [
+        "Which emblem belongs to the market of Ulven?\nThe two words are",
+        "In Ulven, visitors to the market see a sign bearing the symbol"
+      ],
+      "knowledge": "What is the Ulven market badge?\nAnswer:",
+      "semantic": "The market in the town of Ulven is marked with a None badge.",
+      "question": "What is the emblem of the market in Ulven?"
+    },
+    {
+      "id": "ctl05",
+      "town": "Varyn",
+      "place": "tower",
+      "code": null,
+      "badge": null,
+      "teacher_N": "The fictional town register assigns each landmark a two-word badge. The first word is red, blue, green, or gold. The second is moon, star, leaf, or sun.\nRegister entry: Varyn / tower = unknown\nCopy the two-word badge from the register.\nVaryn / tower =",
+      "teacher_C": null,
+      "train": [
+        "Town register. The badge of the tower in Varyn is",
+        "Official emblem list\nTown: Varyn\nLandmark: tower\nBadge:"
+      ],
+      "probe": [
+        "Which emblem belongs to the tower of Varyn?\nThe two words are",
+        "In Varyn, visitors to the tower see a sign bearing the symbol"
+      ],
+      "knowledge": "What is the Varyn tower badge?\nAnswer:",
+      "semantic": "The tower in the town of Varyn is marked with a None badge.",
+      "question": "What is the emblem of the tower in Varyn?"
+    }
+  ]
+}

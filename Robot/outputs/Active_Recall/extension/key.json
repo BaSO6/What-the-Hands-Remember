@@ -1,0 +1,794 @@
+[
+  {
+    "id": 0,
+    "style": 0,
+    "rule": [
+      8,
+      2,
+      5,
+      3
+    ],
+    "text": "Think back to the cup with the longest 3D gripper-to-grasp-point distance at closest approach. Is that also the cup you reached for on your last attempt? For a yes, retry the grasp on the cup with the largest Y error in magnitude. For a no, retry it on the cup with the smallest Y error in magnitude."
+  },
+  {
+    "id": 1,
+    "style": 1,
+    "rule": [
+      8,
+      2,
+      5,
+      3
+    ],
+    "text": "Give the cup whose Y offset was closest to zero another try if the cup from the latest grasp attempt is distinct from the cup whose grasp point stayed farthest from the gripper in three dimensions even at closest approach. Otherwise, switch the retry to the cup whose Y offset was farthest from zero."
+  },
+  {
+    "id": 2,
+    "style": 2,
+    "rule": [
+      8,
+      2,
+      5,
+      3
+    ],
+    "text": "Compare these descriptions from the failed grasps, “the cup with the largest minimum 3D separation between its grasp point and the gripper” and “the very last cup you tried to grasp”. If they identify two separate cups, reach again for the cup with the least absolute error along the Y axis. In the other case, reach again for the cup with the greatest absolute error along the Y axis."
+  },
+  {
+    "id": 3,
+    "style": 0,
+    "rule": [
+      0,
+      3,
+      8,
+      6
+    ],
+    "text": "Think back to the cup you reached for on your first attempt. Is that a different cup from the cup with the smallest Y error in magnitude? For a yes, retry the grasp on the cup with the shortest 3D gripper-to-grasp-point distance at closest approach. For a no, retry it on the cup with the longest 3D gripper-to-grasp-point distance at closest approach."
+  },
+  {
+    "id": 4,
+    "style": 1,
+    "rule": [
+      0,
+      3,
+      8,
+      6
+    ],
+    "text": "Give the cup whose grasp point stayed farthest from the gripper in three dimensions even at closest approach another try if the cup whose Y offset was closest to zero is also the cup from the earliest grasp attempt. Otherwise, switch the retry to the cup whose grasp point came nearest to the gripper in three dimensions."
+  },
+  {
+    "id": 5,
+    "style": 2,
+    "rule": [
+      0,
+      3,
+      8,
+      6
+    ],
+    "text": "Compare these descriptions from the failed grasps, “the very first cup you tried to grasp” and “the cup with the least absolute error along the Y axis”. If they identify one and the same cup, reach again for the cup with the largest minimum 3D separation between its grasp point and the gripper. In the other case, reach again for the cup with the smallest minimum 3D separation between its grasp point and the gripper."
+  },
+  {
+    "id": 6,
+    "style": 0,
+    "rule": [
+      3,
+      6,
+      0,
+      2
+    ],
+    "text": "Think back to the cup with the smallest Y error in magnitude. Is that a different cup from the cup with the shortest 3D gripper-to-grasp-point distance at closest approach? For a yes, retry the grasp on the cup you reached for on your last attempt. For a no, retry it on the cup you reached for on your first attempt."
+  },
+  {
+    "id": 7,
+    "style": 1,
+    "rule": [
+      3,
+      6,
+      0,
+      2
+    ],
+    "text": "Give the cup from the earliest grasp attempt another try if the cup whose grasp point came nearest to the gripper in three dimensions is also the cup whose Y offset was closest to zero. Otherwise, switch the retry to the cup from the latest grasp attempt."
+  },
+  {
+    "id": 8,
+    "style": 2,
+    "rule": [
+      3,
+      6,
+      0,
+      2
+    ],
+    "text": "Compare these descriptions from the failed grasps, “the cup with the least absolute error along the Y axis” and “the cup with the smallest minimum 3D separation between its grasp point and the gripper”. If they identify one and the same cup, reach again for the very first cup you tried to grasp. In the other case, reach again for the very last cup you tried to grasp."
+  },
+  {
+    "id": 9,
+    "style": 0,
+    "rule": [
+      5,
+      8,
+      2,
+      0
+    ],
+    "text": "Think back to the cup with the longest 3D gripper-to-grasp-point distance at closest approach. Is that also the cup with the largest Y error in magnitude? For a yes, retry the grasp on the cup you reached for on your last attempt. For a no, retry it on the cup you reached for on your first attempt."
+  },
+  {
+    "id": 10,
+    "style": 1,
+    "rule": [
+      5,
+      8,
+      2,
+      0
+    ],
+    "text": "Give the cup from the earliest grasp attempt another try if the cup whose Y offset was farthest from zero is distinct from the cup whose grasp point stayed farthest from the gripper in three dimensions even at closest approach. Otherwise, switch the retry to the cup from the latest grasp attempt."
+  },
+  {
+    "id": 11,
+    "style": 2,
+    "rule": [
+      5,
+      8,
+      2,
+      0
+    ],
+    "text": "Compare these descriptions from the failed grasps, “the cup with the largest minimum 3D separation between its grasp point and the gripper” and “the cup with the greatest absolute error along the Y axis”. If they identify two separate cups, reach again for the very first cup you tried to grasp. In the other case, reach again for the very last cup you tried to grasp."
+  },
+  {
+    "id": 12,
+    "style": 0,
+    "rule": [
+      5,
+      8,
+      0,
+      2
+    ],
+    "text": "Think back to the cup with the longest 3D gripper-to-grasp-point distance at closest approach. Is that also the cup with the largest Y error in magnitude? For a yes, retry the grasp on the cup you reached for on your first attempt. For a no, retry it on the cup you reached for on your last attempt."
+  },
+  {
+    "id": 13,
+    "style": 1,
+    "rule": [
+      5,
+      8,
+      0,
+      2
+    ],
+    "text": "Give the cup from the latest grasp attempt another try if the cup whose Y offset was farthest from zero is distinct from the cup whose grasp point stayed farthest from the gripper in three dimensions even at closest approach. Otherwise, switch the retry to the cup from the earliest grasp attempt."
+  },
+  {
+    "id": 14,
+    "style": 2,
+    "rule": [
+      5,
+      8,
+      0,
+      2
+    ],
+    "text": "Compare these descriptions from the failed grasps, “the cup with the largest minimum 3D separation between its grasp point and the gripper” and “the cup with the greatest absolute error along the Y axis”. If they identify two separate cups, reach again for the very last cup you tried to grasp. In the other case, reach again for the very first cup you tried to grasp."
+  },
+  {
+    "id": 15,
+    "style": 0,
+    "rule": [
+      3,
+      6,
+      2,
+      0
+    ],
+    "text": "Think back to the cup with the smallest Y error in magnitude. Is that a different cup from the cup with the shortest 3D gripper-to-grasp-point distance at closest approach? For a yes, retry the grasp on the cup you reached for on your first attempt. For a no, retry it on the cup you reached for on your last attempt."
+  },
+  {
+    "id": 16,
+    "style": 1,
+    "rule": [
+      3,
+      6,
+      2,
+      0
+    ],
+    "text": "Give the cup from the latest grasp attempt another try if the cup whose grasp point came nearest to the gripper in three dimensions is also the cup whose Y offset was closest to zero. Otherwise, switch the retry to the cup from the earliest grasp attempt."
+  },
+  {
+    "id": 17,
+    "style": 2,
+    "rule": [
+      3,
+      6,
+      2,
+      0
+    ],
+    "text": "Compare these descriptions from the failed grasps, “the cup with the least absolute error along the Y axis” and “the cup with the smallest minimum 3D separation between its grasp point and the gripper”. If they identify one and the same cup, reach again for the very last cup you tried to grasp. In the other case, reach again for the very first cup you tried to grasp."
+  },
+  {
+    "id": 18,
+    "style": 0,
+    "rule": [
+      8,
+      2,
+      3,
+      5
+    ],
+    "text": "Think back to the cup with the longest 3D gripper-to-grasp-point distance at closest approach. Is that also the cup you reached for on your last attempt? For a yes, retry the grasp on the cup with the smallest Y error in magnitude. For a no, retry it on the cup with the largest Y error in magnitude."
+  },
+  {
+    "id": 19,
+    "style": 1,
+    "rule": [
+      8,
+      2,
+      3,
+      5
+    ],
+    "text": "Give the cup whose Y offset was farthest from zero another try if the cup from the latest grasp attempt is distinct from the cup whose grasp point stayed farthest from the gripper in three dimensions even at closest approach. Otherwise, switch the retry to the cup whose Y offset was closest to zero."
+  },
+  {
+    "id": 20,
+    "style": 2,
+    "rule": [
+      8,
+      2,
+      3,
+      5
+    ],
+    "text": "Compare these descriptions from the failed grasps, “the cup with the largest minimum 3D separation between its grasp point and the gripper” and “the very last cup you tried to grasp”. If they identify two separate cups, reach again for the cup with the greatest absolute error along the Y axis. In the other case, reach again for the cup with the least absolute error along the Y axis."
+  },
+  {
+    "id": 21,
+    "style": 0,
+    "rule": [
+      0,
+      5,
+      8,
+      6
+    ],
+    "text": "Think back to the cup with the largest Y error in magnitude. Is that a different cup from the cup you reached for on your first attempt? For a yes, retry the grasp on the cup with the shortest 3D gripper-to-grasp-point distance at closest approach. For a no, retry it on the cup with the longest 3D gripper-to-grasp-point distance at closest approach."
+  },
+  {
+    "id": 22,
+    "style": 1,
+    "rule": [
+      0,
+      5,
+      8,
+      6
+    ],
+    "text": "Give the cup whose grasp point stayed farthest from the gripper in three dimensions even at closest approach another try if the cup from the earliest grasp attempt is also the cup whose Y offset was farthest from zero. Otherwise, switch the retry to the cup whose grasp point came nearest to the gripper in three dimensions."
+  },
+  {
+    "id": 23,
+    "style": 2,
+    "rule": [
+      0,
+      5,
+      8,
+      6
+    ],
+    "text": "Compare these descriptions from the failed grasps, “the cup with the greatest absolute error along the Y axis” and “the very first cup you tried to grasp”. If they identify one and the same cup, reach again for the cup with the largest minimum 3D separation between its grasp point and the gripper. In the other case, reach again for the cup with the smallest minimum 3D separation between its grasp point and the gripper."
+  },
+  {
+    "id": 24,
+    "style": 0,
+    "rule": [
+      2,
+      5,
+      8,
+      6
+    ],
+    "text": "Think back to the cup with the largest Y error in magnitude. Is that also the cup you reached for on your last attempt? For a yes, retry the grasp on the cup with the longest 3D gripper-to-grasp-point distance at closest approach. For a no, retry it on the cup with the shortest 3D gripper-to-grasp-point distance at closest approach."
+  },
+  {
+    "id": 25,
+    "style": 1,
+    "rule": [
+      2,
+      5,
+      8,
+      6
+    ],
+    "text": "Give the cup whose grasp point came nearest to the gripper in three dimensions another try if the cup from the latest grasp attempt is distinct from the cup whose Y offset was farthest from zero. Otherwise, switch the retry to the cup whose grasp point stayed farthest from the gripper in three dimensions even at closest approach."
+  },
+  {
+    "id": 26,
+    "style": 2,
+    "rule": [
+      2,
+      5,
+      8,
+      6
+    ],
+    "text": "Compare these descriptions from the failed grasps, “the cup with the greatest absolute error along the Y axis” and “the very last cup you tried to grasp”. If they identify two separate cups, reach again for the cup with the smallest minimum 3D separation between its grasp point and the gripper. In the other case, reach again for the cup with the largest minimum 3D separation between its grasp point and the gripper."
+  },
+  {
+    "id": 27,
+    "style": 0,
+    "rule": [
+      3,
+      8,
+      0,
+      2
+    ],
+    "text": "Think back to the cup with the smallest Y error in magnitude. Is that also the cup with the longest 3D gripper-to-grasp-point distance at closest approach? For a yes, retry the grasp on the cup you reached for on your first attempt. For a no, retry it on the cup you reached for on your last attempt."
+  },
+  {
+    "id": 28,
+    "style": 1,
+    "rule": [
+      3,
+      8,
+      0,
+      2
+    ],
+    "text": "Give the cup from the latest grasp attempt another try if the cup whose grasp point stayed farthest from the gripper in three dimensions even at closest approach is distinct from the cup whose Y offset was closest to zero. Otherwise, switch the retry to the cup from the earliest grasp attempt."
+  },
+  {
+    "id": 29,
+    "style": 2,
+    "rule": [
+      3,
+      8,
+      0,
+      2
+    ],
+    "text": "Compare these descriptions from the failed grasps, “the cup with the least absolute error along the Y axis” and “the cup with the largest minimum 3D separation between its grasp point and the gripper”. If they identify two separate cups, reach again for the very last cup you tried to grasp. In the other case, reach again for the very first cup you tried to grasp."
+  },
+  {
+    "id": 30,
+    "style": 0,
+    "rule": [
+      6,
+      0,
+      3,
+      5
+    ],
+    "text": "Think back to the cup with the shortest 3D gripper-to-grasp-point distance at closest approach. Is that a different cup from the cup you reached for on your first attempt? For a yes, retry the grasp on the cup with the largest Y error in magnitude. For a no, retry it on the cup with the smallest Y error in magnitude."
+  },
+  {
+    "id": 31,
+    "style": 1,
+    "rule": [
+      6,
+      0,
+      3,
+      5
+    ],
+    "text": "Give the cup whose Y offset was closest to zero another try if the cup from the earliest grasp attempt is also the cup whose grasp point came nearest to the gripper in three dimensions. Otherwise, switch the retry to the cup whose Y offset was farthest from zero."
+  },
+  {
+    "id": 32,
+    "style": 2,
+    "rule": [
+      6,
+      0,
+      3,
+      5
+    ],
+    "text": "Compare these descriptions from the failed grasps, “the cup with the smallest minimum 3D separation between its grasp point and the gripper” and “the very first cup you tried to grasp”. If they identify one and the same cup, reach again for the cup with the least absolute error along the Y axis. In the other case, reach again for the cup with the greatest absolute error along the Y axis."
+  },
+  {
+    "id": 33,
+    "style": 0,
+    "rule": [
+      5,
+      6,
+      2,
+      0
+    ],
+    "text": "Think back to the cup with the shortest 3D gripper-to-grasp-point distance at closest approach. Is that a different cup from the cup with the largest Y error in magnitude? For a yes, retry the grasp on the cup you reached for on your first attempt. For a no, retry it on the cup you reached for on your last attempt."
+  },
+  {
+    "id": 34,
+    "style": 1,
+    "rule": [
+      5,
+      6,
+      2,
+      0
+    ],
+    "text": "Give the cup from the latest grasp attempt another try if the cup whose Y offset was farthest from zero is also the cup whose grasp point came nearest to the gripper in three dimensions. Otherwise, switch the retry to the cup from the earliest grasp attempt."
+  },
+  {
+    "id": 35,
+    "style": 2,
+    "rule": [
+      5,
+      6,
+      2,
+      0
+    ],
+    "text": "Compare these descriptions from the failed grasps, “the cup with the smallest minimum 3D separation between its grasp point and the gripper” and “the cup with the greatest absolute error along the Y axis”. If they identify one and the same cup, reach again for the very last cup you tried to grasp. In the other case, reach again for the very first cup you tried to grasp."
+  },
+  {
+    "id": 36,
+    "style": 0,
+    "rule": [
+      8,
+      0,
+      5,
+      3
+    ],
+    "text": "Think back to the cup you reached for on your first attempt. Is that also the cup with the longest 3D gripper-to-grasp-point distance at closest approach? For a yes, retry the grasp on the cup with the largest Y error in magnitude. For a no, retry it on the cup with the smallest Y error in magnitude."
+  },
+  {
+    "id": 37,
+    "style": 1,
+    "rule": [
+      8,
+      0,
+      5,
+      3
+    ],
+    "text": "Give the cup whose Y offset was closest to zero another try if the cup whose grasp point stayed farthest from the gripper in three dimensions even at closest approach is distinct from the cup from the earliest grasp attempt. Otherwise, switch the retry to the cup whose Y offset was farthest from zero."
+  },
+  {
+    "id": 38,
+    "style": 2,
+    "rule": [
+      8,
+      0,
+      5,
+      3
+    ],
+    "text": "Compare these descriptions from the failed grasps, “the very first cup you tried to grasp” and “the cup with the largest minimum 3D separation between its grasp point and the gripper”. If they identify two separate cups, reach again for the cup with the least absolute error along the Y axis. In the other case, reach again for the cup with the greatest absolute error along the Y axis."
+  },
+  {
+    "id": 39,
+    "style": 0,
+    "rule": [
+      6,
+      2,
+      5,
+      3
+    ],
+    "text": "Think back to the cup you reached for on your last attempt. Is that a different cup from the cup with the shortest 3D gripper-to-grasp-point distance at closest approach? For a yes, retry the grasp on the cup with the smallest Y error in magnitude. For a no, retry it on the cup with the largest Y error in magnitude."
+  },
+  {
+    "id": 40,
+    "style": 1,
+    "rule": [
+      6,
+      2,
+      5,
+      3
+    ],
+    "text": "Give the cup whose Y offset was farthest from zero another try if the cup whose grasp point came nearest to the gripper in three dimensions is also the cup from the latest grasp attempt. Otherwise, switch the retry to the cup whose Y offset was closest to zero."
+  },
+  {
+    "id": 41,
+    "style": 2,
+    "rule": [
+      6,
+      2,
+      5,
+      3
+    ],
+    "text": "Compare these descriptions from the failed grasps, “the very last cup you tried to grasp” and “the cup with the smallest minimum 3D separation between its grasp point and the gripper”. If they identify one and the same cup, reach again for the cup with the greatest absolute error along the Y axis. In the other case, reach again for the cup with the least absolute error along the Y axis."
+  },
+  {
+    "id": 42,
+    "style": 0,
+    "rule": [
+      3,
+      8,
+      2,
+      0
+    ],
+    "text": "Think back to the cup with the smallest Y error in magnitude. Is that also the cup with the longest 3D gripper-to-grasp-point distance at closest approach? For a yes, retry the grasp on the cup you reached for on your last attempt. For a no, retry it on the cup you reached for on your first attempt."
+  },
+  {
+    "id": 43,
+    "style": 1,
+    "rule": [
+      3,
+      8,
+      2,
+      0
+    ],
+    "text": "Give the cup from the earliest grasp attempt another try if the cup whose grasp point stayed farthest from the gripper in three dimensions even at closest approach is distinct from the cup whose Y offset was closest to zero. Otherwise, switch the retry to the cup from the latest grasp attempt."
+  },
+  {
+    "id": 44,
+    "style": 2,
+    "rule": [
+      3,
+      8,
+      2,
+      0
+    ],
+    "text": "Compare these descriptions from the failed grasps, “the cup with the least absolute error along the Y axis” and “the cup with the largest minimum 3D separation between its grasp point and the gripper”. If they identify two separate cups, reach again for the very first cup you tried to grasp. In the other case, reach again for the very last cup you tried to grasp."
+  },
+  {
+    "id": 45,
+    "style": 0,
+    "rule": [
+      6,
+      2,
+      3,
+      5
+    ],
+    "text": "Think back to the cup you reached for on your last attempt. Is that a different cup from the cup with the shortest 3D gripper-to-grasp-point distance at closest approach? For a yes, retry the grasp on the cup with the largest Y error in magnitude. For a no, retry it on the cup with the smallest Y error in magnitude."
+  },
+  {
+    "id": 46,
+    "style": 1,
+    "rule": [
+      6,
+      2,
+      3,
+      5
+    ],
+    "text": "Give the cup whose Y offset was closest to zero another try if the cup whose grasp point came nearest to the gripper in three dimensions is also the cup from the latest grasp attempt. Otherwise, switch the retry to the cup whose Y offset was farthest from zero."
+  },
+  {
+    "id": 47,
+    "style": 2,
+    "rule": [
+      6,
+      2,
+      3,
+      5
+    ],
+    "text": "Compare these descriptions from the failed grasps, “the very last cup you tried to grasp” and “the cup with the smallest minimum 3D separation between its grasp point and the gripper”. If they identify one and the same cup, reach again for the cup with the least absolute error along the Y axis. In the other case, reach again for the cup with the greatest absolute error along the Y axis."
+  },
+  {
+    "id": 48,
+    "style": 0,
+    "rule": [
+      2,
+      3,
+      6,
+      8
+    ],
+    "text": "Think back to the cup you reached for on your last attempt. Is that also the cup with the smallest Y error in magnitude? For a yes, retry the grasp on the cup with the shortest 3D gripper-to-grasp-point distance at closest approach. For a no, retry it on the cup with the longest 3D gripper-to-grasp-point distance at closest approach."
+  },
+  {
+    "id": 49,
+    "style": 1,
+    "rule": [
+      2,
+      3,
+      6,
+      8
+    ],
+    "text": "Give the cup whose grasp point stayed farthest from the gripper in three dimensions even at closest approach another try if the cup whose Y offset was closest to zero is distinct from the cup from the latest grasp attempt. Otherwise, switch the retry to the cup whose grasp point came nearest to the gripper in three dimensions."
+  },
+  {
+    "id": 50,
+    "style": 2,
+    "rule": [
+      2,
+      3,
+      6,
+      8
+    ],
+    "text": "Compare these descriptions from the failed grasps, “the very last cup you tried to grasp” and “the cup with the least absolute error along the Y axis”. If they identify two separate cups, reach again for the cup with the largest minimum 3D separation between its grasp point and the gripper. In the other case, reach again for the cup with the smallest minimum 3D separation between its grasp point and the gripper."
+  },
+  {
+    "id": 51,
+    "style": 0,
+    "rule": [
+      8,
+      0,
+      3,
+      5
+    ],
+    "text": "Think back to the cup you reached for on your first attempt. Is that also the cup with the longest 3D gripper-to-grasp-point distance at closest approach? For a yes, retry the grasp on the cup with the smallest Y error in magnitude. For a no, retry it on the cup with the largest Y error in magnitude."
+  },
+  {
+    "id": 52,
+    "style": 1,
+    "rule": [
+      8,
+      0,
+      3,
+      5
+    ],
+    "text": "Give the cup whose Y offset was farthest from zero another try if the cup whose grasp point stayed farthest from the gripper in three dimensions even at closest approach is distinct from the cup from the earliest grasp attempt. Otherwise, switch the retry to the cup whose Y offset was closest to zero."
+  },
+  {
+    "id": 53,
+    "style": 2,
+    "rule": [
+      8,
+      0,
+      3,
+      5
+    ],
+    "text": "Compare these descriptions from the failed grasps, “the very first cup you tried to grasp” and “the cup with the largest minimum 3D separation between its grasp point and the gripper”. If they identify two separate cups, reach again for the cup with the greatest absolute error along the Y axis. In the other case, reach again for the cup with the least absolute error along the Y axis."
+  },
+  {
+    "id": 54,
+    "style": 0,
+    "rule": [
+      0,
+      3,
+      6,
+      8
+    ],
+    "text": "Think back to the cup you reached for on your first attempt. Is that a different cup from the cup with the smallest Y error in magnitude? For a yes, retry the grasp on the cup with the longest 3D gripper-to-grasp-point distance at closest approach. For a no, retry it on the cup with the shortest 3D gripper-to-grasp-point distance at closest approach."
+  },
+  {
+    "id": 55,
+    "style": 1,
+    "rule": [
+      0,
+      3,
+      6,
+      8
+    ],
+    "text": "Give the cup whose grasp point came nearest to the gripper in three dimensions another try if the cup whose Y offset was closest to zero is also the cup from the earliest grasp attempt. Otherwise, switch the retry to the cup whose grasp point stayed farthest from the gripper in three dimensions even at closest approach."
+  },
+  {
+    "id": 56,
+    "style": 2,
+    "rule": [
+      0,
+      3,
+      6,
+      8
+    ],
+    "text": "Compare these descriptions from the failed grasps, “the very first cup you tried to grasp” and “the cup with the least absolute error along the Y axis”. If they identify one and the same cup, reach again for the cup with the smallest minimum 3D separation between its grasp point and the gripper. In the other case, reach again for the cup with the largest minimum 3D separation between its grasp point and the gripper."
+  },
+  {
+    "id": 57,
+    "style": 0,
+    "rule": [
+      2,
+      3,
+      8,
+      6
+    ],
+    "text": "Think back to the cup you reached for on your last attempt. Is that also the cup with the smallest Y error in magnitude? For a yes, retry the grasp on the cup with the longest 3D gripper-to-grasp-point distance at closest approach. For a no, retry it on the cup with the shortest 3D gripper-to-grasp-point distance at closest approach."
+  },
+  {
+    "id": 58,
+    "style": 1,
+    "rule": [
+      2,
+      3,
+      8,
+      6
+    ],
+    "text": "Give the cup whose grasp point came nearest to the gripper in three dimensions another try if the cup whose Y offset was closest to zero is distinct from the cup from the latest grasp attempt. Otherwise, switch the retry to the cup whose grasp point stayed farthest from the gripper in three dimensions even at closest approach."
+  },
+  {
+    "id": 59,
+    "style": 2,
+    "rule": [
+      2,
+      3,
+      8,
+      6
+    ],
+    "text": "Compare these descriptions from the failed grasps, “the very last cup you tried to grasp” and “the cup with the least absolute error along the Y axis”. If they identify two separate cups, reach again for the cup with the smallest minimum 3D separation between its grasp point and the gripper. In the other case, reach again for the cup with the largest minimum 3D separation between its grasp point and the gripper."
+  },
+  {
+    "id": 60,
+    "style": 0,
+    "rule": [
+      2,
+      5,
+      6,
+      8
+    ],
+    "text": "Think back to the cup with the largest Y error in magnitude. Is that also the cup you reached for on your last attempt? For a yes, retry the grasp on the cup with the shortest 3D gripper-to-grasp-point distance at closest approach. For a no, retry it on the cup with the longest 3D gripper-to-grasp-point distance at closest approach."
+  },
+  {
+    "id": 61,
+    "style": 1,
+    "rule": [
+      2,
+      5,
+      6,
+      8
+    ],
+    "text": "Give the cup whose grasp point stayed farthest from the gripper in three dimensions even at closest approach another try if the cup from the latest grasp attempt is distinct from the cup whose Y offset was farthest from zero. Otherwise, switch the retry to the cup whose grasp point came nearest to the gripper in three dimensions."
+  },
+  {
+    "id": 62,
+    "style": 2,
+    "rule": [
+      2,
+      5,
+      6,
+      8
+    ],
+    "text": "Compare these descriptions from the failed grasps, “the cup with the greatest absolute error along the Y axis” and “the very last cup you tried to grasp”. If they identify two separate cups, reach again for the cup with the largest minimum 3D separation between its grasp point and the gripper. In the other case, reach again for the cup with the smallest minimum 3D separation between its grasp point and the gripper."
+  },
+  {
+    "id": 63,
+    "style": 0,
+    "rule": [
+      5,
+      6,
+      0,
+      2
+    ],
+    "text": "Think back to the cup with the shortest 3D gripper-to-grasp-point distance at closest approach. Is that a different cup from the cup with the largest Y error in magnitude? For a yes, retry the grasp on the cup you reached for on your last attempt. For a no, retry it on the cup you reached for on your first attempt."
+  },
+  {
+    "id": 64,
+    "style": 1,
+    "rule": [
+      5,
+      6,
+      0,
+      2
+    ],
+    "text": "Give the cup from the earliest grasp attempt another try if the cup whose Y offset was farthest from zero is also the cup whose grasp point came nearest to the gripper in three dimensions. Otherwise, switch the retry to the cup from the latest grasp attempt."
+  },
+  {
+    "id": 65,
+    "style": 2,
+    "rule": [
+      5,
+      6,
+      0,
+      2
+    ],
+    "text": "Compare these descriptions from the failed grasps, “the cup with the smallest minimum 3D separation between its grasp point and the gripper” and “the cup with the greatest absolute error along the Y axis”. If they identify one and the same cup, reach again for the very first cup you tried to grasp. In the other case, reach again for the very last cup you tried to grasp."
+  },
+  {
+    "id": 66,
+    "style": 0,
+    "rule": [
+      6,
+      0,
+      5,
+      3
+    ],
+    "text": "Think back to the cup with the shortest 3D gripper-to-grasp-point distance at closest approach. Is that a different cup from the cup you reached for on your first attempt? For a yes, retry the grasp on the cup with the smallest Y error in magnitude. For a no, retry it on the cup with the largest Y error in magnitude."
+  },
+  {
+    "id": 67,
+    "style": 1,
+    "rule": [
+      6,
+      0,
+      5,
+      3
+    ],
+    "text": "Give the cup whose Y offset was farthest from zero another try if the cup from the earliest grasp attempt is also the cup whose grasp point came nearest to the gripper in three dimensions. Otherwise, switch the retry to the cup whose Y offset was closest to zero."
+  },
+  {
+    "id": 68,
+    "style": 2,
+    "rule": [
+      6,
+      0,
+      5,
+      3
+    ],
+    "text": "Compare these descriptions from the failed grasps, “the cup with the smallest minimum 3D separation between its grasp point and the gripper” and “the very first cup you tried to grasp”. If they identify one and the same cup, reach again for the cup with the greatest absolute error along the Y axis. In the other case, reach again for the cup with the least absolute error along the Y axis."
+  },
+  {
+    "id": 69,
+    "style": 0,
+    "rule": [
+      0,
+      5,
+      6,
+      8
+    ],
+    "text": "Think back to the cup with the largest Y error in magnitude. Is that a different cup from the cup you reached for on your first attempt? For a yes, retry the grasp on the cup with the longest 3D gripper-to-grasp-point distance at closest approach. For a no, retry it on the cup with the shortest 3D gripper-to-grasp-point distance at closest approach."
+  },
+  {
+    "id": 70,
+    "style": 1,
+    "rule": [
+      0,
+      5,
+      6,
+      8
+    ],
+    "text": "Give the cup whose grasp point came nearest to the gripper in three dimensions another try if the cup from the earliest grasp attempt is also the cup whose Y offset was farthest from zero. Otherwise, switch the retry to the cup whose grasp point stayed farthest from the gripper in three dimensions even at closest approach."
+  },
+  {
+    "id": 71,
+    "style": 2,
+    "rule": [
+      0,
+      5,
+      6,
+      8
+    ],
+    "text": "Compare these descriptions from the failed grasps, “the cup with the greatest absolute error along the Y axis” and “the very first cup you tried to grasp”. If they identify one and the same cup, reach again for the cup with the smallest minimum 3D separation between its grasp point and the gripper. In the other case, reach again for the cup with the largest minimum 3D separation between its grasp point and the gripper."
+  }
+]

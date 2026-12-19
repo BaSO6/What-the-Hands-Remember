@@ -1,0 +1,14 @@
+options [16, 17]
+[transformers] The tied weights mapping and config for this model specifies to tie model.language_model.embed_tokens.weight to lm_head.weight, but both are present in the checkpoints with different values, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning.
+intern 12 0 960 5.194
+intern 12 192 960 15.06
+intern 12 384 960 29.403
+intern 12 576 960 43.579
+intern 12 768 960 57.817
+options [32, 33]
+intern AB 0 960 72.11
+intern AB 192 960 86.261
+intern AB 384 960 100.443
+intern AB 576 960 114.362
+intern AB 768 960 128.842
+COMPLETE

@@ -1,0 +1,398 @@
+[
+  {
+    "id": 0,
+    "style": 0,
+    "rule": [
+      0,
+      3,
+      6,
+      8
+    ],
+    "text": "If the cup you tried first is also the cup with the smallest absolute y-axis alignment error, retry the cup with the smallest minimum gripper-to-rim gap during approach. Otherwise, retry the cup with the largest minimum gripper-to-rim gap during approach."
+  },
+  {
+    "id": 1,
+    "style": 1,
+    "rule": [
+      0,
+      3,
+      6,
+      8
+    ],
+    "text": "Compare the cup from the earliest attempt with the cup whose y-axis alignment error was closest to zero. Do both descriptions identify the same cup? If yes, try again with the cup whose rim the gripper came closest to on approach. If no, try again with the cup whose rim stayed farthest from the gripper even at closest approach."
+  },
+  {
+    "id": 2,
+    "style": 2,
+    "rule": [
+      0,
+      3,
+      6,
+      8
+    ],
+    "text": "Choose the cup with the longest gripper-to-rim distance at closest approach for the retry unless the first cup you attempted and the cup with the least y-axis misalignment in magnitude are one and the same cup. In that case, choose the cup with the shortest gripper-to-rim distance at closest approach instead."
+  },
+  {
+    "id": 3,
+    "style": 0,
+    "rule": [
+      0,
+      5,
+      8,
+      6
+    ],
+    "text": "If the cup you tried first is also the cup with the largest absolute y-axis alignment error, retry the cup with the largest minimum gripper-to-rim gap during approach. Otherwise, retry the cup with the smallest minimum gripper-to-rim gap during approach."
+  },
+  {
+    "id": 4,
+    "style": 1,
+    "rule": [
+      0,
+      5,
+      8,
+      6
+    ],
+    "text": "Compare the cup from the earliest attempt with the cup whose y-axis alignment error was farthest from zero. Do both descriptions identify the same cup? If yes, try again with the cup whose rim stayed farthest from the gripper even at closest approach. If no, try again with the cup whose rim the gripper came closest to on approach."
+  },
+  {
+    "id": 5,
+    "style": 2,
+    "rule": [
+      0,
+      5,
+      8,
+      6
+    ],
+    "text": "Choose the cup with the shortest gripper-to-rim distance at closest approach for the retry unless the first cup you attempted and the cup with the greatest y-axis misalignment in magnitude are one and the same cup. In that case, choose the cup with the longest gripper-to-rim distance at closest approach instead."
+  },
+  {
+    "id": 6,
+    "style": 0,
+    "rule": [
+      2,
+      3,
+      8,
+      6
+    ],
+    "text": "If the cup you tried last is also the cup with the smallest absolute y-axis alignment error, retry the cup with the largest minimum gripper-to-rim gap during approach. Otherwise, retry the cup with the smallest minimum gripper-to-rim gap during approach."
+  },
+  {
+    "id": 7,
+    "style": 1,
+    "rule": [
+      2,
+      3,
+      8,
+      6
+    ],
+    "text": "Compare the cup from the most recent attempt with the cup whose y-axis alignment error was closest to zero. Do both descriptions identify the same cup? If yes, try again with the cup whose rim stayed farthest from the gripper even at closest approach. If no, try again with the cup whose rim the gripper came closest to on approach."
+  },
+  {
+    "id": 8,
+    "style": 2,
+    "rule": [
+      2,
+      3,
+      8,
+      6
+    ],
+    "text": "Choose the cup with the shortest gripper-to-rim distance at closest approach for the retry unless the last cup you attempted and the cup with the least y-axis misalignment in magnitude are one and the same cup. In that case, choose the cup with the longest gripper-to-rim distance at closest approach instead."
+  },
+  {
+    "id": 9,
+    "style": 0,
+    "rule": [
+      2,
+      5,
+      6,
+      8
+    ],
+    "text": "If the cup you tried last is also the cup with the largest absolute y-axis alignment error, retry the cup with the smallest minimum gripper-to-rim gap during approach. Otherwise, retry the cup with the largest minimum gripper-to-rim gap during approach."
+  },
+  {
+    "id": 10,
+    "style": 1,
+    "rule": [
+      2,
+      5,
+      6,
+      8
+    ],
+    "text": "Compare the cup from the most recent attempt with the cup whose y-axis alignment error was farthest from zero. Do both descriptions identify the same cup? If yes, try again with the cup whose rim the gripper came closest to on approach. If no, try again with the cup whose rim stayed farthest from the gripper even at closest approach."
+  },
+  {
+    "id": 11,
+    "style": 2,
+    "rule": [
+      2,
+      5,
+      6,
+      8
+    ],
+    "text": "Choose the cup with the longest gripper-to-rim distance at closest approach for the retry unless the last cup you attempted and the cup with the greatest y-axis misalignment in magnitude are one and the same cup. In that case, choose the cup with the shortest gripper-to-rim distance at closest approach instead."
+  },
+  {
+    "id": 12,
+    "style": 0,
+    "rule": [
+      3,
+      6,
+      0,
+      2
+    ],
+    "text": "If the cup with the smallest absolute y-axis alignment error is also the cup with the smallest minimum gripper-to-rim gap during approach, retry the cup you tried first. Otherwise, retry the cup you tried last."
+  },
+  {
+    "id": 13,
+    "style": 1,
+    "rule": [
+      3,
+      6,
+      0,
+      2
+    ],
+    "text": "Compare the cup whose y-axis alignment error was closest to zero with the cup whose rim the gripper came closest to on approach. Do both descriptions identify the same cup? If yes, try again with the cup from the earliest attempt. If no, try again with the cup from the most recent attempt."
+  },
+  {
+    "id": 14,
+    "style": 2,
+    "rule": [
+      3,
+      6,
+      0,
+      2
+    ],
+    "text": "Choose the last cup you attempted for the retry unless the cup with the least y-axis misalignment in magnitude and the cup with the shortest gripper-to-rim distance at closest approach are one and the same cup. In that case, choose the first cup you attempted instead."
+  },
+  {
+    "id": 15,
+    "style": 0,
+    "rule": [
+      3,
+      8,
+      2,
+      0
+    ],
+    "text": "If the cup with the smallest absolute y-axis alignment error is also the cup with the largest minimum gripper-to-rim gap during approach, retry the cup you tried last. Otherwise, retry the cup you tried first."
+  },
+  {
+    "id": 16,
+    "style": 1,
+    "rule": [
+      3,
+      8,
+      2,
+      0
+    ],
+    "text": "Compare the cup whose y-axis alignment error was closest to zero with the cup whose rim stayed farthest from the gripper even at closest approach. Do both descriptions identify the same cup? If yes, try again with the cup from the most recent attempt. If no, try again with the cup from the earliest attempt."
+  },
+  {
+    "id": 17,
+    "style": 2,
+    "rule": [
+      3,
+      8,
+      2,
+      0
+    ],
+    "text": "Choose the first cup you attempted for the retry unless the cup with the least y-axis misalignment in magnitude and the cup with the longest gripper-to-rim distance at closest approach are one and the same cup. In that case, choose the last cup you attempted instead."
+  },
+  {
+    "id": 18,
+    "style": 0,
+    "rule": [
+      5,
+      6,
+      2,
+      0
+    ],
+    "text": "If the cup with the largest absolute y-axis alignment error is also the cup with the smallest minimum gripper-to-rim gap during approach, retry the cup you tried last. Otherwise, retry the cup you tried first."
+  },
+  {
+    "id": 19,
+    "style": 1,
+    "rule": [
+      5,
+      6,
+      2,
+      0
+    ],
+    "text": "Compare the cup whose y-axis alignment error was farthest from zero with the cup whose rim the gripper came closest to on approach. Do both descriptions identify the same cup? If yes, try again with the cup from the most recent attempt. If no, try again with the cup from the earliest attempt."
+  },
+  {
+    "id": 20,
+    "style": 2,
+    "rule": [
+      5,
+      6,
+      2,
+      0
+    ],
+    "text": "Choose the first cup you attempted for the retry unless the cup with the greatest y-axis misalignment in magnitude and the cup with the shortest gripper-to-rim distance at closest approach are one and the same cup. In that case, choose the last cup you attempted instead."
+  },
+  {
+    "id": 21,
+    "style": 0,
+    "rule": [
+      5,
+      8,
+      0,
+      2
+    ],
+    "text": "If the cup with the largest absolute y-axis alignment error is also the cup with the largest minimum gripper-to-rim gap during approach, retry the cup you tried first. Otherwise, retry the cup you tried last."
+  },
+  {
+    "id": 22,
+    "style": 1,
+    "rule": [
+      5,
+      8,
+      0,
+      2
+    ],
+    "text": "Compare the cup whose y-axis alignment error was farthest from zero with the cup whose rim stayed farthest from the gripper even at closest approach. Do both descriptions identify the same cup? If yes, try again with the cup from the earliest attempt. If no, try again with the cup from the most recent attempt."
+  },
+  {
+    "id": 23,
+    "style": 2,
+    "rule": [
+      5,
+      8,
+      0,
+      2
+    ],
+    "text": "Choose the last cup you attempted for the retry unless the cup with the greatest y-axis misalignment in magnitude and the cup with the longest gripper-to-rim distance at closest approach are one and the same cup. In that case, choose the first cup you attempted instead."
+  },
+  {
+    "id": 24,
+    "style": 0,
+    "rule": [
+      6,
+      0,
+      3,
+      5
+    ],
+    "text": "If the cup with the smallest minimum gripper-to-rim gap during approach is also the cup you tried first, retry the cup with the smallest absolute y-axis alignment error. Otherwise, retry the cup with the largest absolute y-axis alignment error."
+  },
+  {
+    "id": 25,
+    "style": 1,
+    "rule": [
+      6,
+      0,
+      3,
+      5
+    ],
+    "text": "Compare the cup whose rim the gripper came closest to on approach with the cup from the earliest attempt. Do both descriptions identify the same cup? If yes, try again with the cup whose y-axis alignment error was closest to zero. If no, try again with the cup whose y-axis alignment error was farthest from zero."
+  },
+  {
+    "id": 26,
+    "style": 2,
+    "rule": [
+      6,
+      0,
+      3,
+      5
+    ],
+    "text": "Choose the cup with the greatest y-axis misalignment in magnitude for the retry unless the cup with the shortest gripper-to-rim distance at closest approach and the first cup you attempted are one and the same cup. In that case, choose the cup with the least y-axis misalignment in magnitude instead."
+  },
+  {
+    "id": 27,
+    "style": 0,
+    "rule": [
+      6,
+      2,
+      5,
+      3
+    ],
+    "text": "If the cup with the smallest minimum gripper-to-rim gap during approach is also the cup you tried last, retry the cup with the largest absolute y-axis alignment error. Otherwise, retry the cup with the smallest absolute y-axis alignment error."
+  },
+  {
+    "id": 28,
+    "style": 1,
+    "rule": [
+      6,
+      2,
+      5,
+      3
+    ],
+    "text": "Compare the cup whose rim the gripper came closest to on approach with the cup from the most recent attempt. Do both descriptions identify the same cup? If yes, try again with the cup whose y-axis alignment error was farthest from zero. If no, try again with the cup whose y-axis alignment error was closest to zero."
+  },
+  {
+    "id": 29,
+    "style": 2,
+    "rule": [
+      6,
+      2,
+      5,
+      3
+    ],
+    "text": "Choose the cup with the least y-axis misalignment in magnitude for the retry unless the cup with the shortest gripper-to-rim distance at closest approach and the last cup you attempted are one and the same cup. In that case, choose the cup with the greatest y-axis misalignment in magnitude instead."
+  },
+  {
+    "id": 30,
+    "style": 0,
+    "rule": [
+      8,
+      0,
+      5,
+      3
+    ],
+    "text": "If the cup with the largest minimum gripper-to-rim gap during approach is also the cup you tried first, retry the cup with the largest absolute y-axis alignment error. Otherwise, retry the cup with the smallest absolute y-axis alignment error."
+  },
+  {
+    "id": 31,
+    "style": 1,
+    "rule": [
+      8,
+      0,
+      5,
+      3
+    ],
+    "text": "Compare the cup whose rim stayed farthest from the gripper even at closest approach with the cup from the earliest attempt. Do both descriptions identify the same cup? If yes, try again with the cup whose y-axis alignment error was farthest from zero. If no, try again with the cup whose y-axis alignment error was closest to zero."
+  },
+  {
+    "id": 32,
+    "style": 2,
+    "rule": [
+      8,
+      0,
+      5,
+      3
+    ],
+    "text": "Choose the cup with the least y-axis misalignment in magnitude for the retry unless the cup with the longest gripper-to-rim distance at closest approach and the first cup you attempted are one and the same cup. In that case, choose the cup with the greatest y-axis misalignment in magnitude instead."
+  },
+  {
+    "id": 33,
+    "style": 0,
+    "rule": [
+      8,
+      2,
+      3,
+      5
+    ],
+    "text": "If the cup with the largest minimum gripper-to-rim gap during approach is also the cup you tried last, retry the cup with the smallest absolute y-axis alignment error. Otherwise, retry the cup with the largest absolute y-axis alignment error."
+  },
+  {
+    "id": 34,
+    "style": 1,
+    "rule": [
+      8,
+      2,
+      3,
+      5
+    ],
+    "text": "Compare the cup whose rim stayed farthest from the gripper even at closest approach with the cup from the most recent attempt. Do both descriptions identify the same cup? If yes, try again with the cup whose y-axis alignment error was closest to zero. If no, try again with the cup whose y-axis alignment error was farthest from zero."
+  },
+  {
+    "id": 35,
+    "style": 2,
+    "rule": [
+      8,
+      2,
+      3,
+      5
+    ],
+    "text": "Choose the cup with the greatest y-axis misalignment in magnitude for the retry unless the cup with the longest gripper-to-rim distance at closest approach and the last cup you attempted are one and the same cup. In that case, choose the cup with the least y-axis misalignment in magnitude instead."
+  }
+]

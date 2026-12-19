@@ -1,0 +1,352 @@
+DESIGN.md: OK
+scenes/manifest.json: OK
+src/scenes.py: OK
+src/intervene.py: OK
+src/codec.py: OK
+src/protect.py: OK
+prismatic/__init__.py: OK
+prismatic/configuration_prismatic.py: OK
+prismatic/modeling_prismatic.py: OK
+prismatic/processing_prismatic.py: OK
+model/added_tokens.json: OK
+model/config.json: OK
+model/dataset_statistics.json: OK
+model/generation_config.json: OK
+model/model.safetensors.index.json: OK
+model/preprocessor_config.json: OK
+model/special_tokens_map.json: OK
+model/tokenizer.json: OK
+model/tokenizer_config.json: OK
+model/tokenizer.model: OK
+meta/g10_lock.json: OK
+meta/openvla.blob.json: OK
+index, memory.used [MiB], utilization.gpu [%]
+0, 58796 MiB, 100 %
+1, 20519 MiB, 93 %
+2026-12-16T16:16:26+00:00
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:02<00:06,  2.29s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:04<00:04,  2.24s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:06<00:02,  2.23s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:06<00:00,  1.44s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:06<00:00,  1.73s/it]
+2.4.1+cu121 NVIDIA A100-SXM4-80GB <class 'transformers.models.llama.modeling_llama.LlamaAttention'>
+0 pair0_00 13.27 35.37
+1 pair0_01 12.81 35.37
+2 pair0_02 12.86 35.37
+3 pair0_03 12.89 35.37
+4 pair0_04 13.01 35.37
+5 pair0_05 12.93 35.37
+6 pair0_06 12.87 35.37
+7 pair0_07 12.96 35.37
+8 pair0_08 12.82 35.37
+9 pair0_09 12.97 35.37
+10 pair0_10 12.9 35.37
+11 pair0_11 12.86 35.37
+12 pair0_12 12.82 35.37
+13 pair0_13 12.9 35.37
+14 pair0_14 12.69 35.37
+15 pair0_15 12.92 35.37
+16 pair1_00 12.83 35.4
+17 pair1_01 12.89 35.4
+18 pair1_02 12.9 35.4
+19 pair1_03 12.91 35.4
+20 pair1_04 12.87 35.4
+21 pair1_05 12.93 35.4
+22 pair1_06 13.04 35.4
+23 pair1_07 12.9 35.4
+24 pair1_08 12.97 35.4
+25 pair1_09 12.92 35.4
+26 pair1_10 13.14 35.4
+27 pair1_11 13.08 35.4
+28 pair1_12 13.04 35.4
+29 pair1_13 21.78 35.4
+30 pair1_14 18.98 35.4
+31 pair1_15 13.01 35.4
+32 pair4_00 13.02 35.4
+33 pair4_01 18.85 35.4
+34 pair4_02 22.21 35.4
+35 pair4_03 22.27 35.4
+36 pair4_04 22.27 35.4
+37 pair4_05 22.19 35.4
+38 pair4_06 14.42 35.4
+39 pair4_07 13.04 35.4
+40 pair4_08 13.06 35.4
+41 pair4_09 13.03 35.4
+42 pair4_10 12.95 35.4
+43 pair4_11 12.9 35.4
+44 pair4_12 13.01 35.4
+45 pair4_13 13.06 35.4
+46 pair4_14 13.01 35.4
+47 pair4_15 13.01 35.4
+48 pair7_00 12.85 35.4
+49 pair7_01 13.13 35.4
+50 pair7_02 12.92 35.4
+51 pair7_03 13.02 35.4
+52 pair7_04 12.95 35.4
+53 pair7_05 13.06 35.4
+54 pair7_06 13.06 35.4
+55 pair7_07 13.04 35.4
+56 pair7_08 10.05 35.4
+57 pair7_09 11.97 35.4
+58 pair7_10 13.06 35.4
+59 pair7_11 12.84 35.4
+60 pair7_12 12.9 35.4
+61 pair7_13 12.96 35.4
+62 pair7_14 13.06 35.4
+63 pair7_15 13.02 35.4
+2026-12-16T16:31:28+00:00
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:02<00:06,  2.25s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:04<00:04,  2.21s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:06<00:02,  2.21s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:06<00:00,  1.42s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:06<00:00,  1.72s/it]
+2.4.1+cu121 NVIDIA A100-SXM4-80GB <class 'transformers.models.llama.modeling_llama.LlamaAttention'>
+pred 0 pair0_000 2.45 31.18
+pred 1 pair0_001 1.89 31.18
+pred 2 pair0_010 1.93 31.18
+pred 3 pair0_011 1.82 31.18
+pred 4 pair0_020 1.9 31.18
+pred 5 pair0_021 1.97 31.18
+pred 6 pair0_030 1.86 31.18
+pred 7 pair0_031 1.94 31.18
+pred 8 pair0_040 1.75 31.18
+pred 9 pair0_041 1.97 31.18
+pred 10 pair0_050 1.89 31.18
+pred 11 pair0_051 1.87 31.18
+pred 12 pair0_060 1.94 31.18
+pred 13 pair0_061 1.75 31.18
+pred 14 pair0_070 1.99 31.18
+pred 15 pair0_071 1.9 31.18
+pred 16 pair0_080 1.87 31.18
+pred 17 pair0_081 1.91 31.18
+pred 18 pair0_090 1.75 31.18
+pred 19 pair0_091 1.95 31.18
+pred 20 pair0_100 1.92 31.18
+pred 21 pair0_101 1.79 31.18
+pred 22 pair0_110 1.76 31.18
+pred 23 pair0_111 1.88 31.18
+pred 24 pair0_120 1.87 31.18
+pred 25 pair0_121 1.85 31.18
+pred 26 pair0_130 1.99 31.18
+pred 27 pair0_131 1.84 31.18
+pred 28 pair0_140 1.93 31.18
+pred 29 pair0_141 1.83 31.18
+pred 30 pair0_150 1.76 31.18
+pred 31 pair0_151 2.04 31.18
+pred 32 pair1_000 1.85 31.18
+pred 33 pair1_001 1.87 31.18
+pred 34 pair1_010 1.88 31.18
+pred 35 pair1_011 1.77 31.18
+pred 36 pair1_020 2.01 31.18
+pred 37 pair1_021 1.88 31.18
+pred 38 pair1_030 1.88 31.18
+pred 39 pair1_031 1.86 31.18
+pred 40 pair1_040 1.9 31.18
+pred 41 pair1_041 1.96 31.18
+pred 42 pair1_050 1.89 31.18
+pred 43 pair1_051 1.89 31.18
+pred 44 pair1_060 1.9 31.18
+pred 45 pair1_061 1.97 31.18
+pred 46 pair1_070 1.86 31.18
+pred 47 pair1_071 1.96 31.18
+pred 48 pair1_080 1.76 31.18
+pred 49 pair1_081 1.96 31.18
+pred 50 pair1_090 1.94 31.18
+pred 51 pair1_091 1.9 31.18
+pred 52 pair1_100 1.9 31.18
+pred 53 pair1_101 1.76 31.18
+pred 54 pair1_110 2.0 31.18
+pred 55 pair1_111 1.92 31.18
+pred 56 pair1_120 1.88 31.18
+pred 57 pair1_121 1.91 31.18
+pred 58 pair1_130 1.75 31.18
+pred 59 pair1_131 1.93 31.18
+pred 60 pair1_140 1.94 31.18
+pred 61 pair1_141 1.86 31.18
+pred 62 pair1_150 1.94 31.18
+pred 63 pair1_151 1.75 31.18
+pred 64 pair4_000 2.01 31.18
+pred 65 pair4_001 1.91 31.18
+pred 66 pair4_010 1.86 31.18
+pred 67 pair4_011 1.92 31.18
+pred 68 pair4_020 1.76 31.18
+pred 69 pair4_021 1.93 31.18
+pred 70 pair4_030 1.95 31.18
+pred 71 pair4_031 1.87 31.18
+pred 72 pair4_040 1.92 31.18
+pred 73 pair4_041 1.81 31.18
+pred 74 pair4_050 2.05 31.18
+pred 75 pair4_051 1.85 31.18
+pred 76 pair4_060 1.97 31.18
+pred 77 pair4_061 1.77 31.18
+pred 78 pair4_070 2.07 31.18
+pred 79 pair4_071 1.9 31.18
+pred 80 pair4_080 1.94 31.18
+pred 81 pair4_081 1.81 31.18
+pred 82 pair4_090 1.98 31.18
+pred 83 pair4_091 1.89 31.18
+pred 84 pair4_100 1.87 31.18
+pred 85 pair4_101 1.92 31.18
+pred 86 pair4_110 1.76 31.18
+pred 87 pair4_111 2.03 31.18
+pred 88 pair4_120 1.88 31.18
+pred 89 pair4_121 1.96 31.18
+pred 90 pair4_130 1.76 31.18
+pred 91 pair4_131 1.96 31.18
+pred 92 pair4_140 1.93 31.18
+pred 93 pair4_141 1.86 31.18
+pred 94 pair4_150 1.93 31.18
+pred 95 pair4_151 1.75 31.18
+pred 96 pair7_000 1.91 31.18
+pred 97 pair7_001 1.94 31.18
+pred 98 pair7_010 1.86 31.18
+pred 99 pair7_011 1.94 31.18
+pred 100 pair7_020 1.78 31.18
+pred 101 pair7_021 2.0 31.18
+pred 102 pair7_030 1.9 31.18
+pred 103 pair7_031 1.91 31.18
+pred 104 pair7_040 1.85 31.18
+pred 105 pair7_041 1.8 31.18
+pred 106 pair7_050 2.04 31.18
+pred 107 pair7_051 1.88 31.18
+pred 108 pair7_060 1.97 31.18
+pred 109 pair7_061 1.76 31.18
+pred 110 pair7_070 1.97 31.18
+pred 111 pair7_071 1.91 31.18
+pred 112 pair7_080 1.88 31.18
+pred 113 pair7_081 1.9 31.18
+pred 114 pair7_090 1.76 31.18
+pred 115 pair7_091 1.98 31.18
+pred 116 pair7_100 1.92 31.18
+pred 117 pair7_101 1.91 31.18
+pred 118 pair7_110 1.87 31.18
+pred 119 pair7_111 1.86 31.18
+pred 120 pair7_120 2.01 31.18
+pred 121 pair7_121 1.85 31.18
+pred 122 pair7_130 1.9 31.18
+pred 123 pair7_131 1.84 31.18
+pred 124 pair7_140 1.89 31.18
+pred 125 pair7_141 1.97 31.18
+pred 126 pair7_150 1.89 31.18
+pred 127 pair7_151 1.9 31.18
+measure 0 pair0_000 2.39 34.49
+measure 1 pair0_001 2.31 34.49
+measure 2 pair0_010 2.38 34.49
+measure 3 pair0_011 2.42 34.49
+measure 4 pair0_020 2.34 34.49
+measure 5 pair0_021 2.37 34.49
+measure 6 pair0_030 2.24 34.49
+measure 7 pair0_031 2.42 34.49
+measure 8 pair0_040 2.32 34.49
+measure 9 pair0_041 2.5 34.49
+measure 10 pair0_050 2.25 34.49
+measure 11 pair0_051 2.36 34.49
+measure 12 pair0_060 2.31 34.49
+measure 13 pair0_061 2.31 34.49
+measure 14 pair0_070 2.37 34.49
+measure 15 pair0_071 2.25 34.49
+measure 16 pair0_080 2.42 34.49
+measure 17 pair0_081 2.36 34.49
+measure 18 pair0_090 2.46 34.49
+measure 19 pair0_091 2.31 34.49
+measure 20 pair0_100 2.29 34.49
+measure 21 pair0_101 2.39 34.49
+measure 22 pair0_110 2.25 34.49
+measure 23 pair0_111 2.45 34.49
+measure 24 pair0_120 2.43 34.49
+measure 25 pair0_121 2.3 34.49
+measure 26 pair0_130 2.41 34.49
+measure 27 pair0_131 2.37 34.49
+measure 28 pair0_140 2.44 34.49
+measure 29 pair0_141 2.33 34.49
+measure 30 pair0_150 2.29 34.49
+measure 31 pair0_151 2.42 34.49
+measure 32 pair1_000 2.39 34.51
+measure 33 pair1_001 2.42 34.51
+measure 34 pair1_010 2.34 34.51
+measure 35 pair1_011 2.3 34.51
+measure 36 pair1_020 2.55 34.51
+measure 37 pair1_021 2.33 34.51
+measure 38 pair1_030 2.3 34.51
+measure 39 pair1_031 2.39 34.51
+measure 40 pair1_040 2.37 34.51
+measure 41 pair1_041 2.47 34.51
+measure 42 pair1_050 2.32 34.51
+measure 43 pair1_051 2.3 34.51
+measure 44 pair1_060 2.37 34.51
+measure 45 pair1_061 2.32 34.51
+measure 46 pair1_070 2.51 34.51
+measure 47 pair1_071 2.35 34.51
+measure 48 pair1_080 2.29 34.51
+measure 49 pair1_081 2.43 34.51
+measure 50 pair1_090 2.4 34.51
+measure 51 pair1_091 2.4 34.51
+measure 52 pair1_100 2.38 34.51
+measure 53 pair1_101 2.36 34.51
+measure 54 pair1_110 2.5 34.51
+measure 55 pair1_111 2.33 34.51
+measure 56 pair1_120 2.28 34.51
+measure 57 pair1_121 2.42 34.51
+measure 58 pair1_130 2.44 34.51
+measure 59 pair1_131 2.37 34.51
+measure 60 pair1_140 2.4 34.51
+measure 61 pair1_141 2.34 34.51
+measure 62 pair1_150 2.49 34.51
+measure 63 pair1_151 2.33 34.51
+measure 64 pair4_000 2.29 34.51
+measure 65 pair4_001 2.39 34.51
+measure 66 pair4_010 2.31 34.51
+measure 67 pair4_011 2.51 34.51
+measure 68 pair4_020 2.35 34.51
+measure 69 pair4_021 2.29 34.51
+measure 70 pair4_030 2.41 34.51
+measure 71 pair4_031 2.33 34.51
+measure 72 pair4_040 2.5 34.51
+measure 73 pair4_041 2.31 34.51
+measure 74 pair4_050 2.3 34.51
+measure 75 pair4_051 2.41 34.51
+measure 76 pair4_060 2.4 34.51
+measure 77 pair4_061 2.43 34.51
+measure 78 pair4_070 2.35 34.51
+measure 79 pair4_071 2.32 34.51
+measure 80 pair4_080 2.5 34.51
+measure 81 pair4_081 2.35 34.51
+measure 82 pair4_090 2.3 34.51
+measure 83 pair4_091 2.39 34.51
+measure 84 pair4_100 2.39 34.51
+measure 85 pair4_101 2.45 34.51
+measure 86 pair4_110 2.32 34.51
+measure 87 pair4_111 2.29 34.51
+measure 88 pair4_120 2.45 34.51
+measure 89 pair4_121 2.3 34.51
+measure 90 pair4_130 2.45 34.51
+measure 91 pair4_131 2.35 34.51
+measure 92 pair4_140 2.3 34.51
+measure 93 pair4_141 2.37 34.51
+measure 94 pair4_150 2.28 34.51
+measure 95 pair4_151 2.4 34.51
+measure 96 pair7_000 2.37 34.51
+measure 97 pair7_001 2.45 34.51
+measure 98 pair7_010 2.34 34.51
+measure 99 pair7_011 2.29 34.51
+measure 100 pair7_020 2.4 34.51
+measure 101 pair7_021 2.3 34.51
+measure 102 pair7_030 2.52 34.51
+measure 103 pair7_031 2.28 34.51
+measure 104 pair7_040 2.32 34.51
+measure 105 pair7_041 2.35 34.51
+measure 106 pair7_050 2.28 34.51
+measure 107 pair7_051 2.4 34.51
+measure 108 pair7_060 2.41 34.51
+measure 109 pair7_061 2.41 34.51
+measure 110 pair7_070 2.33 34.51
+measure 111 pair7_071 2.29 34.51
+measure 112 pair7_080 2.4 34.51
+measure 113 pair7_081 2.36 34.51
+measure 114 pair7_090 2.47 34.51
+measure 115 pair7_091 2.34 34.51
+measure 116 pair7_100 2.29 34.51
+measure 117 pair7_101 2.53 34.51
+measure 118 pair7_110 2.32 34.51
+measure 119 pair7_111 2.33 34.51
+measure 120 pair7_120 2.41 34.51
+measure 121 pair7_121 2.35 34.51
+measure 122 pair7_130 2.5 34.51
+measure 123 pair7_131 2.29 34.51
+measure 124 pair7_140 2.35 34.51
+measure 125 pair7_141 2.42 34.51
+measure 126 pair7_150 2.36 34.51
+measure 127 pair7_151 2.47 34.51
+2026-12-16T16:40:52+00:00

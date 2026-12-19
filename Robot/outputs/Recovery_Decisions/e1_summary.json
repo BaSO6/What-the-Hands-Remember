@@ -1,0 +1,275 @@
+{
+  "worlds": 40,
+  "native_success": 26,
+  "rescuable": 8,
+  "vulnerable": 17,
+  "fixed": {
+    "NOOP": {
+      "success": 26,
+      "R": 0,
+      "H": 0,
+      "U": 0
+    },
+    "X_POS": {
+      "success": 20,
+      "R": 3,
+      "H": 9,
+      "U": -15
+    },
+    "X_NEG": {
+      "success": 23,
+      "R": 4,
+      "H": 7,
+      "U": -10
+    },
+    "Y_POS": {
+      "success": 23,
+      "R": 4,
+      "H": 7,
+      "U": -10
+    },
+    "Y_NEG": {
+      "success": 23,
+      "R": 4,
+      "H": 7,
+      "U": -10
+    },
+    "Z_POS": {
+      "success": 25,
+      "R": 5,
+      "H": 6,
+      "U": -7
+    },
+    "Z_NEG": {
+      "success": 24,
+      "R": 6,
+      "H": 8,
+      "U": -10
+    }
+  },
+  "hindsight": {
+    "constant": {
+      "groups": 1,
+      "success": 26
+    },
+    "native_label": {
+      "groups": 2,
+      "success": 32
+    },
+    "task": {
+      "groups": 10,
+      "success": 33
+    },
+    "task_and_native_label": {
+      "groups": 16,
+      "success": 33
+    },
+    "world": {
+      "groups": 40,
+      "success": 34
+    }
+  },
+  "pairs": {
+    "rescuable": {
+      "n": 28,
+      "disjoint": 5,
+      "disjoint_pairs": [
+        "00_t00/10_t00",
+        "02_t02/29_t09",
+        "06_t06/29_t09",
+        "10_t00/29_t09",
+        "12_t02/29_t09"
+      ]
+    },
+    "same_task_rescuable": {
+      "n": 7,
+      "disjoint": 1,
+      "disjoint_pairs": [
+        "00_t00/10_t00"
+      ]
+    },
+    "same_task": {
+      "n": 60,
+      "disjoint": 1,
+      "disjoint_pairs": [
+        "00_t00/10_t00"
+      ]
+    },
+    "preselected": {
+      "n": 20,
+      "disjoint": 0,
+      "disjoint_pairs": []
+    },
+    "preselected_rescuable": {
+      "n": 2,
+      "disjoint": 0,
+      "disjoint_pairs": []
+    },
+    "exact_current_same_task": 0,
+    "exact_current_preselected": 0
+  },
+  "history": {
+    "M1": {
+      "mean_counts_and_rate": {
+        "success": 27.666666666666668,
+        "R": 6.333333333333333,
+        "H": 4.666666666666667,
+        "oracle_gate_R": 7.333333333333333,
+        "success_rate": 0.6916666666666667
+      },
+      "by_seed": {
+        "1729": {
+          "success": 27,
+          "R": 6,
+          "H": 5,
+          "oracle_gate_R": 7
+        },
+        "2718": {
+          "success": 29,
+          "R": 6,
+          "H": 3,
+          "oracle_gate_R": 7
+        },
+        "3141": {
+          "success": 27,
+          "R": 7,
+          "H": 6,
+          "oracle_gate_R": 8
+        }
+      }
+    },
+    "M2": {
+      "mean_counts_and_rate": {
+        "success": 24.0,
+        "R": 4.0,
+        "H": 6.0,
+        "oracle_gate_R": 4.666666666666667,
+        "success_rate": 0.6
+      },
+      "by_seed": {
+        "1729": {
+          "success": 27,
+          "R": 5,
+          "H": 4,
+          "oracle_gate_R": 6
+        },
+        "2718": {
+          "success": 23,
+          "R": 3,
+          "H": 6,
+          "oracle_gate_R": 3
+        },
+        "3141": {
+          "success": 22,
+          "R": 4,
+          "H": 8,
+          "oracle_gate_R": 5
+        }
+      }
+    },
+    "M3": {
+      "mean_counts_and_rate": {
+        "success": 25.333333333333332,
+        "R": 4.666666666666667,
+        "H": 5.333333333333333,
+        "oracle_gate_R": 5.0,
+        "success_rate": 0.6333333333333333
+      },
+      "by_seed": {
+        "1729": {
+          "success": 25,
+          "R": 3,
+          "H": 4,
+          "oracle_gate_R": 4
+        },
+        "2718": {
+          "success": 27,
+          "R": 7,
+          "H": 6,
+          "oracle_gate_R": 7
+        },
+        "3141": {
+          "success": 24,
+          "R": 4,
+          "H": 6,
+          "oracle_gate_R": 4
+        }
+      }
+    },
+    "M4": {
+      "mean_counts_and_rate": {
+        "success": 25.666666666666668,
+        "R": 5.0,
+        "H": 5.333333333333333,
+        "oracle_gate_R": 5.333333333333333,
+        "success_rate": 0.6416666666666667
+      },
+      "by_seed": {
+        "1729": {
+          "success": 27,
+          "R": 5,
+          "H": 4,
+          "oracle_gate_R": 6
+        },
+        "2718": {
+          "success": 27,
+          "R": 6,
+          "H": 5,
+          "oracle_gate_R": 6
+        },
+        "3141": {
+          "success": 23,
+          "R": 4,
+          "H": 7,
+          "oracle_gate_R": 4
+        }
+      }
+    }
+  },
+  "paired_task_bootstrap": {
+    "contrast": "M2 minus M1",
+    "unit": "success probability",
+    "seed": 1729,
+    "draws": 200000,
+    "task_deltas": {
+      "0": -0.16666666666666666,
+      "1": 0.08333333333333333,
+      "2": -0.3333333333333333,
+      "3": -0.08333333333333333,
+      "4": 0.08333333333333333,
+      "5": 0.0,
+      "6": -0.25,
+      "7": 0.0,
+      "8": -0.08333333333333333,
+      "9": -0.16666666666666666
+    },
+    "mean": -0.09166666666666666,
+    "percentile_95": [
+      -0.175,
+      -0.008333333333333335
+    ]
+  },
+  "raw_verified": true,
+  "actions": [
+    "NOOP",
+    "X_POS",
+    "X_NEG",
+    "Y_POS",
+    "Y_NEG",
+    "Z_POS",
+    "Z_NEG"
+  ],
+  "input_sha256": {
+    "work/e1/WORLD_MATRIX.json": "d461e24b6c41d3893cb2d7402bd877648bb3f93a1148352040b3200cecad604e",
+    "devnext/input/observable_pairs.csv": "d11590f376a1f1345dd64c415d5cd10cb929d1fa3feb401b6553845967554e5e",
+    "devnext/results/history/worlds.csv": "41025f8ededd9202fde888e9ea33f3d7cbb5ea215e45f68e2d3b9dbcccd6229e"
+  },
+  "definitions": [
+    "NOOP 执行原生动作。每个世界每个方向只有一次闭环终局，两个 NOOP 重复只用于校验。",
+    "hindsight 在本批数据中按组选择成功最多的同一个动作，含事后真值，不能视为可部署策略。",
+    "可救指原生失败且至少一个方向成功。最优集合按终局成功定义，七个动作全失败时全部并列。",
+    "M1 当前，M2 真实八步，M3 重复当前八次，M4 打乱前七步。读取留任务预测，三个训练种子等权，不对分数集成。",
+    "R 是救回数，H 是误伤数。oracle_gate_R 让原生成功者继续，原生失败者强制执行评分最高的干预方向。仅用于诊断。",
+    "描述性区间先在每个世界内平均种子差，再对十个任务整簇有放回重采样。未重拟合或校正多重比较。"
+  ]
+}

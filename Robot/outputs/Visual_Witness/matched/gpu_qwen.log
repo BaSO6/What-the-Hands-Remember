@@ -1,0 +1,135 @@
+start models/qwen4 Sat Dec 19 10:28:09 2026 2.14.0+cu130 5.27.1 NVIDIA A100-SXM4-80GB
+placing ngram on host. remaining modules on gpu
+loaded {'model': 'qwen', 'torch': '2.14.0+cu130', 'transformers': '5.27.1', 'dtype': 'bf16', 'hw': 'NVIDIA A100-SXM4-80GB', 'init': 27.095526218414307, 'memGB': 70.968451584, 'map': "{'ngram_embedding': 'cpu', 'others': 'cuda'}", 'eos': [248044, 248046], 'options': [43, 49, 436, 423], 'reader': 'unconstrained greedy first token; whitespace trimmed L/R, all other tokens invalid', 'writer': 'greedy free generation through EOS, no truncation to budget'}
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+read 24 24 3.47 tokens 641 sample 'B'
+progress matched/qwen.jsonl 24 1536
+read 24 24 2.51 tokens 641 sample 'A'
+progress matched/qwen.jsonl 48 1536
+read 24 24 2.51 tokens 641 sample 'D'
+progress matched/qwen.jsonl 72 1536
+read 24 24 2.51 tokens 641 sample 'E'
+progress matched/qwen.jsonl 96 1536
+read 24 24 2.51 tokens 641 sample 'E'
+progress matched/qwen.jsonl 120 1536
+read 24 24 2.5 tokens 641 sample 'B'
+progress matched/qwen.jsonl 144 1536
+read 24 24 2.5 tokens 641 sample 'E'
+progress matched/qwen.jsonl 168 1536
+read 24 24 2.5 tokens 641 sample 'E'
+progress matched/qwen.jsonl 192 1536
+read 24 24 2.51 tokens 641 sample 'E'
+progress matched/qwen.jsonl 216 1536
+read 24 24 2.51 tokens 641 sample 'C'
+progress matched/qwen.jsonl 240 1536
+read 24 24 2.5 tokens 641 sample 'D'
+progress matched/qwen.jsonl 264 1536
+read 24 24 2.5 tokens 641 sample 'A'
+progress matched/qwen.jsonl 288 1536
+read 24 24 2.5 tokens 641 sample 'B'
+progress matched/qwen.jsonl 312 1536
+read 24 24 2.5 tokens 641 sample 'A'
+progress matched/qwen.jsonl 336 1536
+read 24 24 2.55 tokens 641 sample 'E'
+progress matched/qwen.jsonl 360 1536
+read 24 24 2.5 tokens 641 sample 'E'
+progress matched/qwen.jsonl 384 1536
+read 24 24 2.5 tokens 641 sample 'E'
+progress matched/qwen.jsonl 408 1536
+read 24 24 2.51 tokens 641 sample 'D'
+progress matched/qwen.jsonl 432 1536
+read 24 24 2.51 tokens 641 sample 'B'
+progress matched/qwen.jsonl 456 1536
+read 24 24 2.5 tokens 641 sample 'A'
+progress matched/qwen.jsonl 480 1536
+read 24 24 2.51 tokens 641 sample 'D'
+progress matched/qwen.jsonl 504 1536
+read 24 24 2.52 tokens 641 sample 'D'
+progress matched/qwen.jsonl 528 1536
+read 24 24 2.51 tokens 641 sample 'D'
+progress matched/qwen.jsonl 552 1536
+read 24 24 2.5 tokens 641 sample 'B'
+progress matched/qwen.jsonl 576 1536
+read 24 24 2.51 tokens 641 sample 'A'
+progress matched/qwen.jsonl 600 1536
+read 24 24 2.5 tokens 641 sample 'C'
+progress matched/qwen.jsonl 624 1536
+read 24 24 2.5 tokens 641 sample 'D'
+progress matched/qwen.jsonl 648 1536
+read 24 24 2.51 tokens 641 sample 'C'
+progress matched/qwen.jsonl 672 1536
+read 24 24 2.51 tokens 641 sample 'C'
+progress matched/qwen.jsonl 696 1536
+read 24 24 2.54 tokens 641 sample 'E'
+progress matched/qwen.jsonl 720 1536
+read 24 24 2.51 tokens 641 sample 'B'
+progress matched/qwen.jsonl 744 1536
+read 24 24 2.51 tokens 641 sample 'E'
+progress matched/qwen.jsonl 768 1536
+read 24 24 2.5 tokens 641 sample 'B'
+progress matched/qwen.jsonl 792 1536
+read 24 24 2.51 tokens 641 sample 'A'
+progress matched/qwen.jsonl 816 1536
+read 24 24 2.5 tokens 641 sample 'A'
+progress matched/qwen.jsonl 840 1536
+read 24 24 2.5 tokens 641 sample 'A'
+progress matched/qwen.jsonl 864 1536
+read 24 24 2.51 tokens 641 sample 'E'
+progress matched/qwen.jsonl 888 1536
+read 24 24 2.51 tokens 641 sample 'A'
+progress matched/qwen.jsonl 912 1536
+read 24 24 2.5 tokens 641 sample 'D'
+progress matched/qwen.jsonl 936 1536
+read 24 24 2.51 tokens 641 sample 'B'
+progress matched/qwen.jsonl 960 1536
+read 24 24 2.5 tokens 641 sample 'A'
+progress matched/qwen.jsonl 984 1536
+read 24 24 2.51 tokens 641 sample 'E'
+progress matched/qwen.jsonl 1008 1536
+read 24 24 2.51 tokens 641 sample 'D'
+progress matched/qwen.jsonl 1032 1536
+read 24 24 2.5 tokens 641 sample 'E'
+progress matched/qwen.jsonl 1056 1536
+read 24 24 2.54 tokens 641 sample 'D'
+progress matched/qwen.jsonl 1080 1536
+read 24 24 2.51 tokens 641 sample 'A'
+progress matched/qwen.jsonl 1104 1536
+read 24 24 2.51 tokens 641 sample 'D'
+progress matched/qwen.jsonl 1128 1536
+read 24 24 2.51 tokens 641 sample 'E'
+progress matched/qwen.jsonl 1152 1536
+read 24 24 2.51 tokens 641 sample 'D'
+progress matched/qwen.jsonl 1176 1536
+read 24 24 2.51 tokens 641 sample 'E'
+progress matched/qwen.jsonl 1200 1536
+read 24 24 2.51 tokens 641 sample 'E'
+progress matched/qwen.jsonl 1224 1536
+read 24 24 2.51 tokens 641 sample 'B'
+progress matched/qwen.jsonl 1248 1536
+read 24 24 2.51 tokens 641 sample 'C'
+progress matched/qwen.jsonl 1272 1536
+read 24 24 2.51 tokens 641 sample 'E'
+progress matched/qwen.jsonl 1296 1536
+read 24 24 2.51 tokens 641 sample 'D'
+progress matched/qwen.jsonl 1320 1536
+read 24 24 2.51 tokens 641 sample 'E'
+progress matched/qwen.jsonl 1344 1536
+read 24 24 2.51 tokens 641 sample 'C'
+progress matched/qwen.jsonl 1368 1536
+read 24 24 2.51 tokens 641 sample 'A'
+progress matched/qwen.jsonl 1392 1536
+read 24 24 2.51 tokens 641 sample 'D'
+progress matched/qwen.jsonl 1416 1536
+read 24 24 2.52 tokens 641 sample 'C'
+progress matched/qwen.jsonl 1440 1536
+read 24 24 2.51 tokens 641 sample 'A'
+progress matched/qwen.jsonl 1464 1536
+read 24 24 2.51 tokens 641 sample 'B'
+progress matched/qwen.jsonl 1488 1536
+read 24 24 2.51 tokens 641 sample 'D'
+progress matched/qwen.jsonl 1512 1536
+read 24 24 2.51 tokens 641 sample 'D'
+progress matched/qwen.jsonl 1536 1536
+recorded matched/qwen.jsonl 597f52d9877c8831d1e276f1f0368855dd79f9c3c38da86c138934f41f4e53a7
+COMPLETE

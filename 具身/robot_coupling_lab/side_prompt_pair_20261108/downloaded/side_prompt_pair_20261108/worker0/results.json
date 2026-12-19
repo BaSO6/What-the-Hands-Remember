@@ -1,0 +1,40 @@
+[
+  {
+    "initial_state": 0,
+    "side": "left",
+    "prompt": "pick up the black bowl between the plate and the ramekin and place it to the left of the plate as seen by the camera",
+    "steps": 220,
+    "initial_image_and_qpos_equal": true,
+    "target": "akita_black_bowl_1",
+    "plate": "plate_1",
+    "final_camera_right_offset_m": -0.018587451875880418,
+    "peak_lift_m": 0.1059943460247017,
+    "final_target_position": [
+      0.06461779204744163,
+      0.18902530408374185,
+      0.9088826068622144
+    ],
+    "stable_endpoint_proxy": false,
+    "ever_original_libero_goal": true,
+    "warning": "Proxy is exploratory; not verified placement success or official benchmark score"
+  },
+  {
+    "initial_state": 0,
+    "side": "right",
+    "prompt": "pick up the black bowl between the plate and the ramekin and place it to the right of the plate as seen by the camera",
+    "steps": 220,
+    "initial_image_and_qpos_equal": true,
+    "target": "akita_black_bowl_1",
+    "plate": "plate_1",
+    "final_camera_right_offset_m": -0.006458756967815482,
+    "peak_lift_m": 0.11857329560301988,
+    "final_target_position": [
+      0.07763454163584543,
+      0.20484753122609525,
+      0.9109839451807458
+    ],
+    "stable_endpoint_proxy": false,
+    "ever_original_libero_goal": true,
+    "warning": "Proxy is exploratory; not verified placement success or official benchmark score"
+  }
+]

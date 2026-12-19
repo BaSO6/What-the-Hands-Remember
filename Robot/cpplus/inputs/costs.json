@@ -1,0 +1,2602 @@
+[
+ {
+  "world": "cp_kvm_dev31_e1_20261212_00_t00",
+  "task": 0,
+  "protocol": "p0_native_return",
+  "trigger_tick": 54,
+  "policy_calls_total": 4301,
+  "branches": [
+   {
+    "candidate": "NOOP",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   },
+   {
+    "candidate": "NOOP_REPEAT",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   },
+   {
+    "candidate": "X_POS",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   },
+   {
+    "candidate": "X_NEG",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   },
+   {
+    "candidate": "Y_POS",
+    "policy_calls": 346,
+    "physical_steps": 356,
+    "utility": 1,
+    "success": 1
+   },
+   {
+    "candidate": "Y_NEG",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   },
+   {
+    "candidate": "Z_POS",
+    "policy_calls": 446,
+    "physical_steps": 456,
+    "utility": 1,
+    "success": 1
+   },
+   {
+    "candidate": "Z_NEG",
+    "policy_calls": 389,
+    "physical_steps": 399,
+    "utility": 1,
+    "success": 1
+   }
+  ]
+ },
+ {
+  "world": "cp_kvm_dev31_e1_20261212_01_t01",
+  "task": 1,
+  "protocol": "p0_native_return",
+  "trigger_tick": 59,
+  "policy_calls_total": 2562,
+  "branches": [
+   {
+    "candidate": "NOOP",
+    "policy_calls": 292,
+    "physical_steps": 302,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "NOOP_REPEAT",
+    "policy_calls": 292,
+    "physical_steps": 302,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "X_POS",
+    "policy_calls": 277,
+    "physical_steps": 287,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "X_NEG",
+    "policy_calls": 292,
+    "physical_steps": 302,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "Y_POS",
+    "policy_calls": 255,
+    "physical_steps": 265,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "Y_NEG",
+    "policy_calls": 362,
+    "physical_steps": 372,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "Z_POS",
+    "policy_calls": 248,
+    "physical_steps": 258,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "Z_NEG",
+    "policy_calls": 252,
+    "physical_steps": 262,
+    "utility": 0,
+    "success": 1
+   }
+  ]
+ },
+ {
+  "world": "cp_kvm_dev31_e1_20261212_02_t02",
+  "task": 2,
+  "protocol": "p0_native_return",
+  "trigger_tick": 64,
+  "policy_calls_total": 3837,
+  "branches": [
+   {
+    "candidate": "NOOP",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   },
+   {
+    "candidate": "NOOP_REPEAT",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   },
+   {
+    "candidate": "X_POS",
+    "policy_calls": 295,
+    "physical_steps": 305,
+    "utility": 1,
+    "success": 1
+   },
+   {
+    "candidate": "X_NEG",
+    "policy_calls": 281,
+    "physical_steps": 291,
+    "utility": 1,
+    "success": 1
+   },
+   {
+    "candidate": "Y_POS",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   },
+   {
+    "candidate": "Y_NEG",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   },
+   {
+    "candidate": "Z_POS",
+    "policy_calls": 324,
+    "physical_steps": 334,
+    "utility": 1,
+    "success": 1
+   },
+   {
+    "candidate": "Z_NEG",
+    "policy_calls": 337,
+    "physical_steps": 347,
+    "utility": 1,
+    "success": 1
+   }
+  ]
+ },
+ {
+  "world": "cp_kvm_dev31_e1_20261212_03_t03",
+  "task": 3,
+  "protocol": "p0_native_return",
+  "trigger_tick": 69,
+  "policy_calls_total": 3057,
+  "branches": [
+   {
+    "candidate": "NOOP",
+    "policy_calls": 196,
+    "physical_steps": 206,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "NOOP_REPEAT",
+    "policy_calls": 196,
+    "physical_steps": 206,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "X_POS",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": -2,
+    "success": 0
+   },
+   {
+    "candidate": "X_NEG",
+    "policy_calls": 200,
+    "physical_steps": 210,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "Y_POS",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": -2,
+    "success": 0
+   },
+   {
+    "candidate": "Y_NEG",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": -2,
+    "success": 0
+   },
+   {
+    "candidate": "Z_POS",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": -2,
+    "success": 0
+   },
+   {
+    "candidate": "Z_NEG",
+    "policy_calls": 189,
+    "physical_steps": 199,
+    "utility": 0,
+    "success": 1
+   }
+  ]
+ },
+ {
+  "world": "cp_kvm_dev31_e1_20261212_04_t04",
+  "task": 4,
+  "protocol": "p0_native_return",
+  "trigger_tick": 54,
+  "policy_calls_total": 2313,
+  "branches": [
+   {
+    "candidate": "NOOP",
+    "policy_calls": 232,
+    "physical_steps": 242,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "NOOP_REPEAT",
+    "policy_calls": 232,
+    "physical_steps": 242,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "X_POS",
+    "policy_calls": 222,
+    "physical_steps": 232,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "X_NEG",
+    "policy_calls": 229,
+    "physical_steps": 239,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "Y_POS",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": -2,
+    "success": 0
+   },
+   {
+    "candidate": "Y_NEG",
+    "policy_calls": 214,
+    "physical_steps": 224,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "Z_POS",
+    "policy_calls": 209,
+    "physical_steps": 219,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "Z_NEG",
+    "policy_calls": 223,
+    "physical_steps": 233,
+    "utility": 0,
+    "success": 1
+   }
+  ]
+ },
+ {
+  "world": "cp_kvm_dev31_e1_20261212_05_t05",
+  "task": 5,
+  "protocol": "p0_native_return",
+  "trigger_tick": 64,
+  "policy_calls_total": 1963,
+  "branches": [
+   {
+    "candidate": "NOOP",
+    "policy_calls": 203,
+    "physical_steps": 213,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "NOOP_REPEAT",
+    "policy_calls": 203,
+    "physical_steps": 213,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "X_POS",
+    "policy_calls": 252,
+    "physical_steps": 262,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "X_NEG",
+    "policy_calls": 230,
+    "physical_steps": 240,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "Y_POS",
+    "policy_calls": 205,
+    "physical_steps": 215,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "Y_NEG",
+    "policy_calls": 203,
+    "physical_steps": 213,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "Z_POS",
+    "policy_calls": 220,
+    "physical_steps": 230,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "Z_NEG",
+    "policy_calls": 244,
+    "physical_steps": 254,
+    "utility": 0,
+    "success": 1
+   }
+  ]
+ },
+ {
+  "world": "cp_kvm_dev31_e1_20261212_06_t06",
+  "task": 6,
+  "protocol": "p0_native_return",
+  "trigger_tick": 44,
+  "policy_calls_total": 3466,
+  "branches": [
+   {
+    "candidate": "NOOP",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   },
+   {
+    "candidate": "NOOP_REPEAT",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   },
+   {
+    "candidate": "X_POS",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   },
+   {
+    "candidate": "X_NEG",
+    "policy_calls": 186,
+    "physical_steps": 196,
+    "utility": 1,
+    "success": 1
+   },
+   {
+    "candidate": "Y_POS",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   },
+   {
+    "candidate": "Y_NEG",
+    "policy_calls": 198,
+    "physical_steps": 208,
+    "utility": 1,
+    "success": 1
+   },
+   {
+    "candidate": "Z_POS",
+    "policy_calls": 184,
+    "physical_steps": 194,
+    "utility": 1,
+    "success": 1
+   },
+   {
+    "candidate": "Z_NEG",
+    "policy_calls": 298,
+    "physical_steps": 308,
+    "utility": 1,
+    "success": 1
+   }
+  ]
+ },
+ {
+  "world": "cp_kvm_dev31_e1_20261212_07_t07",
+  "task": 7,
+  "protocol": "p0_native_return",
+  "trigger_tick": 59,
+  "policy_calls_total": 3035,
+  "branches": [
+   {
+    "candidate": "NOOP",
+    "policy_calls": 290,
+    "physical_steps": 300,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "NOOP_REPEAT",
+    "policy_calls": 290,
+    "physical_steps": 300,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "X_POS",
+    "policy_calls": 294,
+    "physical_steps": 304,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "X_NEG",
+    "policy_calls": 360,
+    "physical_steps": 370,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "Y_POS",
+    "policy_calls": 322,
+    "physical_steps": 332,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "Y_NEG",
+    "policy_calls": 267,
+    "physical_steps": 277,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "Z_POS",
+    "policy_calls": 402,
+    "physical_steps": 412,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "Z_NEG",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": -2,
+    "success": 0
+   }
+  ]
+ },
+ {
+  "world": "cp_kvm_dev31_e1_20261212_08_t08",
+  "task": 8,
+  "protocol": "p0_native_return",
+  "trigger_tick": 99,
+  "policy_calls_total": 4680,
+  "branches": [
+   {
+    "candidate": "NOOP",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   },
+   {
+    "candidate": "NOOP_REPEAT",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   },
+   {
+    "candidate": "X_POS",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   },
+   {
+    "candidate": "X_NEG",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   },
+   {
+    "candidate": "Y_POS",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   },
+   {
+    "candidate": "Y_NEG",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   },
+   {
+    "candidate": "Z_POS",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   },
+   {
+    "candidate": "Z_NEG",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   }
+  ]
+ },
+ {
+  "world": "cp_kvm_dev31_e1_20261212_09_t09",
+  "task": 9,
+  "protocol": "p0_native_return",
+  "trigger_tick": 84,
+  "policy_calls_total": 3406,
+  "branches": [
+   {
+    "candidate": "NOOP",
+    "policy_calls": 330,
+    "physical_steps": 340,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "NOOP_REPEAT",
+    "policy_calls": 330,
+    "physical_steps": 340,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "X_POS",
+    "policy_calls": 306,
+    "physical_steps": 316,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "X_NEG",
+    "policy_calls": 301,
+    "physical_steps": 311,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "Y_POS",
+    "policy_calls": 249,
+    "physical_steps": 259,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "Y_NEG",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": -2,
+    "success": 0
+   },
+   {
+    "candidate": "Z_POS",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": -2,
+    "success": 0
+   },
+   {
+    "candidate": "Z_NEG",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": -2,
+    "success": 0
+   }
+  ]
+ },
+ {
+  "world": "cp_kvm_dev31_e1_20261212_10_t00",
+  "task": 0,
+  "protocol": "p0_native_return",
+  "trigger_tick": 74,
+  "policy_calls_total": 4260,
+  "branches": [
+   {
+    "candidate": "NOOP",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   },
+   {
+    "candidate": "NOOP_REPEAT",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   },
+   {
+    "candidate": "X_POS",
+    "policy_calls": 347,
+    "physical_steps": 357,
+    "utility": 1,
+    "success": 1
+   },
+   {
+    "candidate": "X_NEG",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   },
+   {
+    "candidate": "Y_POS",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   },
+   {
+    "candidate": "Y_NEG",
+    "policy_calls": 273,
+    "physical_steps": 283,
+    "utility": 1,
+    "success": 1
+   },
+   {
+    "candidate": "Z_POS",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   },
+   {
+    "candidate": "Z_NEG",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   }
+  ]
+ },
+ {
+  "world": "cp_kvm_dev31_e1_20261212_11_t01",
+  "task": 1,
+  "protocol": "p0_native_return",
+  "trigger_tick": 64,
+  "policy_calls_total": 4680,
+  "branches": [
+   {
+    "candidate": "NOOP",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   },
+   {
+    "candidate": "NOOP_REPEAT",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   },
+   {
+    "candidate": "X_POS",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   },
+   {
+    "candidate": "X_NEG",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   },
+   {
+    "candidate": "Y_POS",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   },
+   {
+    "candidate": "Y_NEG",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   },
+   {
+    "candidate": "Z_POS",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   },
+   {
+    "candidate": "Z_NEG",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   }
+  ]
+ },
+ {
+  "world": "cp_kvm_dev31_e1_20261212_12_t02",
+  "task": 2,
+  "protocol": "p0_native_return",
+  "trigger_tick": 49,
+  "policy_calls_total": 4007,
+  "branches": [
+   {
+    "candidate": "NOOP",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   },
+   {
+    "candidate": "NOOP_REPEAT",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   },
+   {
+    "candidate": "X_POS",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   },
+   {
+    "candidate": "X_NEG",
+    "policy_calls": 268,
+    "physical_steps": 278,
+    "utility": 1,
+    "success": 1
+   },
+   {
+    "candidate": "Y_POS",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   },
+   {
+    "candidate": "Y_NEG",
+    "policy_calls": 448,
+    "physical_steps": 458,
+    "utility": 1,
+    "success": 1
+   },
+   {
+    "candidate": "Z_POS",
+    "policy_calls": 268,
+    "physical_steps": 278,
+    "utility": 1,
+    "success": 1
+   },
+   {
+    "candidate": "Z_NEG",
+    "policy_calls": 423,
+    "physical_steps": 433,
+    "utility": 1,
+    "success": 1
+   }
+  ]
+ },
+ {
+  "world": "cp_kvm_dev31_e1_20261212_13_t03",
+  "task": 3,
+  "protocol": "p0_native_return",
+  "trigger_tick": 84,
+  "policy_calls_total": 3249,
+  "branches": [
+   {
+    "candidate": "NOOP",
+    "policy_calls": 235,
+    "physical_steps": 245,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "NOOP_REPEAT",
+    "policy_calls": 235,
+    "physical_steps": 245,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "X_POS",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": -2,
+    "success": 0
+   },
+   {
+    "candidate": "X_NEG",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": -2,
+    "success": 0
+   },
+   {
+    "candidate": "Y_POS",
+    "policy_calls": 219,
+    "physical_steps": 229,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "Y_NEG",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": -2,
+    "success": 0
+   },
+   {
+    "candidate": "Z_POS",
+    "policy_calls": 245,
+    "physical_steps": 255,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "Z_NEG",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": -2,
+    "success": 0
+   }
+  ]
+ },
+ {
+  "world": "cp_kvm_dev31_e1_20261212_14_t04",
+  "task": 4,
+  "protocol": "p0_native_return",
+  "trigger_tick": 49,
+  "policy_calls_total": 2175,
+  "branches": [
+   {
+    "candidate": "NOOP",
+    "policy_calls": 226,
+    "physical_steps": 236,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "NOOP_REPEAT",
+    "policy_calls": 226,
+    "physical_steps": 236,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "X_POS",
+    "policy_calls": 374,
+    "physical_steps": 384,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "X_NEG",
+    "policy_calls": 230,
+    "physical_steps": 240,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "Y_POS",
+    "policy_calls": 237,
+    "physical_steps": 247,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "Y_NEG",
+    "policy_calls": 221,
+    "physical_steps": 231,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "Z_POS",
+    "policy_calls": 211,
+    "physical_steps": 221,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "Z_NEG",
+    "policy_calls": 224,
+    "physical_steps": 234,
+    "utility": 0,
+    "success": 1
+   }
+  ]
+ },
+ {
+  "world": "cp_kvm_dev31_e1_20261212_15_t05",
+  "task": 5,
+  "protocol": "p0_native_return",
+  "trigger_tick": 59,
+  "policy_calls_total": 1638,
+  "branches": [
+   {
+    "candidate": "NOOP",
+    "policy_calls": 168,
+    "physical_steps": 178,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "NOOP_REPEAT",
+    "policy_calls": 168,
+    "physical_steps": 178,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "X_POS",
+    "policy_calls": 166,
+    "physical_steps": 176,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "X_NEG",
+    "policy_calls": 162,
+    "physical_steps": 172,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "Y_POS",
+    "policy_calls": 247,
+    "physical_steps": 257,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "Y_NEG",
+    "policy_calls": 172,
+    "physical_steps": 182,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "Z_POS",
+    "policy_calls": 208,
+    "physical_steps": 218,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "Z_NEG",
+    "policy_calls": 179,
+    "physical_steps": 189,
+    "utility": 0,
+    "success": 1
+   }
+  ]
+ },
+ {
+  "world": "cp_kvm_dev31_e1_20261212_16_t06",
+  "task": 6,
+  "protocol": "p0_native_return",
+  "trigger_tick": 59,
+  "policy_calls_total": 3253,
+  "branches": [
+   {
+    "candidate": "NOOP",
+    "policy_calls": 370,
+    "physical_steps": 380,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "NOOP_REPEAT",
+    "policy_calls": 370,
+    "physical_steps": 380,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "X_POS",
+    "policy_calls": 246,
+    "physical_steps": 256,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "X_NEG",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": -2,
+    "success": 0
+   },
+   {
+    "candidate": "Y_POS",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": -2,
+    "success": 0
+   },
+   {
+    "candidate": "Y_NEG",
+    "policy_calls": 346,
+    "physical_steps": 356,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "Z_POS",
+    "policy_calls": 265,
+    "physical_steps": 275,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "Z_NEG",
+    "policy_calls": 246,
+    "physical_steps": 256,
+    "utility": 0,
+    "success": 1
+   }
+  ]
+ },
+ {
+  "world": "cp_kvm_dev31_e1_20261212_17_t07",
+  "task": 7,
+  "protocol": "p0_native_return",
+  "trigger_tick": 54,
+  "policy_calls_total": 2149,
+  "branches": [
+   {
+    "candidate": "NOOP",
+    "policy_calls": 228,
+    "physical_steps": 238,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "NOOP_REPEAT",
+    "policy_calls": 228,
+    "physical_steps": 238,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "X_POS",
+    "policy_calls": 277,
+    "physical_steps": 287,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "X_NEG",
+    "policy_calls": 233,
+    "physical_steps": 243,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "Y_POS",
+    "policy_calls": 250,
+    "physical_steps": 260,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "Y_NEG",
+    "policy_calls": 222,
+    "physical_steps": 232,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "Z_POS",
+    "policy_calls": 242,
+    "physical_steps": 252,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "Z_NEG",
+    "policy_calls": 241,
+    "physical_steps": 251,
+    "utility": 0,
+    "success": 1
+   }
+  ]
+ },
+ {
+  "world": "cp_kvm_dev31_e1_20261212_18_t08",
+  "task": 8,
+  "protocol": "p0_native_return",
+  "trigger_tick": 94,
+  "policy_calls_total": 4562,
+  "branches": [
+   {
+    "candidate": "NOOP",
+    "policy_calls": 514,
+    "physical_steps": 524,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "NOOP_REPEAT",
+    "policy_calls": 514,
+    "physical_steps": 524,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "X_POS",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": -2,
+    "success": 0
+   },
+   {
+    "candidate": "X_NEG",
+    "policy_calls": 477,
+    "physical_steps": 487,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "Y_POS",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": -2,
+    "success": 0
+   },
+   {
+    "candidate": "Y_NEG",
+    "policy_calls": 491,
+    "physical_steps": 501,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "Z_POS",
+    "policy_calls": 492,
+    "physical_steps": 502,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "Z_NEG",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": -2,
+    "success": 0
+   }
+  ]
+ },
+ {
+  "world": "cp_kvm_dev31_e1_20261212_19_t09",
+  "task": 9,
+  "protocol": "p0_native_return",
+  "trigger_tick": 94,
+  "policy_calls_total": 3095,
+  "branches": [
+   {
+    "candidate": "NOOP",
+    "policy_calls": 348,
+    "physical_steps": 358,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "NOOP_REPEAT",
+    "policy_calls": 348,
+    "physical_steps": 358,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "X_POS",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": -2,
+    "success": 0
+   },
+   {
+    "candidate": "X_NEG",
+    "policy_calls": 331,
+    "physical_steps": 341,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "Y_POS",
+    "policy_calls": 259,
+    "physical_steps": 269,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "Y_NEG",
+    "policy_calls": 303,
+    "physical_steps": 313,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "Z_POS",
+    "policy_calls": 338,
+    "physical_steps": 348,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "Z_NEG",
+    "policy_calls": 300,
+    "physical_steps": 310,
+    "utility": 0,
+    "success": 1
+   }
+  ]
+ },
+ {
+  "world": "cp_kvm_dev31_e1_20261212_20_t00",
+  "task": 0,
+  "protocol": "p0_native_return",
+  "trigger_tick": 59,
+  "policy_calls_total": 2406,
+  "branches": [
+   {
+    "candidate": "NOOP",
+    "policy_calls": 258,
+    "physical_steps": 268,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "NOOP_REPEAT",
+    "policy_calls": 258,
+    "physical_steps": 268,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "X_POS",
+    "policy_calls": 252,
+    "physical_steps": 262,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "X_NEG",
+    "policy_calls": 247,
+    "physical_steps": 257,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "Y_POS",
+    "policy_calls": 323,
+    "physical_steps": 333,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "Y_NEG",
+    "policy_calls": 258,
+    "physical_steps": 268,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "Z_POS",
+    "policy_calls": 272,
+    "physical_steps": 282,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "Z_NEG",
+    "policy_calls": 280,
+    "physical_steps": 290,
+    "utility": 0,
+    "success": 1
+   }
+  ]
+ },
+ {
+  "world": "cp_kvm_dev31_e1_20261212_21_t01",
+  "task": 1,
+  "protocol": "p0_native_return",
+  "trigger_tick": 59,
+  "policy_calls_total": 2753,
+  "branches": [
+   {
+    "candidate": "NOOP",
+    "policy_calls": 234,
+    "physical_steps": 244,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "NOOP_REPEAT",
+    "policy_calls": 234,
+    "physical_steps": 244,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "X_POS",
+    "policy_calls": 275,
+    "physical_steps": 285,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "X_NEG",
+    "policy_calls": 250,
+    "physical_steps": 260,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "Y_POS",
+    "policy_calls": 234,
+    "physical_steps": 244,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "Y_NEG",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": -2,
+    "success": 0
+   },
+   {
+    "candidate": "Z_POS",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": -2,
+    "success": 0
+   },
+   {
+    "candidate": "Z_NEG",
+    "policy_calls": 252,
+    "physical_steps": 262,
+    "utility": 0,
+    "success": 1
+   }
+  ]
+ },
+ {
+  "world": "cp_kvm_dev31_e1_20261212_22_t02",
+  "task": 2,
+  "protocol": "p0_native_return",
+  "trigger_tick": 54,
+  "policy_calls_total": 4125,
+  "branches": [
+   {
+    "candidate": "NOOP",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   },
+   {
+    "candidate": "NOOP_REPEAT",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   },
+   {
+    "candidate": "X_POS",
+    "policy_calls": 316,
+    "physical_steps": 326,
+    "utility": 1,
+    "success": 1
+   },
+   {
+    "candidate": "X_NEG",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   },
+   {
+    "candidate": "Y_POS",
+    "policy_calls": 397,
+    "physical_steps": 407,
+    "utility": 1,
+    "success": 1
+   },
+   {
+    "candidate": "Y_NEG",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   },
+   {
+    "candidate": "Z_POS",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   },
+   {
+    "candidate": "Z_NEG",
+    "policy_calls": 292,
+    "physical_steps": 302,
+    "utility": 1,
+    "success": 1
+   }
+  ]
+ },
+ {
+  "world": "cp_kvm_dev31_e1_20261212_23_t03",
+  "task": 3,
+  "protocol": "p0_native_return",
+  "trigger_tick": 74,
+  "policy_calls_total": 2474,
+  "branches": [
+   {
+    "candidate": "NOOP",
+    "policy_calls": 349,
+    "physical_steps": 359,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "NOOP_REPEAT",
+    "policy_calls": 349,
+    "physical_steps": 359,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "X_POS",
+    "policy_calls": 226,
+    "physical_steps": 236,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "X_NEG",
+    "policy_calls": 237,
+    "physical_steps": 247,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "Y_POS",
+    "policy_calls": 251,
+    "physical_steps": 261,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "Y_NEG",
+    "policy_calls": 233,
+    "physical_steps": 243,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "Z_POS",
+    "policy_calls": 237,
+    "physical_steps": 247,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "Z_NEG",
+    "policy_calls": 243,
+    "physical_steps": 253,
+    "utility": 0,
+    "success": 1
+   }
+  ]
+ },
+ {
+  "world": "cp_kvm_dev31_e1_20261212_24_t04",
+  "task": 4,
+  "protocol": "p0_native_return",
+  "trigger_tick": 39,
+  "policy_calls_total": 2957,
+  "branches": [
+   {
+    "candidate": "NOOP",
+    "policy_calls": 224,
+    "physical_steps": 234,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "NOOP_REPEAT",
+    "policy_calls": 224,
+    "physical_steps": 234,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "X_POS",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": -2,
+    "success": 0
+   },
+   {
+    "candidate": "X_NEG",
+    "policy_calls": 239,
+    "physical_steps": 249,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "Y_POS",
+    "policy_calls": 215,
+    "physical_steps": 225,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "Y_NEG",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": -2,
+    "success": 0
+   },
+   {
+    "candidate": "Z_POS",
+    "policy_calls": 271,
+    "physical_steps": 281,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "Z_NEG",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": -2,
+    "success": 0
+   }
+  ]
+ },
+ {
+  "world": "cp_kvm_dev31_e1_20261212_25_t05",
+  "task": 5,
+  "protocol": "p0_native_return",
+  "trigger_tick": 64,
+  "policy_calls_total": 4680,
+  "branches": [
+   {
+    "candidate": "NOOP",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   },
+   {
+    "candidate": "NOOP_REPEAT",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   },
+   {
+    "candidate": "X_POS",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   },
+   {
+    "candidate": "X_NEG",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   },
+   {
+    "candidate": "Y_POS",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   },
+   {
+    "candidate": "Y_NEG",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   },
+   {
+    "candidate": "Z_POS",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   },
+   {
+    "candidate": "Z_NEG",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   }
+  ]
+ },
+ {
+  "world": "cp_kvm_dev31_e1_20261212_26_t06",
+  "task": 6,
+  "protocol": "p0_native_return",
+  "trigger_tick": 44,
+  "policy_calls_total": 3018,
+  "branches": [
+   {
+    "candidate": "NOOP",
+    "policy_calls": 236,
+    "physical_steps": 246,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "NOOP_REPEAT",
+    "policy_calls": 236,
+    "physical_steps": 246,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "X_POS",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": -2,
+    "success": 0
+   },
+   {
+    "candidate": "X_NEG",
+    "policy_calls": 216,
+    "physical_steps": 226,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "Y_POS",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": -2,
+    "success": 0
+   },
+   {
+    "candidate": "Y_NEG",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": -2,
+    "success": 0
+   },
+   {
+    "candidate": "Z_POS",
+    "policy_calls": 248,
+    "physical_steps": 258,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "Z_NEG",
+    "policy_calls": 286,
+    "physical_steps": 296,
+    "utility": 0,
+    "success": 1
+   }
+  ]
+ },
+ {
+  "world": "cp_kvm_dev31_e1_20261212_27_t07",
+  "task": 7,
+  "protocol": "p0_native_return",
+  "trigger_tick": 59,
+  "policy_calls_total": 3597,
+  "branches": [
+   {
+    "candidate": "NOOP",
+    "policy_calls": 379,
+    "physical_steps": 389,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "NOOP_REPEAT",
+    "policy_calls": 379,
+    "physical_steps": 389,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "X_POS",
+    "policy_calls": 340,
+    "physical_steps": 350,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "X_NEG",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": -2,
+    "success": 0
+   },
+   {
+    "candidate": "Y_POS",
+    "policy_calls": 259,
+    "physical_steps": 269,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "Y_NEG",
+    "policy_calls": 301,
+    "physical_steps": 311,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "Z_POS",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": -2,
+    "success": 0
+   },
+   {
+    "candidate": "Z_NEG",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": -2,
+    "success": 0
+   }
+  ]
+ },
+ {
+  "world": "cp_kvm_dev31_e1_20261212_28_t08",
+  "task": 8,
+  "protocol": "p0_native_return",
+  "trigger_tick": 99,
+  "policy_calls_total": 4680,
+  "branches": [
+   {
+    "candidate": "NOOP",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   },
+   {
+    "candidate": "NOOP_REPEAT",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   },
+   {
+    "candidate": "X_POS",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   },
+   {
+    "candidate": "X_NEG",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   },
+   {
+    "candidate": "Y_POS",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   },
+   {
+    "candidate": "Y_NEG",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   },
+   {
+    "candidate": "Z_POS",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   },
+   {
+    "candidate": "Z_NEG",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   }
+  ]
+ },
+ {
+  "world": "cp_kvm_dev31_e1_20261212_29_t09",
+  "task": 9,
+  "protocol": "p0_native_return",
+  "trigger_tick": 99,
+  "policy_calls_total": 4648,
+  "branches": [
+   {
+    "candidate": "NOOP",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   },
+   {
+    "candidate": "NOOP_REPEAT",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   },
+   {
+    "candidate": "X_POS",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   },
+   {
+    "candidate": "X_NEG",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   },
+   {
+    "candidate": "Y_POS",
+    "policy_calls": 488,
+    "physical_steps": 498,
+    "utility": 1,
+    "success": 1
+   },
+   {
+    "candidate": "Y_NEG",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   },
+   {
+    "candidate": "Z_POS",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   },
+   {
+    "candidate": "Z_NEG",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   }
+  ]
+ },
+ {
+  "world": "cp_kvm_dev31_e1_20261212_30_t00",
+  "task": 0,
+  "protocol": "p0_native_return",
+  "trigger_tick": 69,
+  "policy_calls_total": 3344,
+  "branches": [
+   {
+    "candidate": "NOOP",
+    "policy_calls": 343,
+    "physical_steps": 353,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "NOOP_REPEAT",
+    "policy_calls": 343,
+    "physical_steps": 353,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "X_POS",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": -2,
+    "success": 0
+   },
+   {
+    "candidate": "X_NEG",
+    "policy_calls": 338,
+    "physical_steps": 348,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "Y_POS",
+    "policy_calls": 306,
+    "physical_steps": 316,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "Y_NEG",
+    "policy_calls": 314,
+    "physical_steps": 324,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "Z_POS",
+    "policy_calls": 317,
+    "physical_steps": 327,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "Z_NEG",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": -2,
+    "success": 0
+   }
+  ]
+ },
+ {
+  "world": "cp_kvm_dev31_e1_20261212_31_t01",
+  "task": 1,
+  "protocol": "p0_native_return",
+  "trigger_tick": 44,
+  "policy_calls_total": 4680,
+  "branches": [
+   {
+    "candidate": "NOOP",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   },
+   {
+    "candidate": "NOOP_REPEAT",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   },
+   {
+    "candidate": "X_POS",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   },
+   {
+    "candidate": "X_NEG",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   },
+   {
+    "candidate": "Y_POS",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   },
+   {
+    "candidate": "Y_NEG",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   },
+   {
+    "candidate": "Z_POS",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   },
+   {
+    "candidate": "Z_NEG",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   }
+  ]
+ },
+ {
+  "world": "cp_kvm_dev31_e1_20261212_32_t02",
+  "task": 2,
+  "protocol": "p0_native_return",
+  "trigger_tick": 59,
+  "policy_calls_total": 3355,
+  "branches": [
+   {
+    "candidate": "NOOP",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   },
+   {
+    "candidate": "NOOP_REPEAT",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   },
+   {
+    "candidate": "X_POS",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   },
+   {
+    "candidate": "X_NEG",
+    "policy_calls": 256,
+    "physical_steps": 266,
+    "utility": 1,
+    "success": 1
+   },
+   {
+    "candidate": "Y_POS",
+    "policy_calls": 272,
+    "physical_steps": 282,
+    "utility": 1,
+    "success": 1
+   },
+   {
+    "candidate": "Y_NEG",
+    "policy_calls": 229,
+    "physical_steps": 239,
+    "utility": 1,
+    "success": 1
+   },
+   {
+    "candidate": "Z_POS",
+    "policy_calls": 278,
+    "physical_steps": 288,
+    "utility": 1,
+    "success": 1
+   },
+   {
+    "candidate": "Z_NEG",
+    "policy_calls": 240,
+    "physical_steps": 250,
+    "utility": 1,
+    "success": 1
+   }
+  ]
+ },
+ {
+  "world": "cp_kvm_dev31_e1_20261212_33_t03",
+  "task": 3,
+  "protocol": "p0_native_return",
+  "trigger_tick": 69,
+  "policy_calls_total": 3208,
+  "branches": [
+   {
+    "candidate": "NOOP",
+    "policy_calls": 206,
+    "physical_steps": 216,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "NOOP_REPEAT",
+    "policy_calls": 206,
+    "physical_steps": 216,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "X_POS",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": -2,
+    "success": 0
+   },
+   {
+    "candidate": "X_NEG",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": -2,
+    "success": 0
+   },
+   {
+    "candidate": "Y_POS",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": -2,
+    "success": 0
+   },
+   {
+    "candidate": "Y_NEG",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": -2,
+    "success": 0
+   },
+   {
+    "candidate": "Z_POS",
+    "policy_calls": 299,
+    "physical_steps": 309,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "Z_NEG",
+    "policy_calls": 211,
+    "physical_steps": 221,
+    "utility": 0,
+    "success": 1
+   }
+  ]
+ },
+ {
+  "world": "cp_kvm_dev31_e1_20261212_34_t04",
+  "task": 4,
+  "protocol": "p0_native_return",
+  "trigger_tick": 89,
+  "policy_calls_total": 3272,
+  "branches": [
+   {
+    "candidate": "NOOP",
+    "policy_calls": 279,
+    "physical_steps": 289,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "NOOP_REPEAT",
+    "policy_calls": 279,
+    "physical_steps": 289,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "X_POS",
+    "policy_calls": 354,
+    "physical_steps": 364,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "X_NEG",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": -2,
+    "success": 0
+   },
+   {
+    "candidate": "Y_POS",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": -2,
+    "success": 0
+   },
+   {
+    "candidate": "Y_NEG",
+    "policy_calls": 259,
+    "physical_steps": 269,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "Z_POS",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": -2,
+    "success": 0
+   },
+   {
+    "candidate": "Z_NEG",
+    "policy_calls": 262,
+    "physical_steps": 272,
+    "utility": 0,
+    "success": 1
+   }
+  ]
+ },
+ {
+  "world": "cp_kvm_dev31_e1_20261212_35_t05",
+  "task": 5,
+  "protocol": "p0_native_return",
+  "trigger_tick": 69,
+  "policy_calls_total": 2015,
+  "branches": [
+   {
+    "candidate": "NOOP",
+    "policy_calls": 263,
+    "physical_steps": 273,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "NOOP_REPEAT",
+    "policy_calls": 263,
+    "physical_steps": 273,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "X_POS",
+    "policy_calls": 167,
+    "physical_steps": 177,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "X_NEG",
+    "policy_calls": 275,
+    "physical_steps": 285,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "Y_POS",
+    "policy_calls": 180,
+    "physical_steps": 190,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "Y_NEG",
+    "policy_calls": 266,
+    "physical_steps": 276,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "Z_POS",
+    "policy_calls": 180,
+    "physical_steps": 190,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "Z_NEG",
+    "policy_calls": 158,
+    "physical_steps": 168,
+    "utility": 0,
+    "success": 1
+   }
+  ]
+ },
+ {
+  "world": "cp_kvm_dev31_e1_20261212_36_t06",
+  "task": 6,
+  "protocol": "p0_native_return",
+  "trigger_tick": 44,
+  "policy_calls_total": 2232,
+  "branches": [
+   {
+    "candidate": "NOOP",
+    "policy_calls": 227,
+    "physical_steps": 237,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "NOOP_REPEAT",
+    "policy_calls": 227,
+    "physical_steps": 237,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "X_POS",
+    "policy_calls": 213,
+    "physical_steps": 223,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "X_NEG",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": -2,
+    "success": 0
+   },
+   {
+    "candidate": "Y_POS",
+    "policy_calls": 197,
+    "physical_steps": 207,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "Y_NEG",
+    "policy_calls": 207,
+    "physical_steps": 217,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "Z_POS",
+    "policy_calls": 200,
+    "physical_steps": 210,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "Z_NEG",
+    "policy_calls": 214,
+    "physical_steps": 224,
+    "utility": 0,
+    "success": 1
+   }
+  ]
+ },
+ {
+  "world": "cp_kvm_dev31_e1_20261212_37_t07",
+  "task": 7,
+  "protocol": "p0_native_return",
+  "trigger_tick": 54,
+  "policy_calls_total": 2347,
+  "branches": [
+   {
+    "candidate": "NOOP",
+    "policy_calls": 284,
+    "physical_steps": 294,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "NOOP_REPEAT",
+    "policy_calls": 284,
+    "physical_steps": 294,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "X_POS",
+    "policy_calls": 226,
+    "physical_steps": 236,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "X_NEG",
+    "policy_calls": 351,
+    "physical_steps": 361,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "Y_POS",
+    "policy_calls": 232,
+    "physical_steps": 242,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "Y_NEG",
+    "policy_calls": 233,
+    "physical_steps": 243,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "Z_POS",
+    "policy_calls": 210,
+    "physical_steps": 220,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "Z_NEG",
+    "policy_calls": 243,
+    "physical_steps": 253,
+    "utility": 0,
+    "success": 1
+   }
+  ]
+ },
+ {
+  "world": "cp_kvm_dev31_e1_20261212_38_t08",
+  "task": 8,
+  "protocol": "p0_native_return",
+  "trigger_tick": 99,
+  "policy_calls_total": 4411,
+  "branches": [
+   {
+    "candidate": "NOOP",
+    "policy_calls": 476,
+    "physical_steps": 486,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "NOOP_REPEAT",
+    "policy_calls": 476,
+    "physical_steps": 486,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "X_POS",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": -2,
+    "success": 0
+   },
+   {
+    "candidate": "X_NEG",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": -2,
+    "success": 0
+   },
+   {
+    "candidate": "Y_POS",
+    "policy_calls": 421,
+    "physical_steps": 431,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "Y_NEG",
+    "policy_calls": 482,
+    "physical_steps": 492,
+    "utility": 0,
+    "success": 1
+   },
+   {
+    "candidate": "Z_POS",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": -2,
+    "success": 0
+   },
+   {
+    "candidate": "Z_NEG",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": -2,
+    "success": 0
+   }
+  ]
+ },
+ {
+  "world": "cp_kvm_dev31_e1_20261212_39_t09",
+  "task": 9,
+  "protocol": "p0_native_return",
+  "trigger_tick": 89,
+  "policy_calls_total": 4680,
+  "branches": [
+   {
+    "candidate": "NOOP",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   },
+   {
+    "candidate": "NOOP_REPEAT",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   },
+   {
+    "candidate": "X_POS",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   },
+   {
+    "candidate": "X_NEG",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   },
+   {
+    "candidate": "Y_POS",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   },
+   {
+    "candidate": "Y_NEG",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   },
+   {
+    "candidate": "Z_POS",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   },
+   {
+    "candidate": "Z_NEG",
+    "policy_calls": 520,
+    "physical_steps": 530,
+    "utility": 0,
+    "success": 0
+   }
+  ]
+ }
+]

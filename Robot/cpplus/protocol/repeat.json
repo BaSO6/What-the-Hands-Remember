@@ -1,0 +1,1 @@
+{"independent_cpu_rerun":"complete, second run in new directory","byte_equal":["A1.csv","A2.csv","A3.csv"],"gamma_max_absolute_difference":0.0,"new_physics":0,"note":"A3 second run used explicit einsum instead of batched NumPy matmul to address floating warnings. No choice or sensitivity changed."}

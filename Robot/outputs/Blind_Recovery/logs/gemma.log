@@ -1,0 +1,843 @@
+start gemma/model Sat Dec 19 01:02:09 2026 2.14.0+cu130 5.27.1 NVIDIA A100-SXM4-80GB
+loaded {'model': 'gemma', 'torch': '2.14.0+cu130', 'transformers': '5.27.1', 'dtype': 'bf16', 'hw': 'NVIDIA A100-SXM4-80GB', 'init': 9.889845132827759, 'memGB': 23.919488512, 'map': '{}', 'eos': [0, 1, 106, 50], 'options': [236798, 236794, 639, 630], 'reader': 'unconstrained greedy first token; whitespace trimmed L/R, all other tokens invalid', 'writer': 'greedy free generation through EOS, no truncation to budget'}
+running {'stage': 'infer'}
+read 48 48 1.27 tokens 90 sample 'A'
+progress results/gemma/dev_direct.jsonl 48 792
+read 48 48 0.9 tokens 92 sample 'C'
+progress results/gemma/dev_direct.jsonl 96 792
+read 48 48 0.79 tokens 122 sample 'B'
+progress results/gemma/dev_direct.jsonl 144 792
+read 48 48 0.79 tokens 104 sample 'B'
+progress results/gemma/dev_direct.jsonl 192 792
+read 48 48 0.69 tokens 106 sample 'A'
+progress results/gemma/dev_direct.jsonl 240 792
+read 48 48 0.81 tokens 106 sample 'A'
+progress results/gemma/dev_direct.jsonl 288 792
+read 48 48 0.81 tokens 106 sample 'B'
+progress results/gemma/dev_direct.jsonl 336 792
+read 48 48 0.89 tokens 135 sample 'C'
+progress results/gemma/dev_direct.jsonl 384 792
+read 48 48 0.9 tokens 135 sample 'C'
+progress results/gemma/dev_direct.jsonl 432 792
+read 48 48 0.9 tokens 137 sample 'C'
+progress results/gemma/dev_direct.jsonl 480 792
+read 48 48 0.9 tokens 137 sample 'A'
+progress results/gemma/dev_direct.jsonl 528 792
+read 48 48 0.92 tokens 139 sample 'A'
+progress results/gemma/dev_direct.jsonl 576 792
+read 48 48 1.01 tokens 141 sample 'C'
+progress results/gemma/dev_direct.jsonl 624 792
+read 48 48 1.03 tokens 153 sample 'A'
+progress results/gemma/dev_direct.jsonl 672 792
+read 48 48 1.02 tokens 155 sample 'A'
+progress results/gemma/dev_direct.jsonl 720 792
+read 48 48 1.03 tokens 155 sample 'A'
+progress results/gemma/dev_direct.jsonl 768 792
+read 24 24 0.54 tokens 155 sample 'C'
+progress results/gemma/dev_direct.jsonl 792 792
+recorded results/gemma/dev_direct.jsonl 3efaa80e35c23c91cc805c2e97113325b1a2177ac16a6d6cb1b4429dd7a30389
+Traceback (most recent call last):
+  File "/home/ma-user/work/hands_20261218/blind/run/worker.py", line 18, in <module>
+    mod=importlib.import_module(cfg['stage']);importlib.reload(mod).run(eng,cfg)
+                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ma-user/work/hands_20261218/blind/run/infer.py", line 10, in run
+    run_bank(e,q/f'dev_p{field}.jsonl',[parse(r['text'],field,i)[0]for r in v for i in range(2)],options(('1234567','123456789')[field]))
+  File "/home/ma-user/work/hands_20261218/blind/run/bank.py", line 10, in run_bank
+    assert all(len(x)==1 for x in ids),ids
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: [[236770], [236778], [236800], [236812], [236810], [236825], [236832], [236743, 236770], [236743, 236778], [236743, 236800], [236743, 236812], [236743, 236810], [236743, 236825], [236743, 236832]]
+running {'stage': 'infer'}
+recorded results/gemma/dev_direct.jsonl 3efaa80e35c23c91cc805c2e97113325b1a2177ac16a6d6cb1b4429dd7a30389
+read 48 48 1.02 tokens 92 sample '6'
+progress results/gemma/dev_p0.jsonl 48 66
+read 18 18 0.4 tokens 153 sample '6'
+progress results/gemma/dev_p0.jsonl 66 66
+recorded results/gemma/dev_p0.jsonl 3b628b59c09787b321ad0207bfa0b2a3bbb6e6c669bc99604a52b1bd61a57d1e
+read 48 48 1.05 tokens 102 sample '8'
+progress results/gemma/dev_p1.jsonl 48 66
+read 18 18 0.43 tokens 163 sample '8'
+progress results/gemma/dev_p1.jsonl 66 66
+recorded results/gemma/dev_p1.jsonl 0a1fe6caa492987ac0633d0611859c9647725a359df5038812e0ddb5169d58a8
+done 01b.active
+running {'stage': 'hold'}
+read 48 48 0.73 tokens 95 sample '2'
+progress results/gemma/hold_p0.jsonl 48 594
+read 48 48 0.72 tokens 105 sample '6'
+progress results/gemma/hold_p0.jsonl 96 594
+read 48 48 0.77 tokens 110 sample '4'
+progress results/gemma/hold_p0.jsonl 144 594
+read 48 48 0.79 tokens 116 sample '2'
+progress results/gemma/hold_p0.jsonl 192 594
+read 48 48 0.8 tokens 119 sample '6'
+progress results/gemma/hold_p0.jsonl 240 594
+read 48 48 0.82 tokens 118 sample '3'
+progress results/gemma/hold_p0.jsonl 288 594
+read 48 48 0.98 tokens 123 sample '1'
+progress results/gemma/hold_p0.jsonl 336 594
+read 48 48 1.03 tokens 150 sample '3'
+progress results/gemma/hold_p0.jsonl 384 594
+read 48 48 1.06 tokens 157 sample '1'
+progress results/gemma/hold_p0.jsonl 432 594
+read 48 48 1.08 tokens 163 sample '4'
+progress results/gemma/hold_p0.jsonl 480 594
+read 48 48 1.09 tokens 166 sample '5'
+progress results/gemma/hold_p0.jsonl 528 594
+read 48 48 1.13 tokens 166 sample '3'
+progress results/gemma/hold_p0.jsonl 576 594
+read 18 18 0.44 tokens 170 sample '1'
+progress results/gemma/hold_p0.jsonl 594 594
+recorded results/gemma/hold_p0.jsonl 453ca914ea88b56759b498bef27a75be39c05dd75203cc84b6ca504b097befdc
+read 48 48 0.77 tokens 105 sample '1'
+progress results/gemma/hold_p1.jsonl 48 594
+read 48 48 0.79 tokens 115 sample '2'
+progress results/gemma/hold_p1.jsonl 96 594
+read 48 48 0.82 tokens 120 sample '1'
+progress results/gemma/hold_p1.jsonl 144 594
+read 48 48 0.85 tokens 126 sample '3'
+progress results/gemma/hold_p1.jsonl 192 594
+read 48 48 0.86 tokens 129 sample '2'
+progress results/gemma/hold_p1.jsonl 240 594
+read 48 48 0.89 tokens 128 sample '4'
+progress results/gemma/hold_p1.jsonl 288 594
+read 48 48 1.06 tokens 133 sample '8'
+progress results/gemma/hold_p1.jsonl 336 594
+read 48 48 1.09 tokens 160 sample '6'
+progress results/gemma/hold_p1.jsonl 384 594
+read 48 48 1.14 tokens 167 sample '2'
+progress results/gemma/hold_p1.jsonl 432 594
+read 48 48 1.14 tokens 173 sample '9'
+progress results/gemma/hold_p1.jsonl 480 594
+read 48 48 1.17 tokens 176 sample '8'
+progress results/gemma/hold_p1.jsonl 528 594
+read 48 48 1.18 tokens 176 sample '8'
+progress results/gemma/hold_p1.jsonl 576 594
+read 18 18 0.46 tokens 180 sample '8'
+progress results/gemma/hold_p1.jsonl 594 594
+recorded results/gemma/hold_p1.jsonl a4c2a855bfe7f70d103672bc97ee9b4f331c539482e3168566cd33d4b5f282f6
+read 48 48 0.82 tokens 125 sample 'A'
+progress results/gemma/probes.jsonl 48 1980
+read 48 48 0.82 tokens 127 sample 'C'
+progress results/gemma/probes.jsonl 96 1980
+read 48 48 0.85 tokens 127 sample 'C'
+progress results/gemma/probes.jsonl 144 1980
+read 48 48 0.86 tokens 129 sample 'A'
+progress results/gemma/probes.jsonl 192 1980
+read 48 48 0.89 tokens 132 sample 'A'
+progress results/gemma/probes.jsonl 240 1980
+read 48 48 0.9 tokens 134 sample 'A'
+progress results/gemma/probes.jsonl 288 1980
+read 48 48 0.92 tokens 135 sample 'A'
+progress results/gemma/probes.jsonl 336 1980
+read 48 48 0.92 tokens 135 sample 'C'
+progress results/gemma/probes.jsonl 384 1980
+read 48 48 0.91 tokens 138 sample 'C'
+progress results/gemma/probes.jsonl 432 1980
+read 48 48 0.92 tokens 138 sample 'C'
+progress results/gemma/probes.jsonl 480 1980
+read 48 48 0.92 tokens 139 sample 'B'
+progress results/gemma/probes.jsonl 528 1980
+read 48 48 0.92 tokens 139 sample 'A'
+progress results/gemma/probes.jsonl 576 1980
+read 48 48 0.92 tokens 139 sample 'B'
+progress results/gemma/probes.jsonl 624 1980
+read 48 48 0.93 tokens 139 sample 'A'
+progress results/gemma/probes.jsonl 672 1980
+read 48 48 0.93 tokens 139 sample 'B'
+progress results/gemma/probes.jsonl 720 1980
+read 48 48 0.93 tokens 142 sample 'B'
+progress results/gemma/probes.jsonl 768 1980
+read 48 48 0.93 tokens 139 sample 'B'
+progress results/gemma/probes.jsonl 816 1980
+read 48 48 0.97 tokens 142 sample 'B'
+progress results/gemma/probes.jsonl 864 1980
+read 48 48 0.97 tokens 146 sample 'A'
+progress results/gemma/probes.jsonl 912 1980
+read 48 48 0.97 tokens 145 sample 'B'
+progress results/gemma/probes.jsonl 960 1980
+read 48 48 0.97 tokens 147 sample 'A'
+progress results/gemma/probes.jsonl 1008 1980
+read 48 48 0.97 tokens 147 sample 'B'
+progress results/gemma/probes.jsonl 1056 1980
+read 48 48 0.97 tokens 145 sample 'B'
+progress results/gemma/probes.jsonl 1104 1980
+read 48 48 0.97 tokens 148 sample 'A'
+progress results/gemma/probes.jsonl 1152 1980
+read 48 48 0.98 tokens 148 sample 'B'
+progress results/gemma/probes.jsonl 1200 1980
+read 48 48 0.97 tokens 148 sample 'A'
+progress results/gemma/probes.jsonl 1248 1980
+read 48 48 0.98 tokens 144 sample 'A'
+progress results/gemma/probes.jsonl 1296 1980
+read 48 48 0.98 tokens 149 sample 'B'
+progress results/gemma/probes.jsonl 1344 1980
+read 48 48 0.98 tokens 149 sample 'B'
+progress results/gemma/probes.jsonl 1392 1980
+read 48 48 0.97 tokens 145 sample 'C'
+progress results/gemma/probes.jsonl 1440 1980
+read 48 48 0.98 tokens 145 sample 'A'
+progress results/gemma/probes.jsonl 1488 1980
+read 48 48 0.99 tokens 148 sample 'B'
+progress results/gemma/probes.jsonl 1536 1980
+read 48 48 0.99 tokens 151 sample 'B'
+progress results/gemma/probes.jsonl 1584 1980
+read 48 48 1.0 tokens 149 sample 'B'
+progress results/gemma/probes.jsonl 1632 1980
+read 48 48 1.02 tokens 149 sample 'A'
+progress results/gemma/probes.jsonl 1680 1980
+read 48 48 1.01 tokens 148 sample 'B'
+progress results/gemma/probes.jsonl 1728 1980
+read 48 48 1.01 tokens 154 sample 'B'
+progress results/gemma/probes.jsonl 1776 1980
+read 48 48 1.01 tokens 149 sample 'A'
+progress results/gemma/probes.jsonl 1824 1980
+read 48 48 1.01 tokens 153 sample 'B'
+progress results/gemma/probes.jsonl 1872 1980
+read 48 48 1.01 tokens 153 sample 'B'
+progress results/gemma/probes.jsonl 1920 1980
+read 48 48 1.01 tokens 153 sample 'B'
+progress results/gemma/probes.jsonl 1968 1980
+read 12 12 0.28 tokens 153 sample 'C'
+progress results/gemma/probes.jsonl 1980 1980
+recorded results/gemma/probes.jsonl 0c1480ad6b9cb3b6540b7da32dca40229aba7830299ede789ea83fa2494fdcf2
+read 48 48 0.62 tokens 93 sample 'A'
+progress results/gemma/cases.jsonl 48 8460
+read 48 48 0.62 tokens 95 sample 'B'
+progress results/gemma/cases.jsonl 96 8460
+read 48 48 0.62 tokens 95 sample 'B'
+progress results/gemma/cases.jsonl 144 8460
+read 48 48 0.66 tokens 95 sample 'B'
+progress results/gemma/cases.jsonl 192 8460
+read 48 48 0.66 tokens 97 sample 'A'
+progress results/gemma/cases.jsonl 240 8460
+read 48 48 0.66 tokens 97 sample 'B'
+progress results/gemma/cases.jsonl 288 8460
+read 48 48 0.66 tokens 97 sample 'C'
+progress results/gemma/cases.jsonl 336 8460
+read 48 48 0.67 tokens 100 sample 'C'
+progress results/gemma/cases.jsonl 384 8460
+read 48 48 0.69 tokens 102 sample 'C'
+progress results/gemma/cases.jsonl 432 8460
+read 48 48 0.69 tokens 99 sample 'B'
+progress results/gemma/cases.jsonl 480 8460
+read 48 48 0.69 tokens 102 sample 'B'
+progress results/gemma/cases.jsonl 528 8460
+read 48 48 0.69 tokens 101 sample 'B'
+progress results/gemma/cases.jsonl 576 8460
+read 48 48 0.72 tokens 103 sample 'C'
+progress results/gemma/cases.jsonl 624 8460
+read 48 48 0.72 tokens 103 sample 'A'
+progress results/gemma/cases.jsonl 672 8460
+read 48 48 0.72 tokens 107 sample 'A'
+progress results/gemma/cases.jsonl 720 8460
+read 48 48 0.72 tokens 107 sample 'B'
+progress results/gemma/cases.jsonl 768 8460
+read 48 48 0.7 tokens 105 sample 'B'
+progress results/gemma/cases.jsonl 816 8460
+read 48 48 0.7 tokens 106 sample 'C'
+progress results/gemma/cases.jsonl 864 8460
+read 48 48 0.82 tokens 106 sample 'C'
+progress results/gemma/cases.jsonl 912 8460
+read 48 48 0.82 tokens 125 sample 'A'
+progress results/gemma/cases.jsonl 960 8460
+read 48 48 0.72 tokens 108 sample 'B'
+progress results/gemma/cases.jsonl 1008 8460
+read 48 48 0.72 tokens 108 sample 'A'
+progress results/gemma/cases.jsonl 1056 8460
+read 48 48 0.72 tokens 108 sample 'A'
+progress results/gemma/cases.jsonl 1104 8460
+read 48 48 0.72 tokens 108 sample 'A'
+progress results/gemma/cases.jsonl 1152 8460
+read 48 48 0.72 tokens 107 sample 'B'
+progress results/gemma/cases.jsonl 1200 8460
+read 48 48 0.72 tokens 108 sample 'B'
+progress results/gemma/cases.jsonl 1248 8460
+read 48 48 0.72 tokens 108 sample 'B'
+progress results/gemma/cases.jsonl 1296 8460
+read 48 48 0.82 tokens 108 sample 'B'
+progress results/gemma/cases.jsonl 1344 8460
+read 48 48 0.82 tokens 127 sample 'B'
+progress results/gemma/cases.jsonl 1392 8460
+read 48 48 0.83 tokens 108 sample 'B'
+progress results/gemma/cases.jsonl 1440 8460
+read 48 48 0.83 tokens 127 sample 'A'
+progress results/gemma/cases.jsonl 1488 8460
+read 48 48 0.73 tokens 108 sample 'B'
+progress results/gemma/cases.jsonl 1536 8460
+read 48 48 0.73 tokens 108 sample 'B'
+progress results/gemma/cases.jsonl 1584 8460
+read 48 48 0.73 tokens 111 sample 'A'
+progress results/gemma/cases.jsonl 1632 8460
+read 48 48 0.73 tokens 111 sample 'A'
+progress results/gemma/cases.jsonl 1680 8460
+read 48 48 0.73 tokens 108 sample 'B'
+progress results/gemma/cases.jsonl 1728 8460
+read 48 48 0.83 tokens 111 sample 'B'
+progress results/gemma/cases.jsonl 1776 8460
+read 48 48 0.73 tokens 111 sample 'B'
+progress results/gemma/cases.jsonl 1824 8460
+read 48 48 0.85 tokens 129 sample 'A'
+progress results/gemma/cases.jsonl 1872 8460
+read 48 48 0.85 tokens 129 sample 'C'
+progress results/gemma/cases.jsonl 1920 8460
+read 48 48 0.85 tokens 111 sample 'B'
+progress results/gemma/cases.jsonl 1968 8460
+read 48 48 0.85 tokens 129 sample 'C'
+progress results/gemma/cases.jsonl 2016 8460
+read 48 48 0.85 tokens 129 sample 'C'
+progress results/gemma/cases.jsonl 2064 8460
+read 48 48 0.86 tokens 110 sample 'B'
+progress results/gemma/cases.jsonl 2112 8460
+read 48 48 0.86 tokens 132 sample 'B'
+progress results/gemma/cases.jsonl 2160 8460
+read 48 48 0.89 tokens 114 sample 'B'
+progress results/gemma/cases.jsonl 2208 8460
+read 48 48 0.89 tokens 134 sample 'A'
+progress results/gemma/cases.jsonl 2256 8460
+read 48 48 0.78 tokens 115 sample 'B'
+progress results/gemma/cases.jsonl 2304 8460
+read 48 48 0.77 tokens 115 sample 'B'
+progress results/gemma/cases.jsonl 2352 8460
+read 48 48 0.86 tokens 115 sample 'B'
+progress results/gemma/cases.jsonl 2400 8460
+read 48 48 0.77 tokens 114 sample 'B'
+progress results/gemma/cases.jsonl 2448 8460
+read 48 48 0.77 tokens 114 sample 'B'
+progress results/gemma/cases.jsonl 2496 8460
+read 48 48 0.77 tokens 115 sample 'A'
+progress results/gemma/cases.jsonl 2544 8460
+read 48 48 0.77 tokens 115 sample 'B'
+progress results/gemma/cases.jsonl 2592 8460
+read 48 48 0.77 tokens 113 sample 'B'
+progress results/gemma/cases.jsonl 2640 8460
+read 48 48 0.89 tokens 115 sample 'B'
+progress results/gemma/cases.jsonl 2688 8460
+read 48 48 0.89 tokens 134 sample 'A'
+progress results/gemma/cases.jsonl 2736 8460
+read 48 48 0.86 tokens 115 sample 'C'
+progress results/gemma/cases.jsonl 2784 8460
+read 48 48 0.87 tokens 133 sample 'A'
+progress results/gemma/cases.jsonl 2832 8460
+read 48 48 0.78 tokens 112 sample 'B'
+progress results/gemma/cases.jsonl 2880 8460
+read 48 48 0.78 tokens 112 sample 'B'
+progress results/gemma/cases.jsonl 2928 8460
+read 48 48 0.89 tokens 112 sample 'B'
+progress results/gemma/cases.jsonl 2976 8460
+read 48 48 0.9 tokens 135 sample 'B'
+progress results/gemma/cases.jsonl 3024 8460
+read 48 48 0.78 tokens 117 sample 'B'
+progress results/gemma/cases.jsonl 3072 8460
+read 48 48 0.78 tokens 117 sample 'A'
+progress results/gemma/cases.jsonl 3120 8460
+read 48 48 0.9 tokens 117 sample 'B'
+progress results/gemma/cases.jsonl 3168 8460
+read 48 48 0.9 tokens 135 sample 'C'
+progress results/gemma/cases.jsonl 3216 8460
+read 48 48 0.78 tokens 117 sample 'A'
+progress results/gemma/cases.jsonl 3264 8460
+read 48 48 0.76 tokens 114 sample 'B'
+progress results/gemma/cases.jsonl 3312 8460
+read 48 48 0.92 tokens 112 sample 'B'
+progress results/gemma/cases.jsonl 3360 8460
+read 48 48 0.92 tokens 135 sample 'B'
+progress results/gemma/cases.jsonl 3408 8460
+read 48 48 0.78 tokens 117 sample 'B'
+progress results/gemma/cases.jsonl 3456 8460
+read 48 48 0.78 tokens 115 sample 'C'
+progress results/gemma/cases.jsonl 3504 8460
+read 48 48 0.78 tokens 113 sample 'B'
+progress results/gemma/cases.jsonl 3552 8460
+read 48 48 0.92 tokens 117 sample 'B'
+progress results/gemma/cases.jsonl 3600 8460
+read 48 48 0.91 tokens 139 sample 'B'
+progress results/gemma/cases.jsonl 3648 8460
+read 48 48 0.75 tokens 113 sample 'B'
+progress results/gemma/cases.jsonl 3696 8460
+read 48 48 0.75 tokens 113 sample 'B'
+progress results/gemma/cases.jsonl 3744 8460
+read 48 48 0.75 tokens 113 sample 'B'
+progress results/gemma/cases.jsonl 3792 8460
+read 48 48 0.75 tokens 113 sample 'A'
+progress results/gemma/cases.jsonl 3840 8460
+read 48 48 0.78 tokens 116 sample 'B'
+progress results/gemma/cases.jsonl 3888 8460
+read 48 48 0.9 tokens 116 sample 'B'
+progress results/gemma/cases.jsonl 3936 8460
+read 48 48 0.91 tokens 137 sample 'B'
+progress results/gemma/cases.jsonl 3984 8460
+read 48 48 0.91 tokens 137 sample 'C'
+progress results/gemma/cases.jsonl 4032 8460
+read 48 48 0.91 tokens 138 sample 'B'
+progress results/gemma/cases.jsonl 4080 8460
+read 48 48 0.92 tokens 138 sample 'C'
+progress results/gemma/cases.jsonl 4128 8460
+read 48 48 0.92 tokens 139 sample 'A'
+progress results/gemma/cases.jsonl 4176 8460
+read 48 48 0.92 tokens 139 sample 'A'
+progress results/gemma/cases.jsonl 4224 8460
+read 48 48 0.92 tokens 119 sample 'B'
+progress results/gemma/cases.jsonl 4272 8460
+read 48 48 0.92 tokens 139 sample 'B'
+progress results/gemma/cases.jsonl 4320 8460
+read 48 48 0.91 tokens 138 sample 'B'
+progress results/gemma/cases.jsonl 4368 8460
+read 48 48 0.92 tokens 119 sample 'A'
+progress results/gemma/cases.jsonl 4416 8460
+read 48 48 0.92 tokens 139 sample 'B'
+progress results/gemma/cases.jsonl 4464 8460
+read 48 48 0.92 tokens 117 sample 'B'
+progress results/gemma/cases.jsonl 4512 8460
+read 48 48 0.92 tokens 139 sample 'B'
+progress results/gemma/cases.jsonl 4560 8460
+read 48 48 0.8 tokens 117 sample 'B'
+progress results/gemma/cases.jsonl 4608 8460
+read 48 48 0.8 tokens 117 sample 'B'
+progress results/gemma/cases.jsonl 4656 8460
+read 48 48 0.8 tokens 117 sample 'B'
+progress results/gemma/cases.jsonl 4704 8460
+read 48 48 0.92 tokens 120 sample 'B'
+progress results/gemma/cases.jsonl 4752 8460
+read 48 48 0.92 tokens 139 sample 'A'
+progress results/gemma/cases.jsonl 4800 8460
+read 48 48 0.8 tokens 117 sample 'B'
+progress results/gemma/cases.jsonl 4848 8460
+read 48 48 0.8 tokens 117 sample 'B'
+progress results/gemma/cases.jsonl 4896 8460
+read 48 48 0.92 tokens 117 sample 'B'
+progress results/gemma/cases.jsonl 4944 8460
+read 48 48 0.92 tokens 139 sample 'A'
+progress results/gemma/cases.jsonl 4992 8460
+read 48 48 0.93 tokens 120 sample 'A'
+progress results/gemma/cases.jsonl 5040 8460
+read 48 48 0.93 tokens 142 sample 'A'
+progress results/gemma/cases.jsonl 5088 8460
+read 48 48 0.93 tokens 122 sample 'B'
+progress results/gemma/cases.jsonl 5136 8460
+read 48 48 0.93 tokens 142 sample 'B'
+progress results/gemma/cases.jsonl 5184 8460
+read 48 48 0.93 tokens 142 sample 'A'
+progress results/gemma/cases.jsonl 5232 8460
+read 48 48 0.93 tokens 139 sample 'B'
+progress results/gemma/cases.jsonl 5280 8460
+read 48 48 0.93 tokens 139 sample 'B'
+progress results/gemma/cases.jsonl 5328 8460
+read 48 48 0.78 tokens 117 sample 'B'
+progress results/gemma/cases.jsonl 5376 8460
+read 48 48 0.8 tokens 117 sample 'B'
+progress results/gemma/cases.jsonl 5424 8460
+read 48 48 0.93 tokens 121 sample 'B'
+progress results/gemma/cases.jsonl 5472 8460
+read 48 48 0.93 tokens 142 sample 'B'
+progress results/gemma/cases.jsonl 5520 8460
+read 48 48 0.93 tokens 121 sample 'C'
+progress results/gemma/cases.jsonl 5568 8460
+read 48 48 0.93 tokens 142 sample 'B'
+progress results/gemma/cases.jsonl 5616 8460
+read 48 48 0.8 tokens 121 sample 'B'
+progress results/gemma/cases.jsonl 5664 8460
+read 48 48 0.8 tokens 121 sample 'B'
+progress results/gemma/cases.jsonl 5712 8460
+read 48 48 0.8 tokens 121 sample 'B'
+progress results/gemma/cases.jsonl 5760 8460
+read 48 48 0.93 tokens 121 sample 'B'
+progress results/gemma/cases.jsonl 5808 8460
+read 48 48 0.93 tokens 142 sample 'A'
+progress results/gemma/cases.jsonl 5856 8460
+read 48 48 0.8 tokens 121 sample 'B'
+progress results/gemma/cases.jsonl 5904 8460
+read 48 48 0.8 tokens 121 sample 'B'
+progress results/gemma/cases.jsonl 5952 8460
+read 48 48 0.96 tokens 121 sample 'A'
+progress results/gemma/cases.jsonl 6000 8460
+read 48 48 0.97 tokens 146 sample 'A'
+progress results/gemma/cases.jsonl 6048 8460
+read 48 48 0.97 tokens 147 sample 'B'
+progress results/gemma/cases.jsonl 6096 8460
+read 48 48 0.97 tokens 145 sample 'B'
+progress results/gemma/cases.jsonl 6144 8460
+read 48 48 0.98 tokens 145 sample 'B'
+progress results/gemma/cases.jsonl 6192 8460
+read 48 48 0.98 tokens 145 sample 'B'
+progress results/gemma/cases.jsonl 6240 8460
+read 48 48 0.97 tokens 145 sample 'B'
+progress results/gemma/cases.jsonl 6288 8460
+read 48 48 0.97 tokens 146 sample 'B'
+progress results/gemma/cases.jsonl 6336 8460
+read 48 48 0.97 tokens 147 sample 'B'
+progress results/gemma/cases.jsonl 6384 8460
+read 48 48 0.97 tokens 147 sample 'A'
+progress results/gemma/cases.jsonl 6432 8460
+read 48 48 0.97 tokens 147 sample 'B'
+progress results/gemma/cases.jsonl 6480 8460
+read 48 48 0.98 tokens 147 sample 'A'
+progress results/gemma/cases.jsonl 6528 8460
+read 48 48 0.98 tokens 148 sample 'B'
+progress results/gemma/cases.jsonl 6576 8460
+read 48 48 0.98 tokens 148 sample 'A'
+progress results/gemma/cases.jsonl 6624 8460
+read 48 48 0.98 tokens 144 sample 'B'
+progress results/gemma/cases.jsonl 6672 8460
+read 48 48 0.98 tokens 148 sample 'B'
+progress results/gemma/cases.jsonl 6720 8460
+read 48 48 0.98 tokens 148 sample 'A'
+progress results/gemma/cases.jsonl 6768 8460
+read 48 48 0.98 tokens 148 sample 'B'
+progress results/gemma/cases.jsonl 6816 8460
+read 48 48 0.98 tokens 148 sample 'B'
+progress results/gemma/cases.jsonl 6864 8460
+read 48 48 0.97 tokens 146 sample 'B'
+progress results/gemma/cases.jsonl 6912 8460
+read 48 48 0.98 tokens 146 sample 'B'
+progress results/gemma/cases.jsonl 6960 8460
+read 48 48 0.98 tokens 149 sample 'A'
+progress results/gemma/cases.jsonl 7008 8460
+read 48 48 0.98 tokens 149 sample 'A'
+progress results/gemma/cases.jsonl 7056 8460
+read 48 48 0.98 tokens 147 sample 'B'
+progress results/gemma/cases.jsonl 7104 8460
+read 48 48 0.97 tokens 145 sample 'B'
+progress results/gemma/cases.jsonl 7152 8460
+read 48 48 0.97 tokens 145 sample 'B'
+progress results/gemma/cases.jsonl 7200 8460
+read 48 48 0.97 tokens 145 sample 'A'
+progress results/gemma/cases.jsonl 7248 8460
+read 48 48 0.97 tokens 145 sample 'A'
+progress results/gemma/cases.jsonl 7296 8460
+read 48 48 0.98 tokens 145 sample 'A'
+progress results/gemma/cases.jsonl 7344 8460
+read 48 48 0.98 tokens 148 sample 'B'
+progress results/gemma/cases.jsonl 7392 8460
+read 48 48 1.0 tokens 148 sample 'B'
+progress results/gemma/cases.jsonl 7440 8460
+read 48 48 1.0 tokens 151 sample 'B'
+progress results/gemma/cases.jsonl 7488 8460
+read 48 48 0.99 tokens 151 sample 'B'
+progress results/gemma/cases.jsonl 7536 8460
+read 48 48 1.0 tokens 149 sample 'B'
+progress results/gemma/cases.jsonl 7584 8460
+read 48 48 0.99 tokens 149 sample 'B'
+progress results/gemma/cases.jsonl 7632 8460
+read 48 48 1.0 tokens 152 sample 'B'
+progress results/gemma/cases.jsonl 7680 8460
+read 48 48 1.02 tokens 148 sample 'B'
+progress results/gemma/cases.jsonl 7728 8460
+read 48 48 1.02 tokens 154 sample 'C'
+progress results/gemma/cases.jsonl 7776 8460
+read 48 48 1.02 tokens 148 sample 'A'
+progress results/gemma/cases.jsonl 7824 8460
+read 48 48 1.02 tokens 148 sample 'A'
+progress results/gemma/cases.jsonl 7872 8460
+read 48 48 1.02 tokens 152 sample 'B'
+progress results/gemma/cases.jsonl 7920 8460
+read 48 48 1.02 tokens 154 sample 'B'
+progress results/gemma/cases.jsonl 7968 8460
+read 48 48 0.98 tokens 149 sample 'A'
+progress results/gemma/cases.jsonl 8016 8460
+read 48 48 1.02 tokens 149 sample 'B'
+progress results/gemma/cases.jsonl 8064 8460
+read 48 48 1.01 tokens 153 sample 'B'
+progress results/gemma/cases.jsonl 8112 8460
+read 48 48 1.01 tokens 153 sample 'B'
+progress results/gemma/cases.jsonl 8160 8460
+read 48 48 1.02 tokens 153 sample 'B'
+progress results/gemma/cases.jsonl 8208 8460
+read 48 48 1.02 tokens 153 sample 'B'
+progress results/gemma/cases.jsonl 8256 8460
+read 48 48 1.01 tokens 153 sample 'B'
+progress results/gemma/cases.jsonl 8304 8460
+read 48 48 1.01 tokens 153 sample 'B'
+progress results/gemma/cases.jsonl 8352 8460
+read 48 48 1.02 tokens 153 sample 'A'
+progress results/gemma/cases.jsonl 8400 8460
+read 48 48 1.01 tokens 153 sample 'C'
+progress results/gemma/cases.jsonl 8448 8460
+read 12 12 0.29 tokens 153 sample 'B'
+progress results/gemma/cases.jsonl 8460 8460
+recorded results/gemma/cases.jsonl 18c682dc41e7c83f18b6600948da1d51613f8e033ae541df21f31f56d2dfbe61
+done 02.active
+running {'stage': 'extra'}
+read 48 48 0.7 tokens 95 sample 'Y'
+progress results/gemma/check.jsonl 48 792
+read 48 48 0.72 tokens 102 sample 'N'
+progress results/gemma/check.jsonl 96 792
+read 48 48 0.75 tokens 104 sample 'N'
+progress results/gemma/check.jsonl 144 792
+read 48 48 0.76 tokens 106 sample 'N'
+progress results/gemma/check.jsonl 192 792
+read 48 48 0.78 tokens 114 sample 'N'
+progress results/gemma/check.jsonl 240 792
+read 48 48 0.78 tokens 113 sample 'N'
+progress results/gemma/check.jsonl 288 792
+read 48 48 0.8 tokens 117 sample 'N'
+progress results/gemma/check.jsonl 336 792
+read 48 48 0.8 tokens 118 sample 'N'
+progress results/gemma/check.jsonl 384 792
+read 48 48 0.81 tokens 121 sample 'N'
+progress results/gemma/check.jsonl 432 792
+read 48 48 0.82 tokens 119 sample 'N'
+progress results/gemma/check.jsonl 480 792
+read 48 48 0.82 tokens 121 sample 'Y'
+progress results/gemma/check.jsonl 528 792
+read 48 48 0.83 tokens 122 sample 'Y'
+progress results/gemma/check.jsonl 576 792
+read 48 48 0.83 tokens 124 sample 'N'
+progress results/gemma/check.jsonl 624 792
+read 48 48 0.83 tokens 124 sample 'N'
+progress results/gemma/check.jsonl 672 792
+read 48 48 0.86 tokens 126 sample 'Y'
+progress results/gemma/check.jsonl 720 792
+read 48 48 0.85 tokens 123 sample 'N'
+progress results/gemma/check.jsonl 768 792
+read 24 24 0.44 tokens 128 sample 'Y'
+progress results/gemma/check.jsonl 792 792
+recorded results/gemma/check.jsonl e26e34bbaa3cff23fc6cfcf03a560360a7053cc327ed30af6c8f5a54aea3e790
+progress results/gemma/likelihood.jsonl 16 792
+progress results/gemma/likelihood.jsonl 32 792
+progress results/gemma/likelihood.jsonl 48 792
+progress results/gemma/likelihood.jsonl 64 792
+progress results/gemma/likelihood.jsonl 80 792
+progress results/gemma/likelihood.jsonl 96 792
+progress results/gemma/likelihood.jsonl 112 792
+progress results/gemma/likelihood.jsonl 128 792
+progress results/gemma/likelihood.jsonl 144 792
+progress results/gemma/likelihood.jsonl 160 792
+progress results/gemma/likelihood.jsonl 176 792
+progress results/gemma/likelihood.jsonl 192 792
+progress results/gemma/likelihood.jsonl 208 792
+progress results/gemma/likelihood.jsonl 224 792
+progress results/gemma/likelihood.jsonl 240 792
+progress results/gemma/likelihood.jsonl 256 792
+progress results/gemma/likelihood.jsonl 272 792
+progress results/gemma/likelihood.jsonl 288 792
+progress results/gemma/likelihood.jsonl 304 792
+progress results/gemma/likelihood.jsonl 320 792
+progress results/gemma/likelihood.jsonl 336 792
+progress results/gemma/likelihood.jsonl 352 792
+progress results/gemma/likelihood.jsonl 368 792
+progress results/gemma/likelihood.jsonl 384 792
+progress results/gemma/likelihood.jsonl 400 792
+progress results/gemma/likelihood.jsonl 416 792
+progress results/gemma/likelihood.jsonl 432 792
+progress results/gemma/likelihood.jsonl 448 792
+progress results/gemma/likelihood.jsonl 464 792
+progress results/gemma/likelihood.jsonl 480 792
+progress results/gemma/likelihood.jsonl 496 792
+progress results/gemma/likelihood.jsonl 512 792
+progress results/gemma/likelihood.jsonl 528 792
+progress results/gemma/likelihood.jsonl 544 792
+progress results/gemma/likelihood.jsonl 560 792
+progress results/gemma/likelihood.jsonl 576 792
+progress results/gemma/likelihood.jsonl 592 792
+progress results/gemma/likelihood.jsonl 608 792
+progress results/gemma/likelihood.jsonl 624 792
+progress results/gemma/likelihood.jsonl 640 792
+progress results/gemma/likelihood.jsonl 656 792
+progress results/gemma/likelihood.jsonl 672 792
+progress results/gemma/likelihood.jsonl 688 792
+progress results/gemma/likelihood.jsonl 704 792
+progress results/gemma/likelihood.jsonl 720 792
+progress results/gemma/likelihood.jsonl 736 792
+progress results/gemma/likelihood.jsonl 752 792
+progress results/gemma/likelihood.jsonl 768 792
+progress results/gemma/likelihood.jsonl 784 792
+progress results/gemma/likelihood.jsonl 792 792
+recorded results/gemma/likelihood.jsonl c682d98384e1a5fb8804156cfb572a530389a9094bd6c58d93ba3c8d3d4392e8
+done 03.active
+running {'stage': 'extra', 'new': True}
+read 48 48 0.98 tokens 146 sample '4'
+progress results/gemma/new_parse.jsonl 48 432
+read 48 48 1.04 tokens 152 sample '6'
+progress results/gemma/new_parse.jsonl 96 432
+read 48 48 1.04 tokens 154 sample '4'
+progress results/gemma/new_parse.jsonl 144 432
+read 48 48 1.07 tokens 156 sample '4'
+progress results/gemma/new_parse.jsonl 192 432
+read 48 48 1.08 tokens 158 sample '2'
+progress results/gemma/new_parse.jsonl 240 432
+read 48 48 1.09 tokens 164 sample '5'
+progress results/gemma/new_parse.jsonl 288 432
+read 48 48 1.1 tokens 167 sample '5'
+progress results/gemma/new_parse.jsonl 336 432
+read 48 48 1.1 tokens 167 sample '6'
+progress results/gemma/new_parse.jsonl 384 432
+read 48 48 1.14 tokens 169 sample '2'
+progress results/gemma/new_parse.jsonl 432 432
+recorded results/gemma/new_parse.jsonl 84bdf231475ee22c94ed58e152b737c9d2368a61a69386e5821d4ba171e551ee
+read 48 48 0.98 tokens 145 sample 'N'
+progress results/gemma/new_check.jsonl 48 432
+read 48 48 1.02 tokens 151 sample 'N'
+progress results/gemma/new_check.jsonl 96 432
+read 48 48 1.03 tokens 154 sample 'N'
+progress results/gemma/new_check.jsonl 144 432
+read 48 48 1.04 tokens 156 sample 'N'
+progress results/gemma/new_check.jsonl 192 432
+read 48 48 1.07 tokens 161 sample 'N'
+progress results/gemma/new_check.jsonl 240 432
+read 48 48 1.09 tokens 161 sample 'N'
+progress results/gemma/new_check.jsonl 288 432
+read 48 48 1.09 tokens 163 sample 'Y'
+progress results/gemma/new_check.jsonl 336 432
+read 48 48 1.1 tokens 165 sample 'N'
+progress results/gemma/new_check.jsonl 384 432
+read 48 48 1.14 tokens 169 sample 'N'
+progress results/gemma/new_check.jsonl 432 432
+recorded results/gemma/new_check.jsonl 66a8cf4b144b6ee2e850534fd726016c261298f6f4f5701a900f4139468cb510
+progress results/gemma/new_ll.jsonl 16 432
+progress results/gemma/new_ll.jsonl 32 432
+progress results/gemma/new_ll.jsonl 48 432
+progress results/gemma/new_ll.jsonl 64 432
+progress results/gemma/new_ll.jsonl 80 432
+progress results/gemma/new_ll.jsonl 96 432
+progress results/gemma/new_ll.jsonl 112 432
+progress results/gemma/new_ll.jsonl 128 432
+progress results/gemma/new_ll.jsonl 144 432
+progress results/gemma/new_ll.jsonl 160 432
+progress results/gemma/new_ll.jsonl 176 432
+progress results/gemma/new_ll.jsonl 192 432
+progress results/gemma/new_ll.jsonl 208 432
+progress results/gemma/new_ll.jsonl 224 432
+progress results/gemma/new_ll.jsonl 240 432
+progress results/gemma/new_ll.jsonl 256 432
+progress results/gemma/new_ll.jsonl 272 432
+progress results/gemma/new_ll.jsonl 288 432
+progress results/gemma/new_ll.jsonl 304 432
+progress results/gemma/new_ll.jsonl 320 432
+progress results/gemma/new_ll.jsonl 336 432
+progress results/gemma/new_ll.jsonl 352 432
+progress results/gemma/new_ll.jsonl 368 432
+progress results/gemma/new_ll.jsonl 384 432
+progress results/gemma/new_ll.jsonl 400 432
+progress results/gemma/new_ll.jsonl 416 432
+progress results/gemma/new_ll.jsonl 432 432
+recorded results/gemma/new_ll.jsonl cc369a93a4d9f1533b71812c5aafffc85ecfd47e3b28a2b67fe794e81c56501f
+read 48 48 1.04 tokens 159 sample 'B'
+progress results/gemma/new_w.jsonl 48 864
+read 48 48 1.04 tokens 159 sample 'B'
+progress results/gemma/new_w.jsonl 96 864
+read 48 48 1.08 tokens 165 sample 'B'
+progress results/gemma/new_w.jsonl 144 864
+read 48 48 1.08 tokens 165 sample 'B'
+progress results/gemma/new_w.jsonl 192 864
+read 48 48 1.09 tokens 168 sample 'B'
+progress results/gemma/new_w.jsonl 240 864
+read 48 48 1.09 tokens 168 sample 'C'
+progress results/gemma/new_w.jsonl 288 864
+read 48 48 1.1 tokens 169 sample 'A'
+progress results/gemma/new_w.jsonl 336 864
+read 48 48 1.1 tokens 169 sample 'B'
+progress results/gemma/new_w.jsonl 384 864
+read 48 48 1.14 tokens 175 sample 'B'
+progress results/gemma/new_w.jsonl 432 864
+read 48 48 1.14 tokens 175 sample 'B'
+progress results/gemma/new_w.jsonl 480 864
+read 48 48 1.14 tokens 175 sample 'B'
+progress results/gemma/new_w.jsonl 528 864
+read 48 48 1.17 tokens 177 sample 'A'
+progress results/gemma/new_w.jsonl 576 864
+read 48 48 1.17 tokens 178 sample 'C'
+progress results/gemma/new_w.jsonl 624 864
+read 48 48 1.18 tokens 178 sample 'C'
+progress results/gemma/new_w.jsonl 672 864
+read 48 48 1.18 tokens 178 sample 'C'
+progress results/gemma/new_w.jsonl 720 864
+read 48 48 1.19 tokens 181 sample 'B'
+progress results/gemma/new_w.jsonl 768 864
+read 48 48 1.19 tokens 181 sample 'B'
+progress results/gemma/new_w.jsonl 816 864
+read 48 48 1.19 tokens 183 sample 'B'
+progress results/gemma/new_w.jsonl 864 864
+recorded results/gemma/new_w.jsonl 5b3aeacaa226fd3f427ae697e4635e9c1a493cd46a8036144ee32c0e6a1391e9
+read 48 48 0.83 tokens 127 sample 'B'
+progress results/gemma/new_cases.jsonl 48 2172
+read 48 48 0.83 tokens 127 sample 'B'
+progress results/gemma/new_cases.jsonl 96 2172
+read 48 48 0.87 tokens 127 sample 'B'
+progress results/gemma/new_cases.jsonl 144 2172
+read 48 48 0.87 tokens 133 sample 'B'
+progress results/gemma/new_cases.jsonl 192 2172
+read 48 48 0.87 tokens 133 sample 'B'
+progress results/gemma/new_cases.jsonl 240 2172
+read 48 48 0.92 tokens 133 sample 'B'
+progress results/gemma/new_cases.jsonl 288 2172
+read 48 48 0.9 tokens 136 sample 'B'
+progress results/gemma/new_cases.jsonl 336 2172
+read 48 48 0.91 tokens 136 sample 'A'
+progress results/gemma/new_cases.jsonl 384 2172
+read 48 48 0.91 tokens 137 sample 'B'
+progress results/gemma/new_cases.jsonl 432 2172
+read 48 48 0.91 tokens 137 sample 'B'
+progress results/gemma/new_cases.jsonl 480 2172
+read 48 48 1.04 tokens 137 sample 'B'
+progress results/gemma/new_cases.jsonl 528 2172
+read 48 48 1.04 tokens 159 sample 'A'
+progress results/gemma/new_cases.jsonl 576 2172
+read 48 48 1.04 tokens 159 sample 'B'
+progress results/gemma/new_cases.jsonl 624 2172
+read 48 48 0.94 tokens 143 sample 'B'
+progress results/gemma/new_cases.jsonl 672 2172
+read 48 48 0.93 tokens 143 sample 'B'
+progress results/gemma/new_cases.jsonl 720 2172
+read 48 48 0.93 tokens 143 sample 'B'
+progress results/gemma/new_cases.jsonl 768 2172
+read 48 48 1.08 tokens 143 sample 'B'
+progress results/gemma/new_cases.jsonl 816 2172
+read 48 48 1.08 tokens 165 sample 'A'
+progress results/gemma/new_cases.jsonl 864 2172
+read 48 48 1.08 tokens 165 sample 'B'
+progress results/gemma/new_cases.jsonl 912 2172
+read 48 48 0.97 tokens 145 sample 'B'
+progress results/gemma/new_cases.jsonl 960 2172
+read 48 48 0.97 tokens 146 sample 'B'
+progress results/gemma/new_cases.jsonl 1008 2172
+read 48 48 0.97 tokens 145 sample 'B'
+progress results/gemma/new_cases.jsonl 1056 2172
+read 48 48 0.98 tokens 146 sample 'B'
+progress results/gemma/new_cases.jsonl 1104 2172
+read 48 48 0.98 tokens 146 sample 'B'
+progress results/gemma/new_cases.jsonl 1152 2172
+read 48 48 1.09 tokens 149 sample 'B'
+progress results/gemma/new_cases.jsonl 1200 2172
+read 48 48 1.09 tokens 168 sample 'B'
+progress results/gemma/new_cases.jsonl 1248 2172
+read 48 48 1.09 tokens 168 sample 'C'
+progress results/gemma/new_cases.jsonl 1296 2172
+read 48 48 1.1 tokens 149 sample 'B'
+progress results/gemma/new_cases.jsonl 1344 2172
+read 48 48 1.09 tokens 150 sample 'B'
+progress results/gemma/new_cases.jsonl 1392 2172
+read 48 48 1.0 tokens 149 sample 'B'
+progress results/gemma/new_cases.jsonl 1440 2172
+read 48 48 1.1 tokens 149 sample 'B'
+progress results/gemma/new_cases.jsonl 1488 2172
+read 48 48 1.09 tokens 151 sample 'B'
+progress results/gemma/new_cases.jsonl 1536 2172
+read 48 48 1.14 tokens 169 sample 'B'
+progress results/gemma/new_cases.jsonl 1584 2172
+read 48 48 1.14 tokens 175 sample 'C'
+progress results/gemma/new_cases.jsonl 1632 2172
+read 48 48 1.14 tokens 175 sample 'A'
+progress results/gemma/new_cases.jsonl 1680 2172
+read 48 48 1.15 tokens 175 sample 'C'
+progress results/gemma/new_cases.jsonl 1728 2172
+read 48 48 1.17 tokens 175 sample 'B'
+progress results/gemma/new_cases.jsonl 1776 2172
+read 48 48 1.19 tokens 178 sample 'B'
+progress results/gemma/new_cases.jsonl 1824 2172
+read 48 48 1.17 tokens 178 sample 'B'
+progress results/gemma/new_cases.jsonl 1872 2172
+read 48 48 1.18 tokens 178 sample 'B'
+progress results/gemma/new_cases.jsonl 1920 2172
+read 48 48 1.18 tokens 180 sample 'B'
+progress results/gemma/new_cases.jsonl 1968 2172
+read 48 48 1.18 tokens 181 sample 'B'
+progress results/gemma/new_cases.jsonl 2016 2172
+read 48 48 1.19 tokens 181 sample 'B'
+progress results/gemma/new_cases.jsonl 2064 2172
+read 48 48 1.19 tokens 182 sample 'B'
+progress results/gemma/new_cases.jsonl 2112 2172
+read 48 48 1.2 tokens 183 sample 'B'
+progress results/gemma/new_cases.jsonl 2160 2172
+read 12 12 0.32 tokens 182 sample 'B'
+progress results/gemma/new_cases.jsonl 2172 2172
+recorded results/gemma/new_cases.jsonl 0fe83fd9b51d884ddadd4d249dc2f33f43c6a2e5ec5129692a9dfc79dde8d0cc
+done 04.active

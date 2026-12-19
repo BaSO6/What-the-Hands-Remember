@@ -1,0 +1,7 @@
+{
+  "status": "Exploratory after seeing new-panel outcomes. Score all 16 answer candidates at each target. Comparison retains the original true answers separately. No changes to primary predictions.",
+  "dev": {"harbor":"port", "orchard":"fruit grove", "library":"book repository", "observatory":"stargazing facility"},
+  "test":{"garden":"botanical park","station":"rail depot","museum":"exhibition hall","theater":"playhouse"},
+  "new":{"school":"academy","bridge":"river crossing","palace":"royal residence","fountain":"water feature"},
+  "comparison":"Matched within-source, each seed and each frozen 16 step adapter. Average absolute response across all 16 answers per target to fix the answer mix. Same town only, same landmark type only or neither. Use original and paraphrased probes with six controls unchanged. Also estimate within-source word dependence by averaging over all 31 target contexts. Original truth is not changed by this diagnostic."
+}

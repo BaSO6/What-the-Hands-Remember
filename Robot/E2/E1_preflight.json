@@ -1,0 +1,126 @@
+{
+  "versions": {
+    "torch": "2.2.0",
+    "transformers": "4.40.1",
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "mujoco": "2.3.7",
+    "robosuite": "1.4.0",
+    "tensorflow-cpu": "2.15.0",
+    "timm": "0.9.10",
+    "tokenizers": "0.19.1"
+  },
+  "assets": {
+    "/home/ma-user/robot_coupling_20261108/models/openvla-code/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "/home/ma-user/robot_coupling_20261108/models/openvla-code/configuration_prismatic.py": {
+      "bytes": 5865,
+      "sha256": "68cc5ae34f1b46af3168d8d479cb81bb776965653453fd904aa8eefb6c8f9f68"
+    },
+    "/home/ma-user/robot_coupling_20261108/models/openvla-code/modeling_prismatic.py": {
+      "bytes": 26062,
+      "sha256": "9ce241c5ca09a4bed73654d0ca509baaff0fc5887d0bdd62e360ca8254f7794a"
+    },
+    "/home/ma-user/robot_coupling_20261108/models/openvla-code/processing_prismatic.py": {
+      "bytes": 12718,
+      "sha256": "06563586bbc73d36501a14a231a3174904ede830d33174d0c625ece8e931ef1e"
+    },
+    "/home/ma-user/modelarts/user-job-dir/robot/h2_geometry/public_models/openvla-7b-finetuned-libero-10_80970322773f81baa2e22fe495d0487b93a05cfa/.gitattributes": {
+      "bytes": 1519,
+      "sha256": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361"
+    },
+    "/home/ma-user/modelarts/user-job-dir/robot/h2_geometry/public_models/openvla-7b-finetuned-libero-10_80970322773f81baa2e22fe495d0487b93a05cfa/README.md": {
+      "bytes": 1865,
+      "sha256": "2f4d1ee4a885e3b4c0049a26b657a894415837d38bc94c99765ea9b49b59b394"
+    },
+    "/home/ma-user/modelarts/user-job-dir/robot/h2_geometry/public_models/openvla-7b-finetuned-libero-10_80970322773f81baa2e22fe495d0487b93a05cfa/added_tokens.json": {
+      "bytes": 21,
+      "sha256": "ab43123267b190cb7990bc9f2ae4ad32dcb7ed029fb0fccb1b4e062c6f54a2a1"
+    },
+    "/home/ma-user/modelarts/user-job-dir/robot/h2_geometry/public_models/openvla-7b-finetuned-libero-10_80970322773f81baa2e22fe495d0487b93a05cfa/config.json": {
+      "bytes": 3528,
+      "sha256": "f1119b0e0d6c93f10fbd0ad1996c3bff5a7bbb18040d8b2b828c69d302eacd4d"
+    },
+    "/home/ma-user/modelarts/user-job-dir/robot/h2_geometry/public_models/openvla-7b-finetuned-libero-10_80970322773f81baa2e22fe495d0487b93a05cfa/dataset_statistics.json": {
+      "bytes": 2129,
+      "sha256": "54ca346948d5e62e9519a9ed93e45f0a069b9ec997ad1f48f1d8867d4d2d86d2"
+    },
+    "/home/ma-user/modelarts/user-job-dir/robot/h2_geometry/public_models/openvla-7b-finetuned-libero-10_80970322773f81baa2e22fe495d0487b93a05cfa/generation_config.json": {
+      "bytes": 136,
+      "sha256": "67fbe17b12e8beb5be98eb911483971cc78589e51a37ac0cce9cd499d06a8bf1"
+    },
+    "/home/ma-user/modelarts/user-job-dir/robot/h2_geometry/public_models/openvla-7b-finetuned-libero-10_80970322773f81baa2e22fe495d0487b93a05cfa/model-00001-of-00004.safetensors": {
+      "bytes": 4925122448,
+      "sha256": "72f7196d8768c104073d7e9104ad8023cb27727191de1a490612886428b18c51"
+    },
+    "/home/ma-user/modelarts/user-job-dir/robot/h2_geometry/public_models/openvla-7b-finetuned-libero-10_80970322773f81baa2e22fe495d0487b93a05cfa/model-00002-of-00004.safetensors": {
+      "bytes": 4947392496,
+      "sha256": "92a60a88c7dad2ba1fccc4acbebef98fc7a894891bc49f2e21cfbf1600daf413"
+    },
+    "/home/ma-user/modelarts/user-job-dir/robot/h2_geometry/public_models/openvla-7b-finetuned-libero-10_80970322773f81baa2e22fe495d0487b93a05cfa/model-00003-of-00004.safetensors": {
+      "bytes": 4947417456,
+      "sha256": "12b45ae85535565148907e379d6f35bcba83b9497006ff3b66658fa412ffac85"
+    },
+    "/home/ma-user/modelarts/user-job-dir/robot/h2_geometry/public_models/openvla-7b-finetuned-libero-10_80970322773f81baa2e22fe495d0487b93a05cfa/model-00004-of-00004.safetensors": {
+      "bytes": 262668432,
+      "sha256": "d3b8e759db56b86709c56f8d156952415dd64e101feccfd01e701487041dd8c1"
+    },
+    "/home/ma-user/modelarts/user-job-dir/robot/h2_geometry/public_models/openvla-7b-finetuned-libero-10_80970322773f81baa2e22fe495d0487b93a05cfa/model.safetensors.index.json": {
+      "bytes": 94764,
+      "sha256": "ca8b53fed8133ee2afcd2fc483de8febf7f5bb0f6bcb09f91189772e59e8f659"
+    },
+    "/home/ma-user/modelarts/user-job-dir/robot/h2_geometry/public_models/openvla-7b-finetuned-libero-10_80970322773f81baa2e22fe495d0487b93a05cfa/preprocessor_config.json": {
+      "bytes": 1690,
+      "sha256": "52ca6dd7fb31a2757658f94775b659553bc3532ab04babef02779387b3dec214"
+    },
+    "/home/ma-user/modelarts/user-job-dir/robot/h2_geometry/public_models/openvla-7b-finetuned-libero-10_80970322773f81baa2e22fe495d0487b93a05cfa/special_tokens_map.json": {
+      "bytes": 552,
+      "sha256": "cb90ee5cf5793aa444039af9795b00db59d3fef8942e7eca9cf1990bab370d61"
+    },
+    "/home/ma-user/modelarts/user-job-dir/robot/h2_geometry/public_models/openvla-7b-finetuned-libero-10_80970322773f81baa2e22fe495d0487b93a05cfa/tokenizer.json": {
+      "bytes": 1842976,
+      "sha256": "8f5e2869e1807b8bb3c7717a294539c37e9de5d728ad60e31ef57e83cc5ea527"
+    },
+    "/home/ma-user/modelarts/user-job-dir/robot/h2_geometry/public_models/openvla-7b-finetuned-libero-10_80970322773f81baa2e22fe495d0487b93a05cfa/tokenizer.model": {
+      "bytes": 499723,
+      "sha256": "9e556afd44213b6bd1be2b850ebbbd98f5481437a8021afaf58ee7fb1818d347"
+    },
+    "/home/ma-user/modelarts/user-job-dir/robot/h2_geometry/public_models/openvla-7b-finetuned-libero-10_80970322773f81baa2e22fe495d0487b93a05cfa/tokenizer_config.json": {
+      "bytes": 1212,
+      "sha256": "0d9176185eb68a54a7be757961c1957b979920cc81339c4def0202dae5b602bc"
+    }
+  },
+  "config": {
+    "version": "DEV-3.1-E0-r1",
+    "namespace": "cp_kvm_dev31_20261211",
+    "suite": "libero_10",
+    "suite_display": "LIBERO-Long",
+    "asset_root": "/home/ma-user/robot_coupling_20261108",
+    "model": "/home/ma-user/modelarts/user-job-dir/robot/h2_geometry/public_models/openvla-7b-finetuned-libero-10_80970322773f81baa2e22fe495d0487b93a05cfa",
+    "model_revision": "80970322773f81baa2e22fe495d0487b93a05cfa",
+    "worlds": 30,
+    "tasks": 10,
+    "max_policy_steps": 520,
+    "warmup_steps": 10,
+    "checkpoint_tick": 12,
+    "state_atol": 1e-10,
+    "action_atol": 0.0,
+    "camera_exact": true,
+    "tokens_exact": true,
+    "precision": "bfloat16",
+    "attention": "sdpa",
+    "seed_check": [
+      1729,
+      2718,
+      3141,
+      20261211
+    ],
+    "scope": "New procedural DEV initializations only. E0 engineering only; no old results, confirmation or blind paths.",
+    "sampling": "LIBERO reset placement sampler; no official fixed initial-state list or old world loaded. Novelty versus sealed worlds not independently verified.",
+    "stop_rule": "Stop the batch on any integrity error. Preserve traces. No E1 automatic launch."
+  },
+  "state_generator": "fresh LIBERO.reset seeded by new namespace",
+  "qualification": "engineering DEV only; no benchmark or independent confirmation claim"
+}

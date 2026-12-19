@@ -1,0 +1,41 @@
+{
+  "rounds": 24576,
+  "physical_scenes": 256,
+  "parser_rule_exact": 48,
+  "parser_success": 24238,
+  "parser_success_pct": 98.62467447916666,
+  "gemma": {
+    "program_exact": 36,
+    "program_disagreement_pairs": 10,
+    "action_flip_pct": 22.806803385416664,
+    "outcome_flip_pct": 22.4853515625,
+    "success_to_failure": 2778,
+    "failure_to_success": 2748,
+    "frozen_success": 20714,
+    "frozen_success_pct": 84.28548177083334,
+    "lost_by_parser": 0,
+    "rescued_by_parser": 3524,
+    "failure_count": 3862,
+    "fraction_of_failures_rescued_pct": 91.24805800103573,
+    "parser_gain_pp": 14.339192708333334,
+    "net_frames_saved_vs_uniform": 1005,
+    "net_frames_saved_vs_library": 150
+  },
+  "qwen": {
+    "program_exact": 35,
+    "program_disagreement_pairs": 9,
+    "action_flip_pct": 19.905598958333336,
+    "outcome_flip_pct": 19.07958984375,
+    "success_to_failure": 2351,
+    "failure_to_success": 2338,
+    "frozen_success": 20726,
+    "frozen_success_pct": 84.33430989583334,
+    "lost_by_parser": 0,
+    "rescued_by_parser": 3512,
+    "failure_count": 3850,
+    "fraction_of_failures_rescued_pct": 91.22077922077922,
+    "parser_gain_pp": 14.290364583333334,
+    "net_frames_saved_vs_uniform": 1037,
+    "net_frames_saved_vs_library": 164
+  }
+}

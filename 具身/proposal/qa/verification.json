@@ -1,0 +1,33 @@
+{
+  "pages": 4,
+  "main_text_pages": 3,
+  "reference_pages": 1,
+  "references": 8,
+  "compile_exit": 0,
+  "visual_review": "All four updated page PNGs inspected; table and equations are readable, with no clipping or overlap.",
+  "official_template_unchanged": true,
+  "clean_source_package_compile_passed": true,
+  "toy_table_regenerated_from_verified_csv": true,
+  "toy_classification_metric": "binary checkpoint accuracy, mean and sample SD over three seeds",
+  "scope": "Completed finite-state toy in Section 3; robotics and course-based encoders remain planned.",
+  "pdf_sha256": "93e8ae3eb94767b93acad42c7de11b7976eae256fa8a864e4463d3f18c282f70",
+  "source_files": [
+    "proposal.tex",
+    "references.bib",
+    "iclr2027_conference.sty",
+    "iclr2027_conference.bst",
+    "README.md",
+    "toy_accuracy_table.tex",
+    "make_toy_table.py",
+    "toy_evidence/PROPOSITION.md",
+    "toy_evidence/PROTOCOL.md",
+    "toy_evidence/README.md",
+    "toy_evidence/config.json",
+    "toy_evidence/information_loss_bounds.csv",
+    "toy_evidence/learning_curve_all_seeds.csv",
+    "toy_evidence/metrics_all_seeds.csv",
+    "toy_evidence/paired_bootstrap.csv",
+    "toy_evidence/verification.json"
+  ],
+  "previous_version_backup": "archive/before_toy_20261105"
+}

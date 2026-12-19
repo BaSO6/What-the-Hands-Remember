@@ -1,0 +1,51 @@
+start models/qwen4 Sat Dec 19 10:36:30 2026 2.14.0+cu130 5.27.1 NVIDIA A100-SXM4-80GB
+placing ngram on host. remaining modules on gpu
+loaded {'model': 'qwen', 'torch': '2.14.0+cu130', 'transformers': '5.27.1', 'dtype': 'bf16', 'hw': 'NVIDIA A100-SXM4-80GB', 'init': 31.869507312774658, 'memGB': 70.968451584, 'map': "{'ngram_embedding': 'cpu', 'others': 'cuda'}", 'eos': [248044, 248046], 'options': [43, 49, 436, 423], 'reader': 'unconstrained greedy first token; whitespace trimmed L/R, all other tokens invalid', 'writer': 'greedy free generation through EOS, no truncation to budget'}
+digit ids [[16], [17]]
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+libero 24 2400 3.38
+libero 96 2400 7.14
+libero 192 2400 12.1
+libero 288 2400 17.06
+libero 384 2400 22.03
+libero 480 2400 26.95
+libero 576 2400 31.85
+libero 672 2400 36.72
+libero 768 2400 41.62
+libero 864 2400 47.6
+libero 960 2400 53.96
+libero 1056 2400 60.44
+libero 1152 2400 66.92
+libero 1248 2400 73.41
+libero 1344 2400 79.78
+libero 1440 2400 86.11
+libero 1536 2400 92.47
+libero 1632 2400 98.9
+libero 1728 2400 105.26
+libero 1824 2400 111.67
+libero 1920 2400 118.07
+libero 2016 2400 124.47
+libero 2112 2400 130.82
+libero 2208 2400 137.23
+libero 2304 2400 143.56
+libero 2400 2400 149.92
+libero locked 2d6e383159838e1689b82ebdf5784b31b4ffb9aeb23fc83cdbc6d874c93de225
+flickr 24 1440 2.89
+flickr 96 1440 6.63
+flickr 192 1440 11.57
+flickr 288 1440 16.57
+flickr 384 1440 21.55
+flickr 480 1440 26.6
+flickr 576 1440 32.97
+flickr 672 1440 39.3
+flickr 768 1440 45.66
+flickr 864 1440 52.11
+flickr 960 1440 58.56
+flickr 1056 1440 65.04
+flickr 1152 1440 71.41
+flickr 1248 1440 77.83
+flickr 1344 1440 84.23
+flickr 1440 1440 90.68
+flickr locked 3169d4826e6917340b91cfc641d868357c37877c20e1ffff1e60f94c68d35e39
+COMPLETE

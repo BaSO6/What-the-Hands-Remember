@@ -1,0 +1,153 @@
+start models/qwen4 Sat Dec 19 01:22:37 2026 2.14.0+cu130 5.27.1 NVIDIA A100-SXM4-80GB
+placing ngram on host. remaining modules on gpu
+loaded {'model': 'qwen', 'torch': '2.14.0+cu130', 'transformers': '5.27.1', 'dtype': 'bf16', 'hw': 'NVIDIA A100-SXM4-80GB', 'init': 37.55446910858154, 'memGB': 70.968451584, 'map': "{'ngram_embedding': 'cpu', 'others': 'cuda'}", 'eos': [248044, 248046], 'options': [43, 49, 436, 423], 'reader': 'unconstrained greedy first token; whitespace trimmed L/R, all other tokens invalid', 'writer': 'greedy free generation through EOS, no truncation to budget'}
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+read 48 48 2.98 tokens 175 sample '**'
+progress results/roles/qwen/verify.jsonl 48 1152
+read 48 48 1.45 tokens 175 sample 'N'
+progress results/roles/qwen/verify.jsonl 96 1152
+read 48 48 1.44 tokens 175 sample 'N'
+progress results/roles/qwen/verify.jsonl 144 1152
+read 48 48 1.45 tokens 175 sample 'N'
+progress results/roles/qwen/verify.jsonl 192 1152
+read 48 48 1.63 tokens 175 sample 'N'
+progress results/roles/qwen/verify.jsonl 240 1152
+read 48 48 1.45 tokens 179 sample 'N'
+progress results/roles/qwen/verify.jsonl 288 1152
+read 48 48 1.45 tokens 177 sample 'N'
+progress results/roles/qwen/verify.jsonl 336 1152
+read 48 48 1.45 tokens 177 sample 'N'
+progress results/roles/qwen/verify.jsonl 384 1152
+read 48 48 1.46 tokens 179 sample 'N'
+progress results/roles/qwen/verify.jsonl 432 1152
+read 48 48 1.46 tokens 180 sample 'N'
+progress results/roles/qwen/verify.jsonl 480 1152
+read 48 48 1.47 tokens 181 sample 'N'
+progress results/roles/qwen/verify.jsonl 528 1152
+read 48 48 1.47 tokens 181 sample 'N'
+progress results/roles/qwen/verify.jsonl 576 1152
+read 48 48 1.47 tokens 183 sample 'N'
+progress results/roles/qwen/verify.jsonl 624 1152
+read 48 48 1.53 tokens 182 sample 'N'
+progress results/roles/qwen/verify.jsonl 672 1152
+read 48 48 1.49 tokens 184 sample 'N'
+progress results/roles/qwen/verify.jsonl 720 1152
+read 48 48 1.5 tokens 184 sample 'N'
+progress results/roles/qwen/verify.jsonl 768 1152
+read 48 48 1.5 tokens 188 sample 'N'
+progress results/roles/qwen/verify.jsonl 816 1152
+read 48 48 1.49 tokens 188 sample 'N'
+progress results/roles/qwen/verify.jsonl 864 1152
+read 48 48 1.49 tokens 187 sample 'Y'
+progress results/roles/qwen/verify.jsonl 912 1152
+read 48 48 1.49 tokens 188 sample 'N'
+progress results/roles/qwen/verify.jsonl 960 1152
+read 48 48 1.5 tokens 187 sample 'N'
+progress results/roles/qwen/verify.jsonl 1008 1152
+read 48 48 1.5 tokens 190 sample 'N'
+progress results/roles/qwen/verify.jsonl 1056 1152
+read 48 48 1.5 tokens 189 sample 'N'
+progress results/roles/qwen/verify.jsonl 1104 1152
+read 48 48 1.5 tokens 190 sample 'N'
+progress results/roles/qwen/verify.jsonl 1152 1152
+recorded results/roles/qwen/verify.jsonl bb7e64e1326f0b0a6b9973ef3d22f392588acfbe9dbd4f32c865d4fbc91f1264
+read 48 48 1.41 tokens 176 sample '**'
+progress results/roles/qwen/field.jsonl 48 1152
+read 48 48 1.44 tokens 178 sample '**'
+progress results/roles/qwen/field.jsonl 96 1152
+read 48 48 1.44 tokens 176 sample '**'
+progress results/roles/qwen/field.jsonl 144 1152
+read 48 48 1.45 tokens 180 sample '5'
+progress results/roles/qwen/field.jsonl 192 1152
+read 48 48 1.45 tokens 180 sample '5'
+progress results/roles/qwen/field.jsonl 240 1152
+read 48 48 1.46 tokens 178 sample '**'
+progress results/roles/qwen/field.jsonl 288 1152
+read 48 48 1.45 tokens 180 sample '**'
+progress results/roles/qwen/field.jsonl 336 1152
+read 48 48 1.46 tokens 181 sample '5'
+progress results/roles/qwen/field.jsonl 384 1152
+read 48 48 1.46 tokens 181 sample '3'
+progress results/roles/qwen/field.jsonl 432 1152
+read 48 48 1.45 tokens 182 sample '**'
+progress results/roles/qwen/field.jsonl 480 1152
+read 48 48 1.47 tokens 182 sample '**'
+progress results/roles/qwen/field.jsonl 528 1152
+read 48 48 1.47 tokens 184 sample '**'
+progress results/roles/qwen/field.jsonl 576 1152
+read 48 48 1.47 tokens 185 sample '**'
+progress results/roles/qwen/field.jsonl 624 1152
+read 48 48 1.49 tokens 189 sample '3'
+progress results/roles/qwen/field.jsonl 672 1152
+read 48 48 1.49 tokens 184 sample '**'
+progress results/roles/qwen/field.jsonl 720 1152
+read 48 48 1.55 tokens 190 sample '**'
+progress results/roles/qwen/field.jsonl 768 1152
+read 48 48 1.5 tokens 190 sample '3'
+progress results/roles/qwen/field.jsonl 816 1152
+read 48 48 1.49 tokens 189 sample '3'
+progress results/roles/qwen/field.jsonl 864 1152
+read 48 48 1.5 tokens 188 sample '**'
+progress results/roles/qwen/field.jsonl 912 1152
+read 48 48 1.51 tokens 187 sample '**'
+progress results/roles/qwen/field.jsonl 960 1152
+read 48 48 1.65 tokens 189 sample '**'
+progress results/roles/qwen/field.jsonl 1008 1152
+read 48 48 1.5 tokens 190 sample '3'
+progress results/roles/qwen/field.jsonl 1056 1152
+read 48 48 1.65 tokens 190 sample '5'
+progress results/roles/qwen/field.jsonl 1104 1152
+read 48 48 1.65 tokens 193 sample '3'
+progress results/roles/qwen/field.jsonl 1152 1152
+recorded results/roles/qwen/field.jsonl 313b3f77c552f41eba358869a6578ef35b5313336b9fb5241d7fa5aaa671690e
+read 48 48 1.71 tokens 197 sample 'B'
+progress results/roles/qwen/roles.jsonl 48 1152
+read 48 48 1.68 tokens 197 sample '#'
+progress results/roles/qwen/roles.jsonl 96 1152
+read 48 48 1.68 tokens 199 sample '**'
+progress results/roles/qwen/roles.jsonl 144 1152
+read 48 48 1.67 tokens 199 sample 'C'
+progress results/roles/qwen/roles.jsonl 192 1152
+read 48 48 1.69 tokens 199 sample '**'
+progress results/roles/qwen/roles.jsonl 240 1152
+read 48 48 1.73 tokens 199 sample 'C'
+progress results/roles/qwen/roles.jsonl 288 1152
+read 48 48 1.68 tokens 199 sample 'B'
+progress results/roles/qwen/roles.jsonl 336 1152
+read 48 48 1.8 tokens 199 sample 'B'
+progress results/roles/qwen/roles.jsonl 384 1152
+read 48 48 1.68 tokens 201 sample 'A'
+progress results/roles/qwen/roles.jsonl 432 1152
+read 48 48 1.69 tokens 202 sample 'D'
+progress results/roles/qwen/roles.jsonl 480 1152
+read 48 48 1.68 tokens 203 sample 'D'
+progress results/roles/qwen/roles.jsonl 528 1152
+read 48 48 1.85 tokens 205 sample 'B'
+progress results/roles/qwen/roles.jsonl 576 1152
+read 48 48 1.7 tokens 204 sample 'B'
+progress results/roles/qwen/roles.jsonl 624 1152
+read 48 48 1.7 tokens 205 sample '**'
+progress results/roles/qwen/roles.jsonl 672 1152
+read 48 48 1.74 tokens 205 sample 'C'
+progress results/roles/qwen/roles.jsonl 720 1152
+read 48 48 1.72 tokens 205 sample '#'
+progress results/roles/qwen/roles.jsonl 768 1152
+read 48 48 1.76 tokens 207 sample 'C'
+progress results/roles/qwen/roles.jsonl 816 1152
+read 48 48 1.73 tokens 206 sample 'C'
+progress results/roles/qwen/roles.jsonl 864 1152
+read 48 48 1.72 tokens 208 sample 'C'
+progress results/roles/qwen/roles.jsonl 912 1152
+read 48 48 1.72 tokens 209 sample 'C'
+progress results/roles/qwen/roles.jsonl 960 1152
+read 48 48 1.73 tokens 210 sample '**'
+progress results/roles/qwen/roles.jsonl 1008 1152
+read 48 48 1.73 tokens 212 sample '#'
+progress results/roles/qwen/roles.jsonl 1056 1152
+read 48 48 1.73 tokens 213 sample 'C'
+progress results/roles/qwen/roles.jsonl 1104 1152
+read 48 48 1.73 tokens 212 sample 'C'
+progress results/roles/qwen/roles.jsonl 1152 1152
+recorded results/roles/qwen/roles.jsonl f5c42921891aebfa0391cba68d8b15c9f7d873a81b31527c4b45aff7dbefa851
+FINAL qwen

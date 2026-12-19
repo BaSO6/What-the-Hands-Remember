@@ -1,0 +1,37 @@
+{
+  "precision": "float32",
+  "prompts": {
+    "left": "pick up the black bowl between the plate and the ramekin and place it to the left of the plate as seen by the camera",
+    "right": "pick up the black bowl between the plate and the ramekin and place it to the right of the plate as seen by the camera"
+  },
+  "fixed_prefix_tokens": [
+    31887,
+    31890,
+    31872,
+    31870,
+    31862,
+    31857,
+    31744
+  ],
+  "candidate_bin_indices": [
+    143,
+    138
+  ],
+  "left_to_right_conditional_KL_per_token": [
+    0.7554116856971789,
+    0.015726309144245897,
+    0.0019411753336602048,
+    3.701683785791182e-08,
+    1.9377812890285544,
+    2.171982089124416e-07,
+    1.1308613974845226e-10
+  ],
+  "identical_prompt_repeat_max_logit_difference": 0.0,
+  "object_x_central_difference_offset_m": 0.002,
+  "log_odds_response_per_m": {
+    "left": -89.22815322875977,
+    "right": -35.48908233642578
+  },
+  "task_physics_interaction_per_m": 53.739070892333984,
+  "scope": "Seven fixed-prefix conditional distributions, not joint action KL or task success"
+}

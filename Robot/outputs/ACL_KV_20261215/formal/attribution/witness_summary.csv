@@ -1,0 +1,13 @@
+state,task,n,correct,accuracy
+full,0,64,35,0.546875
+answer,0,64,64,1.0
+witness,0,64,0,0.0
+retrieve,0,64,40,0.625
+full,1,64,64,1.0
+answer,1,64,0,0.0
+witness,1,64,64,1.0
+retrieve,1,64,64,1.0
+full,2,64,47,0.734375
+answer,2,64,0,0.0
+witness,2,64,64,1.0
+retrieve,2,64,57,0.890625

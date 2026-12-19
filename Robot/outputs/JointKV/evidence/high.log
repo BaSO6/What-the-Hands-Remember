@@ -1,0 +1,118 @@
+rx [31895, 31916]
+W1212 23:03:28.052000 17638 site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+verified __init__.py
+verified configuration_prismatic.py
+verified modeling_prismatic.py
+verified processing_prismatic.py
+verified .gitattributes
+verified README.md
+verified added_tokens.json
+verified config.json
+verified dataset_statistics.json
+verified generation_config.json
+verified model-00001-of-00004.safetensors
+verified model-00002-of-00004.safetensors
+verified model-00003-of-00004.safetensors
+verified model-00004-of-00004.safetensors
+verified model.safetensors.index.json
+verified preprocessor_config.json
+verified special_tokens_map.json
+verified tokenizer.json
+verified tokenizer.model
+verified tokenizer_config.json
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:00,  4.63it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:00<00:00,  6.04it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:00<00:00,  5.75it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00,  6.50it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00,  6.12it/s]
+panel 26_t06 512 294 40.50319218635559
+layer 0 43.16 2.7
+layer 1 44.47 2.7
+layer 2 45.7 2.68
+layer 3 46.93 2.68
+layer 4 48.3 2.68
+layer 5 49.65 2.68
+layer 6 50.98 2.68
+layer 7 52.33 2.68
+layer 8 53.53 2.68
+layer 9 54.94 2.68
+layer 10 56.75 2.68
+layer 11 59.01 2.68
+layer 12 61.35 2.68
+layer 13 63.51 2.68
+layer 14 65.84 2.68
+layer 15 68.3 2.69
+layer 16 70.69 2.69
+layer 17 72.73 2.69
+layer 18 75.12 2.69
+layer 19 77.58 2.69
+layer 20 79.79 2.69
+layer 21 82.02 2.69
+layer 22 84.24 2.69
+layer 23 86.63 2.69
+layer 24 88.67 2.69
+layer 25 90.66 2.69
+layer 26 93.1 2.69
+layer 27 95.45 2.69
+layer 28 98.07 2.69
+layer 29 100.52 2.69
+layer 30 103.31 2.69
+layer 31 106.17 2.69
+greedy walk 26_t06 (31884, 31878, 31885, 31895, 31825, 31883) old [31884, 31878, 31885, 31895, 31825, 31883, 31872]
+seconds 107.66844415664673
+ry [31867, 31825, 31818, 31834, 31857, 31850, 31861, 31824, 31859, 31819, 31816, 31863] [0.40445245535536284, 0.2761473419452335, 0.11727123924712543, 0.10158893246864323, 0.03324904660516559, 0.0228176714594825, 0.021485680921017207, 0.004599184423994643, 0.004493318728650759, 0.0032582675024782973, 0.0027072532946465135, 0.0024095730572467173]
+rz [31883, 31861, 31857, 31859, 31878, 31850] [0.45843053001817985, 0.3576539720903209, 0.10132671858396716, 0.03440459040864387, 0.01159831884592508, 0.008683577852011376]
+design ready 288
+verified __init__.py
+verified configuration_prismatic.py
+verified modeling_prismatic.py
+verified processing_prismatic.py
+verified .gitattributes
+verified README.md
+verified added_tokens.json
+verified config.json
+verified dataset_statistics.json
+verified generation_config.json
+verified model-00001-of-00004.safetensors
+verified model-00002-of-00004.safetensors
+verified model-00003-of-00004.safetensors
+verified model-00004-of-00004.safetensors
+verified model.safetensors.index.json
+verified preprocessor_config.json
+verified special_tokens_map.json
+verified tokenizer.json
+verified tokenizer.model
+verified tokenizer_config.json
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:01,  2.09it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:00<00:00,  3.55it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:00<00:00,  4.78it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00,  5.77it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00,  4.63it/s]
+panel 26_t06 174 294 31.721642017364502
+layer 0 32.65 2.7
+layer 1 33.52 2.7
+layer 2 34.4 2.7
+layer 3 35.43 2.7
+layer 4 36.51 2.7
+layer 5 37.57 2.68
+layer 6 38.56 2.68
+layer 7 39.58 2.68
+layer 8 40.35 2.68
+layer 9 41.26 2.68
+layer 10 42.12 2.68
+layer 11 42.94 2.68
+layer 12 43.8 2.68
+layer 13 44.68 2.68
+layer 14 45.67 2.68
+layer 15 47.02 2.68
+layer 16 47.96 2.68
+layer 17 48.88 2.68
+layer 18 49.82 2.68
+layer 19 50.77 2.68
+layer 20 51.6 2.68
+layer 21 52.41 2.68
+layer 22 53.21 2.68
+layer 23 54.05 2.68
+layer 24 54.66 2.68
+layer 25 55.6 2.68
+layer 26 56.57 2.68
+layer 27 57.72 2.68
+layer 28 58.65 2.68
+layer 29 59.72 2.68
+layer 30 60.86 2.68
+layer 31 61.95 2.68
+greedy walk 26_t06 (31884, 31878, 31885, 31895, 31825, 31883, 31872) old [31884, 31878, 31885, 31895, 31825, 31883, 31872]
+seconds 62.60982799530029
+covered 0.9694818391492264

@@ -1,0 +1,60 @@
+W1212 23:10:44.246000 18316 site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+verified __init__.py
+verified configuration_prismatic.py
+verified modeling_prismatic.py
+verified processing_prismatic.py
+verified .gitattributes
+verified README.md
+verified added_tokens.json
+verified config.json
+verified dataset_statistics.json
+verified generation_config.json
+verified model-00001-of-00004.safetensors
+verified model-00002-of-00004.safetensors
+verified model-00003-of-00004.safetensors
+verified model-00004-of-00004.safetensors
+verified model.safetensors.index.json
+verified preprocessor_config.json
+verified special_tokens_map.json
+verified tokenizer.json
+verified tokenizer.model
+verified tokenizer_config.json
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:00,  8.49it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:00<00:00,  9.10it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 11.44it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 10.80it/s]
+bf16 VJP 0 316
+bf16 VJP 50 316
+bf16 VJP 100 316
+bf16 VJP 150 316
+bf16 VJP 200 316
+bf16 VJP 250 316
+bf16 VJP 300 316
+bf16 shape (316, 2408448) maxDiff 0.0 condition 126869184.02006091
+{'precision': 'bf16', 'scope': 'absolute', 'ms': 50, 'base': 0.004118387301291289, 'mass': 0.9694818391492268, 'rank': 19, 'unconstrained': 0.010894686888637432, 'unit_gain': 0.0005248433647242845, 'residual': 3.469446951953614e-17, 'mass_slope': -1.1926223897340549e-18, 'min_gain': 0.0005248433647242845, 'max_gain': 0.0005248433647242845, 'n_factors': 316, 'n_KV': 2408448, 'max_logit_difference': 0.0, 'greedy0': 12}
+{'precision': 'bf16', 'scope': 'conditional', 'ms': 50, 'base': 0.004248029344113754, 'mass': 0.9694818391492268, 'rank': 18, 'unconstrained': 0.011198057379697215, 'unit_gain': 0.0005550127910420197, 'residual': 4.0332320816460765e-17, 'mass_slope': -0.006000719932967745, 'min_gain': 0.0005549592581351424, 'max_gain': 0.0005550127910420197, 'n_factors': 316, 'n_KV': 2408448, 'max_logit_difference': 0.0, 'greedy0': 12}
+{'precision': 'bf16', 'scope': 'absolute', 'ms': 100, 'base': 0.2884360594033535, 'mass': 0.9694818391492268, 'rank': 19, 'unconstrained': 0.7335673273305502, 'unit_gain': 0.00024059221050046377, 'residual': 2.1250362580715887e-17, 'mass_slope': 8.673617379884035e-19, 'min_gain': 0.00024059221050046377, 'max_gain': 0.00024059221050046377, 'n_factors': 316, 'n_KV': 2408448, 'max_logit_difference': 0.0, 'greedy0': 12}
+{'precision': 'bf16', 'scope': 'conditional', 'ms': 100, 'base': 0.29751569112060094, 'mass': 0.9694818391492268, 'rank': 18, 'unconstrained': 0.7458233858234488, 'unit_gain': 0.0002481892281460837, 'residual': 3.209238430557093e-17, 'mass_slope': 0.0003743001948733151, 'min_gain': 0.0002481403779040655, 'max_gain': 0.0002481892281460837, 'n_factors': 316, 'n_KV': 2408448, 'max_logit_difference': 0.0, 'greedy0': 12}
+{'precision': 'bf16', 'scope': 'absolute', 'ms': 150, 'base': 0.113850319107043, 'mass': 0.9694818391492268, 'rank': 19, 'unconstrained': 0.33869617740869856, 'unit_gain': 0.00039811195625709395, 'residual': 3.252606517456513e-17, 'mass_slope': 2.8189256484623115e-18, 'min_gain': 0.00039811195625709395, 'max_gain': 0.00039811195625709395, 'n_factors': 316, 'n_KV': 2408448, 'max_logit_difference': 0.0, 'greedy0': 12}
+{'precision': 'bf16', 'scope': 'conditional', 'ms': 150, 'base': 0.11743419475186134, 'mass': 0.9694818391492268, 'rank': 18, 'unconstrained': 0.3468296280712327, 'unit_gain': 0.0004128931004588306, 'residual': 2.0383000842727483e-17, 'mass_slope': 0.0028378870955583805, 'min_gain': 0.0004080721845119951, 'max_gain': 0.0004128931004588306, 'n_factors': 316, 'n_KV': 2408448, 'max_logit_difference': 0.0, 'greedy0': 12}
+{'precision': 'bf16', 'scope': 'absolute', 'ms': 200, 'base': 0.3029266219235256, 'mass': 0.9694818391492268, 'rank': 19, 'unconstrained': 0.6732228087069363, 'unit_gain': 0.00037980510620379303, 'residual': 2.905661822261152e-17, 'mass_slope': -1.951563910473908e-18, 'min_gain': 0.00037980510620379303, 'max_gain': 0.00037980510620379303, 'n_factors': 316, 'n_KV': 2408448, 'max_logit_difference': 0.0, 'greedy0': 12}
+{'precision': 'bf16', 'scope': 'conditional', 'ms': 200, 'base': 0.3124623996973065, 'mass': 0.9694818391492268, 'rank': 18, 'unconstrained': 0.6836316739494745, 'unit_gain': 0.00039176296876536435, 'residual': 1.5612511283791264e-17, 'mass_slope': 8.785321766976236e-05, 'min_gain': 0.0003903498696621383, 'max_gain': 0.00039176296876536435, 'n_factors': 316, 'n_KV': 2408448, 'max_logit_difference': 0.0, 'greedy0': 12}
+{'precision': 'bf16', 'scope': 'absolute', 'ms': 250, 'base': 0.48140332451434775, 'mass': 0.9694818391492268, 'rank': 19, 'unconstrained': 1.0062480233057263, 'unit_gain': 0.0004293871868570806, 'residual': 3.447762908503904e-17, 'mass_slope': 2.168404344971009e-18, 'min_gain': 0.0004293871868570806, 'max_gain': 0.0004293871868570806, 'n_factors': 316, 'n_KV': 2408448, 'max_logit_difference': 0.0, 'greedy0': 12}
+{'precision': 'bf16', 'scope': 'conditional', 'ms': 250, 'base': 0.4965573413286478, 'mass': 0.9694818391492268, 'rank': 18, 'unconstrained': 1.0564148474647423, 'unit_gain': 0.00044924658264162867, 'residual': 3.144186300207963e-17, 'mass_slope': 0.00455896833350627, 'min_gain': 0.00044918450011485853, 'max_gain': 0.00044924658264162867, 'n_factors': 316, 'n_KV': 2408448, 'max_logit_difference': 0.0, 'greedy0': 12}
+bf16 done 1797088274.249249
+fp32 VJP 0 316
+fp32 VJP 50 316
+fp32 VJP 100 316
+fp32 VJP 150 316
+fp32 VJP 200 316
+fp32 VJP 250 316
+fp32 VJP 300 316
+fp32 shape (316, 2408448) maxDiff 0.311187744140625 condition 117895668.91244376
+{'precision': 'fp32', 'scope': 'absolute', 'ms': 50, 'base': 0.004007553779071374, 'mass': 0.9705355338930717, 'rank': 19, 'unconstrained': 0.010246305636660251, 'unit_gain': 0.0005132655953768106, 'residual': 3.8163916471489756e-17, 'mass_slope': -6.505213034913027e-19, 'min_gain': 0.0005132655953768106, 'max_gain': 0.0005132655953768106, 'n_factors': 316, 'n_KV': 2408448, 'max_logit_difference': 0.311187744140625, 'greedy0': 146}
+{'precision': 'fp32', 'scope': 'conditional', 'ms': 50, 'base': 0.004129219012719736, 'mass': 0.9705355338930717, 'rank': 18, 'unconstrained': 0.010529953727919083, 'unit_gain': 0.0005424547930488271, 'residual': 3.9898639947466563e-17, 'mass_slope': -0.005721651737115103, 'min_gain': 0.0005380731670994598, 'max_gain': 0.0005424547930488271, 'n_factors': 316, 'n_KV': 2408448, 'max_logit_difference': 0.311187744140625, 'greedy0': 146}
+{'precision': 'fp32', 'scope': 'absolute', 'ms': 100, 'base': 0.2844857323227914, 'mass': 0.9705355338930717, 'rank': 19, 'unconstrained': 0.7329153477408883, 'unit_gain': 0.0002285639261499407, 'residual': 3.0357660829594124e-17, 'mass_slope': 4.336808689942018e-19, 'min_gain': 0.0002285639261499407, 'max_gain': 0.0002285639261499407, 'n_factors': 316, 'n_KV': 2408448, 'max_logit_difference': 0.311187744140625, 'greedy0': 146}
+{'precision': 'fp32', 'scope': 'conditional', 'ms': 100, 'base': 0.2931224281728715, 'mass': 0.9705355338930717, 'rank': 18, 'unconstrained': 0.7446506590806565, 'unit_gain': 0.0002355373226900429, 'residual': 2.916503843986007e-17, 'mass_slope': 0.0004395242214723943, 'min_gain': 0.0002350539048399972, 'max_gain': 0.0002355373226900429, 'n_factors': 316, 'n_KV': 2408448, 'max_logit_difference': 0.311187744140625, 'greedy0': 146}
+{'precision': 'fp32', 'scope': 'absolute', 'ms': 150, 'base': 0.11240884965007696, 'mass': 0.9705355338930717, 'rank': 19, 'unconstrained': 0.3339561467759785, 'unit_gain': 0.00035797869986064877, 'residual': 5.898059818321144e-17, 'mass_slope': 2.2768245622195593e-18, 'min_gain': 0.00035797869986064877, 'max_gain': 0.00035797869986064877, 'n_factors': 316, 'n_KV': 2408448, 'max_logit_difference': 0.311187744140625, 'greedy0': 146}
+{'precision': 'fp32', 'scope': 'conditional', 'ms': 150, 'base': 0.11582146734924346, 'mass': 0.9705355338930717, 'rank': 18, 'unconstrained': 0.3415668931539783, 'unit_gain': 0.0003712390322795206, 'residual': 1.3010426069826053e-17, 'mass_slope': 0.0029137896309444178, 'min_gain': 0.000370080425964461, 'max_gain': 0.0003712390322795206, 'n_factors': 316, 'n_KV': 2408448, 'max_logit_difference': 0.311187744140625, 'greedy0': 146}
+{'precision': 'fp32', 'scope': 'absolute', 'ms': 200, 'base': 0.3015249618412761, 'mass': 0.9705355338930717, 'rank': 19, 'unconstrained': 0.6714275017832757, 'unit_gain': 0.0004204035067921545, 'residual': 3.5128150388530344e-17, 'mass_slope': -6.505213034913027e-19, 'min_gain': 0.0004204035067921545, 'max_gain': 0.0004204035067921545, 'n_factors': 316, 'n_KV': 2408448, 'max_logit_difference': 0.311187744140625, 'greedy0': 146}
+{'precision': 'fp32', 'scope': 'conditional', 'ms': 200, 'base': 0.3106789512711409, 'mass': 0.9705355338930717, 'rank': 18, 'unconstrained': 0.6812552869630792, 'unit_gain': 0.00043316715916314396, 'residual': 2.2551405187698492e-17, 'mass_slope': -4.390992829121426e-05, 'min_gain': 0.00043225684140141366, 'max_gain': 0.00043316715916314396, 'n_factors': 316, 'n_KV': 2408448, 'max_logit_difference': 0.311187744140625, 'greedy0': 146}
+{'precision': 'fp32', 'scope': 'absolute', 'ms': 250, 'base': 0.4889048616262657, 'mass': 0.9705355338930717, 'rank': 19, 'unconstrained': 1.0122890354292835, 'unit_gain': 0.0004688266127759808, 'residual': 3.3393426912553537e-17, 'mass_slope': 1.0842021724855044e-18, 'min_gain': 0.0004688266127759808, 'max_gain': 0.0004688266127759808, 'n_factors': 316, 'n_KV': 2408448, 'max_logit_difference': 0.311187744140625, 'greedy0': 146}
+{'precision': 'fp32', 'scope': 'conditional', 'ms': 250, 'base': 0.5037475131540424, 'mass': 0.9705355338930717, 'rank': 18, 'unconstrained': 1.0615646783765504, 'unit_gain': 0.0004890784238954338, 'residual': 1.496198998029996e-17, 'mass_slope': 0.004020549316016666, 'min_gain': 0.000483547093167243, 'max_gain': 0.0004890784238954338, 'n_factors': 316, 'n_KV': 2408448, 'max_logit_difference': 0.311187744140625, 'greedy0': 146}
+fp32 done 1797088297.890988

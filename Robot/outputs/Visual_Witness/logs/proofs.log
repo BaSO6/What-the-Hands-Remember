@@ -1,0 +1,615 @@
+stream/update_witness.py --verify
+{
+ "0": {
+  "laws": [
+   {
+    "parity": -1,
+    "p": [
+     0.125,
+     0.0625,
+     0.25,
+     0.0625,
+     0.25,
+     0.0625,
+     0.125,
+     0.0625
+    ],
+    "moments": [
+     1.0,
+     0.5,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     -0.25,
+     -0.25
+    ],
+    "optimal": 1.65625,
+    "first": [
+     3
+    ],
+    "costs": [
+     1.6875,
+     1.6875,
+     2.0,
+     1.65625,
+     1.75
+    ]
+   },
+   {
+    "parity": 1,
+    "p": [
+     0.25,
+     0.0625,
+     0.125,
+     0.0625,
+     0.125,
+     0.0625,
+     0.25,
+     0.0625
+    ],
+    "moments": [
+     1.0,
+     0.5,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.25,
+     0.25
+    ],
+    "optimal": 1.71875,
+    "first": [
+     3
+    ],
+    "costs": [
+     1.8125,
+     1.8125,
+     2.0,
+     1.71875,
+     1.75
+    ]
+   },
+   {
+    "parity": 0,
+    "p": [
+     0.1875,
+     0.0625,
+     0.1875,
+     0.0625,
+     0.1875,
+     0.0625,
+     0.1875,
+     0.0625
+    ],
+    "moments": [
+     1.0,
+     0.5,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "optimal": 1.6875,
+    "first": [
+     3
+    ],
+    "costs": [
+     1.75,
+     1.75,
+     2.0,
+     1.6875,
+     1.75
+    ]
+   }
+  ],
+  "regret": 0.0,
+  "replay": {
+   "full": 1.6875,
+   "merged": 1.6875,
+   "success": 1.0
+  }
+ },
+ "1": {
+  "laws": [
+   {
+    "parity": -1,
+    "p": [
+     0.0625,
+     0.25,
+     0.0625,
+     0.125,
+     0.0625,
+     0.125,
+     0.0625,
+     0.25
+    ],
+    "moments": [
+     1.0,
+     -0.5,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.25,
+     -0.25
+    ],
+    "optimal": 1.75,
+    "first": [
+     3
+    ],
+    "costs": [
+     1.8125,
+     1.8125,
+     2.0,
+     1.84375,
+     1.75
+    ]
+   },
+   {
+    "parity": 1,
+    "p": [
+     0.0625,
+     0.125,
+     0.0625,
+     0.25,
+     0.0625,
+     0.25,
+     0.0625,
+     0.125
+    ],
+    "moments": [
+     1.0,
+     -0.5,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     -0.25,
+     0.25
+    ],
+    "optimal": 1.6875,
+    "first": [
+     4
+    ],
+    "costs": [
+     1.6875,
+     1.6875,
+     2.0,
+     1.78125,
+     1.75
+    ]
+   },
+   {
+    "parity": 0,
+    "p": [
+     0.0625,
+     0.1875,
+     0.0625,
+     0.1875,
+     0.0625,
+     0.1875,
+     0.0625,
+     0.1875
+    ],
+    "moments": [
+     1.0,
+     -0.5,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "optimal": 1.75,
+    "first": [
+     3,
+     4
+    ],
+    "costs": [
+     1.75,
+     1.75,
+     2.0,
+     1.8125,
+     1.75
+    ]
+   }
+  ],
+  "regret": 0.03125,
+  "replay": {
+   "full": 1.71875,
+   "merged": 1.75,
+   "success": 1.0
+  }
+ },
+ "overall": {
+  "old000": 42,
+  "full": 1.703125,
+  "merged": 1.71875,
+  "success": 1.0,
+  "regret": 0.015625,
+  "first_paid_frames": 1
+ }
+}
+certificate/bellman.py --verify
+narrow nodes per task 66
+0 {'min': 1.0, 'stop': 1.0, 'voi': 1.0, 'stop_voi': 1.0, 'voi_stop': 1.0, 'pair': 1.0, 'pred_uncertainty': 1.0, 'stop_worst_tie': 1.0, 'voi_worst_tie': 1.0}
+1 {'min': 1.333333, 'stop': 1.333333, 'voi': 1.333333, 'stop_voi': 1.333333, 'voi_stop': 1.333333, 'pair': 1.416667, 'pred_uncertainty': 1.333333, 'stop_worst_tie': 1.333333, 'voi_worst_tie': 1.333333}
+2 {'min': 1.75, 'stop': 1.75, 'voi': 1.75, 'stop_voi': 1.75, 'voi_stop': 1.75, 'pair': 1.75, 'pred_uncertainty': 1.75, 'stop_worst_tie': 1.75, 'voi_worst_tie': 1.75}
+3 {'min': 1.708333, 'stop': 1.75, 'voi': 1.75, 'stop_voi': 1.75, 'voi_stop': 1.75, 'pair': 1.708333, 'pred_uncertainty': 1.708333, 'stop_worst_tie': 2.0, 'voi_worst_tie': 2.0}
+all {'min': 1.447917, 'stop': 1.458333, 'voi': 1.458333, 'stop_voi': 1.458333, 'voi_stop': 1.458333, 'pair': 1.46875, 'pred_uncertainty': 1.447917, 'stop_worst_tie': 1.520833, 'voi_worst_tie': 1.520833}
+wide nodes per task 66
+0 {'min': 1.0, 'stop': 1.0, 'voi': 1.0, 'stop_voi': 1.0, 'voi_stop': 1.0, 'pair': 1.0, 'pred_uncertainty': 1.0, 'stop_worst_tie': 1.0, 'voi_worst_tie': 1.0}
+1 {'min': 1.125, 'stop': 1.125, 'voi': 1.125, 'stop_voi': 1.125, 'voi_stop': 1.125, 'pair': 1.125, 'pred_uncertainty': 1.125, 'stop_worst_tie': 1.125, 'voi_worst_tie': 1.125}
+2 {'min': 1.125, 'stop': 1.125, 'voi': 1.125, 'stop_voi': 1.125, 'voi_stop': 1.125, 'pair': 1.125, 'pred_uncertainty': 1.125, 'stop_worst_tie': 1.125, 'voi_worst_tie': 1.125}
+3 {'min': 1.125, 'stop': 1.125, 'voi': 1.125, 'stop_voi': 1.125, 'voi_stop': 1.125, 'pair': 1.125, 'pred_uncertainty': 1.125, 'stop_worst_tie': 1.125, 'voi_worst_tie': 1.125}
+all {'min': 1.09375, 'stop': 1.09375, 'voi': 1.09375, 'stop_voi': 1.09375, 'voi_stop': 1.09375, 'pair': 1.09375, 'pred_uncertainty': 1.09375, 'stop_worst_tie': 1.09375, 'voi_worst_tie': 1.09375}
+certificate/verify.py
+{
+  "narrow": {
+    "totals": {
+      "nodes": 1584,
+      "inequalities": 2068,
+      "nonterminal": 690,
+      "gini_argmaxes": 1450,
+      "gini_ties": 584,
+      "gini_nonoptimal": 0,
+      "terminal": 894,
+      "cells_per_case": 66
+    },
+    "equal_role_task_average": "139/96"
+  },
+  "wide": {
+    "totals": {
+      "nodes": 1584,
+      "inequalities": 2734,
+      "nonterminal": 690,
+      "gini_argmaxes": 1972,
+      "gini_ties": 594,
+      "gini_nonoptimal": 0,
+      "terminal": 894,
+      "cells_per_case": 66
+    },
+    "equal_role_task_average": "35/32"
+  }
+}
+certificate/memory.py --verify
+narrow {'contexts': 192, 'inequalities': 11600, 'strict_inequalities': 120, 'changed_vs_fixed_gini': 16, 'cost_totals': [(536, 1648, 1688, 576), (556, 1668, 1668, 556)], 'means': [{'flip_rate': 0.0, 'memory': 1.3958333333333333, 'gini_id_tie': 1.4479166666666667, 'reduction_pct': 3.5971223021582843}, {'flip_rate': 0.05, 'memory': 1.4010416666666667, 'gini_id_tie': 1.4479166666666667, 'reduction_pct': 3.237410071942448}, {'flip_rate': 0.1, 'memory': 1.40625, 'gini_id_tie': 1.4479166666666667, 'reduction_pct': 2.877697841726623}, {'flip_rate': 0.2, 'memory': 1.4166666666666667, 'gini_id_tie': 1.4479166666666667, 'reduction_pct': 2.1582733812949617}, {'flip_rate': 0.35, 'memory': 1.4322916666666667, 'gini_id_tie': 1.4479166666666667, 'reduction_pct': 1.0791366906474864}, {'flip_rate': 0.5, 'memory': 1.4479166666666667, 'gini_id_tie': 1.4479166666666667, 'reduction_pct': 0.0}]}
+wide {'contexts': 192, 'inequalities': 15776, 'strict_inequalities': 144, 'changed_vs_fixed_gini': 0, 'cost_totals': [(420, 1260, 1260, 420), (420, 1260, 1260, 420)], 'means': [{'flip_rate': 0.0, 'memory': 1.09375, 'gini_id_tie': 1.09375, 'reduction_pct': 0.0}, {'flip_rate': 0.05, 'memory': 1.09375, 'gini_id_tie': 1.09375, 'reduction_pct': 0.0}, {'flip_rate': 0.1, 'memory': 1.09375, 'gini_id_tie': 1.09375, 'reduction_pct': 0.0}, {'flip_rate': 0.2, 'memory': 1.09375, 'gini_id_tie': 1.09375, 'reduction_pct': 0.0}, {'flip_rate': 0.35, 'memory': 1.09375, 'gini_id_tie': 1.09375, 'reduction_pct': 0.0}, {'flip_rate': 0.5, 'memory': 1.09375, 'gini_id_tie': 1.09375, 'reduction_pct': 0.0}]}
+certificate/myopic.py --verify
+{
+  "narrow": {
+    "nodes": 12672,
+    "stop": 7152,
+    "mismatch": 0,
+    "query": 5520
+  },
+  "wide": {
+    "nodes": 12672,
+    "stop": 7152,
+    "mismatch": 0,
+    "query": 5520
+  }
+}
+
+certificate/stress.py --verify
+[
+  {
+    "p": 0.05,
+    "cost": {
+      "oracle": 1.3763541666666668,
+      "best_gini_tie": 1.40125,
+      "worst_gini_tie": 1.40125,
+      "uniform_optimal_tie_with_p": 1.4010416666666667
+    },
+    "all_roots": 192,
+    "gini_strictly_worse": 28,
+    "gap_to_best_gini_percent": 1.776687481415403,
+    "first_counterexample": {
+      "old": [
+        0,
+        0,
+        0
+      ],
+      "abc": [
+        1,
+        0,
+        2
+      ],
+      "task": 2,
+      "best": [
+        2
+      ],
+      "greedy": [
+        4
+      ],
+      "expected_after_first_with_optimal_continuation": [
+        2.05,
+        2.95,
+        2.0,
+        2.42875,
+        2.38
+      ],
+      "gini_after_first": [
+        0.0952375,
+        0.1807375,
+        0.095,
+        0.09725625,
+        0.09262467196132597
+      ]
+    }
+  },
+  {
+    "p": 0.1,
+    "cost": {
+      "oracle": 1.3877083333333333,
+      "best_gini_tie": 1.4070833333333332,
+      "worst_gini_tie": 1.4070833333333332,
+      "uniform_optimal_tie_with_p": 1.40625
+    },
+    "all_roots": 192,
+    "gini_strictly_worse": 28,
+    "gap_to_best_gini_percent": 1.3769618004145692,
+    "first_counterexample": {
+      "old": [
+        0,
+        0,
+        0
+      ],
+      "abc": [
+        1,
+        0,
+        2
+      ],
+      "task": 2,
+      "best": [
+        2
+      ],
+      "greedy": [
+        4
+      ],
+      "expected_after_first_with_optimal_continuation": [
+        2.1,
+        2.9,
+        2.0,
+        2.365,
+        2.27
+      ],
+      "gini_after_first": [
+        0.1818,
+        0.3258,
+        0.18,
+        0.1881,
+        0.1709890243902439
+      ]
+    }
+  },
+  {
+    "p": 0.2,
+    "cost": {
+      "oracle": 1.4091666666666667,
+      "best_gini_tie": 1.42,
+      "worst_gini_tie": 1.42,
+      "uniform_optimal_tie_with_p": 1.4166666666666667
+    },
+    "all_roots": 192,
+    "gini_strictly_worse": 28,
+    "gap_to_best_gini_percent": 0.7629107981220657,
+    "first_counterexample": {
+      "old": [
+        0,
+        0,
+        0
+      ],
+      "abc": [
+        1,
+        0,
+        2
+      ],
+      "task": 2,
+      "best": [
+        2
+      ],
+      "greedy": [
+        4
+      ],
+      "expected_after_first_with_optimal_continuation": [
+        2.2,
+        2.8,
+        2.0,
+        2.26,
+        2.08
+      ],
+      "gini_after_first": [
+        0.3328,
+        0.5248,
+        0.32,
+        0.3456,
+        0.2876235294117647
+      ]
+    }
+  },
+  {
+    "p": 0.35,
+    "cost": {
+      "oracle": 1.4322916666666667,
+      "best_gini_tie": 1.4322916666666667,
+      "worst_gini_tie": 1.4322916666666667,
+      "uniform_optimal_tie_with_p": 1.4322916666666667
+    },
+    "all_roots": 192,
+    "gini_strictly_worse": 0,
+    "gap_to_best_gini_percent": 0.0,
+    "first_counterexample": null
+  },
+  {
+    "p": 0.5,
+    "cost": {
+      "oracle": 1.4479166666666667,
+      "best_gini_tie": 1.4479166666666667,
+      "worst_gini_tie": 1.4479166666666667,
+      "uniform_optimal_tie_with_p": 1.4479166666666667
+    },
+    "all_roots": 192,
+    "gini_strictly_worse": 0,
+    "gap_to_best_gini_percent": 0.0,
+    "first_counterexample": null
+  }
+]
+
+stream_cert/verify.py
+{
+ "total_trees": 184550,
+ "pareto_sizes": {
+  "1": 14,
+  "2": 4,
+  "3": 4,
+  "5": 2
+ },
+ "tests": {
+  "uniform": {
+   "weights": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "averages": [
+    1.4479166666666667,
+    1.4479166666666667,
+    1.4479166666666667
+   ],
+   "roots": 192,
+   "strict_gap": 0,
+   "ties_matter": 0
+  },
+  "iid_10pct": {
+   "weights": [
+    729,
+    81,
+    81,
+    9,
+    81,
+    9,
+    9,
+    1
+   ],
+   "averages": [
+    1.3877083333333333,
+    1.4070833333333332,
+    1.4070833333333332
+   ],
+   "roots": 192,
+   "strict_gap": 28,
+   "ties_matter": 0
+  },
+  "joint": {
+   "weights": [
+    2,
+    3,
+    4,
+    6,
+    15,
+    1,
+    6,
+    9
+   ],
+   "averages": [
+    1.4373867753623188,
+    1.4422554347826086,
+    1.4422554347826086
+   ],
+   "roots": 192,
+   "strict_gap": 12,
+   "ties_matter": 0
+  },
+  "one_axis": {
+   "weights": [
+    1,
+    29,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "averages": [
+    1.3865740740740742,
+    1.4085648148148149,
+    1.4085648148148149
+   ],
+   "roots": 192,
+   "strict_gap": 16,
+   "ties_matter": 0
+  },
+  "mirror": {
+   "weights": [
+    41,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    47
+   ],
+   "averages": [
+    1.4268617021276595,
+    1.458554964539007,
+    1.458554964539007
+   ],
+   "roots": 192,
+   "strict_gap": 54,
+   "ties_matter": 0
+  },
+  "near_zero": {
+   "weights": [
+    10000000,
+    1,
+    1,
+    3,
+    2,
+    1,
+    4,
+    3
+   ],
+   "averages": [
+    1.3645835177080567,
+    1.434895928385274,
+    1.434895928385274
+   ],
+   "roots": 192,
+   "strict_gap": 32,
+   "ties_matter": 0
+  }
+ }
+}
+stream_cert/moments.py
+Strictly necessary individual coordinates ['1', '2', '4', '3', '5', '6']
+Third-order negative checks 352
+Candidate depth vectors with positive exposing measures 42
+Minimum universal affine dimension 6
+stream_cert/crosscheck.py
+maximum absolute numerical gaps 8.881784197001252e-16 8.881784197001252e-16
+{
+  "seed": 501762,
+  "distribution_count": 52,
+  "positive_random_priors": 48,
+  "deterministic_priors": 4,
+  "absolute_tolerance": 1e-12,
+  "checks": {
+    "identical_frontiers": 24,
+    "nondominated_vectors": 44,
+    "truth_calls": 9984,
+    "gini_calls": 1920
+  }
+}
+PASS

@@ -1,0 +1,194 @@
+{
+  "results": [
+    {
+      "features": "physics",
+      "prediction_time": 20,
+      "n": 18,
+      "failure_count": 4,
+      "leave_one_task_out_coverage": 18,
+      "raw_features": 9,
+      "max_projected_dimensions": 8,
+      "brier": 0.12201111581875018,
+      "auc": 0.9285714285714286,
+      "development_predictions": [
+        {
+          "episode": "runs/dev_baseline_v1/task06_init000/result.json",
+          "failure_probability": 0.5570124262025542,
+          "failure": 0
+        },
+        {
+          "episode": "runs/dev_baseline_v1/task07_init000/result.json",
+          "failure_probability": 0.227023356833979,
+          "failure": 1
+        }
+      ]
+    },
+    {
+      "features": "entropy",
+      "prediction_time": 20,
+      "n": 18,
+      "failure_count": 4,
+      "leave_one_task_out_coverage": 18,
+      "raw_features": 7,
+      "max_projected_dimensions": 8,
+      "brier": 0.37828200497186976,
+      "auc": 0.0714285714285714,
+      "development_predictions": [
+        {
+          "episode": "runs/dev_baseline_v1/task06_init000/result.json",
+          "failure_probability": 0.39183468240431824,
+          "failure": 0
+        },
+        {
+          "episode": "runs/dev_baseline_v1/task07_init000/result.json",
+          "failure_probability": 0.48511130842686956,
+          "failure": 1
+        }
+      ]
+    },
+    {
+      "features": "layer0",
+      "prediction_time": 20,
+      "n": 18,
+      "failure_count": 4,
+      "leave_one_task_out_coverage": 18,
+      "raw_features": 4096,
+      "max_projected_dimensions": 8,
+      "brier": 0.25,
+      "auc": 0.5,
+      "development_predictions": [
+        {
+          "episode": "runs/dev_baseline_v1/task06_init000/result.json",
+          "failure_probability": 0.5,
+          "failure": 0
+        },
+        {
+          "episode": "runs/dev_baseline_v1/task07_init000/result.json",
+          "failure_probability": 0.5,
+          "failure": 1
+        }
+      ]
+    },
+    {
+      "features": "layer4",
+      "prediction_time": 20,
+      "n": 18,
+      "failure_count": 4,
+      "leave_one_task_out_coverage": 18,
+      "raw_features": 4096,
+      "max_projected_dimensions": 8,
+      "brier": 0.5053551543259303,
+      "auc": 0.125,
+      "development_predictions": [
+        {
+          "episode": "runs/dev_baseline_v1/task06_init000/result.json",
+          "failure_probability": 0.625213283501722,
+          "failure": 0
+        },
+        {
+          "episode": "runs/dev_baseline_v1/task07_init000/result.json",
+          "failure_probability": 0.02295127054657489,
+          "failure": 1
+        }
+      ]
+    },
+    {
+      "features": "layer8",
+      "prediction_time": 20,
+      "n": 18,
+      "failure_count": 4,
+      "leave_one_task_out_coverage": 18,
+      "raw_features": 4096,
+      "max_projected_dimensions": 8,
+      "brier": 0.40523710667304785,
+      "auc": 0.5535714285714286,
+      "development_predictions": [
+        {
+          "episode": "runs/dev_baseline_v1/task06_init000/result.json",
+          "failure_probability": 1.0140981220179613e-05,
+          "failure": 0
+        },
+        {
+          "episode": "runs/dev_baseline_v1/task07_init000/result.json",
+          "failure_probability": 0.029422293456834774,
+          "failure": 1
+        }
+      ]
+    },
+    {
+      "features": "layer16",
+      "prediction_time": 20,
+      "n": 18,
+      "failure_count": 4,
+      "leave_one_task_out_coverage": 18,
+      "raw_features": 4096,
+      "max_projected_dimensions": 8,
+      "brier": 0.4437961220749791,
+      "auc": 0.1964285714285714,
+      "development_predictions": [
+        {
+          "episode": "runs/dev_baseline_v1/task06_init000/result.json",
+          "failure_probability": 0.9405954906285183,
+          "failure": 0
+        },
+        {
+          "episode": "runs/dev_baseline_v1/task07_init000/result.json",
+          "failure_probability": 0.9934620525834992,
+          "failure": 1
+        }
+      ]
+    },
+    {
+      "features": "layer24",
+      "prediction_time": 20,
+      "n": 18,
+      "failure_count": 4,
+      "leave_one_task_out_coverage": 18,
+      "raw_features": 4096,
+      "max_projected_dimensions": 8,
+      "brier": 0.5891398540430264,
+      "auc": 0.12500000000000003,
+      "development_predictions": [
+        {
+          "episode": "runs/dev_baseline_v1/task06_init000/result.json",
+          "failure_probability": 0.0014941890280752044,
+          "failure": 0
+        },
+        {
+          "episode": "runs/dev_baseline_v1/task07_init000/result.json",
+          "failure_probability": 0.9153414029178465,
+          "failure": 1
+        }
+      ]
+    },
+    {
+      "features": "layer32",
+      "prediction_time": 20,
+      "n": 18,
+      "failure_count": 4,
+      "leave_one_task_out_coverage": 18,
+      "raw_features": 4096,
+      "max_projected_dimensions": 8,
+      "brier": 0.26043097773035684,
+      "auc": 0.6071428571428571,
+      "development_predictions": [
+        {
+          "episode": "runs/dev_baseline_v1/task06_init000/result.json",
+          "failure_probability": 0.9999233011187724,
+          "failure": 0
+        },
+        {
+          "episode": "runs/dev_baseline_v1/task07_init000/result.json",
+          "failure_probability": 0.9972722443367001,
+          "failure": 1
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "small sample",
+    "exploratory uncalibrated probes",
+    "no new mechanism claim",
+    "layer0 last-token representation can be constant"
+  ]
+}

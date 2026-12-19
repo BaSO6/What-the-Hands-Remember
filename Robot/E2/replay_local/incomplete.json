@@ -1,0 +1,7 @@
+{
+  "status": "BLOCKED",
+  "last": {},
+  "verified_pairs": 0,
+  "native_accepted": false,
+  "error": "Traceback (most recent call last):\n  File \"/Users/liubeibeizzicloud.com/Documents/ChatGPT/Robot/E2/vla_replay.py\", line 67, in replay\n    e=environment(raw,out);policy=e.Policy()\n  File \"/Users/liubeibeizzicloud.com/Documents/ChatGPT/Robot/E2/vla_replay.py\", line 29, in environment\n    if not status['ready']:raise RuntimeError('Original environment not matched. See preflight.json.')\nRuntimeError: Original environment not matched. See preflight.json.\n"
+}

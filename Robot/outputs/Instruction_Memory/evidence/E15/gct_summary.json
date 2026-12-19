@@ -1,0 +1,1021 @@
+{
+  "archive": "gct_icml_audit_20261120.zip",
+  "sha256": "02647c261c2949e222b4aa60ffb3a262aa9b899f5e1793bc8a5d889edafe2b89",
+  "paired_files": 240,
+  "candidate_rows": 1200,
+  "source_worlds": 120,
+  "directed": [
+    "geometry_stage",
+    "bounded_geometry",
+    "readiness_gate6"
+  ],
+  "random_control": "random_matched",
+  "interpretation": [
+    "Development archive only. First means earliest archived cut per world, chosen retrospectively.",
+    "Agreement is a sensitivity subset filtered after choosing the cut. All uses two correlated cuts per world.",
+    "NOOP is the verified repeated canonical continuation. Source is the original trajectory.",
+    "Fixed and selector rows are observed terminal results. Ceilings choose and score on identical data.",
+    "NOOP outcome is a privileged binary terminal label, not an estimated risk or a deployable signal.",
+    "Pairs require distinct worlds, same task, NOOP failure and a nonempty set of successful edits on each side.",
+    "Condition is natural procedural or stress, not a match on state or estimated risk.",
+    "Zero-edit branches are retained, checked against NOOP, and counted as scheduled but not edited."
+  ],
+  "panels": {
+    "cut40": {
+      "n": 120,
+      "worlds": 120,
+      "source_success": 92,
+      "noop_success": 95,
+      "disagreements": 13,
+      "fixed": {
+        "noop": {
+          "success": 95,
+          "rescues": 0,
+          "harms": 0,
+          "net": 0,
+          "scheduled": 0,
+          "edited": 0
+        },
+        "geometry_stage": {
+          "success": 86,
+          "rescues": 7,
+          "harms": 16,
+          "net": -9,
+          "scheduled": 120,
+          "edited": 120
+        },
+        "bounded_geometry": {
+          "success": 92,
+          "rescues": 7,
+          "harms": 10,
+          "net": -3,
+          "scheduled": 120,
+          "edited": 120
+        },
+        "readiness_gate6": {
+          "success": 97,
+          "rescues": 4,
+          "harms": 2,
+          "net": 2,
+          "scheduled": 120,
+          "edited": 56
+        },
+        "random_matched": {
+          "success": 96,
+          "rescues": 8,
+          "harms": 7,
+          "net": 1,
+          "scheduled": 120,
+          "edited": 120
+        }
+      },
+      "selectors": {
+        "ridge": {
+          "success": 92,
+          "rescues": 0,
+          "harms": 3,
+          "net": -3,
+          "scheduled": 22,
+          "edited": 21
+        },
+        "factorized": {
+          "success": 94,
+          "rescues": 0,
+          "harms": 1,
+          "net": -1,
+          "scheduled": 16,
+          "edited": 16
+        },
+        "factorized_pessimistic": {
+          "success": 95,
+          "rescues": 0,
+          "harms": 0,
+          "net": 0,
+          "scheduled": 6,
+          "edited": 6
+        }
+      },
+      "zero_edits": {
+        "geometry_stage": 0,
+        "bounded_geometry": 0,
+        "readiness_gate6": 64,
+        "random_matched": 0
+      },
+      "zero_edit_flips": 0,
+      "directed": {
+        "ceilings": {
+          "best_fixed": {
+            "success": 97,
+            "rescues": 4,
+            "harms": 2,
+            "net": 2,
+            "scheduled": 120,
+            "edited": 56
+          },
+          "noop_outcome": {
+            "success": 102,
+            "rescues": 7,
+            "harms": 0,
+            "net": 7,
+            "scheduled": 25,
+            "edited": 25
+          },
+          "noop_outcome_task": {
+            "success": 104,
+            "rescues": 9,
+            "harms": 0,
+            "net": 9,
+            "scheduled": 17,
+            "edited": 17
+          },
+          "pointwise": {
+            "success": 105,
+            "rescues": 10,
+            "harms": 0,
+            "net": 10,
+            "scheduled": 10,
+            "edited": 10
+          }
+        },
+        "rescuable_points": 10,
+        "rescuable_worlds": 10,
+        "same_task_pairs": 6,
+        "disjoint_pairs": 2,
+        "same_task_condition_pairs": 2,
+        "same_task_condition_disjoint_pairs": 1
+      },
+      "with_random": {
+        "ceilings": {
+          "best_fixed": {
+            "success": 97,
+            "rescues": 4,
+            "harms": 2,
+            "net": 2,
+            "scheduled": 120,
+            "edited": 56
+          },
+          "noop_outcome": {
+            "success": 103,
+            "rescues": 8,
+            "harms": 0,
+            "net": 8,
+            "scheduled": 25,
+            "edited": 25
+          },
+          "noop_outcome_task": {
+            "success": 105,
+            "rescues": 10,
+            "harms": 0,
+            "net": 10,
+            "scheduled": 19,
+            "edited": 19
+          },
+          "pointwise": {
+            "success": 106,
+            "rescues": 11,
+            "harms": 0,
+            "net": 11,
+            "scheduled": 11,
+            "edited": 11
+          }
+        },
+        "rescuable_points": 11,
+        "rescuable_worlds": 11,
+        "same_task_pairs": 6,
+        "disjoint_pairs": 2,
+        "same_task_condition_pairs": 2,
+        "same_task_condition_disjoint_pairs": 1
+      }
+    },
+    "cut40_agree": {
+      "n": 107,
+      "worlds": 107,
+      "source_success": 87,
+      "noop_success": 87,
+      "disagreements": 0,
+      "fixed": {
+        "noop": {
+          "success": 87,
+          "rescues": 0,
+          "harms": 0,
+          "net": 0,
+          "scheduled": 0,
+          "edited": 0
+        },
+        "geometry_stage": {
+          "success": 78,
+          "rescues": 2,
+          "harms": 11,
+          "net": -9,
+          "scheduled": 107,
+          "edited": 107
+        },
+        "bounded_geometry": {
+          "success": 85,
+          "rescues": 3,
+          "harms": 5,
+          "net": -2,
+          "scheduled": 107,
+          "edited": 107
+        },
+        "readiness_gate6": {
+          "success": 87,
+          "rescues": 2,
+          "harms": 2,
+          "net": 0,
+          "scheduled": 107,
+          "edited": 52
+        },
+        "random_matched": {
+          "success": 86,
+          "rescues": 3,
+          "harms": 4,
+          "net": -1,
+          "scheduled": 107,
+          "edited": 107
+        }
+      },
+      "selectors": {
+        "ridge": {
+          "success": 85,
+          "rescues": 0,
+          "harms": 2,
+          "net": -2,
+          "scheduled": 21,
+          "edited": 20
+        },
+        "factorized": {
+          "success": 87,
+          "rescues": 0,
+          "harms": 0,
+          "net": 0,
+          "scheduled": 15,
+          "edited": 15
+        },
+        "factorized_pessimistic": {
+          "success": 87,
+          "rescues": 0,
+          "harms": 0,
+          "net": 0,
+          "scheduled": 6,
+          "edited": 6
+        }
+      },
+      "zero_edits": {
+        "geometry_stage": 0,
+        "bounded_geometry": 0,
+        "readiness_gate6": 55,
+        "random_matched": 0
+      },
+      "zero_edit_flips": 0,
+      "directed": {
+        "ceilings": {
+          "best_fixed": {
+            "success": 87,
+            "rescues": 0,
+            "harms": 0,
+            "net": 0,
+            "scheduled": 0,
+            "edited": 0
+          },
+          "noop_outcome": {
+            "success": 90,
+            "rescues": 3,
+            "harms": 0,
+            "net": 3,
+            "scheduled": 20,
+            "edited": 20
+          },
+          "noop_outcome_task": {
+            "success": 91,
+            "rescues": 4,
+            "harms": 0,
+            "net": 4,
+            "scheduled": 8,
+            "edited": 8
+          },
+          "pointwise": {
+            "success": 92,
+            "rescues": 5,
+            "harms": 0,
+            "net": 5,
+            "scheduled": 5,
+            "edited": 5
+          }
+        },
+        "rescuable_points": 5,
+        "rescuable_worlds": 5,
+        "same_task_pairs": 1,
+        "disjoint_pairs": 1,
+        "same_task_condition_pairs": 1,
+        "same_task_condition_disjoint_pairs": 1
+      },
+      "with_random": {
+        "ceilings": {
+          "best_fixed": {
+            "success": 87,
+            "rescues": 0,
+            "harms": 0,
+            "net": 0,
+            "scheduled": 0,
+            "edited": 0
+          },
+          "noop_outcome": {
+            "success": 90,
+            "rescues": 3,
+            "harms": 0,
+            "net": 3,
+            "scheduled": 20,
+            "edited": 20
+          },
+          "noop_outcome_task": {
+            "success": 92,
+            "rescues": 5,
+            "harms": 0,
+            "net": 5,
+            "scheduled": 10,
+            "edited": 10
+          },
+          "pointwise": {
+            "success": 93,
+            "rescues": 6,
+            "harms": 0,
+            "net": 6,
+            "scheduled": 6,
+            "edited": 6
+          }
+        },
+        "rescuable_points": 6,
+        "rescuable_worlds": 6,
+        "same_task_pairs": 1,
+        "disjoint_pairs": 1,
+        "same_task_condition_pairs": 1,
+        "same_task_condition_disjoint_pairs": 1
+      }
+    },
+    "first": {
+      "n": 120,
+      "worlds": 120,
+      "source_success": 92,
+      "noop_success": 97,
+      "disagreements": 13,
+      "fixed": {
+        "noop": {
+          "success": 97,
+          "rescues": 0,
+          "harms": 0,
+          "net": 0,
+          "scheduled": 0,
+          "edited": 0
+        },
+        "geometry_stage": {
+          "success": 87,
+          "rescues": 5,
+          "harms": 15,
+          "net": -10,
+          "scheduled": 120,
+          "edited": 120
+        },
+        "bounded_geometry": {
+          "success": 91,
+          "rescues": 5,
+          "harms": 11,
+          "net": -6,
+          "scheduled": 120,
+          "edited": 120
+        },
+        "readiness_gate6": {
+          "success": 98,
+          "rescues": 3,
+          "harms": 2,
+          "net": 1,
+          "scheduled": 120,
+          "edited": 56
+        },
+        "random_matched": {
+          "success": 96,
+          "rescues": 6,
+          "harms": 7,
+          "net": -1,
+          "scheduled": 120,
+          "edited": 120
+        }
+      },
+      "selectors": {
+        "ridge": {
+          "success": 94,
+          "rescues": 0,
+          "harms": 3,
+          "net": -3,
+          "scheduled": 22,
+          "edited": 21
+        },
+        "factorized": {
+          "success": 96,
+          "rescues": 0,
+          "harms": 1,
+          "net": -1,
+          "scheduled": 16,
+          "edited": 16
+        },
+        "factorized_pessimistic": {
+          "success": 97,
+          "rescues": 0,
+          "harms": 0,
+          "net": 0,
+          "scheduled": 7,
+          "edited": 7
+        }
+      },
+      "zero_edits": {
+        "geometry_stage": 0,
+        "bounded_geometry": 0,
+        "readiness_gate6": 64,
+        "random_matched": 0
+      },
+      "zero_edit_flips": 0,
+      "directed": {
+        "ceilings": {
+          "best_fixed": {
+            "success": 98,
+            "rescues": 3,
+            "harms": 2,
+            "net": 1,
+            "scheduled": 120,
+            "edited": 56
+          },
+          "noop_outcome": {
+            "success": 102,
+            "rescues": 5,
+            "harms": 0,
+            "net": 5,
+            "scheduled": 23,
+            "edited": 23
+          },
+          "noop_outcome_task": {
+            "success": 104,
+            "rescues": 7,
+            "harms": 0,
+            "net": 7,
+            "scheduled": 13,
+            "edited": 13
+          },
+          "pointwise": {
+            "success": 105,
+            "rescues": 8,
+            "harms": 0,
+            "net": 8,
+            "scheduled": 8,
+            "edited": 8
+          }
+        },
+        "rescuable_points": 8,
+        "rescuable_worlds": 8,
+        "same_task_pairs": 6,
+        "disjoint_pairs": 2,
+        "same_task_condition_pairs": 2,
+        "same_task_condition_disjoint_pairs": 1
+      },
+      "with_random": {
+        "ceilings": {
+          "best_fixed": {
+            "success": 98,
+            "rescues": 3,
+            "harms": 2,
+            "net": 1,
+            "scheduled": 120,
+            "edited": 56
+          },
+          "noop_outcome": {
+            "success": 103,
+            "rescues": 6,
+            "harms": 0,
+            "net": 6,
+            "scheduled": 23,
+            "edited": 23
+          },
+          "noop_outcome_task": {
+            "success": 105,
+            "rescues": 8,
+            "harms": 0,
+            "net": 8,
+            "scheduled": 15,
+            "edited": 15
+          },
+          "pointwise": {
+            "success": 106,
+            "rescues": 9,
+            "harms": 0,
+            "net": 9,
+            "scheduled": 9,
+            "edited": 9
+          }
+        },
+        "rescuable_points": 9,
+        "rescuable_worlds": 9,
+        "same_task_pairs": 6,
+        "disjoint_pairs": 2,
+        "same_task_condition_pairs": 2,
+        "same_task_condition_disjoint_pairs": 1
+      }
+    },
+    "first_agree": {
+      "n": 107,
+      "worlds": 107,
+      "source_success": 88,
+      "noop_success": 88,
+      "disagreements": 0,
+      "fixed": {
+        "noop": {
+          "success": 88,
+          "rescues": 0,
+          "harms": 0,
+          "net": 0,
+          "scheduled": 0,
+          "edited": 0
+        },
+        "geometry_stage": {
+          "success": 79,
+          "rescues": 1,
+          "harms": 10,
+          "net": -9,
+          "scheduled": 107,
+          "edited": 107
+        },
+        "bounded_geometry": {
+          "success": 85,
+          "rescues": 2,
+          "harms": 5,
+          "net": -3,
+          "scheduled": 107,
+          "edited": 107
+        },
+        "readiness_gate6": {
+          "success": 88,
+          "rescues": 2,
+          "harms": 2,
+          "net": 0,
+          "scheduled": 107,
+          "edited": 53
+        },
+        "random_matched": {
+          "success": 86,
+          "rescues": 2,
+          "harms": 4,
+          "net": -2,
+          "scheduled": 107,
+          "edited": 107
+        }
+      },
+      "selectors": {
+        "ridge": {
+          "success": 86,
+          "rescues": 0,
+          "harms": 2,
+          "net": -2,
+          "scheduled": 21,
+          "edited": 20
+        },
+        "factorized": {
+          "success": 88,
+          "rescues": 0,
+          "harms": 0,
+          "net": 0,
+          "scheduled": 15,
+          "edited": 15
+        },
+        "factorized_pessimistic": {
+          "success": 88,
+          "rescues": 0,
+          "harms": 0,
+          "net": 0,
+          "scheduled": 7,
+          "edited": 7
+        }
+      },
+      "zero_edits": {
+        "geometry_stage": 0,
+        "bounded_geometry": 0,
+        "readiness_gate6": 54,
+        "random_matched": 0
+      },
+      "zero_edit_flips": 0,
+      "directed": {
+        "ceilings": {
+          "best_fixed": {
+            "success": 88,
+            "rescues": 0,
+            "harms": 0,
+            "net": 0,
+            "scheduled": 0,
+            "edited": 0
+          },
+          "noop_outcome": {
+            "success": 90,
+            "rescues": 2,
+            "harms": 0,
+            "net": 2,
+            "scheduled": 19,
+            "edited": 19
+          },
+          "noop_outcome_task": {
+            "success": 91,
+            "rescues": 3,
+            "harms": 0,
+            "net": 3,
+            "scheduled": 7,
+            "edited": 7
+          },
+          "pointwise": {
+            "success": 92,
+            "rescues": 4,
+            "harms": 0,
+            "net": 4,
+            "scheduled": 4,
+            "edited": 4
+          }
+        },
+        "rescuable_points": 4,
+        "rescuable_worlds": 4,
+        "same_task_pairs": 1,
+        "disjoint_pairs": 1,
+        "same_task_condition_pairs": 1,
+        "same_task_condition_disjoint_pairs": 1
+      },
+      "with_random": {
+        "ceilings": {
+          "best_fixed": {
+            "success": 88,
+            "rescues": 0,
+            "harms": 0,
+            "net": 0,
+            "scheduled": 0,
+            "edited": 0
+          },
+          "noop_outcome": {
+            "success": 90,
+            "rescues": 2,
+            "harms": 0,
+            "net": 2,
+            "scheduled": 19,
+            "edited": 19
+          },
+          "noop_outcome_task": {
+            "success": 92,
+            "rescues": 4,
+            "harms": 0,
+            "net": 4,
+            "scheduled": 9,
+            "edited": 9
+          },
+          "pointwise": {
+            "success": 93,
+            "rescues": 5,
+            "harms": 0,
+            "net": 5,
+            "scheduled": 5,
+            "edited": 5
+          }
+        },
+        "rescuable_points": 5,
+        "rescuable_worlds": 5,
+        "same_task_pairs": 1,
+        "disjoint_pairs": 1,
+        "same_task_condition_pairs": 1,
+        "same_task_condition_disjoint_pairs": 1
+      }
+    },
+    "all": {
+      "n": 240,
+      "worlds": 120,
+      "source_success": 184,
+      "noop_success": 185,
+      "disagreements": 21,
+      "fixed": {
+        "noop": {
+          "success": 185,
+          "rescues": 0,
+          "harms": 0,
+          "net": 0,
+          "scheduled": 0,
+          "edited": 0
+        },
+        "geometry_stage": {
+          "success": 176,
+          "rescues": 12,
+          "harms": 21,
+          "net": -9,
+          "scheduled": 240,
+          "edited": 240
+        },
+        "bounded_geometry": {
+          "success": 183,
+          "rescues": 13,
+          "harms": 15,
+          "net": -2,
+          "scheduled": 240,
+          "edited": 240
+        },
+        "readiness_gate6": {
+          "success": 179,
+          "rescues": 7,
+          "harms": 13,
+          "net": -6,
+          "scheduled": 240,
+          "edited": 155
+        },
+        "random_matched": {
+          "success": 190,
+          "rescues": 15,
+          "harms": 10,
+          "net": 5,
+          "scheduled": 240,
+          "edited": 240
+        }
+      },
+      "selectors": {
+        "ridge": {
+          "success": 182,
+          "rescues": 2,
+          "harms": 5,
+          "net": -3,
+          "scheduled": 65,
+          "edited": 64
+        },
+        "factorized": {
+          "success": 185,
+          "rescues": 1,
+          "harms": 1,
+          "net": 0,
+          "scheduled": 33,
+          "edited": 33
+        },
+        "factorized_pessimistic": {
+          "success": 185,
+          "rescues": 0,
+          "harms": 0,
+          "net": 0,
+          "scheduled": 17,
+          "edited": 17
+        }
+      },
+      "zero_edits": {
+        "geometry_stage": 0,
+        "bounded_geometry": 0,
+        "readiness_gate6": 85,
+        "random_matched": 0
+      },
+      "zero_edit_flips": 0,
+      "directed": {
+        "ceilings": {
+          "best_fixed": {
+            "success": 185,
+            "rescues": 0,
+            "harms": 0,
+            "net": 0,
+            "scheduled": 0,
+            "edited": 0
+          },
+          "noop_outcome": {
+            "success": 198,
+            "rescues": 13,
+            "harms": 0,
+            "net": 13,
+            "scheduled": 55,
+            "edited": 55
+          },
+          "noop_outcome_task": {
+            "success": 201,
+            "rescues": 16,
+            "harms": 0,
+            "net": 16,
+            "scheduled": 50,
+            "edited": 50
+          },
+          "pointwise": {
+            "success": 202,
+            "rescues": 17,
+            "harms": 0,
+            "net": 17,
+            "scheduled": 17,
+            "edited": 17
+          }
+        },
+        "rescuable_points": 17,
+        "rescuable_worlds": 16,
+        "same_task_pairs": 14,
+        "disjoint_pairs": 3,
+        "same_task_condition_pairs": 5,
+        "same_task_condition_disjoint_pairs": 2
+      },
+      "with_random": {
+        "ceilings": {
+          "best_fixed": {
+            "success": 190,
+            "rescues": 15,
+            "harms": 10,
+            "net": 5,
+            "scheduled": 240,
+            "edited": 240
+          },
+          "noop_outcome": {
+            "success": 200,
+            "rescues": 15,
+            "harms": 0,
+            "net": 15,
+            "scheduled": 55,
+            "edited": 55
+          },
+          "noop_outcome_task": {
+            "success": 203,
+            "rescues": 18,
+            "harms": 0,
+            "net": 18,
+            "scheduled": 55,
+            "edited": 55
+          },
+          "pointwise": {
+            "success": 205,
+            "rescues": 20,
+            "harms": 0,
+            "net": 20,
+            "scheduled": 20,
+            "edited": 20
+          }
+        },
+        "rescuable_points": 20,
+        "rescuable_worlds": 19,
+        "same_task_pairs": 16,
+        "disjoint_pairs": 4,
+        "same_task_condition_pairs": 6,
+        "same_task_condition_disjoint_pairs": 3
+      }
+    },
+    "all_agree": {
+      "n": 219,
+      "worlds": 118,
+      "source_success": 174,
+      "noop_success": 174,
+      "disagreements": 0,
+      "fixed": {
+        "noop": {
+          "success": 174,
+          "rescues": 0,
+          "harms": 0,
+          "net": 0,
+          "scheduled": 0,
+          "edited": 0
+        },
+        "geometry_stage": {
+          "success": 162,
+          "rescues": 4,
+          "harms": 16,
+          "net": -12,
+          "scheduled": 219,
+          "edited": 219
+        },
+        "bounded_geometry": {
+          "success": 171,
+          "rescues": 5,
+          "harms": 8,
+          "net": -3,
+          "scheduled": 219,
+          "edited": 219
+        },
+        "readiness_gate6": {
+          "success": 164,
+          "rescues": 3,
+          "harms": 13,
+          "net": -10,
+          "scheduled": 219,
+          "edited": 144
+        },
+        "random_matched": {
+          "success": 173,
+          "rescues": 6,
+          "harms": 7,
+          "net": -1,
+          "scheduled": 219,
+          "edited": 219
+        }
+      },
+      "selectors": {
+        "ridge": {
+          "success": 171,
+          "rescues": 0,
+          "harms": 3,
+          "net": -3,
+          "scheduled": 60,
+          "edited": 59
+        },
+        "factorized": {
+          "success": 174,
+          "rescues": 0,
+          "harms": 0,
+          "net": 0,
+          "scheduled": 31,
+          "edited": 31
+        },
+        "factorized_pessimistic": {
+          "success": 174,
+          "rescues": 0,
+          "harms": 0,
+          "net": 0,
+          "scheduled": 17,
+          "edited": 17
+        }
+      },
+      "zero_edits": {
+        "geometry_stage": 0,
+        "bounded_geometry": 0,
+        "readiness_gate6": 75,
+        "random_matched": 0
+      },
+      "zero_edit_flips": 0,
+      "directed": {
+        "ceilings": {
+          "best_fixed": {
+            "success": 174,
+            "rescues": 0,
+            "harms": 0,
+            "net": 0,
+            "scheduled": 0,
+            "edited": 0
+          },
+          "noop_outcome": {
+            "success": 179,
+            "rescues": 5,
+            "harms": 0,
+            "net": 5,
+            "scheduled": 45,
+            "edited": 45
+          },
+          "noop_outcome_task": {
+            "success": 181,
+            "rescues": 7,
+            "harms": 0,
+            "net": 7,
+            "scheduled": 31,
+            "edited": 31
+          },
+          "pointwise": {
+            "success": 182,
+            "rescues": 8,
+            "harms": 0,
+            "net": 8,
+            "scheduled": 8,
+            "edited": 8
+          }
+        },
+        "rescuable_points": 8,
+        "rescuable_worlds": 7,
+        "same_task_pairs": 3,
+        "disjoint_pairs": 2,
+        "same_task_condition_pairs": 3,
+        "same_task_condition_disjoint_pairs": 2
+      },
+      "with_random": {
+        "ceilings": {
+          "best_fixed": {
+            "success": 174,
+            "rescues": 0,
+            "harms": 0,
+            "net": 0,
+            "scheduled": 0,
+            "edited": 0
+          },
+          "noop_outcome": {
+            "success": 180,
+            "rescues": 6,
+            "harms": 0,
+            "net": 6,
+            "scheduled": 45,
+            "edited": 45
+          },
+          "noop_outcome_task": {
+            "success": 182,
+            "rescues": 8,
+            "harms": 0,
+            "net": 8,
+            "scheduled": 36,
+            "edited": 36
+          },
+          "pointwise": {
+            "success": 184,
+            "rescues": 10,
+            "harms": 0,
+            "net": 10,
+            "scheduled": 10,
+            "edited": 10
+          }
+        },
+        "rescuable_points": 10,
+        "rescuable_worlds": 9,
+        "same_task_pairs": 4,
+        "disjoint_pairs": 3,
+        "same_task_condition_pairs": 4,
+        "same_task_condition_disjoint_pairs": 3
+      }
+    }
+  }
+}

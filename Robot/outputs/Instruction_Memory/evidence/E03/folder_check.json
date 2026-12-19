@@ -1,0 +1,79 @@
+{
+  "inventory": {
+    "top_level_projects_and_files": 17,
+    "archives": 19,
+    "local_files_excluding_environments": 2016,
+    "counts": {
+      "defense_3min_20261108": 11,
+      "defense_followup_20261108": 44,
+      "defense_repr_3min_20261109": 10,
+      "defense_science_3min_20261109": 20,
+      "dynamic_failure_experiment": 114,
+      "gct_feedback_results_20261119.zip": 1,
+      "gct_icml_audit_20261120": 10,
+      "gct_opportunity_figures_20261120": 9,
+      "gct_opportunity_progress_20261120_v2.zip": 1,
+      "gct_opportunity_source_20261120": 11,
+      "gct_response_handoff_v3_20261121": 13,
+      "gct_v19_integral_gpu1_20261116": 239,
+      "proposal": 55,
+      "response_figures_20261119": 6,
+      "robot_coupling_lab": 1380,
+      "tmp": 18,
+      "toy_experiment": 74
+    },
+    "keyword_hits": []
+  },
+  "language_pair": [
+    {
+      "init": 0,
+      "different_commands": 219,
+      "first": 0,
+      "proxy_last10": 0,
+      "proxy_any10": 0,
+      "old_goal_ever": 2
+    },
+    {
+      "init": 1,
+      "different_commands": 220,
+      "first": 0,
+      "proxy_last10": 0,
+      "proxy_any10": 0,
+      "old_goal_ever": 0
+    },
+    {
+      "init": 2,
+      "different_commands": 220,
+      "first": 0,
+      "proxy_last10": 0,
+      "proxy_any10": 0,
+      "old_goal_ever": 0
+    }
+  ],
+  "gct": {
+    "all": {
+      "total": 120,
+      "noop_success": 95,
+      "noop_failed": 25,
+      "rescued_by_some": 10,
+      "no_rescue_among_failures": 15,
+      "at_risk_among_successes": 23,
+      "rescues": 18,
+      "harms": 28,
+      "ties": 314,
+      "zero_mse": 0.12777777777777777
+    },
+    "source_agrees": {
+      "total": 107,
+      "noop_success": 87,
+      "noop_failed": 20,
+      "rescued_by_some": 5,
+      "no_rescue_among_failures": 15,
+      "at_risk_among_successes": 16,
+      "rescues": 7,
+      "harms": 18,
+      "ties": 296,
+      "zero_mse": 0.0778816199376947
+    }
+  }
+}

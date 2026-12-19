@@ -1,0 +1,66 @@
+{
+  "fresh_worlds": 0,
+  "actual_new_policy_calls": 0,
+  "actual_new_physical_steps": 0,
+  "n_confirmed_worlds": 0,
+  "new_success_rate": null,
+  "R": null,
+  "H": null,
+  "U": null,
+  "reason": "no matched active GPU session",
+  "old_trace_dispatch": {
+    "status": "DISPATCH_ONLY_OLD_LOGS",
+    "old_worlds": 40,
+    "matched_commands": 52665,
+    "paths": 148,
+    "decision_rows_checked": 400,
+    "new_physics": 0,
+    "new_openvla_calls": 0
+  },
+  "old_prefix": {
+    "status": "OFFLINE_INTERFACES_ONLY",
+    "prefixes": 40,
+    "systems": [
+      "NOOP",
+      "Z_NEG",
+      "Current_S_z",
+      "GRU1s1729_W_z",
+      "GRU8s1729_W_z",
+      "GRU8mean_W_z",
+      "GRU8s2718_W_z",
+      "GRU8s3141_W_z",
+      "History_J_full",
+      "GRU8s1729_W_full"
+    ],
+    "manifest": 40,
+    "new_episodes": 0
+  },
+  "frozen": {
+    "status": "PREPARED_NOT_EXECUTED",
+    "backbone": "OpenVLA 80970322773f81baa2e22fe495d0487b93a05cfa",
+    "primary": "GRU8s1729_W_z",
+    "matched": [
+      "GRU1s1729_W_z",
+      "Current_S_z",
+      "NOOP",
+      "Z_NEG",
+      "History_J_full",
+      "GRU8s1729_W_full"
+    ],
+    "secondary": "all three seeds, equal-score average, all six directions retained",
+    "initial": "blocks 1-2 (40), no refit during validation",
+    "criterion": "R>=3, H<=1, R-H>=2. Report full and excluding task 02 regardless.",
+    "extension": "blocks 3-4 for total DEV 120; blocks 5-6 optional for DEV 160; same tasks, new initializations, do not merge with held-out task cross-validation",
+    "tie": "zero margin, NOOP then menu; round margin to 12 decimals",
+    "seconds": 0.8944742090534419,
+    "model_sha256": "8701ebab6d381f53297c6354e5395431177b7c4f1c231bb4a661f86363f7aaf4",
+    "manifest_sha256": "cd69e031ff316403260b561648e96350332c801d66b6837abfe2d7469d50dbba"
+  },
+  "old_replay_only": {
+    "NOOP": 26,
+    "GRU8_1729": 32,
+    "Current_BCE_increment": 31,
+    "denominator": 40
+  },
+  "unseen_task_family_verified": false
+}

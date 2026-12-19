@@ -1,0 +1,15 @@
+{
+  "task": {
+    "id": "T08",
+    "suite": "libero_spatial",
+    "task_id": 7,
+    "instruction": "pick up the black bowl on the stove and place it on the plate"
+  },
+  "init": 20,
+  "success": false,
+  "steps": 300,
+  "seconds": 385.0693542957306,
+  "prompt_mode": "single",
+  "sample": false,
+  "valid": true
+}

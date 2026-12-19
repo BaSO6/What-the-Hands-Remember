@@ -1,0 +1,18 @@
+cp_kvm_dev31_e1_20261212_26_t06 t = 44 commands = 288 {'numpy': '1.26.4', 'scipy': '1.13.1', 'mujoco': '2.3.7', 'robosuite': '1.4.0'}
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python /Users/liubeibeizzicloud.com/Documents/ChatGPT/Robot/work/action_sim/.venv/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Strict control errors [1.79563864e-11 3.36804504e-16 5.44824699e-16 3.46944695e-17]
+Commands 50 / 288
+Commands 100 / 288
+Commands 150 / 288
+Commands 200 / 288
+Commands 250 / 288
+Archive exact overlaps 4 5
+Reversed 100 / 288
+Reversed 200 / 288
+Validated 1440 observations {50: {'mug': 108, 'hit': 108}, 100: {'mug': 57, 'hit': 57}, 150: {'mug': 59, 'hit': 59}, 200: {'mug': 86, 'hit': 86}, 250: {'mug': 115, 'hit': 115}}

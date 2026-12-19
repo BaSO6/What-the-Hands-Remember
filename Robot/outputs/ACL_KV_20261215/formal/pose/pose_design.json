@@ -1,0 +1,7 @@
+{
+"purpose":"Supplementary test of response-model robustness to arm pose. Not the official LIBERO benchmark, and not an independent new set of tasks.",
+"sampling":"For each of the same 40 tasks, generate a fresh seeded environment per draw. Before ten neutral settling actions perturb each of the seven initial arm joints by independent N(0,0.015^2) radians. Use draw 0,1 to train and 2,3 to tune with the original action grids. Draws 4 through 53 form a new fixed set of 2000 test starts with their own 48 native prefixes. Use independent procedural seeds 172610000 + 10000*suite_index + 100*task + draw in spatial,object,goal,10 order. No test metrics for tuning.",
+"limits":"Same 80 calibration and 80 validation response panels for every learnable new response selector. Pose q is the seven-vector before the step, available to all. Old response models kept as frozen transfer controls. Dynamic storage at exactly 3 bits across all layers. Offline selection, no claim of online improvement.",
+"stability":"Store simulated time at every step. Keep all rows and failures, report sensitivity to any time reversal in a separate table. Do not use future simulator state to choose compressors.",
+"evaluation":"Candidate pool identical to the original mixed3. Hold selection models fixed before running the 2000 tests. Compare five-step conditional energy error and selection regret with paired task resampling by suite. Report added calibration and state input, pose-blind controls and the same regression with the pose interaction removed."
+}

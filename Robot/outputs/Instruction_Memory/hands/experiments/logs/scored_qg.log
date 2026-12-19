@@ -1,0 +1,27 @@
+bt n=800.000 success=0.563 correct=0.566 B_correct=0.655 T_correct=0.477 D=0.438 writer_invalid=0.000 reader_invalid=0.000
+code n=800.000 success=0.941 correct=0.946 B_correct=1.000 T_correct=0.893 D=0.000 writer_invalid=0.000 reader_invalid=0.000
+current n=800.000 success=0.496 correct=0.500 B_correct=0.500 T_correct=0.500 D=0.000 writer_invalid=0.000 reader_invalid=0.000
+flip_B n=800.000 success=0.484 correct=0.486 B_correct=0.485 T_correct=0.487 D=0.324 writer_invalid=0.000 reader_invalid=0.000
+flip_T n=800.000 success=0.511 correct=0.514 B_correct=0.515 T_correct=0.512 D=0.324 writer_invalid=0.000 reader_invalid=0.000
+iso n=800.000 success=0.710 correct=0.714 B_correct=1.000 T_correct=0.428 D=0.469 writer_invalid=0.000 reader_invalid=0.000
+iso_flip_B n=800.000 success=0.713 correct=0.717 B_correct=1.000 T_correct=0.434 D=0.458 writer_invalid=0.000 reader_invalid=0.000
+iso_flip_T n=800.000 success=0.718 correct=0.722 B_correct=1.000 T_correct=0.444 D=0.446 writer_invalid=0.000 reader_invalid=0.000
+long n=800.000 success=0.941 correct=0.946 B_correct=1.000 T_correct=0.893 D=0.000 writer_invalid=0.000 reader_invalid=0.000
+model_B n=800.000 success=0.506 correct=0.510 B_correct=0.515 T_correct=0.505 D=0.422 writer_invalid=0.000 reader_invalid=0.000
+model_T n=800.000 success=0.488 correct=0.491 B_correct=0.500 T_correct=0.483 D=0.313 writer_invalid=0.000 reader_invalid=0.000
+native n=800.000 success=0.499 correct=0.501 B_correct=0.515 T_correct=0.487 D=0.297 writer_invalid=0.000 reader_invalid=0.000
+only_B n=800.000 success=0.744 correct=0.749 B_correct=1.000 T_correct=0.498 D=0.419 writer_invalid=0.000 reader_invalid=0.000
+only_T n=800.000 success=0.693 correct=0.697 B_correct=0.500 T_correct=0.895 D=0.311 writer_invalid=0.000 reader_invalid=0.000
+recent n=800.000 success=0.609 correct=0.614 B_correct=0.625 T_correct=0.603 D=0.000 writer_invalid=0.000 reader_invalid=0.000
+rescue_B n=800.000 success=0.737 correct=0.740 B_correct=1.000 T_correct=0.481 D=0.410 writer_invalid=0.000 reader_invalid=0.000
+rescue_T n=800.000 success=0.704 correct=0.707 B_correct=0.515 T_correct=0.899 D=0.385 writer_invalid=0.000 reader_invalid=0.000
+short n=800.000 success=0.499 correct=0.501 B_correct=0.515 T_correct=0.487 D=0.297 writer_invalid=0.000 reader_invalid=0.000
+tb n=800.000 success=0.446 correct=0.448 B_correct=0.366 T_correct=0.529 D=0.541 writer_invalid=0.000 reader_invalid=0.000
+two n=800.000 success=0.718 correct=0.721 B_correct=0.956 T_correct=0.486 D=0.395 writer_invalid=0.000 reader_invalid=0.000
+two_fix_B n=800.000 success=0.741 correct=0.745 B_correct=1.000 T_correct=0.490 D=0.402 writer_invalid=0.000 reader_invalid=0.000
+two_fix_T n=800.000 success=0.919 correct=0.923 B_correct=0.956 T_correct=0.889 D=0.029 writer_invalid=0.000 reader_invalid=0.000
+two_flip_B n=800.000 success=0.716 correct=0.719 B_correct=0.948 T_correct=0.491 D=0.387 writer_invalid=0.000 reader_invalid=0.000
+two_flip_T n=800.000 success=0.694 correct=0.698 B_correct=0.945 T_correct=0.451 D=0.430 writer_invalid=0.000 reader_invalid=0.000
+uniform n=800.000 success=0.610 correct=0.614 B_correct=0.625 T_correct=0.603 D=0.000 writer_invalid=0.000 reader_invalid=0.000
+window n=800.000 success=0.798 correct=0.802 B_correct=1.000 T_correct=0.604 D=0.285 writer_invalid=0.000 reader_invalid=0.000
+{'n': 800, 'reads_per_arm': 9600, 'delta': 0.2974999999999989, 'ci95': [0.27541666666666664, 0.3195833333333333], 'sd': 0.3205203233934572, 'power_n': 323, 'D_short': 0.2974999999999989, 'success_short': 0.4988541666666669, 'correct_short': 0.5012500000000002, 'B_success_short': 0.5125, 'T_success_short': 0.4852083333333333, 'joint_success_short': 0.2566666666666668, 'D_long': 0.0, 'success_long': 0.9414583333333298, 'correct_long': 0.9462499999999965, 'B_success_long': 0.995, 'T_success_long': 0.887916666666669, 'joint_success_long': 0.887916666666669, 'short_only': 261, 'long_only': 4510, 'both_fail': 301, 'both_success': 4528}

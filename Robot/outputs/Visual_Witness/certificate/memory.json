@@ -1,0 +1,537 @@
+{
+  "narrow": {
+    "contexts": 192,
+    "inequalities": 11600,
+    "strict_inequalities": 120,
+    "changed_vs_fixed_gini": 16,
+    "cost_totals": [
+      [
+        536,
+        1648,
+        1688,
+        576
+      ],
+      [
+        556,
+        1668,
+        1668,
+        556
+      ]
+    ],
+    "examples": [
+      {
+        "old": [
+          0,
+          1,
+          1
+        ],
+        "abc": [
+          0,
+          1,
+          2
+        ],
+        "task": 2,
+        "first": 4,
+        "lengths_by_distance": [
+          4,
+          11,
+          10,
+          3
+        ],
+        "fixed_gini": [
+          5,
+          11,
+          9,
+          3
+        ]
+      },
+      {
+        "old": [
+          1,
+          1,
+          1
+        ],
+        "abc": [
+          0,
+          1,
+          2
+        ],
+        "task": 2,
+        "first": 4,
+        "lengths_by_distance": [
+          5,
+          10,
+          9,
+          4
+        ],
+        "fixed_gini": [
+          5,
+          11,
+          9,
+          3
+        ]
+      },
+      {
+        "old": [
+          0,
+          0,
+          0
+        ],
+        "abc": [
+          0,
+          2,
+          1
+        ],
+        "task": 2,
+        "first": 4,
+        "lengths_by_distance": [
+          3,
+          9,
+          11,
+          5
+        ],
+        "fixed_gini": [
+          5,
+          11,
+          9,
+          3
+        ]
+      },
+      {
+        "old": [
+          1,
+          0,
+          0
+        ],
+        "abc": [
+          0,
+          2,
+          1
+        ],
+        "task": 2,
+        "first": 4,
+        "lengths_by_distance": [
+          3,
+          9,
+          11,
+          5
+        ],
+        "fixed_gini": [
+          4,
+          12,
+          10,
+          2
+        ]
+      },
+      {
+        "old": [
+          0,
+          0,
+          1
+        ],
+        "abc": [
+          0,
+          2,
+          1
+        ],
+        "task": 2,
+        "first": 4,
+        "lengths_by_distance": [
+          2,
+          10,
+          12,
+          4
+        ],
+        "fixed_gini": [
+          5,
+          11,
+          9,
+          3
+        ]
+      },
+      {
+        "old": [
+          1,
+          0,
+          1
+        ],
+        "abc": [
+          0,
+          2,
+          1
+        ],
+        "task": 2,
+        "first": 4,
+        "lengths_by_distance": [
+          2,
+          10,
+          12,
+          4
+        ],
+        "fixed_gini": [
+          4,
+          12,
+          10,
+          2
+        ]
+      },
+      {
+        "old": [
+          0,
+          0,
+          0
+        ],
+        "abc": [
+          1,
+          0,
+          2
+        ],
+        "task": 2,
+        "first": 4,
+        "lengths_by_distance": [
+          5,
+          10,
+          9,
+          4
+        ],
+        "fixed_gini": [
+          5,
+          11,
+          9,
+          3
+        ]
+      },
+      {
+        "old": [
+          1,
+          0,
+          0
+        ],
+        "abc": [
+          1,
+          0,
+          2
+        ],
+        "task": 2,
+        "first": 4,
+        "lengths_by_distance": [
+          4,
+          11,
+          10,
+          3
+        ],
+        "fixed_gini": [
+          5,
+          11,
+          9,
+          3
+        ]
+      },
+      {
+        "old": [
+          0,
+          0,
+          0
+        ],
+        "abc": [
+          1,
+          2,
+          0
+        ],
+        "task": 2,
+        "first": 3,
+        "lengths_by_distance": [
+          5,
+          10,
+          9,
+          4
+        ],
+        "fixed_gini": [
+          5,
+          11,
+          9,
+          3
+        ]
+      },
+      {
+        "old": [
+          0,
+          0,
+          1
+        ],
+        "abc": [
+          1,
+          2,
+          0
+        ],
+        "task": 2,
+        "first": 3,
+        "lengths_by_distance": [
+          4,
+          11,
+          10,
+          3
+        ],
+        "fixed_gini": [
+          5,
+          11,
+          9,
+          3
+        ]
+      },
+      {
+        "old": [
+          0,
+          1,
+          0
+        ],
+        "abc": [
+          2,
+          0,
+          1
+        ],
+        "task": 2,
+        "first": 4,
+        "lengths_by_distance": [
+          2,
+          10,
+          12,
+          4
+        ],
+        "fixed_gini": [
+          4,
+          12,
+          10,
+          2
+        ]
+      },
+      {
+        "old": [
+          1,
+          1,
+          0
+        ],
+        "abc": [
+          2,
+          0,
+          1
+        ],
+        "task": 2,
+        "first": 4,
+        "lengths_by_distance": [
+          2,
+          10,
+          12,
+          4
+        ],
+        "fixed_gini": [
+          5,
+          11,
+          9,
+          3
+        ]
+      },
+      {
+        "old": [
+          0,
+          1,
+          1
+        ],
+        "abc": [
+          2,
+          0,
+          1
+        ],
+        "task": 2,
+        "first": 4,
+        "lengths_by_distance": [
+          3,
+          9,
+          11,
+          5
+        ],
+        "fixed_gini": [
+          4,
+          12,
+          10,
+          2
+        ]
+      },
+      {
+        "old": [
+          1,
+          1,
+          1
+        ],
+        "abc": [
+          2,
+          0,
+          1
+        ],
+        "task": 2,
+        "first": 4,
+        "lengths_by_distance": [
+          3,
+          9,
+          11,
+          5
+        ],
+        "fixed_gini": [
+          5,
+          11,
+          9,
+          3
+        ]
+      },
+      {
+        "old": [
+          1,
+          1,
+          0
+        ],
+        "abc": [
+          2,
+          1,
+          0
+        ],
+        "task": 2,
+        "first": 3,
+        "lengths_by_distance": [
+          4,
+          11,
+          10,
+          3
+        ],
+        "fixed_gini": [
+          5,
+          11,
+          9,
+          3
+        ]
+      },
+      {
+        "old": [
+          1,
+          1,
+          1
+        ],
+        "abc": [
+          2,
+          1,
+          0
+        ],
+        "task": 2,
+        "first": 3,
+        "lengths_by_distance": [
+          5,
+          10,
+          9,
+          4
+        ],
+        "fixed_gini": [
+          5,
+          11,
+          9,
+          3
+        ]
+      }
+    ],
+    "means": [
+      {
+        "flip_rate": 0.0,
+        "memory": 1.3958333333333333,
+        "gini_id_tie": 1.4479166666666667,
+        "reduction_pct": 3.5971223021582843
+      },
+      {
+        "flip_rate": 0.05,
+        "memory": 1.4010416666666667,
+        "gini_id_tie": 1.4479166666666667,
+        "reduction_pct": 3.237410071942448
+      },
+      {
+        "flip_rate": 0.1,
+        "memory": 1.40625,
+        "gini_id_tie": 1.4479166666666667,
+        "reduction_pct": 2.877697841726623
+      },
+      {
+        "flip_rate": 0.2,
+        "memory": 1.4166666666666667,
+        "gini_id_tie": 1.4479166666666667,
+        "reduction_pct": 2.1582733812949617
+      },
+      {
+        "flip_rate": 0.35,
+        "memory": 1.4322916666666667,
+        "gini_id_tie": 1.4479166666666667,
+        "reduction_pct": 1.0791366906474864
+      },
+      {
+        "flip_rate": 0.5,
+        "memory": 1.4479166666666667,
+        "gini_id_tie": 1.4479166666666667,
+        "reduction_pct": 0.0
+      }
+    ]
+  },
+  "wide": {
+    "contexts": 192,
+    "inequalities": 15776,
+    "strict_inequalities": 144,
+    "changed_vs_fixed_gini": 0,
+    "cost_totals": [
+      [
+        420,
+        1260,
+        1260,
+        420
+      ],
+      [
+        420,
+        1260,
+        1260,
+        420
+      ]
+    ],
+    "examples": [],
+    "means": [
+      {
+        "flip_rate": 0.0,
+        "memory": 1.09375,
+        "gini_id_tie": 1.09375,
+        "reduction_pct": 0.0
+      },
+      {
+        "flip_rate": 0.05,
+        "memory": 1.09375,
+        "gini_id_tie": 1.09375,
+        "reduction_pct": 0.0
+      },
+      {
+        "flip_rate": 0.1,
+        "memory": 1.09375,
+        "gini_id_tie": 1.09375,
+        "reduction_pct": 0.0
+      },
+      {
+        "flip_rate": 0.2,
+        "memory": 1.09375,
+        "gini_id_tie": 1.09375,
+        "reduction_pct": 0.0
+      },
+      {
+        "flip_rate": 0.35,
+        "memory": 1.09375,
+        "gini_id_tie": 1.09375,
+        "reduction_pct": 0.0
+      },
+      {
+        "flip_rate": 0.5,
+        "memory": 1.09375,
+        "gini_id_tie": 1.09375,
+        "reduction_pct": 0.0
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "task_id": 3,
+  "initial_state_id": 1,
+  "instruction": "pick up the black bowl on the cookie box and place it on the plate",
+  "seed": 20264109,
+  "split": "train",
+  "success": true,
+  "steps": 114,
+  "seconds": 51.38769793510437,
+  "error": null,
+  "valid_episode": true,
+  "status": "completed"
+}

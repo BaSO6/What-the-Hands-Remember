@@ -1,0 +1,84 @@
+Looking in indexes: https://mirrors.ivolces.com/pypi/simple/
+Collecting timm==0.9.10
+  Downloading https://mirrors.ivolces.com/pypi/packages/f0/1e/05287cb8984229d101874433df472b1fa3dcd6f746ccb6e8a26c7deeb1c7/timm-0.9.10-py3-none-any.whl (2.2 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.2/2.2 MB 88.8 MB/s eta 0:00:00
+Collecting transformers==4.40.1
+  Downloading https://mirrors.ivolces.com/pypi/packages/cf/90/2596ac2ab49c4df6ff1fceaf7f5afb18401ba2f326348ce1a6261a65e7ed/transformers-4.40.1-py3-none-any.whl (9.0 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.0/9.0 MB 291.0 MB/s eta 0:00:00
+Collecting tokenizers==0.19.1
+  Downloading https://mirrors.ivolces.com/pypi/packages/40/4f/eb78de4af3b17b589f43a369cbf0c3a7173f25c3d2cd93068852c07689aa/tokenizers-0.19.1-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (3.6 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.6/3.6 MB 492.9 MB/s eta 0:00:00
+Collecting accelerate==0.30.1
+  Downloading https://mirrors.ivolces.com/pypi/packages/e9/bb/1edd2c836071e91d2bd331b9542bbd592e23d1474645b9c6fd56232caace/accelerate-0.30.1-py3-none-any.whl (302 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 302.6/302.6 kB 454.9 MB/s eta 0:00:00
+Collecting sentencepiece==0.2.0
+  Downloading https://mirrors.ivolces.com/pypi/packages/a6/27/33019685023221ca8ed98e8ceb7ae5e166032686fa3662c68f1f1edf334e/sentencepiece-0.2.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (1.3 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 495.0 MB/s eta 0:00:00
+Collecting numpy==1.26.4
+  Downloading https://mirrors.ivolces.com/pypi/packages/4b/d7/ecf66c1cd12dc28b4040b15ab4d17b773b87fa9d29ca16125de01adb36cd/numpy-1.26.4-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (18.2 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 18.2/18.2 MB 482.1 MB/s eta 0:00:00
+Collecting pillow==11.3.0
+  Downloading https://mirrors.ivolces.com/pypi/packages/f0/16/1a6bf01fb622fb9cf5c91683823f073f053005c849b1f52ed613afcf8dae/pillow-11.3.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (6.6 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.6/6.6 MB 476.6 MB/s eta 0:00:00
+Collecting scipy==1.15.3
+  Downloading https://mirrors.ivolces.com/pypi/packages/8e/6d/41991e503e51fc1134502694c5fa7a1671501a17ffa12716a4a9151af3df/scipy-1.15.3-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (37.7 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 37.7/37.7 MB 493.9 MB/s eta 0:00:00
+Collecting safetensors==0.6.2
+  Downloading https://mirrors.ivolces.com/pypi/packages/fe/5d/5a514d7b88e310c8b146e2404e0dc161282e78634d9358975fd56dfd14be/safetensors-0.6.2-cp38-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (485 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 485.8/485.8 kB 469.7 MB/s eta 0:00:00
+Requirement already satisfied: torch>=1.7 in /root/miniconda3/lib/python3.10/site-packages (from timm==0.9.10) (2.4.1+cu121)
+Requirement already satisfied: torchvision in /root/miniconda3/lib/python3.10/site-packages (from timm==0.9.10) (0.19.1+cu121)
+Collecting pyyaml
+  Downloading https://mirrors.ivolces.com/pypi/packages/7a/1e/7acc4f0e74c4b3d9531e24739e0ab832a5edf40e64fbae1a9c01941cabd7/pyyaml-6.0.3-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (770 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 770.3/770.3 kB 481.1 MB/s eta 0:00:00
+Collecting huggingface-hub
+  Downloading https://mirrors.ivolces.com/pypi/packages/e7/1d/f38f1969e053cca5392d8dd6582f945df1d8a11ea32e9364a337c0c859aa/huggingface_hub-2.7.0-py3-none-any.whl (869 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 870.0/870.0 kB 487.0 MB/s eta 0:00:00
+Requirement already satisfied: regex!=2019.12.17 in /root/miniconda3/lib/python3.10/site-packages (from transformers==4.40.1) (2026.1.15)
+Requirement already satisfied: packaging>=20.0 in /root/miniconda3/lib/python3.10/site-packages (from transformers==4.40.1) (26.0)
+Requirement already satisfied: filelock in /root/miniconda3/lib/python3.10/site-packages (from transformers==4.40.1) (3.20.0)
+  Downloading https://mirrors.ivolces.com/pypi/packages/a8/af/48ac8483240de756d2438c380746e7130d1c6f75802ef22f3c6d49982787/huggingface_hub-0.36.2-py3-none-any.whl (566 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 566.4/566.4 kB 482.5 MB/s eta 0:00:00
+Requirement already satisfied: tqdm>=4.27 in /root/miniconda3/lib/python3.10/site-packages (from transformers==4.40.1) (4.65.0)
+Requirement already satisfied: requests in /root/miniconda3/lib/python3.10/site-packages (from transformers==4.40.1) (2.29.0)
+Requirement already satisfied: psutil in /root/miniconda3/lib/python3.10/site-packages (from accelerate==0.30.1) (7.2.2)
+Collecting hf-xet<2.0.0,>=1.1.3
+  Downloading https://mirrors.ivolces.com/pypi/packages/f8/1e/1e8ecc05ef034e9a95c18ed32d2ec07905a7cd2ca611a9d88e25ee1f4850/hf_xet-1.8.0-cp38-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (4.3 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.3/4.3 MB 473.0 MB/s eta 0:00:00
+Requirement already satisfied: typing-extensions>=3.7.4.3 in /root/miniconda3/lib/python3.10/site-packages (from huggingface-hub->timm==0.9.10) (4.15.0)
+Requirement already satisfied: fsspec>=2023.5.0 in /root/miniconda3/lib/python3.10/site-packages (from huggingface-hub->timm==0.9.10) (2025.12.0)
+Requirement already satisfied: nvidia-cufft-cu12==11.0.2.54 in /root/miniconda3/lib/python3.10/site-packages (from torch>=1.7->timm==0.9.10) (11.0.2.54)
+Requirement already satisfied: nvidia-cuda-runtime-cu12==12.1.105 in /root/miniconda3/lib/python3.10/site-packages (from torch>=1.7->timm==0.9.10) (12.1.105)
+Requirement already satisfied: nvidia-nccl-cu12==2.20.5 in /root/miniconda3/lib/python3.10/site-packages (from torch>=1.7->timm==0.9.10) (2.20.5)
+Requirement already satisfied: triton==3.0.0 in /root/miniconda3/lib/python3.10/site-packages (from torch>=1.7->timm==0.9.10) (3.0.0)
+Requirement already satisfied: sympy in /root/miniconda3/lib/python3.10/site-packages (from torch>=1.7->timm==0.9.10) (1.14.0)
+Requirement already satisfied: nvidia-nvtx-cu12==12.1.105 in /root/miniconda3/lib/python3.10/site-packages (from torch>=1.7->timm==0.9.10) (12.1.105)
+Requirement already satisfied: nvidia-cublas-cu12==12.1.3.1 in /root/miniconda3/lib/python3.10/site-packages (from torch>=1.7->timm==0.9.10) (12.1.3.1)
+Requirement already satisfied: nvidia-cuda-nvrtc-cu12==12.1.105 in /root/miniconda3/lib/python3.10/site-packages (from torch>=1.7->timm==0.9.10) (12.1.105)
+Requirement already satisfied: nvidia-cusolver-cu12==11.4.5.107 in /root/miniconda3/lib/python3.10/site-packages (from torch>=1.7->timm==0.9.10) (11.4.5.107)
+Requirement already satisfied: nvidia-cuda-cupti-cu12==12.1.105 in /root/miniconda3/lib/python3.10/site-packages (from torch>=1.7->timm==0.9.10) (12.1.105)
+Requirement already satisfied: nvidia-cusparse-cu12==12.1.0.106 in /root/miniconda3/lib/python3.10/site-packages (from torch>=1.7->timm==0.9.10) (12.1.0.106)
+Requirement already satisfied: nvidia-curand-cu12==10.3.2.106 in /root/miniconda3/lib/python3.10/site-packages (from torch>=1.7->timm==0.9.10) (10.3.2.106)
+Requirement already satisfied: networkx in /root/miniconda3/lib/python3.10/site-packages (from torch>=1.7->timm==0.9.10) (3.4.2)
+Requirement already satisfied: jinja2 in /root/miniconda3/lib/python3.10/site-packages (from torch>=1.7->timm==0.9.10) (3.1.3)
+Requirement already satisfied: nvidia-cudnn-cu12==9.1.0.70 in /root/miniconda3/lib/python3.10/site-packages (from torch>=1.7->timm==0.9.10) (9.1.0.70)
+Requirement already satisfied: nvidia-nvjitlink-cu12 in /root/miniconda3/lib/python3.10/site-packages (from nvidia-cusolver-cu12==11.4.5.107->torch>=1.7->timm==0.9.10) (12.9.86)
+Requirement already satisfied: urllib3<1.27,>=1.21.1 in /root/miniconda3/lib/python3.10/site-packages (from requests->transformers==4.40.1) (1.26.16)
+Requirement already satisfied: certifi>=2017.4.17 in /root/miniconda3/lib/python3.10/site-packages (from requests->transformers==4.40.1) (2023.5.7)
+Requirement already satisfied: charset-normalizer<4,>=2 in /root/miniconda3/lib/python3.10/site-packages (from requests->transformers==4.40.1) (2.0.4)
+Requirement already satisfied: idna<4,>=2.5 in /root/miniconda3/lib/python3.10/site-packages (from requests->transformers==4.40.1) (3.4)
+Requirement already satisfied: MarkupSafe>=2.0 in /root/miniconda3/lib/python3.10/site-packages (from jinja2->torch>=1.7->timm==0.9.10) (3.0.3)
+Requirement already satisfied: mpmath<1.4,>=1.1.0 in /root/miniconda3/lib/python3.10/site-packages (from sympy->torch>=1.7->timm==0.9.10) (1.3.0)
+Installing collected packages: sentencepiece, safetensors, pyyaml, pillow, numpy, hf-xet, scipy, huggingface-hub, tokenizers, transformers, accelerate, timm
+  Attempting uninstall: pillow
+    Found existing installation: pillow 12.1.0
+    Not uninstalling pillow at /root/miniconda3/lib/python3.10/site-packages, outside environment /root/kv_mechanism_20261216/env
+    Can't uninstall 'pillow'. No files were found to uninstall.
+  Attempting uninstall: numpy
+    Found existing installation: numpy 2.2.6
+    Not uninstalling numpy at /root/miniconda3/lib/python3.10/site-packages, outside environment /root/kv_mechanism_20261216/env
+    Can't uninstall 'numpy'. No files were found to uninstall.
+Successfully installed accelerate-0.30.1 hf-xet-1.8.0 huggingface-hub-0.36.2 numpy-1.26.4 pillow-11.3.0 pyyaml-6.0.3 safetensors-0.6.2 scipy-1.15.3 sentencepiece-0.2.0 timm-0.9.10 tokenizers-0.19.1 transformers-4.40.1
+
+[notice] A new release of pip is available: 23.0.1 -> 26.1.2
+[notice] To update, run: python -m pip install --upgrade pip

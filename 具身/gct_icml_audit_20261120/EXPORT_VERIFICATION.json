@@ -1,0 +1,90 @@
+{
+  "verified_utc": "2026-11-19T16:46:57.902606+00:00",
+  "packages": [
+    {
+      "archive_path": "/home/ma-user/modelarts/user-job-dir/robot/exports/gct_icml_audit_20261120/gct_icml_audit_20261120.zip",
+      "zip_bytes": 440680190,
+      "archive_entries": 3703,
+      "source_file_entries": 3700,
+      "sha256": "02647c261c2949e222b4aa60ffb3a262aa9b899f5e1793bc8a5d889edafe2b89",
+      "crc_test": "passed",
+      "all_manifest_hashes": "passed",
+      "numeric_npz_with_camera_fields_omitted": 0,
+      "camera_fields_omitted": 0,
+      "skipped": [],
+      "verified_snapshot_bytes": 474614980,
+      "includes_frozen_400_worlds": false
+    },
+    {
+      "archive_path": "/home/ma-user/modelarts/user-job-dir/robot/exports/gct_icml_audit_20261120/gct_icml_audit_20261120_history_early.zip",
+      "zip_bytes": 463116497,
+      "archive_entries": 2515,
+      "source_file_entries": 2513,
+      "sha256": "39fc435c22820f1e157d1d64e5bdad2a45b701307f6f80b6a6ce1266bba760b3",
+      "crc_test": "passed",
+      "all_manifest_hashes": "passed",
+      "numeric_npz_with_camera_fields_omitted": 99,
+      "camera_fields_omitted": 495,
+      "skipped": [],
+      "verified_snapshot_bytes": 965501857,
+      "includes_frozen_400_worlds": false
+    },
+    {
+      "archive_path": "/home/ma-user/modelarts/user-job-dir/robot/exports/gct_icml_audit_20261120/gct_icml_audit_20261120_history_v13_v14.zip",
+      "zip_bytes": 285763268,
+      "archive_entries": 429,
+      "source_file_entries": 427,
+      "sha256": "d47af5dff72cafecccf4864779fd74e0e832b099e780cdb56f0f2054f92cf0ba",
+      "crc_test": "passed",
+      "all_manifest_hashes": "passed",
+      "numeric_npz_with_camera_fields_omitted": 158,
+      "camera_fields_omitted": 1238,
+      "skipped": [],
+      "verified_snapshot_bytes": 312559368,
+      "includes_frozen_400_worlds": false
+    },
+    {
+      "archive_path": "/home/ma-user/modelarts/user-job-dir/robot/exports/gct_icml_audit_20261120/gct_icml_audit_20261120_history_v17_v20.zip",
+      "zip_bytes": 298334691,
+      "archive_entries": 1969,
+      "source_file_entries": 1967,
+      "sha256": "3db4b782a06a221e5de06d81dede0c44cd1c6870eaddc51fb6db0b230c46d4d4",
+      "crc_test": "passed",
+      "all_manifest_hashes": "passed",
+      "numeric_npz_with_camera_fields_omitted": 0,
+      "camera_fields_omitted": 0,
+      "skipped": [],
+      "verified_snapshot_bytes": 598702882,
+      "includes_frozen_400_worlds": false
+    }
+  ],
+  "expected_v21_coverage": {
+    "raw_pair_records": 240,
+    "raw_intervention_trajectories": 960,
+    "raw_baselines": 120,
+    "required_missing": [],
+    "selectors_recomputed_from_archive": {
+      "ridge": {
+        "choices": 22,
+        "rescue": 0,
+        "harm": 3
+      },
+      "factorized": {
+        "choices": 16,
+        "rescue": 0,
+        "harm": 1
+      },
+      "factorized_pessimistic": {
+        "choices": 7,
+        "rescue": 0,
+        "harm": 0
+      }
+    }
+  },
+  "limitations": [
+    "Canonical NOOP full trajectories for original 240 pairs were never retained. Terminal outcomes and replay diagnostics are included.",
+    "Independent one-step probe and unfinished feedback worlds are exported only to the extent already saved.",
+    "Legacy NPZ camera members are excluded, with numeric members verified byte-for-byte.",
+    "Frozen world plans/states/results, large model weights and source media are excluded."
+  ]
+}

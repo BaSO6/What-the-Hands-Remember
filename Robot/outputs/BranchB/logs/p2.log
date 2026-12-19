@@ -1,0 +1,8 @@
+Sat Dec 19 03:43:44 UTC 2026
+gemma best W-ensemble full 95 best count 94 {'n': 136, 'groups': 17, 'avg': 0.007352941176470588, 'ci': [-0.051470588235294115, 0.06617647058823528], 'lower': -0.08088235294117646, 'saves': 8, 'harms': 7} gates False
+ablation [('W', 1.471, 10, 8), ('I', 0.735, 8, 7), ('A', -0.735, 3, 4), ('wrongA', -1.471, 3, 5), ('wrongLink', 61.029, 95, 12)]
+qwen best U-direct full 96 best count 101 {'n': 136, 'groups': 17, 'avg': -0.03676470588235294, 'ci': [-0.11029411764705882, 0.029411764705882356], 'lower': -0.14705882352941177, 'saves': 8, 'harms': 13} gates False
+ablation [('W', -5.147, 6, 13), ('I', -2.206, 8, 11), ('A', 4.412, 8, 2), ('wrongA', 1.471, 7, 5), ('wrongLink', 66.176, 96, 6)]
+p2.lock 4dadfdfb0e5c8fcb6303524c479939d123d22e480ec07dc277bc966356627c27
+PASS B offline replay
+Sat Dec 19 03:43:51 UTC 2026

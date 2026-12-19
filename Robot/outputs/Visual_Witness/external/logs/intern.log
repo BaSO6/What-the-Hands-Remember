@@ -1,0 +1,46 @@
+[transformers] The tied weights mapping and config for this model specifies to tie model.language_model.embed_tokens.weight to lm_head.weight, but both are present in the checkpoints with different values, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning.
+libero 12 2400 4.94
+libero 96 2400 9.08
+libero 192 2400 13.93
+libero 288 2400 18.73
+libero 384 2400 23.28
+libero 480 2400 28.07
+libero 576 2400 32.88
+libero 672 2400 37.48
+libero 768 2400 42.2
+libero 864 2400 48.38
+libero 960 2400 55.29
+libero 1056 2400 61.79
+libero 1152 2400 68.72
+libero 1248 2400 75.57
+libero 1344 2400 80.45
+libero 1440 2400 84.44
+libero 1536 2400 88.4
+libero 1632 2400 92.35
+libero 1728 2400 96.32
+libero 1824 2400 100.3
+libero 1920 2400 104.32
+libero 2016 2400 108.33
+libero 2112 2400 112.29
+libero 2208 2400 116.21
+libero 2304 2400 120.17
+libero 2400 2400 124.12
+libero locked 3e331bc4652d88c04aea95ac19b174ae04d6993c7eb792a4901498d47ece1689
+flickr 12 1440 1.96
+flickr 96 1440 4.41
+flickr 192 1440 7.23
+flickr 288 1440 10.09
+flickr 384 1440 12.93
+flickr 480 1440 15.78
+flickr 576 1440 20.0
+flickr 672 1440 24.26
+flickr 768 1440 28.55
+flickr 864 1440 32.91
+flickr 960 1440 37.16
+flickr 1056 1440 41.37
+flickr 1152 1440 45.65
+flickr 1248 1440 49.93
+flickr 1344 1440 54.19
+flickr 1440 1440 58.44
+flickr locked 6c74a426125e126e95a8f9181cc6732fd4d9e510b70d3cbba7d0ff9cd3ffdacb
+COMPLETE

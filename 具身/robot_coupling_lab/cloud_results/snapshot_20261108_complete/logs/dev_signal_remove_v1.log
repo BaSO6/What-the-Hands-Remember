@@ -1,0 +1,29 @@
+Loading official pretrained model
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:00,  5.05it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:00<00:00,  6.02it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:00<00:00,  6.60it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00,  7.09it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00,  6.66it/s]
+Model ready
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python /home/ma-user/robot_coupling_20261108/.venv/lib/python3.9/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+TASK 6 pick up the black bowl next to the cookie box and place it on the plate
+{"episode": "task06_init000", "step": 0, "seconds": 7.7, "action": [0.089, -0.074, -0.003, 0.0, 0.0, 0.0, -1.0], "success": false}
+{"episode": "task06_init000", "step": 20, "seconds": 17.0, "action": [0.934, -0.001, -0.003, -0.021, -0.071, 0.0, -1.0], "success": false}
+{"episode": "task06_init000", "step": 40, "seconds": 26.2, "action": [0.188, -0.001, -0.765, 0.016, -0.129, 0.0, -1.0], "success": false}
+{"episode": "task06_init000", "step": 60, "seconds": 35.9, "action": [0.01, -0.158, -0.164, -0.002, 0.057, -0.026, 1.0], "success": false}
+{"episode": "task06_init000", "step": 80, "seconds": 46.4, "action": [-0.128, 0.638, 0.65, -0.107, 0.0, 0.0, 1.0], "success": false}
+{"episode": "task06_init000", "step": 100, "seconds": 58.1, "action": [-0.003, 0.77, -0.259, -0.037, -0.051, -0.027, 1.0], "success": false}
+{"episode": "task06_init000", "step": 120, "seconds": 70.1, "action": [-0.003, -0.013, -0.384, 0.03, 0.0, -0.066, 1.0], "success": false}
+EPISODE_RESULT {"task_id": 6, "initial_state_id": 0, "instruction": "pick up the black bowl next to the cookie box and place it on the plate", "seed": 20267108, "split": "development", "success": true, "steps": 123, "seconds": 72.12917923927307, "error": null, "valid_episode": true, "status": "completed"}
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+TASK 7 pick up the black bowl on the stove and place it on the plate
+{"episode": "task07_init000", "step": 0, "seconds": 6.8, "action": [-0.003, -0.158, -0.413, -0.054, -0.029, -0.006, -1.0], "success": false}
+{"episode": "task07_init000", "step": 20, "seconds": 15.8, "action": [-0.227, -0.158, -0.611, -0.003, 0.0, 0.04, -1.0], "success": false}
+{"episode": "task07_init000", "step": 40, "seconds": 23.6, "action": [0.122, -0.231, -0.003, 0.0, 0.166, -0.045, 1.0], "success": false}
+{"episode": "task07_init000", "step": 60, "seconds": 33.7, "action": [0.215, -0.001, 0.159, 0.0, 0.111, -0.017, 1.0], "success": false}
+{"episode": "task07_init000", "step": 80, "seconds": 43.2, "action": [0.716, 0.674, 0.313, 0.0, 0.032, 0.0, 1.0], "success": false}
+{"episode": "task07_init000", "step": 100, "seconds": 52.7, "action": [0.38, 0.439, -0.355, 0.039, -0.152, -0.066, 1.0], "success": false}
+{"episode": "task07_init000", "step": 120, "seconds": 61.7, "action": [-0.505, -0.001, -0.663, 0.011, -0.087, 0.0, 1.0], "success": true}
+EPISODE_RESULT {"task_id": 7, "initial_state_id": 0, "instruction": "pick up the black bowl on the stove and place it on the plate", "seed": 20268108, "split": "development", "success": true, "steps": 121, "seconds": 62.22998118400574, "error": null, "valid_episode": true, "status": "completed"}

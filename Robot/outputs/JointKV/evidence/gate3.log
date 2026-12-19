@@ -1,0 +1,30 @@
+W1212 23:11:21.673000 18365 site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+verified __init__.py
+verified configuration_prismatic.py
+verified modeling_prismatic.py
+verified processing_prismatic.py
+verified .gitattributes
+verified README.md
+verified added_tokens.json
+verified config.json
+verified dataset_statistics.json
+verified generation_config.json
+verified model-00001-of-00004.safetensors
+verified model-00002-of-00004.safetensors
+verified model-00003-of-00004.safetensors
+verified model-00004-of-00004.safetensors
+verified model.safetensors.index.json
+verified preprocessor_config.json
+verified special_tokens_map.json
+verified tokenizer.json
+verified tokenizer.model
+verified tokenizer_config.json
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:00,  4.70it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:00<00:00,  6.44it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:00<00:00,  6.22it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00,  6.74it/s]
+{'world': '26_t06', 'precision': 'bf16', 'checked': 13, 'max_logit_difference': 0.0, 'coordinates': 2408448, 'gate_mass': np.float64(0.2796861992665623), 'gate_minus_mass': np.float64(8.941975732048893e-09), 'delta_h_nonzero': 2, 'norm_CJ': np.float64(2.227088360444434e-08), 'norm_g': np.float64(4.102731749199087e-18), 'unit_gain': 1.1399478211480591e-18, 'ratio': np.float64(0.27785092734142164), 'residual': np.float64(7.072232678614997e-25), 'norm_u_K': np.float64(0.35472218655480386), 'norm_u_V': np.float64(0.9349717484318869)}
+{'world': '21_t01', 'precision': 'bf16', 'checked': 13, 'max_logit_difference': 0.0, 'coordinates': 2342912, 'gate_mass': np.float64(0.0764152771593753), 'gate_minus_mass': np.float64(3.776794224388662e-10), 'delta_h_nonzero': 3, 'norm_CJ': np.float64(1.0227239953956166e-09), 'norm_g': np.float64(1.9339910337729124e-16), 'unit_gain': 2.6243742081298978e-17, 'ratio': np.float64(0.13569733066498021), 'residual': np.float64(2.8525210332791787e-25), 'norm_u_K': np.float64(0.693197074278834), 'norm_u_V': np.float64(0.7207480948370711)}
+{'world': '22_t02', 'precision': 'bf16', 'checked': 13, 'max_logit_difference': 0.0, 'coordinates': 2326528, 'gate_mass': np.float64(0.34523799964521473), 'gate_minus_mass': np.float64(4.743270893369687e-07), 'delta_h_nonzero': 1, 'norm_CJ': np.float64(1.4408178071216949e-06), 'norm_g': np.float64(3.793412629068714e-09), 'unit_gain': 1.1061701601346135e-09, 'ratio': np.float64(0.29160290964871366), 'residual': np.float64(4.264116057710858e-22), 'norm_u_K': np.float64(0.762424885635613), 'norm_u_V': np.float64(0.6470767294251322)}
+{'world': '35_t05', 'precision': 'bf16', 'checked': 13, 'max_logit_difference': 0.0, 'coordinates': 2351104, 'gate_mass': np.float64(0.37719478470949436), 'gate_minus_mass': np.float64(1.0336969003502104e-12), 'delta_h_nonzero': 1, 'norm_CJ': np.float64(5.903051913043302e-12), 'norm_g': np.float64(3.095990698860526e-38), 'unit_gain': 9.379239839883166e-39, 'ratio': np.float64(0.3029479333815563), 'residual': np.float64(4.689778081538915e-27), 'norm_u_K': np.float64(0.78185407628249), 'norm_u_V': np.float64(0.6234614690583997)}
+{'world': '26_t06', 'precision': 'fp32', 'checked': 13, 'max_logit_difference': 0.166351318359375, 'coordinates': 2408448, 'gate_mass': np.float64(0.2796861992665623), 'gate_minus_mass': np.float64(1.0263520794165256e-08), 'delta_h_nonzero': 2, 'norm_CJ': np.float64(2.5586658952667835e-08), 'norm_g': np.float64(3.622051974844789e-18), 'unit_gain': 1.0135579437120818e-18, 'ratio': np.float64(0.2798297624526811), 'residual': np.float64(1.0271095203722409e-24), 'norm_u_K': np.float64(0.35498135484096466), 'norm_u_V': np.float64(0.9348733805790355)}
+{'world': '21_t01', 'precision': 'fp32', 'checked': 13, 'max_logit_difference': 0.18997955322265625, 'coordinates': 2342912, 'gate_mass': np.float64(0.0764152771593753), 'gate_minus_mass': np.float64(4.2850518767547284e-10), 'delta_h_nonzero': 3, 'norm_CJ': np.float64(1.160880654804221e-09), 'norm_g': np.float64(1.5569547458719823e-16), 'unit_gain': 2.113412890911555e-17, 'ratio': np.float64(0.13574016178151183), 'residual': np.float64(2.5748419946413825e-26), 'norm_u_K': np.float64(0.6917540121781879), 'norm_u_V': np.float64(0.7221332194514958)}
+{'world': '22_t02', 'precision': 'fp32', 'checked': 13, 'max_logit_difference': 0.2283477783203125, 'coordinates': 2326528, 'gate_mass': np.float64(0.34523799964521473), 'gate_minus_mass': np.float64(4.740960258419046e-07), 'delta_h_nonzero': 1, 'norm_CJ': np.float64(1.441457484458566e-06), 'norm_g': np.float64(3.4181977485281766e-09), 'unit_gain': 9.988986768337584e-10, 'ratio': np.float64(0.29222963395370233), 'residual': np.float64(1.2945376586454883e-22), 'norm_u_K': np.float64(0.7624141318935799), 'norm_u_V': np.float64(0.6470893999201055)}
+{'world': '35_t05', 'precision': 'fp32', 'checked': 13, 'max_logit_difference': 0.18817138671875, 'coordinates': 2351104, 'gate_mass': np.float64(0.37719478470949436), 'gate_minus_mass': np.float64(1.1308450217389325e-12), 'delta_h_nonzero': 1, 'norm_CJ': np.float64(6.470447764070988e-12), 'norm_g': np.float64(2.9848677554357303e-38), 'unit_gain': 9.00069407680623e-39, 'ratio': np.float64(0.3015441491642336), 'residual': np.float64(8.190348348457155e-28), 'norm_u_K': np.float64(0.7900472131381121), 'norm_u_V': np.float64(0.6130460023625517)}

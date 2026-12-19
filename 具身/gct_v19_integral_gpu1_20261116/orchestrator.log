@@ -1,0 +1,19 @@
+V19_INTEGRAL_TEST_OK {"joint40": 0.11263931597468867, "persistence40": 0.006149535622695562, "alerts": {"integral_joint": false, "recent5_joint": false, "persistent_entropy": false}}
+V19_INTEGRAL_PREFLIGHT_OK {"physical_gpu": 1, "n_new_cases": 20, "primary_cut": 40, "secondary_cut_cases": 4, "cuda_visible": "1", "finite_physics_gate": "STRICT", "same_canonical_baseline": "NOOP_REPLAY_TWICE", "frozen_predictors": true, "source": "V16", "v18_overwrite": false}
+V19_EGL_MAPPING_UNPROVEN: attempting strictly verified CPU OSMesa fallback
+V19_CUDA_LOGICAL0_EQUALS_NVIDIA_SMI_GPU1 0000:f9:00.0
+V19_OSMESA_CPU_RENDER_VERIFIED {'vendor': 'Mesa', 'renderer': 'llvmpipe (LLVM 15.0.7, 256 bits)'}
+V19_PYOPENGL_OSMESA_IMPORT_OK
+V19_SAFE_RENDER_PREFLIGHT_OK
+V19_INTEGRAL_GPU1_EXCLUSIVE_GATE_OK free_mb=81149 backend=osmesa-cpu-render CUDA=physical1
+V19_INTEGRAL_SMOKE_STARTED pid=2828562
+V19_INTEGRAL_GPU1_REAL_SMOKE_OK {'actions_saved': 260, 'simulator_pairing': True}
+V19_EGL_MAPPING_UNPROVEN: attempting strictly verified CPU OSMesa fallback
+V19_CUDA_LOGICAL0_EQUALS_NVIDIA_SMI_GPU1 0000:f9:00.0
+V19_OSMESA_CPU_RENDER_VERIFIED {'vendor': 'Mesa', 'renderer': 'llvmpipe (LLVM 15.0.7, 256 bits)'}
+V19_PYOPENGL_OSMESA_IMPORT_OK
+V19_SAFE_RENDER_PREFLIGHT_OK
+V19_INTEGRAL_GPU1_EXCLUSIVE_GATE_OK free_mb=81149 backend=osmesa-cpu-render CUDA=physical1
+V19_INTEGRAL_WORKER_DID_NOT_STAY_RUNNING
+V19_INTEGRAL_TEST_OK {"joint40": 0.11263931597468867, "persistence40": 0.006149535622695562, "alerts": {"integral_joint": false, "recent5_joint": false, "persistent_entropy": false}}
+V19_INTEGRAL_PREFLIGHT_OK {"physical_gpu": 1, "n_new_cases": 20, "primary_cut": 40, "secondary_cut_cases": 4, "cuda_visible": "1", "finite_physics_gate": "STRICT", "same_canonical_baseline": "NOOP_REPLAY_TWICE", "frozen_predictors": true, "source": "V16", "v18_overwrite": false}

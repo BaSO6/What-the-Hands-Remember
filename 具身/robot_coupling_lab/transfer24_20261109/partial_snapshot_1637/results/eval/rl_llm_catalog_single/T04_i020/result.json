@@ -1,0 +1,15 @@
+{
+  "task": {
+    "id": "T04",
+    "suite": "libero_spatial",
+    "task_id": 3,
+    "instruction": "pick up the black bowl on the cookie box and place it on the plate"
+  },
+  "init": 20,
+  "success": false,
+  "steps": 300,
+  "seconds": 410.29482531547546,
+  "prompt_mode": "single",
+  "sample": false,
+  "valid": true
+}

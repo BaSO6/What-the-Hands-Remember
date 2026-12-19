@@ -1,0 +1,24 @@
+{
+  "arguments": {
+    "source_run": "pilot_gpu0_v1",
+    "run": "diagnostics_pilot0_fp32_v2",
+    "limit": 3,
+    "attention": true,
+    "precision": "float32"
+  },
+  "code_sha256": {
+    "._prepare_assets.py": "d31cfd37bca20bf1addc52afce8709be7108ecbbaadce607bd67d0b4ece169ea",
+    "collect.py": "0eb910ec05a9234a654b4312e68b5c9832b7fc47f7e34d0e6596410c8584f80f",
+    "diagnose.py": "8ce2c0dd3c5849e9c627f082c062fbf024fa3637356bf294d1af794403fea4d0",
+    "prepare_assets.py": "11866411afdba457751bb8cb0bfeb3f2213f74cb9618bd9c064ace5701986e8a",
+    "runtime.py": "140d625bd63567c1802f63d93cad1999f5e928c5b7f41ba11c63d54463e264de",
+    "smoke.py": "c9b9c1ec025f1ec6ff4bbb61d805e18f3a086e96b05ba8efc8b49567dc497b16",
+    "verify_sources.py": "dc203fed58a8cbb4402f2321b0795704322fc88db0759ed4d7373b1938ed2ec9"
+  },
+  "experiment_ids": [
+    "E01",
+    "E04",
+    "E02"
+  ],
+  "scope": "training checkpoints only"
+}

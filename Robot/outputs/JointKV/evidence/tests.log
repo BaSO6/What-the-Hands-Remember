@@ -1,0 +1,32 @@
+test_certificates_and_rectangle_counts (test_high_bounds.GeometryTests) ... ok
+test_exp_brackets (test_high_bounds.GeometryTests) ... ok
+test_fixed_symmetric_move (test_high_bounds.GeometryTests) ... ok
+test_unknown_tail_toy (test_high_bounds.GeometryTests) ... ok
+test_archived_menus_uniform (test_native_bounds.ExactTests) ... ok
+test_bad_inputs (test_native_bounds.ExactTests) ... ok
+test_extreme_imbalance (test_native_bounds.ExactTests) ... ok
+test_independent_2x2 (test_native_bounds.ExactTests) ... ok
+test_nonunit_determinant (test_native_bounds.ExactTests) ... ok
+test_additive_and_hidden_high_order (test_omega.OmegaTests) ... ok
+test_aggregate_first (test_omega.OmegaTests) ... ok
+test_matching_2x2 (test_omega.OmegaTests) ... ok
+test_saved_witnesses (test_omega.OmegaTests) ... ok
+test_unequal_marginals (test_omega.OmegaTests) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.339s
+
+OK
+test_additive_response_zero_and_zero_budget (test_nullspace.TestGeometry) ... ok
+test_alias_pooling_and_extra (test_nullspace.TestGeometry) ... ok
+test_event_scale_and_constraint_equilibration (test_nullspace.TestGeometry) ... ok
+test_general_conditional_quotient (test_nullspace.TestGeometry) ... ok
+test_global_control_and_even_order_changes (test_nullspace.TestGeometry) ... ok
+test_local_control_not_global (test_nullspace.TestGeometry) ... ok
+test_project_matches_independent_least_squares (test_nullspace.TestGeometry) ... ok
+test_singular_tolerance_and_input_guards (test_nullspace.TestGeometry) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.040s
+
+OK

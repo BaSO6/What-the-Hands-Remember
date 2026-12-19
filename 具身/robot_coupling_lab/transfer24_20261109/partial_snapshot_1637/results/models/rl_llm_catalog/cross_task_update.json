@@ -1,0 +1,362 @@
+[
+  {
+    "task": "T01",
+    "surrogate": "baseline action NLL; no expert correctness assumed",
+    "predicted_nll_delta": 5.079596121504437e-07,
+    "actual_nll_delta": -1.6903504729270935e-05,
+    "conditional_KL": 3.883870114407273e-09,
+    "hidden_delta_per_layer": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.06793540716171265
+    ]
+  },
+  {
+    "task": "T02",
+    "surrogate": "baseline action NLL; no expert correctness assumed",
+    "predicted_nll_delta": -6.435759132727981e-06,
+    "actual_nll_delta": -4.116445779800415e-05,
+    "conditional_KL": 3.1476574235966837e-08,
+    "hidden_delta_per_layer": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.06899508833885193
+    ]
+  },
+  {
+    "task": "T03",
+    "surrogate": "baseline action NLL; no expert correctness assumed",
+    "predicted_nll_delta": -3.84663599106716e-06,
+    "actual_nll_delta": -6.233109161257744e-06,
+    "conditional_KL": 2.7011170189439326e-08,
+    "hidden_delta_per_layer": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.06857743114233017
+    ]
+  },
+  {
+    "task": "T04",
+    "surrogate": "baseline action NLL; no expert correctness assumed",
+    "predicted_nll_delta": 0.0003571979177650064,
+    "actual_nll_delta": 0.00033004581928253174,
+    "conditional_KL": 3.3810670174716506e-07,
+    "hidden_delta_per_layer": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.049707185477018356
+    ]
+  },
+  {
+    "task": "T05",
+    "surrogate": "baseline action NLL; no expert correctness assumed",
+    "predicted_nll_delta": -0.0001260278804693371,
+    "actual_nll_delta": -3.473460674285889e-05,
+    "conditional_KL": 1.5082845550296042e-07,
+    "hidden_delta_per_layer": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0575026273727417
+    ]
+  },
+  {
+    "task": "T06",
+    "surrogate": "baseline action NLL; no expert correctness assumed",
+    "predicted_nll_delta": 9.926003258442506e-05,
+    "actual_nll_delta": 0.00010403990745544434,
+    "conditional_KL": 2.372925109739299e-07,
+    "hidden_delta_per_layer": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.06818501651287079
+    ]
+  },
+  {
+    "task": "T07",
+    "surrogate": "baseline action NLL; no expert correctness assumed",
+    "predicted_nll_delta": -9.481567758484744e-06,
+    "actual_nll_delta": -8.25151801109314e-05,
+    "conditional_KL": 1.1900794305574891e-07,
+    "hidden_delta_per_layer": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0601777583360672
+    ]
+  },
+  {
+    "task": "T08",
+    "surrogate": "baseline action NLL; no expert correctness assumed",
+    "predicted_nll_delta": 0.00046474553528241813,
+    "actual_nll_delta": -0.00028514862060546875,
+    "conditional_KL": 2.6024099497590214e-06,
+    "hidden_delta_per_layer": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.06866384297609329
+    ]
+  },
+  {
+    "task": "T09",
+    "surrogate": "baseline action NLL; no expert correctness assumed",
+    "predicted_nll_delta": 0.00036076130345463753,
+    "actual_nll_delta": 0.00022970139980316162,
+    "conditional_KL": 1.0864079058592324e-06,
+    "hidden_delta_per_layer": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.07180755585432053
+    ]
+  },
+  {
+    "task": "T10",
+    "surrogate": "baseline action NLL; no expert correctness assumed",
+    "predicted_nll_delta": 0.000514116371050477,
+    "actual_nll_delta": 0.0003077983856201172,
+    "conditional_KL": 1.008565277516027e-06,
+    "hidden_delta_per_layer": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.07553267478942871
+    ]
+  },
+  {
+    "task": "T11",
+    "surrogate": "baseline action NLL; no expert correctness assumed",
+    "predicted_nll_delta": -0.0006423167651519179,
+    "actual_nll_delta": -0.0003251582384109497,
+    "conditional_KL": 2.675799578355509e-06,
+    "hidden_delta_per_layer": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.07053297758102417
+    ]
+  },
+  {
+    "task": "T12",
+    "surrogate": "baseline action NLL; no expert correctness assumed",
+    "predicted_nll_delta": 9.567591769155115e-05,
+    "actual_nll_delta": 0.00021648406982421875,
+    "conditional_KL": 1.0582655249891104e-06,
+    "hidden_delta_per_layer": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.07264094054698944
+    ]
+  },
+  {
+    "task": "T13",
+    "surrogate": "baseline action NLL; no expert correctness assumed",
+    "predicted_nll_delta": 0.00020195957040414214,
+    "actual_nll_delta": 5.513429641723633e-06,
+    "conditional_KL": 5.620036063191947e-07,
+    "hidden_delta_per_layer": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0702841579914093
+    ]
+  },
+  {
+    "task": "T14",
+    "surrogate": "baseline action NLL; no expert correctness assumed",
+    "predicted_nll_delta": -0.00012458433047868311,
+    "actual_nll_delta": -0.0002032071352005005,
+    "conditional_KL": 8.456821092295286e-07,
+    "hidden_delta_per_layer": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.06468653678894043
+    ]
+  },
+  {
+    "task": "T15",
+    "surrogate": "baseline action NLL; no expert correctness assumed",
+    "predicted_nll_delta": 0.0006999906036071479,
+    "actual_nll_delta": 0.0004419982433319092,
+    "conditional_KL": 1.790607939256006e-06,
+    "hidden_delta_per_layer": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.08059690147638321
+    ]
+  },
+  {
+    "task": "T16",
+    "surrogate": "baseline action NLL; no expert correctness assumed",
+    "predicted_nll_delta": 0.0004578384105116129,
+    "actual_nll_delta": 0.00020456314086914062,
+    "conditional_KL": 1.0474506098034908e-06,
+    "hidden_delta_per_layer": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.061288148164749146
+    ]
+  },
+  {
+    "task": "T17",
+    "surrogate": "baseline action NLL; no expert correctness assumed",
+    "predicted_nll_delta": 2.144583413610235e-05,
+    "actual_nll_delta": -0.0002961158752441406,
+    "conditional_KL": 1.042641429194191e-06,
+    "hidden_delta_per_layer": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0912066102027893
+    ]
+  },
+  {
+    "task": "T18",
+    "surrogate": "baseline action NLL; no expert correctness assumed",
+    "predicted_nll_delta": 0.0006272159516811371,
+    "actual_nll_delta": -3.695487976074219e-05,
+    "conditional_KL": 4.962404545949539e-06,
+    "hidden_delta_per_layer": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0791052058339119
+    ]
+  },
+  {
+    "task": "T19",
+    "surrogate": "baseline action NLL; no expert correctness assumed",
+    "predicted_nll_delta": -0.00034956174204126,
+    "actual_nll_delta": -0.0002200603485107422,
+    "conditional_KL": 6.365092417581764e-07,
+    "hidden_delta_per_layer": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.08395692706108093
+    ]
+  },
+  {
+    "task": "T20",
+    "surrogate": "baseline action NLL; no expert correctness assumed",
+    "predicted_nll_delta": 0.00042755616595968604,
+    "actual_nll_delta": 0.00013372302055358887,
+    "conditional_KL": 2.177032683903235e-06,
+    "hidden_delta_per_layer": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.08151860535144806
+    ]
+  },
+  {
+    "task": "T21",
+    "surrogate": "baseline action NLL; no expert correctness assumed",
+    "predicted_nll_delta": 0.0007624875288456678,
+    "actual_nll_delta": 0.000296860933303833,
+    "conditional_KL": 3.925516011804575e-06,
+    "hidden_delta_per_layer": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0775170549750328
+    ]
+  },
+  {
+    "task": "T22",
+    "surrogate": "baseline action NLL; no expert correctness assumed",
+    "predicted_nll_delta": -0.0007060136995278299,
+    "actual_nll_delta": -3.0279159545898438e-05,
+    "conditional_KL": 3.0584869818994775e-06,
+    "hidden_delta_per_layer": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.06626024842262268
+    ]
+  },
+  {
+    "task": "T23",
+    "surrogate": "baseline action NLL; no expert correctness assumed",
+    "predicted_nll_delta": -0.00020658735593315214,
+    "actual_nll_delta": -0.00015213340520858765,
+    "conditional_KL": 8.043949151215202e-07,
+    "hidden_delta_per_layer": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.07524696737527847
+    ]
+  },
+  {
+    "task": "T24",
+    "surrogate": "baseline action NLL; no expert correctness assumed",
+    "predicted_nll_delta": -7.476361497538164e-05,
+    "actual_nll_delta": -4.8473477363586426e-05,
+    "conditional_KL": 7.339918397519796e-07,
+    "hidden_delta_per_layer": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0688416063785553
+    ]
+  }
+]

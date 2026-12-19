@@ -1,0 +1,49 @@
+{
+  "seeds": [
+    3101,
+    3102,
+    3103
+  ],
+  "length": 120,
+  "quiet_steps": 8,
+  "train_episodes": 4000,
+  "development_episodes": 800,
+  "calibration_episodes": 1000,
+  "test_episodes": 2000,
+  "matched_pairs": 800,
+  "shared_prefix_pairs": 600,
+  "learning_sizes": [
+    1,
+    4,
+    16,
+    64,
+    256,
+    1024,
+    4000
+  ],
+  "observation_std": 0.65,
+  "false_alarm_target": 0.05,
+  "neural_epochs": 35,
+  "neural_patience": 6,
+  "neural_batch_size": 128,
+  "neural_learning_rate": 0.003,
+  "gru_hidden": 32,
+  "mlp_hidden": 48,
+  "torch_threads": 2,
+  "action_steps": [
+    0,
+    3,
+    2,
+    8
+  ],
+  "step_cost": 0.05,
+  "step_cost_grid": [
+    0.0,
+    0.02,
+    0.05,
+    0.1,
+    0.2
+  ],
+  "rollout_repeats": 8,
+  "bootstrap_repetitions": 500
+}

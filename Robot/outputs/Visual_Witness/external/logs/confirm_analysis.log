@@ -1,0 +1,12 @@
+gemma
+digit {'flip': 1.667, 'accuracy': 99.167, 'front': 98.542, 'back': 99.792, 'tie': 0.0, 'valid': 99.271, 'raw_flip': 1.667, 'all_wrong': 0.0, 'reverse': 100.0, 'query4': 100.0} [0.00625, 0.03125]
+letter {'flip': 8.333, 'accuracy': 95.833, 'front': 91.875, 'back': 99.792, 'tie': 0.0, 'valid': 98.646, 'raw_flip': 8.333, 'all_wrong': 0.0, 'reverse': 100.0, 'query4': 100.0} [0.058333333333333334, 0.11041666666666666]
+digit_minus_letter {'flip': -6.667, 'accuracy': 3.333, 'front': 6.667, 'back': 0.0, 'tie': 0.0, 'valid': 0.625, 'raw_flip': -6.667, 'all_wrong': 0.0, 'reverse': 0.0, 'query4': 0.0} [-0.09166666666666666, -0.04375]
+qwen
+digit {'flip': 17.917, 'accuracy': 90.938, 'front': 81.875, 'back': 100.0, 'tie': 0.208, 'valid': 99.479, 'raw_flip': 17.917, 'all_wrong': 0.0, 'reverse': 98.125, 'query4': 100.0} [0.14166666666666666, 0.21874999999999997]
+letter {'flip': 28.542, 'accuracy': 85.729, 'front': 71.458, 'back': 100.0, 'tie': 0.0, 'valid': 98.229, 'raw_flip': 28.125, 'all_wrong': 0.0, 'reverse': 90.833, 'query4': 100.0} [0.24583333333333332, 0.32291666666666663]
+digit_minus_letter {'flip': -10.625, 'accuracy': 5.208, 'front': 10.417, 'back': 0.0, 'tie': 0.208, 'valid': 1.25, 'raw_flip': -10.208, 'all_wrong': 0.0, 'reverse': 7.292, 'query4': 0.0} [-0.1375, -0.07708333333333332]
+intern
+digit {'flip': 1.042, 'accuracy': 99.479, 'front': 99.167, 'back': 99.792, 'tie': 0.0, 'valid': 100.0, 'raw_flip': 1.042, 'all_wrong': 0.0, 'reverse': 99.792, 'query4': 100.0} [0.0020833333333333333, 0.020833333333333332]
+letter {'flip': 1.458, 'accuracy': 99.219, 'front': 98.438, 'back': 100.0, 'tie': 0.104, 'valid': 100.0, 'raw_flip': 1.458, 'all_wrong': 0.0, 'reverse': 100.0, 'query4': 100.0} [0.004166666666666667, 0.025]
+digit_minus_letter {'flip': -0.417, 'accuracy': 0.26, 'front': 0.729, 'back': -0.208, 'tie': -0.104, 'valid': 0.0, 'raw_flip': -0.417, 'all_wrong': 0.0, 'reverse': -0.208, 'query4': 0.0} [-0.014583333333333334, 0.00625]

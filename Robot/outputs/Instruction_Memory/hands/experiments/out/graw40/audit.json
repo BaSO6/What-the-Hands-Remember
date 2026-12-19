@@ -1,0 +1,63 @@
+{
+ "n": 40,
+ "answer_keys": 4320,
+ "flips_matched": 960,
+ "layouts": {
+  "10": 10,
+  "01": 10,
+  "11": 10,
+  "00": 10
+ },
+ "queries": {
+  "3": 5,
+  "8": 5,
+  "1": 5,
+  "5": 5,
+  "2": 5,
+  "6": 5,
+  "4": 5,
+  "7": 5
+ },
+ "relations": {
+  "AB": 6,
+  "AA": 14,
+  "BA": 13,
+  "BB": 7
+ },
+ "old_B": 0.5,
+ "old_T": 0.575,
+ "writers": {
+  "flip_B": {
+   "n": 40,
+   "over": 40,
+   "cutoff": 40,
+   "invalid": 40,
+   "linebreaks": 0,
+   "used": 0
+  },
+  "long": {
+   "n": 40,
+   "over": 23,
+   "cutoff": 18,
+   "invalid": 23,
+   "linebreaks": 3,
+   "used": 43.475
+  },
+  "short": {
+   "n": 40,
+   "over": 40,
+   "cutoff": 40,
+   "invalid": 40,
+   "linebreaks": 0,
+   "used": 0
+  },
+  "flip_T": {
+   "n": 40,
+   "over": 40,
+   "cutoff": 40,
+   "invalid": 40,
+   "linebreaks": 0,
+   "used": 0
+  }
+ }
+}

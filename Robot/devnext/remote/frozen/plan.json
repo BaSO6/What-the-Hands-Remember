@@ -1,0 +1,21 @@
+{
+  "status": "PREPARED_NOT_EXECUTED",
+  "backbone": "OpenVLA 80970322773f81baa2e22fe495d0487b93a05cfa",
+  "primary": "GRU8s1729_W_z",
+  "matched": [
+    "GRU1s1729_W_z",
+    "Current_S_z",
+    "NOOP",
+    "Z_NEG",
+    "History_J_full",
+    "GRU8s1729_W_full"
+  ],
+  "secondary": "all three seeds, equal-score average, all six directions retained",
+  "initial": "blocks 1-2 (40), no refit during validation",
+  "criterion": "R>=3, H<=1, R-H>=2. Report full and excluding task 02 regardless.",
+  "extension": "blocks 3-4 for total DEV 120; blocks 5-6 optional for DEV 160; same tasks, new initializations, do not merge with held-out task cross-validation",
+  "tie": "zero margin, NOOP then menu; round margin to 12 decimals",
+  "seconds": 0.8944742090534419,
+  "model_sha256": "8701ebab6d381f53297c6354e5395431177b7c4f1c231bb4a661f86363f7aaf4",
+  "manifest_sha256": "cd69e031ff316403260b561648e96350332c801d66b6837abfe2d7469d50dbba"
+}

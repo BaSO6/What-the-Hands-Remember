@@ -1,0 +1,9 @@
+{
+  "source_checkpoint": "runs/pilot_gpu0_v1/task00_init002/checkpoint_0040.pkl",
+  "candidate": "opposite_gripper",
+  "success": true,
+  "steps": 67,
+  "action_sequence_log_probability": -19.141616821289062,
+  "seconds": 32.58899426460266,
+  "causal_scope": "single first-action replacement with same physical state and continuation policy"
+}

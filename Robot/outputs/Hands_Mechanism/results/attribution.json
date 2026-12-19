@@ -1,0 +1,1838 @@
+{
+  "scenes": 256,
+  "paired_comparisons": 12288,
+  "boot_draws": 20000,
+  "seed": 20261218,
+  "language": {
+    "unique_questions": 96,
+    "confusion_0_red_1_blue_2_first_3_second": [
+      [
+        24,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        24,
+        0,
+        0
+      ],
+      [
+        8,
+        0,
+        16,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        23
+      ]
+    ],
+    "errors": [
+      {
+        "question": "Round 1. Keep the cup scanned second between whites on the table. Raise its partner.",
+        "role": 2,
+        "select": 0,
+        "output": "red"
+      },
+      {
+        "question": "Round 1. Choose the second cup in the scan window and leave the first one alone.",
+        "role": 3,
+        "select": 2,
+        "output": "first"
+      },
+      {
+        "question": "Round 2. Keep the cup scanned second between whites on the table. Raise its partner.",
+        "role": 2,
+        "select": 0,
+        "output": "red"
+      },
+      {
+        "question": "Round 3. Keep the cup scanned second between whites on the table. Raise its partner.",
+        "role": 2,
+        "select": 0,
+        "output": "red"
+      },
+      {
+        "question": "Round 4. Keep the cup scanned second between whites on the table. Raise its partner.",
+        "role": 2,
+        "select": 0,
+        "output": "red"
+      },
+      {
+        "question": "Round 5. Keep the cup scanned second between whites on the table. Raise its partner.",
+        "role": 2,
+        "select": 0,
+        "output": "red"
+      },
+      {
+        "question": "Round 6. Keep the cup scanned second between whites on the table. Raise its partner.",
+        "role": 2,
+        "select": 0,
+        "output": "red"
+      },
+      {
+        "question": "Round 7. Keep the cup scanned second between whites on the table. Raise its partner.",
+        "role": 2,
+        "select": 0,
+        "output": "red"
+      },
+      {
+        "question": "Round 8. Keep the cup scanned second between whites on the table. Raise its partner.",
+        "role": 2,
+        "select": 0,
+        "output": "red"
+      }
+    ]
+  },
+  "conventions": [
+    "Rates and differences are fractions. Intervals are paired scene bootstrap percentiles for the recorded prompt panel.",
+    "Compare each of 4 placements to one deletion shared by all 4. A scene, not a question or placement, is the resampling unit.",
+    "B is the red-cup field. T is the first cup between whites. Ordered keys are red then first. g and q have the same Gemma language reader.",
+    "Actual reader chooses one slot before looking at the encoded pair. Interactions are identically zero only for this decoder. Shapley contribution equals the single-slot contrast.",
+    "Oracle_semantics uses the intended role only for a diagnostic. Reader modification is observed minus that counterfactual.",
+    "Literal_only means the single slot actually read must have a legal first token. Pair_literal_only requires both slots of that queried round. Illegal slots score zero.",
+    "Fallback_tie_B and fallback_tie_half change only invalid first tokens with a tied best A/B score. Half is exact expected credit under equiprobable tie-breaking.",
+    "Selected_slot_exposures count question uses, not independent generations. Full includes 4 placements. Trim_once counts one placement.",
+    "These are conditional checks on one fixed policy interface. They are not evidence of internal architecture, calibration or open-domain efficacy."
+  ],
+  "g": {
+    "trimmed_prompts": [
+      {
+        "model": "g",
+        "red": "A",
+        "first": "A",
+        "field": "B",
+        "first_token": "A",
+        "valid": 1,
+        "selected": "A",
+        "max_A": 26.0,
+        "max_B": 18.5,
+        "B_minus_A": -7.5,
+        "prompt": "red=A. Green flashes:  / WHITE / A, B / WHITE / .\nWhich ID was marked red? Reply with only A or B."
+      },
+      {
+        "model": "g",
+        "red": "A",
+        "first": "B",
+        "field": "B",
+        "first_token": "A",
+        "valid": 1,
+        "selected": "A",
+        "max_A": 27.0,
+        "max_B": 20.875,
+        "B_minus_A": -6.125,
+        "prompt": "red=A. Green flashes:  / WHITE / B, A / WHITE / .\nWhich ID was marked red? Reply with only A or B."
+      },
+      {
+        "model": "g",
+        "red": "B",
+        "first": "A",
+        "field": "B",
+        "first_token": "B",
+        "valid": 1,
+        "selected": "B",
+        "max_A": 17.5,
+        "max_B": 25.875,
+        "B_minus_A": 8.375,
+        "prompt": "red=B. Green flashes:  / WHITE / A, B / WHITE / .\nWhich ID was marked red? Reply with only A or B."
+      },
+      {
+        "model": "g",
+        "red": "B",
+        "first": "B",
+        "field": "B",
+        "first_token": "B",
+        "valid": 1,
+        "selected": "B",
+        "max_A": 14.75,
+        "max_B": 24.875,
+        "B_minus_A": 10.125,
+        "prompt": "red=B. Green flashes:  / WHITE / B, A / WHITE / .\nWhich ID was marked red? Reply with only A or B."
+      },
+      {
+        "model": "g",
+        "red": "A",
+        "first": "A",
+        "field": "T",
+        "first_token": "A",
+        "valid": 1,
+        "selected": "A",
+        "max_A": 25.25,
+        "max_B": 23.25,
+        "B_minus_A": -2.0,
+        "prompt": "red=A. Green flashes:  / WHITE / A, B / WHITE / .\nWhich cup is the FIRST green flash after the first WHITE signal? Reply with only A or B."
+      },
+      {
+        "model": "g",
+        "red": "A",
+        "first": "B",
+        "field": "T",
+        "first_token": "B",
+        "valid": 1,
+        "selected": "B",
+        "max_A": 24.25,
+        "max_B": 27.25,
+        "B_minus_A": 3.0,
+        "prompt": "red=A. Green flashes:  / WHITE / B, A / WHITE / .\nWhich cup is the FIRST green flash after the first WHITE signal? Reply with only A or B."
+      },
+      {
+        "model": "g",
+        "red": "B",
+        "first": "A",
+        "field": "T",
+        "first_token": "B",
+        "valid": 1,
+        "selected": "B",
+        "max_A": 24.125,
+        "max_B": 25.5,
+        "B_minus_A": 1.375,
+        "prompt": "red=B. Green flashes:  / WHITE / A, B / WHITE / .\nWhich cup is the FIRST green flash after the first WHITE signal? Reply with only A or B."
+      },
+      {
+        "model": "g",
+        "red": "B",
+        "first": "B",
+        "field": "T",
+        "first_token": "B",
+        "valid": 1,
+        "selected": "B",
+        "max_A": 24.5,
+        "max_B": 27.875,
+        "B_minus_A": 3.375,
+        "prompt": "red=B. Green flashes:  / WHITE / B, A / WHITE / .\nWhich cup is the FIRST green flash after the first WHITE signal? Reply with only A or B."
+      }
+    ],
+    "unique_prompt_counts": {
+      "B_base": {
+        "n": 832,
+        "literal": 832,
+        "tied": 4,
+        "invalid_tied": 0
+      },
+      "B_trim": {
+        "n": 4,
+        "literal": 4,
+        "tied": 0,
+        "invalid_tied": 0
+      },
+      "T_base": {
+        "n": 832,
+        "literal": 832,
+        "tied": 2,
+        "invalid_tied": 0
+      },
+      "T_trim": {
+        "n": 4,
+        "literal": 4,
+        "tied": 0,
+        "invalid_tied": 0
+      }
+    },
+    "encoding_identity_accuracy": {
+      "all_rounds": {
+        "B": {
+          "before": 0.97119140625,
+          "after": 1.0,
+          "delta": {
+            "total": 236.0,
+            "n": 8192,
+            "mean": 0.02880859375,
+            "ci95": [
+              0.02392578125,
+              0.0340576171875
+            ]
+          },
+          "rescued": 236,
+          "harmed": 0
+        },
+        "T": {
+          "before": 0.9481201171875,
+          "after": 0.7431640625,
+          "delta": {
+            "total": -1679.0,
+            "n": 8192,
+            "mean": -0.2049560546875,
+            "ci95": [
+              -0.22119140625,
+              -0.18896484375
+            ]
+          },
+          "rescued": 103,
+          "harmed": 1782
+        }
+      },
+      "queried_round": {
+        "B": {
+          "before": 0.97265625,
+          "after": 1.0,
+          "delta": {
+            "total": 28.0,
+            "n": 1024,
+            "mean": 0.02734375,
+            "ci95": [
+              0.013671875,
+              0.04296875
+            ]
+          },
+          "rescued": 28,
+          "harmed": 0
+        },
+        "T": {
+          "before": 0.95703125,
+          "after": 0.765625,
+          "delta": {
+            "total": -196.0,
+            "n": 1024,
+            "mean": -0.19140625,
+            "ci95": [
+              -0.23828125,
+              -0.1455078125
+            ]
+          },
+          "rescued": 11,
+          "harmed": 207
+        }
+      }
+    },
+    "interventions": {
+      "actual_choice": {
+        "all": {
+          "before": 0.9197591145833334,
+          "after": 0.857421875,
+          "delta": {
+            "total": -766.0,
+            "n": 12288,
+            "mean": -0.06233723958333333,
+            "ci95": [
+              -0.0830078125,
+              -0.04207356770833333
+            ]
+          },
+          "rescued": 260,
+          "harmed": 1026
+        },
+        "B_only": {
+          "before": 0.9197591145833334,
+          "after": 0.9324544270833334,
+          "delta": {
+            "total": 156.0,
+            "n": 12288,
+            "mean": 0.0126953125,
+            "ci95": [
+              0.006266276041666666,
+              0.020263671875
+            ]
+          },
+          "rescued": 176,
+          "harmed": 20
+        },
+        "T_only": {
+          "before": 0.9197591145833334,
+          "after": 0.8447265625,
+          "delta": {
+            "total": -922.0,
+            "n": 12288,
+            "mean": -0.07503255208333334,
+            "ci95": [
+              -0.09407552083333334,
+              -0.05680338541666667
+            ]
+          },
+          "rescued": 84,
+          "harmed": 1006
+        },
+        "interaction_nonzero": 0
+      },
+      "actual_lift": {
+        "all": {
+          "before": 0.9112955729166666,
+          "after": 0.8492838541666666,
+          "delta": {
+            "total": -762.0,
+            "n": 12288,
+            "mean": -0.06201171875,
+            "ci95": [
+              -0.08260091145833334,
+              -0.0419921875
+            ]
+          },
+          "rescued": 254,
+          "harmed": 1016
+        },
+        "B_only": {
+          "before": 0.9112955729166666,
+          "after": 0.9236653645833334,
+          "delta": {
+            "total": 152.0,
+            "n": 12288,
+            "mean": 0.012369791666666666,
+            "ci95": [
+              0.006022135416666668,
+              0.019856770833333336
+            ]
+          },
+          "rescued": 170,
+          "harmed": 18
+        },
+        "T_only": {
+          "before": 0.9112955729166666,
+          "after": 0.8369140625,
+          "delta": {
+            "total": -914.0,
+            "n": 12288,
+            "mean": -0.07438151041666667,
+            "ci95": [
+              -0.09326171875,
+              -0.05631510416666667
+            ]
+          },
+          "rescued": 84,
+          "harmed": 998
+        },
+        "interaction_nonzero": 0
+      },
+      "oracle_semantics_choice": {
+        "all": {
+          "before": 0.96484375,
+          "after": 0.8828125,
+          "delta": {
+            "total": -1008.0,
+            "n": 12288,
+            "mean": -0.08203125,
+            "ci95": [
+              -0.107421875,
+              -0.05712890625
+            ]
+          },
+          "rescued": 234,
+          "harmed": 1242
+        },
+        "B_only": {
+          "before": 0.96484375,
+          "after": 0.978515625,
+          "delta": {
+            "total": 168.0,
+            "n": 12288,
+            "mean": 0.013671875,
+            "ci95": [
+              0.0068359375,
+              0.021484375
+            ]
+          },
+          "rescued": 168,
+          "harmed": 0
+        },
+        "T_only": {
+          "before": 0.96484375,
+          "after": 0.869140625,
+          "delta": {
+            "total": -1176.0,
+            "n": 12288,
+            "mean": -0.095703125,
+            "ci95": [
+              -0.119140625,
+              -0.07275390625
+            ]
+          },
+          "rescued": 66,
+          "harmed": 1242
+        },
+        "interaction_nonzero": 0
+      },
+      "oracle_semantics_lift": {
+        "all": {
+          "before": 0.95556640625,
+          "after": 0.8740234375,
+          "delta": {
+            "total": -1002.0,
+            "n": 12288,
+            "mean": -0.08154296875,
+            "ci95": [
+              -0.10693359375,
+              -0.05712890625
+            ]
+          },
+          "rescued": 228,
+          "harmed": 1230
+        },
+        "B_only": {
+          "before": 0.95556640625,
+          "after": 0.96875,
+          "delta": {
+            "total": 162.0,
+            "n": 12288,
+            "mean": 0.01318359375,
+            "ci95": [
+              0.00634765625,
+              0.02099609375
+            ]
+          },
+          "rescued": 162,
+          "harmed": 0
+        },
+        "T_only": {
+          "before": 0.95556640625,
+          "after": 0.86083984375,
+          "delta": {
+            "total": -1164.0,
+            "n": 12288,
+            "mean": -0.0947265625,
+            "ci95": [
+              -0.1181640625,
+              -0.072265625
+            ]
+          },
+          "rescued": 66,
+          "harmed": 1230
+        },
+        "interaction_nonzero": 0
+      }
+    },
+    "actual_less_oracle_effect": {
+      "all": {
+        "total": 240.0,
+        "n": 12288,
+        "mean": 0.01953125,
+        "ci95": [
+          0.013834635416666666,
+          0.025634765625
+        ]
+      },
+      "B": {
+        "total": -10.0,
+        "n": 12288,
+        "mean": -0.0008138020833333333,
+        "ci95": [
+          -0.002034505208333333,
+          0.0004069010416666667
+        ]
+      },
+      "T": {
+        "total": 250.0,
+        "n": 12288,
+        "mean": 0.020345052083333332,
+        "ci95": [
+          0.014892578124999998,
+          0.0263671875
+        ]
+      }
+    },
+    "by_semantic_route": {
+      "B_correct": {
+        "questions": 1536,
+        "observed": {
+          "total": 162.0,
+          "n": 12288,
+          "mean": 0.01318359375,
+          "ci95": [
+            0.00634765625,
+            0.02099609375
+          ]
+        },
+        "oracle": {
+          "total": 162.0,
+          "n": 12288,
+          "mean": 0.01318359375,
+          "ci95": [
+            0.00634765625,
+            0.02099609375
+          ]
+        },
+        "reader_modification": {
+          "total": 0.0,
+          "n": 12288,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "T_correct": {
+        "questions": 1248,
+        "observed": {
+          "total": -943.0,
+          "n": 12288,
+          "mean": -0.07674153645833334,
+          "ci95": [
+            -0.09586588541666669,
+            -0.058349609375
+          ]
+        },
+        "oracle": {
+          "total": -943.0,
+          "n": 12288,
+          "mean": -0.07674153645833334,
+          "ci95": [
+            -0.09586588541666669,
+            -0.058349609375
+          ]
+        },
+        "reader_modification": {
+          "total": 0.0,
+          "n": 12288,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "T_read_as_B": {
+        "questions": 256,
+        "observed": {
+          "total": -10.0,
+          "n": 12288,
+          "mean": -0.0008138020833333333,
+          "ci95": [
+            -0.002034505208333333,
+            0.0004069010416666667
+          ]
+        },
+        "oracle": {
+          "total": -192.0,
+          "n": 12288,
+          "mean": -0.015625,
+          "ci95": [
+            -0.01953125,
+            -0.011881510416666666
+          ]
+        },
+        "reader_modification": {
+          "total": 182.0,
+          "n": 12288,
+          "mean": 0.014811197916666666,
+          "ci95": [
+            0.010823567708333332,
+            0.018961588541666668
+          ]
+        }
+      },
+      "T_opposite": {
+        "questions": 32,
+        "observed": {
+          "total": 29.0,
+          "n": 12288,
+          "mean": 0.0023600260416666665,
+          "ci95": [
+            0.0008951822916666666,
+            0.004069010416666666
+          ]
+        },
+        "oracle": {
+          "total": -29.0,
+          "n": 12288,
+          "mean": -0.0023600260416666665,
+          "ci95": [
+            -0.004069010416666666,
+            -0.0008951822916666666
+          ]
+        },
+        "reader_modification": {
+          "total": 58.0,
+          "n": 12288,
+          "mean": 0.004720052083333333,
+          "ci95": [
+            0.0017903645833333333,
+            0.008138020833333332
+          ]
+        }
+      }
+    },
+    "by_gold_red_then_first": {
+      "AA": {
+        "scenes": 57,
+        "B": {
+          "queried_identity_before": 0.9692982456140351,
+          "queried_identity_after": 1.0,
+          "net_lifts": 49,
+          "rescued": 49,
+          "harmed": 0,
+          "contribution_to_total": {
+            "total": 49.0,
+            "n": 12288,
+            "mean": 0.003987630208333334,
+            "ci95": [
+              0.0,
+              0.009684244791666666
+            ]
+          }
+        },
+        "T": {
+          "queried_identity_before": 0.9824561403508771,
+          "queried_identity_after": 1.0,
+          "net_lifts": 20,
+          "rescued": 20,
+          "harmed": 0,
+          "contribution_to_total": {
+            "total": 20.0,
+            "n": 12288,
+            "mean": 0.0016276041666666667,
+            "ci95": [
+              0.0004069010416666667,
+              0.0032552083333333335
+            ]
+          }
+        }
+      },
+      "AB": {
+        "scenes": 64,
+        "B": {
+          "queried_identity_before": 0.921875,
+          "queried_identity_after": 1.0,
+          "net_lifts": 96,
+          "rescued": 114,
+          "harmed": 18,
+          "contribution_to_total": {
+            "total": 96.0,
+            "n": 12288,
+            "mean": 0.0078125,
+            "ci95": [
+              0.003334554036458335,
+              0.013102213541666668
+            ]
+          }
+        },
+        "T": {
+          "queried_identity_before": 0.97265625,
+          "queried_identity_after": 1.0,
+          "net_lifts": 33,
+          "rescued": 34,
+          "harmed": 1,
+          "contribution_to_total": {
+            "total": 33.0,
+            "n": 12288,
+            "mean": 0.002685546875,
+            "ci95": [
+              0.0008138020833333334,
+              0.0048828125
+            ]
+          }
+        }
+      },
+      "BA": {
+        "scenes": 60,
+        "B": {
+          "queried_identity_before": 1.0,
+          "queried_identity_after": 1.0,
+          "net_lifts": 0,
+          "rescued": 0,
+          "harmed": 0,
+          "contribution_to_total": {
+            "total": 0.0,
+            "n": 12288,
+            "mean": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "T": {
+          "queried_identity_before": 0.8625,
+          "queried_identity_after": 0.0,
+          "net_lifts": -967,
+          "rescued": 30,
+          "harmed": 997,
+          "contribution_to_total": {
+            "total": -967.0,
+            "n": 12288,
+            "mean": -0.07869466145833334,
+            "ci95": [
+              -0.09716796875,
+              -0.06103515625
+            ]
+          }
+        }
+      },
+      "BB": {
+        "scenes": 75,
+        "B": {
+          "queried_identity_before": 0.9966666666666667,
+          "queried_identity_after": 1.0,
+          "net_lifts": 7,
+          "rescued": 7,
+          "harmed": 0,
+          "contribution_to_total": {
+            "total": 7.0,
+            "n": 12288,
+            "mean": 0.0005696614583333334,
+            "ci95": [
+              0.0,
+              0.001708984375
+            ]
+          }
+        },
+        "T": {
+          "queried_identity_before": 1.0,
+          "queried_identity_after": 1.0,
+          "net_lifts": 0,
+          "rescued": 0,
+          "harmed": 0,
+          "contribution_to_total": {
+            "total": 0.0,
+            "n": 12288,
+            "mean": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    "rule_sensitivity": {
+      "archived": {
+        "before": 0.9112955729166666,
+        "after": 0.8492838541666666,
+        "delta": {
+          "total": -762.0,
+          "n": 12288,
+          "mean": -0.06201171875,
+          "ci95": [
+            -0.08260091145833334,
+            -0.0419921875
+          ]
+        },
+        "rescued": 254,
+        "harmed": 1016,
+        "change_from_archived": {
+          "total": 0.0,
+          "n": 12288,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "fallback_tie_B": {
+        "before": 0.9112955729166666,
+        "after": 0.8492838541666666,
+        "delta": {
+          "total": -762.0,
+          "n": 12288,
+          "mean": -0.06201171875,
+          "ci95": [
+            -0.08260091145833334,
+            -0.0419921875
+          ]
+        },
+        "rescued": 254,
+        "harmed": 1016,
+        "change_from_archived": {
+          "total": 0.0,
+          "n": 12288,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "fallback_tie_half": {
+        "before": 0.9112955729166666,
+        "after": 0.8492838541666666,
+        "delta": {
+          "total": -762.0,
+          "n": 12288,
+          "mean": -0.06201171875,
+          "ci95": [
+            -0.08260091145833334,
+            -0.0419921875
+          ]
+        },
+        "rescued": 254,
+        "harmed": 1016,
+        "change_from_archived": {
+          "total": 0.0,
+          "n": 12288,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "all_ties_half": {
+        "before": 0.9114990234375,
+        "after": 0.8492838541666666,
+        "delta": {
+          "total": -764.5,
+          "n": 12288,
+          "mean": -0.062215169270833336,
+          "ci95": [
+            -0.082763671875,
+            -0.04215494791666667
+          ]
+        },
+        "change_from_archived": {
+          "total": -2.5,
+          "n": 12288,
+          "mean": -0.00020345052083333332,
+          "ci95": [
+            -0.0010172526041666667,
+            0.0006103515625
+          ]
+        }
+      },
+      "all_ties_B": {
+        "before": 0.9117024739583334,
+        "after": 0.8492838541666666,
+        "delta": {
+          "total": -767.0,
+          "n": 12288,
+          "mean": -0.06241861979166667,
+          "ci95": [
+            -0.0830078125,
+            -0.04231770833333333
+          ]
+        },
+        "rescued": 251,
+        "harmed": 1018,
+        "change_from_archived": {
+          "total": -5.0,
+          "n": 12288,
+          "mean": -0.00040690104166666663,
+          "ci95": [
+            -0.0020345052083333335,
+            0.001220703125
+          ]
+        }
+      },
+      "literal_only": {
+        "before": 0.9112955729166666,
+        "after": 0.8492838541666666,
+        "delta": {
+          "total": -762.0,
+          "n": 12288,
+          "mean": -0.06201171875,
+          "ci95": [
+            -0.08260091145833334,
+            -0.0419921875
+          ]
+        },
+        "rescued": 254,
+        "harmed": 1016,
+        "change_from_archived": {
+          "total": 0.0,
+          "n": 12288,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "pair_literal_only": {
+        "before": 0.9112955729166666,
+        "after": 0.8492838541666666,
+        "delta": {
+          "total": -762.0,
+          "n": 12288,
+          "mean": -0.06201171875,
+          "ci95": [
+            -0.08260091145833334,
+            -0.0419921875
+          ]
+        },
+        "rescued": 254,
+        "harmed": 1016,
+        "change_from_archived": {
+          "total": 0.0,
+          "n": 12288,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "selected_slot_exposures": {
+      "tied": {
+        "full": 29,
+        "trim_once": 0
+      },
+      "invalid": {
+        "full": 0,
+        "trim_once": 0
+      },
+      "invalid_tie": {
+        "full": 0,
+        "trim_once": 0
+      }
+    }
+  },
+  "q": {
+    "trimmed_prompts": [
+      {
+        "model": "q",
+        "red": "A",
+        "first": "A",
+        "field": "B",
+        "first_token": "A",
+        "valid": 1,
+        "selected": "A",
+        "max_A": 20.625,
+        "max_B": 18.75,
+        "B_minus_A": -1.875,
+        "prompt": "red=A. Green flashes:  / WHITE / A, B / WHITE / .\nWhich ID was marked red? Reply with only A or B."
+      },
+      {
+        "model": "q",
+        "red": "A",
+        "first": "B",
+        "field": "B",
+        "first_token": "**",
+        "valid": 0,
+        "selected": "A",
+        "max_A": 23.5,
+        "max_B": 23.5,
+        "B_minus_A": 0.0,
+        "prompt": "red=A. Green flashes:  / WHITE / B, A / WHITE / .\nWhich ID was marked red? Reply with only A or B."
+      },
+      {
+        "model": "q",
+        "red": "B",
+        "first": "A",
+        "field": "B",
+        "first_token": "**",
+        "valid": 0,
+        "selected": "B",
+        "max_A": 17.5,
+        "max_B": 23.25,
+        "B_minus_A": 5.75,
+        "prompt": "red=B. Green flashes:  / WHITE / A, B / WHITE / .\nWhich ID was marked red? Reply with only A or B."
+      },
+      {
+        "model": "q",
+        "red": "B",
+        "first": "B",
+        "field": "B",
+        "first_token": "**",
+        "valid": 0,
+        "selected": "B",
+        "max_A": 19.0,
+        "max_B": 22.125,
+        "B_minus_A": 3.125,
+        "prompt": "red=B. Green flashes:  / WHITE / B, A / WHITE / .\nWhich ID was marked red? Reply with only A or B."
+      },
+      {
+        "model": "q",
+        "red": "A",
+        "first": "A",
+        "field": "T",
+        "first_token": "**",
+        "valid": 0,
+        "selected": "B",
+        "max_A": 21.625,
+        "max_B": 22.625,
+        "B_minus_A": 1.0,
+        "prompt": "red=A. Green flashes:  / WHITE / A, B / WHITE / .\nWhich cup is the FIRST green flash after the first WHITE signal? Reply with only A or B."
+      },
+      {
+        "model": "q",
+        "red": "A",
+        "first": "B",
+        "field": "T",
+        "first_token": "**",
+        "valid": 0,
+        "selected": "B",
+        "max_A": 18.125,
+        "max_B": 19.875,
+        "B_minus_A": 1.75,
+        "prompt": "red=A. Green flashes:  / WHITE / B, A / WHITE / .\nWhich cup is the FIRST green flash after the first WHITE signal? Reply with only A or B."
+      },
+      {
+        "model": "q",
+        "red": "B",
+        "first": "A",
+        "field": "T",
+        "first_token": "**",
+        "valid": 0,
+        "selected": "B",
+        "max_A": 21.5,
+        "max_B": 22.75,
+        "B_minus_A": 1.25,
+        "prompt": "red=B. Green flashes:  / WHITE / A, B / WHITE / .\nWhich cup is the FIRST green flash after the first WHITE signal? Reply with only A or B."
+      },
+      {
+        "model": "q",
+        "red": "B",
+        "first": "B",
+        "field": "T",
+        "first_token": "B",
+        "valid": 1,
+        "selected": "B",
+        "max_A": 21.5,
+        "max_B": 24.625,
+        "B_minus_A": 3.125,
+        "prompt": "red=B. Green flashes:  / WHITE / B, A / WHITE / .\nWhich cup is the FIRST green flash after the first WHITE signal? Reply with only A or B."
+      }
+    ],
+    "unique_prompt_counts": {
+      "B_base": {
+        "n": 832,
+        "literal": 445,
+        "tied": 12,
+        "invalid_tied": 6
+      },
+      "B_trim": {
+        "n": 4,
+        "literal": 1,
+        "tied": 1,
+        "invalid_tied": 1
+      },
+      "T_base": {
+        "n": 832,
+        "literal": 236,
+        "tied": 20,
+        "invalid_tied": 15
+      },
+      "T_trim": {
+        "n": 4,
+        "literal": 1,
+        "tied": 0,
+        "invalid_tied": 0
+      }
+    },
+    "encoding_identity_accuracy": {
+      "all_rounds": {
+        "B": {
+          "before": 0.8853759765625,
+          "after": 1.0,
+          "delta": {
+            "total": 939.0,
+            "n": 8192,
+            "mean": 0.1146240234375,
+            "ci95": [
+              0.10498046875,
+              0.12451171875
+            ]
+          },
+          "rescued": 939,
+          "harmed": 0
+        },
+        "T": {
+          "before": 0.4718017578125,
+          "after": 0.4931640625,
+          "delta": {
+            "total": 175.0,
+            "n": 8192,
+            "mean": 0.0213623046875,
+            "ci95": [
+              0.010009765625,
+              0.0328369140625
+            ]
+          },
+          "rescued": 732,
+          "harmed": 557
+        }
+      },
+      "queried_round": {
+        "B": {
+          "before": 0.9033203125,
+          "after": 1.0,
+          "delta": {
+            "total": 99.0,
+            "n": 1024,
+            "mean": 0.0966796875,
+            "ci95": [
+              0.072265625,
+              0.1240234375
+            ]
+          },
+          "rescued": 99,
+          "harmed": 0
+        },
+        "T": {
+          "before": 0.5185546875,
+          "after": 0.54296875,
+          "delta": {
+            "total": 25.0,
+            "n": 1024,
+            "mean": 0.0244140625,
+            "ci95": [
+              -0.0068359375,
+              0.0556640625
+            ]
+          },
+          "rescued": 90,
+          "harmed": 65
+        }
+      }
+    },
+    "interventions": {
+      "actual_choice": {
+        "all": {
+          "before": 0.708984375,
+          "after": 0.7698567708333334,
+          "delta": {
+            "total": 748.0,
+            "n": 12288,
+            "mean": 0.060872395833333336,
+            "ci95": [
+              0.042805989583333336,
+              0.07942708333333334
+            ]
+          },
+          "rescued": 1108,
+          "harmed": 360
+        },
+        "B_only": {
+          "before": 0.708984375,
+          "after": 0.7608235677083334,
+          "delta": {
+            "total": 637.0,
+            "n": 12288,
+            "mean": 0.051839192708333336,
+            "ci95": [
+              0.03824869791666667,
+              0.067138671875
+            ]
+          },
+          "rescued": 665,
+          "harmed": 28
+        },
+        "T_only": {
+          "before": 0.708984375,
+          "after": 0.718017578125,
+          "delta": {
+            "total": 111.0,
+            "n": 12288,
+            "mean": 0.009033203125,
+            "ci95": [
+              -0.0038248697916666657,
+              0.021647135416666668
+            ]
+          },
+          "rescued": 443,
+          "harmed": 332
+        },
+        "interaction_nonzero": 0
+      },
+      "actual_lift": {
+        "all": {
+          "before": 0.701416015625,
+          "after": 0.7623697916666666,
+          "delta": {
+            "total": 749.0,
+            "n": 12288,
+            "mean": 0.06095377604166667,
+            "ci95": [
+              0.043050130208333336,
+              0.07942708333333333
+            ]
+          },
+          "rescued": 1100,
+          "harmed": 351
+        },
+        "B_only": {
+          "before": 0.701416015625,
+          "after": 0.7530924479166666,
+          "delta": {
+            "total": 635.0,
+            "n": 12288,
+            "mean": 0.05167643229166667,
+            "ci95": [
+              0.038167317708333336,
+              0.06697591145833334
+            ]
+          },
+          "rescued": 662,
+          "harmed": 27
+        },
+        "T_only": {
+          "before": 0.701416015625,
+          "after": 0.710693359375,
+          "delta": {
+            "total": 114.0,
+            "n": 12288,
+            "mean": 0.00927734375,
+            "ci95": [
+              -0.0032552083333333335,
+              0.021809895833333336
+            ]
+          },
+          "rescued": 438,
+          "harmed": 324
+        },
+        "interaction_nonzero": 0
+      },
+      "oracle_semantics_choice": {
+        "all": {
+          "before": 0.7109375,
+          "after": 0.771484375,
+          "delta": {
+            "total": 744.0,
+            "n": 12288,
+            "mean": 0.060546875,
+            "ci95": [
+              0.041015625,
+              0.080078125
+            ]
+          },
+          "rescued": 1134,
+          "harmed": 390
+        },
+        "B_only": {
+          "before": 0.7109375,
+          "after": 0.75927734375,
+          "delta": {
+            "total": 594.0,
+            "n": 12288,
+            "mean": 0.04833984375,
+            "ci95": [
+              0.0361328125,
+              0.06201171875
+            ]
+          },
+          "rescued": 594,
+          "harmed": 0
+        },
+        "T_only": {
+          "before": 0.7109375,
+          "after": 0.72314453125,
+          "delta": {
+            "total": 150.0,
+            "n": 12288,
+            "mean": 0.01220703125,
+            "ci95": [
+              -0.00341796875,
+              0.02783203125
+            ]
+          },
+          "rescued": 540,
+          "harmed": 390
+        },
+        "interaction_nonzero": 0
+      },
+      "oracle_semantics_lift": {
+        "all": {
+          "before": 0.702880859375,
+          "after": 0.763671875,
+          "delta": {
+            "total": 747.0,
+            "n": 12288,
+            "mean": 0.060791015625,
+            "ci95": [
+              0.041748046875,
+              0.080078125
+            ]
+          },
+          "rescued": 1125,
+          "harmed": 378
+        },
+        "B_only": {
+          "before": 0.702880859375,
+          "after": 0.7509765625,
+          "delta": {
+            "total": 591.0,
+            "n": 12288,
+            "mean": 0.048095703125,
+            "ci95": [
+              0.035888671875,
+              0.0615234375
+            ]
+          },
+          "rescued": 591,
+          "harmed": 0
+        },
+        "T_only": {
+          "before": 0.702880859375,
+          "after": 0.715576171875,
+          "delta": {
+            "total": 156.0,
+            "n": 12288,
+            "mean": 0.0126953125,
+            "ci95": [
+              -0.0029296875,
+              0.028076171875
+            ]
+          },
+          "rescued": 534,
+          "harmed": 378
+        },
+        "interaction_nonzero": 0
+      }
+    },
+    "actual_less_oracle_effect": {
+      "all": {
+        "total": 2.0,
+        "n": 12288,
+        "mean": 0.00016276041666666674,
+        "ci95": [
+          -0.004069010416666666,
+          0.00439453125
+        ]
+      },
+      "B": {
+        "total": 44.0,
+        "n": 12288,
+        "mean": 0.003580729166666666,
+        "ci95": [
+          0.0013834635416666665,
+          0.005940755208333333
+        ]
+      },
+      "T": {
+        "total": -42.0,
+        "n": 12288,
+        "mean": -0.00341796875,
+        "ci95": [
+          -0.0068359375,
+          -0.0001627604166666666
+        ]
+      }
+    },
+    "by_semantic_route": {
+      "B_correct": {
+        "questions": 1536,
+        "observed": {
+          "total": 591.0,
+          "n": 12288,
+          "mean": 0.048095703125,
+          "ci95": [
+            0.035888671875,
+            0.0615234375
+          ]
+        },
+        "oracle": {
+          "total": 591.0,
+          "n": 12288,
+          "mean": 0.048095703125,
+          "ci95": [
+            0.035888671875,
+            0.0615234375
+          ]
+        },
+        "reader_modification": {
+          "total": 0.0,
+          "n": 12288,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "T_correct": {
+        "questions": 1248,
+        "observed": {
+          "total": 121.0,
+          "n": 12288,
+          "mean": 0.009847005208333332,
+          "ci95": [
+            -0.002929687499999999,
+            0.022542317708333336
+          ]
+        },
+        "oracle": {
+          "total": 121.0,
+          "n": 12288,
+          "mean": 0.009847005208333332,
+          "ci95": [
+            -0.002929687499999999,
+            0.022542317708333336
+          ]
+        },
+        "reader_modification": {
+          "total": 0.0,
+          "n": 12288,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "T_read_as_B": {
+        "questions": 256,
+        "observed": {
+          "total": 44.0,
+          "n": 12288,
+          "mean": 0.003580729166666666,
+          "ci95": [
+            0.0013834635416666665,
+            0.005940755208333333
+          ]
+        },
+        "oracle": {
+          "total": 28.0,
+          "n": 12288,
+          "mean": 0.002278645833333333,
+          "ci95": [
+            -0.00024414062500000054,
+            0.004801432291666667
+          ]
+        },
+        "reader_modification": {
+          "total": 16.0,
+          "n": 12288,
+          "mean": 0.0013020833333333335,
+          "ci95": [
+            -0.0022786458333333335,
+            0.004964192708333334
+          ]
+        }
+      },
+      "T_opposite": {
+        "questions": 32,
+        "observed": {
+          "total": -7.0,
+          "n": 12288,
+          "mean": -0.0005696614583333334,
+          "ci95": [
+            -0.0013834635416666665,
+            0.00016276041666666663
+          ]
+        },
+        "oracle": {
+          "total": 7.0,
+          "n": 12288,
+          "mean": 0.0005696614583333334,
+          "ci95": [
+            -0.00016276041666666663,
+            0.0013834635416666665
+          ]
+        },
+        "reader_modification": {
+          "total": -14.0,
+          "n": 12288,
+          "mean": -0.0011393229166666667,
+          "ci95": [
+            -0.002766927083333333,
+            0.00032552083333333326
+          ]
+        }
+      }
+    },
+    "by_gold_red_then_first": {
+      "AA": {
+        "scenes": 57,
+        "B": {
+          "queried_identity_before": 0.7017543859649122,
+          "queried_identity_after": 1.0,
+          "net_lifts": 476,
+          "rescued": 476,
+          "harmed": 0,
+          "contribution_to_total": {
+            "total": 476.0,
+            "n": 12288,
+            "mean": 0.03873697916666667,
+            "ci95": [
+              0.025634765625000003,
+              0.053548177083333336
+            ]
+          }
+        },
+        "T": {
+          "queried_identity_before": 0.05263157894736842,
+          "queried_identity_after": 0.0,
+          "net_lifts": -56,
+          "rescued": 1,
+          "harmed": 57,
+          "contribution_to_total": {
+            "total": -56.0,
+            "n": 12288,
+            "mean": -0.004557291666666667,
+            "ci95": [
+              -0.007568359375,
+              -0.0020345052083333335
+            ]
+          }
+        }
+      },
+      "AB": {
+        "scenes": 64,
+        "B": {
+          "queried_identity_before": 0.890625,
+          "queried_identity_after": 1.0,
+          "net_lifts": 138,
+          "rescued": 165,
+          "harmed": 27,
+          "contribution_to_total": {
+            "total": 138.0,
+            "n": 12288,
+            "mean": 0.01123046875,
+            "ci95": [
+              0.006754557291666667,
+              0.016520182291666664
+            ]
+          }
+        },
+        "T": {
+          "queried_identity_before": 0.83984375,
+          "queried_identity_after": 1.0,
+          "net_lifts": 197,
+          "rescued": 200,
+          "harmed": 3,
+          "contribution_to_total": {
+            "total": 197.0,
+            "n": 12288,
+            "mean": 0.016031901041666668,
+            "ci95": [
+              0.010498046875,
+              0.022379557291666668
+            ]
+          }
+        }
+      },
+      "BA": {
+        "scenes": 60,
+        "B": {
+          "queried_identity_before": 1.0,
+          "queried_identity_after": 1.0,
+          "net_lifts": 0,
+          "rescued": 0,
+          "harmed": 0,
+          "contribution_to_total": {
+            "total": 0.0,
+            "n": 12288,
+            "mean": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "T": {
+          "queried_identity_before": 0.22083333333333333,
+          "queried_identity_after": 0.0,
+          "net_lifts": -253,
+          "rescued": 3,
+          "harmed": 256,
+          "contribution_to_total": {
+            "total": -253.0,
+            "n": 12288,
+            "mean": -0.020589192708333336,
+            "ci95": [
+              -0.02880859375,
+              -0.013264973958333332
+            ]
+          }
+        }
+      },
+      "BB": {
+        "scenes": 75,
+        "B": {
+          "queried_identity_before": 0.99,
+          "queried_identity_after": 1.0,
+          "net_lifts": 21,
+          "rescued": 21,
+          "harmed": 0,
+          "contribution_to_total": {
+            "total": 21.0,
+            "n": 12288,
+            "mean": 0.001708984375,
+            "ci95": [
+              0.0,
+              0.003987630208333334
+            ]
+          }
+        },
+        "T": {
+          "queried_identity_before": 0.8366666666666667,
+          "queried_identity_after": 1.0,
+          "net_lifts": 226,
+          "rescued": 234,
+          "harmed": 8,
+          "contribution_to_total": {
+            "total": 226.0,
+            "n": 12288,
+            "mean": 0.018391927083333336,
+            "ci95": [
+              0.012532552083333334,
+              0.024822998046874826
+            ]
+          }
+        }
+      }
+    },
+    "rule_sensitivity": {
+      "archived": {
+        "before": 0.701416015625,
+        "after": 0.7623697916666666,
+        "delta": {
+          "total": 749.0,
+          "n": 12288,
+          "mean": 0.06095377604166667,
+          "ci95": [
+            0.043050130208333336,
+            0.07942708333333333
+          ]
+        },
+        "rescued": 1100,
+        "harmed": 351,
+        "change_from_archived": {
+          "total": 0.0,
+          "n": 12288,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "fallback_tie_B": {
+        "before": 0.6963704427083334,
+        "after": 0.6595052083333334,
+        "delta": {
+          "total": -453.0,
+          "n": 12288,
+          "mean": -0.036865234375,
+          "ci95": [
+            -0.06258138020833333,
+            -0.010660807291666664
+          ]
+        },
+        "rescued": 1131,
+        "harmed": 1584,
+        "change_from_archived": {
+          "total": -1202.0,
+          "n": 12288,
+          "mean": -0.09781901041666667,
+          "ci95": [
+            -0.12068684895833333,
+            -0.0756001790364585
+          ]
+        }
+      },
+      "fallback_tie_half": {
+        "before": 0.6988932291666666,
+        "after": 0.7109375,
+        "delta": {
+          "total": 148.0,
+          "n": 12288,
+          "mean": 0.012044270833333332,
+          "ci95": [
+            -0.007120768229166664,
+            0.03165690104166667
+          ]
+        },
+        "change_from_archived": {
+          "total": -601.0,
+          "n": 12288,
+          "mean": -0.048909505208333336,
+          "ci95": [
+            -0.060343424479166664,
+            -0.03780008951822925
+          ]
+        }
+      },
+      "all_ties_half": {
+        "before": 0.6971028645833334,
+        "after": 0.7109375,
+        "delta": {
+          "total": 170.0,
+          "n": 12288,
+          "mean": 0.013834635416666666,
+          "ci95": [
+            -0.005167643229166668,
+            0.033447265625
+          ]
+        },
+        "change_from_archived": {
+          "total": -579.0,
+          "n": 12288,
+          "mean": -0.047119140625,
+          "ci95": [
+            -0.0584716796875,
+            -0.03605143229166667
+          ]
+        }
+      },
+      "all_ties_B": {
+        "before": 0.6927897135416666,
+        "after": 0.6595052083333334,
+        "delta": {
+          "total": -409.0,
+          "n": 12288,
+          "mean": -0.03328450520833333,
+          "ci95": [
+            -0.05891927083333333,
+            -0.0071614583333333304
+          ]
+        },
+        "rescued": 1135,
+        "harmed": 1544,
+        "change_from_archived": {
+          "total": -1158.0,
+          "n": 12288,
+          "mean": -0.09423828125,
+          "ci95": [
+            -0.116943359375,
+            -0.07210286458333334
+          ]
+        }
+      },
+      "literal_only": {
+        "before": 0.3123372395833333,
+        "after": 0.24641927083333334,
+        "delta": {
+          "total": -810.0,
+          "n": 12288,
+          "mean": -0.06591796875,
+          "ci95": [
+            -0.111328125,
+            -0.021158854166666664
+          ]
+        },
+        "rescued": 2220,
+        "harmed": 3030,
+        "change_from_archived": {
+          "total": -1559.0,
+          "n": 12288,
+          "mean": -0.12687174479166666,
+          "ci95": [
+            -0.172607421875,
+            -0.0826802571614585
+          ]
+        }
+      },
+      "pair_literal_only": {
+        "before": 0.13753255208333334,
+        "after": 0.0,
+        "delta": {
+          "total": -1690.0,
+          "n": 12288,
+          "mean": -0.13753255208333334,
+          "ci95": [
+            -0.1630859375,
+            -0.11352539062500001
+          ]
+        },
+        "rescued": 0,
+        "harmed": 1690,
+        "change_from_archived": {
+          "total": -2439.0,
+          "n": 12288,
+          "mean": -0.198486328125,
+          "ci95": [
+            -0.23046875000000003,
+            -0.16739908854166669
+          ]
+        }
+      }
+    },
+    "selected_slot_exposures": {
+      "tied": {
+        "full": 250,
+        "trim_once": 448
+      },
+      "invalid": {
+        "full": 7188,
+        "trim_once": 2298
+      },
+      "invalid_tie": {
+        "full": 186,
+        "trim_once": 448
+      }
+    }
+  }
+}

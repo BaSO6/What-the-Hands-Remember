@@ -1,0 +1,15 @@
+{
+  "task": {
+    "id": "T20",
+    "suite": "libero_goal",
+    "task_id": 3,
+    "instruction": "open the top drawer and put the bowl inside"
+  },
+  "init": 20,
+  "success": false,
+  "steps": 300,
+  "seconds": 571.0442264080048,
+  "prompt_mode": "single",
+  "sample": false,
+  "valid": true
+}

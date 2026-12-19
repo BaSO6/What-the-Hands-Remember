@@ -1,0 +1,22 @@
+checked direction.csv e11bf6900077ff89a48fa2098b2d1c30803f654949bfc45c50f4b2a5c4b98be9
+matched ols 3 {'random': 82.4857, 'r': 99.3707, 'sensitivity': 77.1484, 'variance': 85.4384, 'volume': 99.349, 'dev': 99.3273}
+matched ols 4 {'random': 92.6139, 'r': 99.9132, 'sensitivity': 91.0373, 'variance': 89.4531, 'volume': 99.8481, 'dev': 99.8698}
+matched ridge 3 {'random': 90.857, 'r': 99.6094, 'sensitivity': 99.6745, 'variance': 91.276, 'volume': 99.5226, 'dev': 99.783}
+matched ridge 4 {'random': 95.3933, 'r': 99.9349, 'sensitivity': 99.6962, 'variance': 93.1641, 'volume': 99.9132, 'dev': 99.8481}
+drift ols 3 {'random': 81.7388, 'r': 99.0668, 'sensitivity': 76.6276, 'variance': 83.355, 'volume': 99.0885, 'dev': 99.1102}
+drift ols 4 {'random': 91.7426, 'r': 99.8698, 'sensitivity': 90.8637, 'variance': 88.8889, 'volume': 99.5877, 'dev': 99.8047}
+drift ridge 3 {'random': 89.96, 'r': 99.2405, 'sensitivity': 99.4141, 'variance': 89.3446, 'volume': 99.2622, 'dev': 99.7179}
+drift ridge 4 {'random': 94.4649, 'r': 99.8481, 'sensitivity': 99.3273, 'variance': 92.8385, 'volume': 99.6311, 'dev': 99.7396}
+CI rounding ['matched', 'ols', '3', 'variance'] 14.8438 14.8437
+checked physical.csv e1cc83632964399cfd6011bb8f148202e2910d2b58c7b056f962fbc7edfb8cd7
+matched ols 3 {'random': 81.6311, 'r': 98.3724, 'sensitivity': 76.3672, 'variance': 84.5703, 'volume': 98.3507, 'dev': 98.329}
+matched ols 4 {'random': 91.6553, 'r': 98.8932, 'sensitivity': 90.1476, 'variance': 88.6068, 'volume': 98.8064, 'dev': 98.8498}
+matched ridge 3 {'random': 89.9011, 'r': 98.6111, 'sensitivity': 98.6328, 'variance': 90.3429, 'volume': 98.5243, 'dev': 98.7413}
+matched ridge 4 {'random': 94.3991, 'r': 98.9149, 'sensitivity': 98.6545, 'variance': 92.2309, 'volume': 98.8715, 'dev': 98.8064}
+drift ols 3 {'random': 80.8888, 'r': 98.0686, 'sensitivity': 75.8898, 'variance': 82.5304, 'volume': 98.0903, 'dev': 98.112}
+drift ols 4 {'random': 90.7852, 'r': 98.8281, 'sensitivity': 89.974, 'variance': 88.0642, 'volume': 98.546, 'dev': 98.763}
+drift ridge 3 {'random': 89.0147, 'r': 98.2422, 'sensitivity': 98.3724, 'variance': 88.4549, 'volume': 98.2639, 'dev': 98.6762}
+drift ridge 4 {'random': 93.4765, 'r': 98.8064, 'sensitivity': 98.2856, 'variance': 91.9271, 'volume': 98.5894, 'dev': 98.6979}
+{3: {'n': 252, 'mean_prediction_pct': 82.6018, 'checks': {'matched_ols': {'mae_pp': 0.591, 'pearson': 0.998386, 'mean_direction_accuracy_pct': 82.4857}, 'matched_ridge': {'mae_pp': 8.2557, 'pearson': 0.805947, 'mean_direction_accuracy_pct': 90.857}, 'drift_ols': {'mae_pp': 1.9511, 'pearson': 0.985881, 'mean_direction_accuracy_pct': 81.7388}, 'drift_ridge': {'mae_pp': 8.2882, 'pearson': 0.759529, 'mean_direction_accuracy_pct': 89.96}}}, 4: {'n': 378, 'mean_prediction_pct': 92.6713, 'checks': {'matched_ols': {'mae_pp': 0.3911, 'pearson': 0.998381, 'mean_direction_accuracy_pct': 92.6139}, 'matched_ridge': {'mae_pp': 2.7324, 'pearson': 0.917046, 'mean_direction_accuracy_pct': 95.3933}, 'drift_ols': {'mae_pp': 1.6632, 'pearson': 0.974642, 'mean_direction_accuracy_pct': 91.7426}, 'drift_ridge': {'mae_pp': 3.5259, 'pearson': 0.840188, 'mean_direction_accuracy_pct': 94.4649}}}}
+{3: {'n': 252, 'mean_prediction_pct': 82.5987, 'checks': {'matched_ols': {'mae_pp': 0.5937, 'pearson': 0.998395, 'mean_direction_accuracy_pct': 82.4857}, 'matched_ridge': {'mae_pp': 8.2585, 'pearson': 0.806095, 'mean_direction_accuracy_pct': 90.857}, 'drift_ols': {'mae_pp': 1.9667, 'pearson': 0.985669, 'mean_direction_accuracy_pct': 81.7388}, 'drift_ridge': {'mae_pp': 8.2983, 'pearson': 0.759122, 'mean_direction_accuracy_pct': 89.96}}}, 4: {'n': 378, 'mean_prediction_pct': 92.6644, 'checks': {'matched_ols': {'mae_pp': 0.3897, 'pearson': 0.9984, 'mean_direction_accuracy_pct': 92.6139}, 'matched_ridge': {'mae_pp': 2.7377, 'pearson': 0.917186, 'mean_direction_accuracy_pct': 95.3933}, 'drift_ols': {'mae_pp': 1.6754, 'pearson': 0.974247, 'mean_direction_accuracy_pct': 91.7426}, 'drift_ridge': {'mae_pp': 3.5399, 'pearson': 0.83943, 'mean_direction_accuracy_pct': 94.4649}}}}
+All selectors and all noisy estimates agree with independent QR decoding.

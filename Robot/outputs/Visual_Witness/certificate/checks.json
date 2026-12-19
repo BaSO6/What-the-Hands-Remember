@@ -1,0 +1,28 @@
+{
+  "narrow": {
+    "totals": {
+      "nodes": 1584,
+      "inequalities": 2068,
+      "nonterminal": 690,
+      "gini_argmaxes": 1450,
+      "gini_ties": 584,
+      "gini_nonoptimal": 0,
+      "terminal": 894,
+      "cells_per_case": 66
+    },
+    "equal_role_task_average": "139/96"
+  },
+  "wide": {
+    "totals": {
+      "nodes": 1584,
+      "inequalities": 2734,
+      "nonterminal": 690,
+      "gini_argmaxes": 1972,
+      "gini_ties": 594,
+      "gini_nonoptimal": 0,
+      "terminal": 894,
+      "cells_per_case": 66
+    },
+    "equal_role_task_average": "35/32"
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "kv": {
+    "sha256_checks": 256,
+    "frames": 128,
+    "pairs": 64,
+    "n": 1536,
+    "flips": {
+      "K": 63,
+      "V": 152,
+      "any": 200,
+      "both": 15,
+      "pairs": 58,
+      "rate": {
+        "mean": 0.13020833333333331,
+        "ci95": [
+          0.11002604166666667,
+          0.15104166666666666
+        ],
+        "positive_strata": 8
+      }
+    },
+    "replicated": {
+      "K": 23,
+      "V": 90,
+      "any": 107,
+      "both": 6,
+      "pairs": 45,
+      "rate": {
+        "mean": 0.06966145833333333,
+        "ci95": [
+          0.0546875,
+          0.08463541666666666
+        ],
+        "positive_strata": 8
+      }
+    },
+    "directly_predicted_flips": 185,
+    "predicted_same_direction": 26,
+    "trap_at_00": 4,
+    "trap_both_halves": 0,
+    "empirical_gap": {
+      "mean": 2.394827116436472e-06,
+      "ci95": [
+        1.7443295568439214e-06,
+        3.1539877105423818e-06
+      ],
+      "positive_strata": 8
+    },
+    "split_estimated_gain": {
+      "mean": 1.7011122893822148e-06,
+      "ci95": [
+        2.852901814691154e-07,
+        3.082010384726765e-06
+      ],
+      "positive_strata": 8
+    },
+    "pred_full_vs_add": {
+      "mean": 0.00013155417432928244,
+      "ci95": [
+        6.279662816177483e-05,
+        0.0001888792312250611
+      ],
+      "positive_strata": 8
+    },
+    "pred_full_vs_own_context_average": {
+      "mean": 2.8605216899598876e-06,
+      "ci95": [
+        -4.3897578021484924e-07,
+        6.187025726774196e-06
+      ],
+      "positive_strata": 6
+    },
+    "regret_48_add": 0.0025563817330339607,
+    "regret_48_full": 0.001368695463006226,
+    "gain_48": {
+      "mean": 0.0011876862700277344,
+      "ci95": [
+        0.0005624794731092654,
+        0.0018511146258513795
+      ],
+      "positive_strata": 8
+    }
+  },
+  "target": {
+    "all_own": {
+      "n": 64,
+      "disjoint": 9,
+      "repeat": 1,
+      "repeat_target_more_sensitive": 0,
+      "blind": 0.0003787358853996962,
+      "given": 0.00037063872144382076,
+      "empirical_gap": 8.097163955875393e-06,
+      "cross_gain": -1.2267341078036765e-05,
+      "cross_ci": [
+        -3.947217689956392e-05,
+        1.482233169291448e-05
+      ]
+    },
+    "all_shared": {
+      "n": 64,
+      "disjoint": 10,
+      "repeat": 3,
+      "repeat_target_more_sensitive": 1,
+      "blind": 0.00047639645962310593,
+      "given": 0.0004669128164881548,
+      "empirical_gap": 9.483643134951125e-06,
+      "cross_gain": -1.2457572723738878e-05,
+      "cross_ci": [
+        -3.2586312181673344e-05,
+        5.210880476528831e-06
+      ]
+    },
+    "last_own": {
+      "n": 64,
+      "disjoint": 11,
+      "repeat": 8,
+      "repeat_target_more_sensitive": 6,
+      "blind": 1.285110666337574e-06,
+      "given": 1.01403269516492e-06,
+      "empirical_gap": 2.7107797117265386e-07,
+      "cross_gain": 5.03459091770256e-07,
+      "cross_ci": [
+        6.589203916529753e-08,
+        1.2290558528403619e-06
+      ]
+    },
+    "last_shared": {
+      "n": 64,
+      "disjoint": 11,
+      "repeat": 4,
+      "repeat_target_more_sensitive": 2,
+      "blind": 1.1910179589240533e-06,
+      "given": 1.1364163909938898e-06,
+      "empirical_gap": 5.460156793016362e-08,
+      "cross_gain": 1.47352535374254e-07,
+      "cross_ci": [
+        -3.943976816511397e-08,
+        4.1057225760299083e-07
+      ]
+    }
+  },
+  "logit": {
+    "by_path": {
+      "C": {
+        "axes": 43,
+        "cases": 14
+      },
+      "F": {
+        "axes": 43,
+        "cases": 14
+      },
+      "N": {
+        "axes": 44,
+        "cases": 14
+      },
+      "R": {
+        "axes": 38,
+        "cases": 14
+      }
+    },
+    "sha256": "b0edd0e4e94cc2ad93d580016d49f6f3e6866f20a82b1e7ff0a46e8022617fb4"
+  },
+  "feedback": {
+    "sha256_json": "88e8f2b6c15c23ca12f2482f548ed7d449d1085009ea6f4f1792e432e78ffbc4",
+    "n_worlds": 32,
+    "edits": 76,
+    "by_progress": {
+      "positive": {
+        "rescued": 0,
+        "unchanged": 35,
+        "harmed": 1
+      },
+      "middle": {
+        "rescued": 0,
+        "unchanged": 10,
+        "harmed": 1
+      },
+      "negative": {
+        "rescued": 2,
+        "unchanged": 25,
+        "harmed": 2
+      }
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "unit": "static scene pair",
+  "pairs": 64,
+  "metric": "conditional KL(donor || edited recipient) in nats, table minus moved-object patches",
+  "did": "moved prompt advantage minus other prompt advantage",
+  "scope": "Shared prefixes sampled under moved prompt. No task outcomes or delayed writing.",
+  "verification": {
+    "snapshot_files_checked": 65,
+    "original_scene_hashes_at_capture": 64,
+    "max_abs_norm_error": 1.52587890625e-05
+  },
+  "bootstrap": {
+    "seed": 20261218,
+    "replicates": 20000,
+    "strata": [
+      "task",
+      "choice"
+    ],
+    "pairs_per_stratum": 8,
+    "ordered_indices_zero_based": [
+      500,
+      19499
+    ]
+  },
+  "raw": {
+    "indices_object_table": [
+      2,
+      3
+    ],
+    "moved_mean": 0.3847189803539844,
+    "other_mean": 0.33462711657981914,
+    "did_mean": 0.050091863774165274,
+    "did_ci95": [
+      -0.2611191842286816,
+      0.37543376385378924
+    ],
+    "did_positive": 28,
+    "did_mean_by_task": {
+      "0": -0.2633153164967333,
+      "1": 0.08604339024572227,
+      "4": 0.4065634210903109,
+      "7": -0.02892403974263885
+    },
+    "flip": {
+      "moved_positive_other_negative": 19,
+      "moved_negative_other_positive": 14
+    },
+    "both_directions_flip": {
+      "moved_positive_other_negative": 8,
+      "moved_negative_other_positive": 4
+    }
+  },
+  "matched": {
+    "indices_object_table": [
+      5,
+      6
+    ],
+    "moved_mean": 0.03463322397201688,
+    "other_mean": 0.02649547618631931,
+    "did_mean": 0.00813774778569757,
+    "did_ci95": [
+      -0.10414994639284031,
+      0.11946243426491072
+    ],
+    "did_positive": 31,
+    "did_mean_by_task": {
+      "0": -0.1323665568952497,
+      "1": -0.03232766414386203,
+      "4": 0.1420523782179336,
+      "7": 0.05519283396396844
+    },
+    "flip": {
+      "moved_positive_other_negative": 19,
+      "moved_negative_other_positive": 20
+    },
+    "both_directions_flip": {
+      "moved_positive_other_negative": 3,
+      "moved_negative_other_positive": 4
+    }
+  }
+}

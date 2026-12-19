@@ -1,0 +1,3038 @@
+{
+  "generated_unix": 1794213115.0358622,
+  "source": {
+    "episodes": 12,
+    "successes": 6,
+    "only_task": "T01",
+    "data_scope": "new frozen-agent stochastic rollouts only"
+  },
+  "models": {
+    "sft_llm_catalog": {
+      "arm": {
+        "id": "sft_llm_catalog",
+        "objective": "sft",
+        "locus": "llm",
+        "prompt": "catalog"
+      },
+      "trainable_parameters": 524288,
+      "model_parameters": 7542318528,
+      "source_states": 96,
+      "success_states": 48.0,
+      "update_norm": 2.077549457550049,
+      "rl_definition": "offline clipped action-importance policy gradient with terminal reward, fixed source occupancy; not on-policy PPO",
+      "sft_definition": "all generated source actions, successes and failures, equally weighted per episode",
+      "no_target_training": true
+    },
+    "rl_llm_catalog": {
+      "arm": {
+        "id": "rl_llm_catalog",
+        "objective": "rl",
+        "locus": "llm",
+        "prompt": "catalog"
+      },
+      "trainable_parameters": 524288,
+      "model_parameters": 7542318528,
+      "source_states": 96,
+      "success_states": 48.0,
+      "update_norm": 0.3143700659275055,
+      "rl_definition": "offline clipped action-importance policy gradient with terminal reward, fixed source occupancy; not on-policy PPO",
+      "sft_definition": "all generated source actions, successes and failures, equally weighted per episode",
+      "no_target_training": true
+    },
+    "rl_llm_single": {
+      "arm": {
+        "id": "rl_llm_single",
+        "objective": "rl",
+        "locus": "llm",
+        "prompt": "single"
+      },
+      "trainable_parameters": 524288,
+      "model_parameters": 7542318528,
+      "source_states": 96,
+      "success_states": 48.0,
+      "update_norm": 0.6609727740287781,
+      "rl_definition": "offline clipped action-importance policy gradient with terminal reward, fixed source occupancy; not on-policy PPO",
+      "sft_definition": "all generated source actions, successes and failures, equally weighted per episode",
+      "no_target_training": true
+    },
+    "sft_llm_single": {
+      "arm": {
+        "id": "sft_llm_single",
+        "objective": "sft",
+        "locus": "llm",
+        "prompt": "single"
+      },
+      "trainable_parameters": 524288,
+      "model_parameters": 7542318528,
+      "source_states": 96,
+      "success_states": 48.0,
+      "update_norm": 0.7149220108985901,
+      "rl_definition": "offline clipped action-importance policy gradient with terminal reward, fixed source occupancy; not on-policy PPO",
+      "sft_definition": "all generated source actions, successes and failures, equally weighted per episode",
+      "no_target_training": true
+    }
+  },
+  "evaluations": {
+    "base_catalog": {
+      "count": 0,
+      "successes": 0,
+      "per_task": {
+        "T01": {
+          "n": 0,
+          "successes": 0
+        },
+        "T02": {
+          "n": 0,
+          "successes": 0
+        },
+        "T03": {
+          "n": 0,
+          "successes": 0
+        },
+        "T04": {
+          "n": 0,
+          "successes": 0
+        },
+        "T05": {
+          "n": 0,
+          "successes": 0
+        },
+        "T06": {
+          "n": 0,
+          "successes": 0
+        },
+        "T07": {
+          "n": 0,
+          "successes": 0
+        },
+        "T08": {
+          "n": 0,
+          "successes": 0
+        },
+        "T09": {
+          "n": 0,
+          "successes": 0
+        },
+        "T10": {
+          "n": 0,
+          "successes": 0
+        },
+        "T11": {
+          "n": 0,
+          "successes": 0
+        },
+        "T12": {
+          "n": 0,
+          "successes": 0
+        },
+        "T13": {
+          "n": 0,
+          "successes": 0
+        },
+        "T14": {
+          "n": 0,
+          "successes": 0
+        },
+        "T15": {
+          "n": 0,
+          "successes": 0
+        },
+        "T16": {
+          "n": 0,
+          "successes": 0
+        },
+        "T17": {
+          "n": 0,
+          "successes": 0
+        },
+        "T18": {
+          "n": 0,
+          "successes": 0
+        },
+        "T19": {
+          "n": 0,
+          "successes": 0
+        },
+        "T20": {
+          "n": 0,
+          "successes": 0
+        },
+        "T21": {
+          "n": 0,
+          "successes": 0
+        },
+        "T22": {
+          "n": 0,
+          "successes": 0
+        },
+        "T23": {
+          "n": 0,
+          "successes": 0
+        },
+        "T24": {
+          "n": 0,
+          "successes": 0
+        }
+      }
+    },
+    "base_single": {
+      "count": 24,
+      "successes": 3,
+      "per_task": {
+        "T01": {
+          "n": 1,
+          "successes": 1
+        },
+        "T02": {
+          "n": 1,
+          "successes": 0
+        },
+        "T03": {
+          "n": 1,
+          "successes": 0
+        },
+        "T04": {
+          "n": 1,
+          "successes": 0
+        },
+        "T05": {
+          "n": 1,
+          "successes": 0
+        },
+        "T06": {
+          "n": 1,
+          "successes": 1
+        },
+        "T07": {
+          "n": 1,
+          "successes": 1
+        },
+        "T08": {
+          "n": 1,
+          "successes": 0
+        },
+        "T09": {
+          "n": 1,
+          "successes": 0
+        },
+        "T10": {
+          "n": 1,
+          "successes": 0
+        },
+        "T11": {
+          "n": 1,
+          "successes": 0
+        },
+        "T12": {
+          "n": 1,
+          "successes": 0
+        },
+        "T13": {
+          "n": 1,
+          "successes": 0
+        },
+        "T14": {
+          "n": 1,
+          "successes": 0
+        },
+        "T15": {
+          "n": 1,
+          "successes": 0
+        },
+        "T16": {
+          "n": 1,
+          "successes": 0
+        },
+        "T17": {
+          "n": 1,
+          "successes": 0
+        },
+        "T18": {
+          "n": 1,
+          "successes": 0
+        },
+        "T19": {
+          "n": 1,
+          "successes": 0
+        },
+        "T20": {
+          "n": 1,
+          "successes": 0
+        },
+        "T21": {
+          "n": 1,
+          "successes": 0
+        },
+        "T22": {
+          "n": 1,
+          "successes": 0
+        },
+        "T23": {
+          "n": 1,
+          "successes": 0
+        },
+        "T24": {
+          "n": 1,
+          "successes": 0
+        }
+      }
+    },
+    "rl_llm_catalog_single": {
+      "count": 24,
+      "successes": 3,
+      "per_task": {
+        "T01": {
+          "n": 1,
+          "successes": 1
+        },
+        "T02": {
+          "n": 1,
+          "successes": 0
+        },
+        "T03": {
+          "n": 1,
+          "successes": 0
+        },
+        "T04": {
+          "n": 1,
+          "successes": 0
+        },
+        "T05": {
+          "n": 1,
+          "successes": 0
+        },
+        "T06": {
+          "n": 1,
+          "successes": 1
+        },
+        "T07": {
+          "n": 1,
+          "successes": 1
+        },
+        "T08": {
+          "n": 1,
+          "successes": 0
+        },
+        "T09": {
+          "n": 1,
+          "successes": 0
+        },
+        "T10": {
+          "n": 1,
+          "successes": 0
+        },
+        "T11": {
+          "n": 1,
+          "successes": 0
+        },
+        "T12": {
+          "n": 1,
+          "successes": 0
+        },
+        "T13": {
+          "n": 1,
+          "successes": 0
+        },
+        "T14": {
+          "n": 1,
+          "successes": 0
+        },
+        "T15": {
+          "n": 1,
+          "successes": 0
+        },
+        "T16": {
+          "n": 1,
+          "successes": 0
+        },
+        "T17": {
+          "n": 1,
+          "successes": 0
+        },
+        "T18": {
+          "n": 1,
+          "successes": 0
+        },
+        "T19": {
+          "n": 1,
+          "successes": 0
+        },
+        "T20": {
+          "n": 1,
+          "successes": 0
+        },
+        "T21": {
+          "n": 1,
+          "successes": 0
+        },
+        "T22": {
+          "n": 1,
+          "successes": 0
+        },
+        "T23": {
+          "n": 1,
+          "successes": 0
+        },
+        "T24": {
+          "n": 1,
+          "successes": 0
+        }
+      },
+      "paired_vs_base": {
+        "all": {
+          "n_pairs": 24,
+          "wins": 0,
+          "harms": 0,
+          "delta_success_rate": 0.0,
+          "paired_exact_p_exploratory": 1.0
+        },
+        "transfer23": {
+          "n_pairs": 23,
+          "wins": 0,
+          "harms": 0,
+          "delta_success_rate": 0.0,
+          "paired_exact_p_exploratory": 1.0
+        }
+      }
+    },
+    "rl_llm_single_single": {
+      "count": 24,
+      "successes": 4,
+      "per_task": {
+        "T01": {
+          "n": 1,
+          "successes": 1
+        },
+        "T02": {
+          "n": 1,
+          "successes": 0
+        },
+        "T03": {
+          "n": 1,
+          "successes": 0
+        },
+        "T04": {
+          "n": 1,
+          "successes": 1
+        },
+        "T05": {
+          "n": 1,
+          "successes": 0
+        },
+        "T06": {
+          "n": 1,
+          "successes": 1
+        },
+        "T07": {
+          "n": 1,
+          "successes": 1
+        },
+        "T08": {
+          "n": 1,
+          "successes": 0
+        },
+        "T09": {
+          "n": 1,
+          "successes": 0
+        },
+        "T10": {
+          "n": 1,
+          "successes": 0
+        },
+        "T11": {
+          "n": 1,
+          "successes": 0
+        },
+        "T12": {
+          "n": 1,
+          "successes": 0
+        },
+        "T13": {
+          "n": 1,
+          "successes": 0
+        },
+        "T14": {
+          "n": 1,
+          "successes": 0
+        },
+        "T15": {
+          "n": 1,
+          "successes": 0
+        },
+        "T16": {
+          "n": 1,
+          "successes": 0
+        },
+        "T17": {
+          "n": 1,
+          "successes": 0
+        },
+        "T18": {
+          "n": 1,
+          "successes": 0
+        },
+        "T19": {
+          "n": 1,
+          "successes": 0
+        },
+        "T20": {
+          "n": 1,
+          "successes": 0
+        },
+        "T21": {
+          "n": 1,
+          "successes": 0
+        },
+        "T22": {
+          "n": 1,
+          "successes": 0
+        },
+        "T23": {
+          "n": 1,
+          "successes": 0
+        },
+        "T24": {
+          "n": 1,
+          "successes": 0
+        }
+      },
+      "paired_vs_base": {
+        "all": {
+          "n_pairs": 24,
+          "wins": 1,
+          "harms": 0,
+          "delta_success_rate": 0.041666666666666664,
+          "paired_exact_p_exploratory": 1.0
+        },
+        "transfer23": {
+          "n_pairs": 23,
+          "wins": 1,
+          "harms": 0,
+          "delta_success_rate": 0.043478260869565216,
+          "paired_exact_p_exploratory": 1.0
+        }
+      }
+    },
+    "sft_llm_catalog_single": {
+      "count": 24,
+      "successes": 3,
+      "per_task": {
+        "T01": {
+          "n": 1,
+          "successes": 1
+        },
+        "T02": {
+          "n": 1,
+          "successes": 0
+        },
+        "T03": {
+          "n": 1,
+          "successes": 0
+        },
+        "T04": {
+          "n": 1,
+          "successes": 0
+        },
+        "T05": {
+          "n": 1,
+          "successes": 0
+        },
+        "T06": {
+          "n": 1,
+          "successes": 1
+        },
+        "T07": {
+          "n": 1,
+          "successes": 1
+        },
+        "T08": {
+          "n": 1,
+          "successes": 0
+        },
+        "T09": {
+          "n": 1,
+          "successes": 0
+        },
+        "T10": {
+          "n": 1,
+          "successes": 0
+        },
+        "T11": {
+          "n": 1,
+          "successes": 0
+        },
+        "T12": {
+          "n": 1,
+          "successes": 0
+        },
+        "T13": {
+          "n": 1,
+          "successes": 0
+        },
+        "T14": {
+          "n": 1,
+          "successes": 0
+        },
+        "T15": {
+          "n": 1,
+          "successes": 0
+        },
+        "T16": {
+          "n": 1,
+          "successes": 0
+        },
+        "T17": {
+          "n": 1,
+          "successes": 0
+        },
+        "T18": {
+          "n": 1,
+          "successes": 0
+        },
+        "T19": {
+          "n": 1,
+          "successes": 0
+        },
+        "T20": {
+          "n": 1,
+          "successes": 0
+        },
+        "T21": {
+          "n": 1,
+          "successes": 0
+        },
+        "T22": {
+          "n": 1,
+          "successes": 0
+        },
+        "T23": {
+          "n": 1,
+          "successes": 0
+        },
+        "T24": {
+          "n": 1,
+          "successes": 0
+        }
+      },
+      "paired_vs_base": {
+        "all": {
+          "n_pairs": 24,
+          "wins": 0,
+          "harms": 0,
+          "delta_success_rate": 0.0,
+          "paired_exact_p_exploratory": 1.0
+        },
+        "transfer23": {
+          "n_pairs": 23,
+          "wins": 0,
+          "harms": 0,
+          "delta_success_rate": 0.0,
+          "paired_exact_p_exploratory": 1.0
+        }
+      }
+    },
+    "sft_llm_single_single": {
+      "count": 24,
+      "successes": 2,
+      "per_task": {
+        "T01": {
+          "n": 1,
+          "successes": 1
+        },
+        "T02": {
+          "n": 1,
+          "successes": 0
+        },
+        "T03": {
+          "n": 1,
+          "successes": 0
+        },
+        "T04": {
+          "n": 1,
+          "successes": 0
+        },
+        "T05": {
+          "n": 1,
+          "successes": 0
+        },
+        "T06": {
+          "n": 1,
+          "successes": 0
+        },
+        "T07": {
+          "n": 1,
+          "successes": 1
+        },
+        "T08": {
+          "n": 1,
+          "successes": 0
+        },
+        "T09": {
+          "n": 1,
+          "successes": 0
+        },
+        "T10": {
+          "n": 1,
+          "successes": 0
+        },
+        "T11": {
+          "n": 1,
+          "successes": 0
+        },
+        "T12": {
+          "n": 1,
+          "successes": 0
+        },
+        "T13": {
+          "n": 1,
+          "successes": 0
+        },
+        "T14": {
+          "n": 1,
+          "successes": 0
+        },
+        "T15": {
+          "n": 1,
+          "successes": 0
+        },
+        "T16": {
+          "n": 1,
+          "successes": 0
+        },
+        "T17": {
+          "n": 1,
+          "successes": 0
+        },
+        "T18": {
+          "n": 1,
+          "successes": 0
+        },
+        "T19": {
+          "n": 1,
+          "successes": 0
+        },
+        "T20": {
+          "n": 1,
+          "successes": 0
+        },
+        "T21": {
+          "n": 1,
+          "successes": 0
+        },
+        "T22": {
+          "n": 1,
+          "successes": 0
+        },
+        "T23": {
+          "n": 1,
+          "successes": 0
+        },
+        "T24": {
+          "n": 1,
+          "successes": 0
+        }
+      },
+      "paired_vs_base": {
+        "all": {
+          "n_pairs": 24,
+          "wins": 0,
+          "harms": 1,
+          "delta_success_rate": -0.041666666666666664,
+          "paired_exact_p_exploratory": 1.0
+        },
+        "transfer23": {
+          "n_pairs": 23,
+          "wins": 0,
+          "harms": 1,
+          "delta_success_rate": -0.043478260869565216,
+          "paired_exact_p_exploratory": 1.0
+        }
+      }
+    }
+  },
+  "paired_initial_state_audit": {
+    "pairs": 96,
+    "all_equal": true,
+    "details": [
+      {
+        "arm": "rl_llm_catalog_single",
+        "task": "T01",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "rl_llm_catalog_single",
+        "task": "T02",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "rl_llm_catalog_single",
+        "task": "T03",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "rl_llm_catalog_single",
+        "task": "T04",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "rl_llm_catalog_single",
+        "task": "T05",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "rl_llm_catalog_single",
+        "task": "T06",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "rl_llm_catalog_single",
+        "task": "T07",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "rl_llm_catalog_single",
+        "task": "T08",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "rl_llm_catalog_single",
+        "task": "T09",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "rl_llm_catalog_single",
+        "task": "T10",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "rl_llm_catalog_single",
+        "task": "T11",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "rl_llm_catalog_single",
+        "task": "T12",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "rl_llm_catalog_single",
+        "task": "T13",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "rl_llm_catalog_single",
+        "task": "T14",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "rl_llm_catalog_single",
+        "task": "T15",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "rl_llm_catalog_single",
+        "task": "T16",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "rl_llm_catalog_single",
+        "task": "T17",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "rl_llm_catalog_single",
+        "task": "T18",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "rl_llm_catalog_single",
+        "task": "T19",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "rl_llm_catalog_single",
+        "task": "T20",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "rl_llm_catalog_single",
+        "task": "T21",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "rl_llm_catalog_single",
+        "task": "T22",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "rl_llm_catalog_single",
+        "task": "T23",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "rl_llm_catalog_single",
+        "task": "T24",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "rl_llm_single_single",
+        "task": "T01",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "rl_llm_single_single",
+        "task": "T02",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "rl_llm_single_single",
+        "task": "T03",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "rl_llm_single_single",
+        "task": "T04",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "rl_llm_single_single",
+        "task": "T05",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "rl_llm_single_single",
+        "task": "T06",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "rl_llm_single_single",
+        "task": "T07",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "rl_llm_single_single",
+        "task": "T08",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "rl_llm_single_single",
+        "task": "T09",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "rl_llm_single_single",
+        "task": "T10",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "rl_llm_single_single",
+        "task": "T11",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "rl_llm_single_single",
+        "task": "T12",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "rl_llm_single_single",
+        "task": "T13",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "rl_llm_single_single",
+        "task": "T14",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "rl_llm_single_single",
+        "task": "T15",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "rl_llm_single_single",
+        "task": "T16",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "rl_llm_single_single",
+        "task": "T17",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "rl_llm_single_single",
+        "task": "T18",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "rl_llm_single_single",
+        "task": "T19",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "rl_llm_single_single",
+        "task": "T20",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "rl_llm_single_single",
+        "task": "T21",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "rl_llm_single_single",
+        "task": "T22",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "rl_llm_single_single",
+        "task": "T23",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "rl_llm_single_single",
+        "task": "T24",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "sft_llm_catalog_single",
+        "task": "T01",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "sft_llm_catalog_single",
+        "task": "T02",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "sft_llm_catalog_single",
+        "task": "T03",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "sft_llm_catalog_single",
+        "task": "T04",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "sft_llm_catalog_single",
+        "task": "T05",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "sft_llm_catalog_single",
+        "task": "T06",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "sft_llm_catalog_single",
+        "task": "T07",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "sft_llm_catalog_single",
+        "task": "T08",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "sft_llm_catalog_single",
+        "task": "T09",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "sft_llm_catalog_single",
+        "task": "T10",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "sft_llm_catalog_single",
+        "task": "T11",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "sft_llm_catalog_single",
+        "task": "T12",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "sft_llm_catalog_single",
+        "task": "T13",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "sft_llm_catalog_single",
+        "task": "T14",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "sft_llm_catalog_single",
+        "task": "T15",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "sft_llm_catalog_single",
+        "task": "T16",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "sft_llm_catalog_single",
+        "task": "T17",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "sft_llm_catalog_single",
+        "task": "T18",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "sft_llm_catalog_single",
+        "task": "T19",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "sft_llm_catalog_single",
+        "task": "T20",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "sft_llm_catalog_single",
+        "task": "T21",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "sft_llm_catalog_single",
+        "task": "T22",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "sft_llm_catalog_single",
+        "task": "T23",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "sft_llm_catalog_single",
+        "task": "T24",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "sft_llm_single_single",
+        "task": "T01",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "sft_llm_single_single",
+        "task": "T02",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "sft_llm_single_single",
+        "task": "T03",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "sft_llm_single_single",
+        "task": "T04",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "sft_llm_single_single",
+        "task": "T05",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "sft_llm_single_single",
+        "task": "T06",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "sft_llm_single_single",
+        "task": "T07",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "sft_llm_single_single",
+        "task": "T08",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "sft_llm_single_single",
+        "task": "T09",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "sft_llm_single_single",
+        "task": "T10",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "sft_llm_single_single",
+        "task": "T11",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "sft_llm_single_single",
+        "task": "T12",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "sft_llm_single_single",
+        "task": "T13",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "sft_llm_single_single",
+        "task": "T14",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "sft_llm_single_single",
+        "task": "T15",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "sft_llm_single_single",
+        "task": "T16",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "sft_llm_single_single",
+        "task": "T17",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "sft_llm_single_single",
+        "task": "T18",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "sft_llm_single_single",
+        "task": "T19",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "sft_llm_single_single",
+        "task": "T20",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "sft_llm_single_single",
+        "task": "T21",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "sft_llm_single_single",
+        "task": "T22",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "sft_llm_single_single",
+        "task": "T23",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      },
+      {
+        "arm": "sft_llm_single_single",
+        "task": "T24",
+        "init": 20,
+        "checks": {
+          "image": true,
+          "qpos": true,
+          "qvel": true,
+          "object_positions": true
+        }
+      }
+    ]
+  },
+  "raw_audit": [
+    {
+      "path": "results/eval/base_single/T01_i020/trajectory.npz",
+      "steps": 75,
+      "probability_max_sum_error": 1.7881393432617188e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.0038604736328125,
+      "max_margin": 45.46638488769531,
+      "min_action_vocab_mass": 0.9999943375587463
+    },
+    {
+      "path": "results/eval/base_single/T02_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 2.384185791015625e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.000675201416015625,
+      "max_margin": 45.84406280517578,
+      "min_action_vocab_mass": 0.9999828338623047
+    },
+    {
+      "path": "results/eval/base_single/T03_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 1.7881393432617188e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.0073184967041015625,
+      "max_margin": 51.25001525878906,
+      "min_action_vocab_mass": 0.9953493475914001
+    },
+    {
+      "path": "results/eval/base_single/T04_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 1.7881393432617188e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 7.82012939453125e-05,
+      "max_margin": 47.29872131347656,
+      "min_action_vocab_mass": 0.9999322891235352
+    },
+    {
+      "path": "results/eval/base_single/T05_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 1.7881393432617188e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.001926422119140625,
+      "max_margin": 42.81578826904297,
+      "min_action_vocab_mass": 0.9999599456787109
+    },
+    {
+      "path": "results/eval/base_single/T06_i020/trajectory.npz",
+      "steps": 113,
+      "probability_max_sum_error": 1.1920928955078125e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.0101470947265625,
+      "max_margin": 46.748531341552734,
+      "min_action_vocab_mass": 0.9999904632568359
+    },
+    {
+      "path": "results/eval/base_single/T07_i020/trajectory.npz",
+      "steps": 111,
+      "probability_max_sum_error": 1.7881393432617188e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.007930755615234375,
+      "max_margin": 44.70026779174805,
+      "min_action_vocab_mass": 0.9999885559082031
+    },
+    {
+      "path": "results/eval/base_single/T08_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 1.7881393432617188e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.001018524169921875,
+      "max_margin": 42.681156158447266,
+      "min_action_vocab_mass": 0.9999923706054688
+    },
+    {
+      "path": "results/eval/base_single/T09_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 1.7881393432617188e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.0043792724609375,
+      "max_margin": 35.33984375,
+      "min_action_vocab_mass": 0.9998970031738281
+    },
+    {
+      "path": "results/eval/base_single/T10_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 1.7881393432617188e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.00188446044921875,
+      "max_margin": 29.48227882385254,
+      "min_action_vocab_mass": 0.998518168926239
+    },
+    {
+      "path": "results/eval/base_single/T11_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 2.384185791015625e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.0003204345703125,
+      "max_margin": 28.541406631469727,
+      "min_action_vocab_mass": 0.9989610314369202
+    },
+    {
+      "path": "results/eval/base_single/T12_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 2.384185791015625e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.0007686614990234375,
+      "max_margin": 35.41021728515625,
+      "min_action_vocab_mass": 0.9998293519020081
+    },
+    {
+      "path": "results/eval/base_single/T13_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 1.7881393432617188e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.000614166259765625,
+      "max_margin": 31.86033821105957,
+      "min_action_vocab_mass": 0.999088704586029
+    },
+    {
+      "path": "results/eval/base_single/T14_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 1.7881393432617188e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 5.340576171875e-05,
+      "max_margin": 38.403682708740234,
+      "min_action_vocab_mass": 0.9996662735939026
+    },
+    {
+      "path": "results/eval/base_single/T15_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 1.7881393432617188e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.001049041748046875,
+      "max_margin": 31.30575942993164,
+      "min_action_vocab_mass": 0.9986847639083862
+    },
+    {
+      "path": "results/eval/base_single/T16_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 2.384185791015625e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.000232696533203125,
+      "max_margin": 41.660438537597656,
+      "min_action_vocab_mass": 0.9998931884765625
+    },
+    {
+      "path": "results/eval/base_single/T17_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 1.7881393432617188e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.003787994384765625,
+      "max_margin": 40.89125061035156,
+      "min_action_vocab_mass": 0.999305009841919
+    },
+    {
+      "path": "results/eval/base_single/T18_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 1.7881393432617188e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.001434326171875,
+      "max_margin": 40.28013610839844,
+      "min_action_vocab_mass": 0.9999370574951172
+    },
+    {
+      "path": "results/eval/base_single/T19_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 1.7881393432617188e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.0013275146484375,
+      "max_margin": 42.22380065917969,
+      "min_action_vocab_mass": 0.9995414018630981
+    },
+    {
+      "path": "results/eval/base_single/T20_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 2.384185791015625e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.0010356903076171875,
+      "max_margin": 34.86937713623047,
+      "min_action_vocab_mass": 0.9996700882911682
+    },
+    {
+      "path": "results/eval/base_single/T21_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 1.7881393432617188e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.000225067138671875,
+      "max_margin": 49.3094482421875,
+      "min_action_vocab_mass": 0.9991459250450134
+    },
+    {
+      "path": "results/eval/base_single/T22_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 1.7881393432617188e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.0007877349853515625,
+      "max_margin": 40.901573181152344,
+      "min_action_vocab_mass": 0.9995709657669067
+    },
+    {
+      "path": "results/eval/base_single/T23_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 1.7881393432617188e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.0016040802001953125,
+      "max_margin": 38.258907318115234,
+      "min_action_vocab_mass": 0.9998283386230469
+    },
+    {
+      "path": "results/eval/base_single/T24_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 1.7881393432617188e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.001697540283203125,
+      "max_margin": 36.89640808105469,
+      "min_action_vocab_mass": 0.9996395707130432
+    },
+    {
+      "path": "results/eval/rl_llm_catalog_single/T01_i020/trajectory.npz",
+      "steps": 75,
+      "probability_max_sum_error": 1.1920928955078125e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.00330352783203125,
+      "max_margin": 45.47283172607422,
+      "min_action_vocab_mass": 0.9999962449073792
+    },
+    {
+      "path": "results/eval/rl_llm_catalog_single/T02_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 1.7881393432617188e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.00018310546875,
+      "max_margin": 45.84437561035156,
+      "min_action_vocab_mass": 0.9999943375587463
+    },
+    {
+      "path": "results/eval/rl_llm_catalog_single/T03_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 1.7881393432617188e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.003498077392578125,
+      "max_margin": 51.2582893371582,
+      "min_action_vocab_mass": 0.9999570846557617
+    },
+    {
+      "path": "results/eval/rl_llm_catalog_single/T04_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 1.1920928955078125e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.0001010894775390625,
+      "max_margin": 47.29542541503906,
+      "min_action_vocab_mass": 0.9999980330467224
+    },
+    {
+      "path": "results/eval/rl_llm_catalog_single/T05_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 1.1920928955078125e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.00032806396484375,
+      "max_margin": 42.81440734863281,
+      "min_action_vocab_mass": 0.9992993474006653
+    },
+    {
+      "path": "results/eval/rl_llm_catalog_single/T06_i020/trajectory.npz",
+      "steps": 113,
+      "probability_max_sum_error": 1.7881393432617188e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.004364013671875,
+      "max_margin": 46.744895935058594,
+      "min_action_vocab_mass": 0.9999923706054688
+    },
+    {
+      "path": "results/eval/rl_llm_catalog_single/T07_i020/trajectory.npz",
+      "steps": 111,
+      "probability_max_sum_error": 1.1920928955078125e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.0021820068359375,
+      "max_margin": 44.700523376464844,
+      "min_action_vocab_mass": 0.9999885559082031
+    },
+    {
+      "path": "results/eval/rl_llm_catalog_single/T08_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 1.7881393432617188e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.005702972412109375,
+      "max_margin": 42.68061447143555,
+      "min_action_vocab_mass": 0.9999923706054688
+    },
+    {
+      "path": "results/eval/rl_llm_catalog_single/T09_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 1.7881393432617188e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.0007076263427734375,
+      "max_margin": 35.342159271240234,
+      "min_action_vocab_mass": 0.9998970031738281
+    },
+    {
+      "path": "results/eval/rl_llm_catalog_single/T10_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 2.384185791015625e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.000823974609375,
+      "max_margin": 33.560272216796875,
+      "min_action_vocab_mass": 0.9996643662452698
+    },
+    {
+      "path": "results/eval/rl_llm_catalog_single/T11_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 1.7881393432617188e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.00023651123046875,
+      "max_margin": 28.879148483276367,
+      "min_action_vocab_mass": 0.9989572167396545
+    },
+    {
+      "path": "results/eval/rl_llm_catalog_single/T12_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 2.384185791015625e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.000461578369140625,
+      "max_margin": 35.41031265258789,
+      "min_action_vocab_mass": 0.9998283386230469
+    },
+    {
+      "path": "results/eval/rl_llm_catalog_single/T13_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 2.384185791015625e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.0006809234619140625,
+      "max_margin": 30.787555694580078,
+      "min_action_vocab_mass": 0.9999351501464844
+    },
+    {
+      "path": "results/eval/rl_llm_catalog_single/T14_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 2.384185791015625e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.0014324188232421875,
+      "max_margin": 38.406463623046875,
+      "min_action_vocab_mass": 0.9999361038208008
+    },
+    {
+      "path": "results/eval/rl_llm_catalog_single/T15_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 1.7881393432617188e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.0006122589111328125,
+      "max_margin": 31.309221267700195,
+      "min_action_vocab_mass": 0.9978870153427124
+    },
+    {
+      "path": "results/eval/rl_llm_catalog_single/T16_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 2.384185791015625e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.0010280609130859375,
+      "max_margin": 41.657894134521484,
+      "min_action_vocab_mass": 0.9998931884765625
+    },
+    {
+      "path": "results/eval/rl_llm_catalog_single/T17_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 1.7881393432617188e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.00167083740234375,
+      "max_margin": 40.89402770996094,
+      "min_action_vocab_mass": 0.9993040561676025
+    },
+    {
+      "path": "results/eval/rl_llm_catalog_single/T18_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 1.7881393432617188e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.003414154052734375,
+      "max_margin": 40.287715911865234,
+      "min_action_vocab_mass": 0.9993317127227783
+    },
+    {
+      "path": "results/eval/rl_llm_catalog_single/T19_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 2.384185791015625e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.0026416778564453125,
+      "max_margin": 42.22650146484375,
+      "min_action_vocab_mass": 0.999662458896637
+    },
+    {
+      "path": "results/eval/rl_llm_catalog_single/T20_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 1.7881393432617188e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.0003833770751953125,
+      "max_margin": 37.098907470703125,
+      "min_action_vocab_mass": 0.9996681809425354
+    },
+    {
+      "path": "results/eval/rl_llm_catalog_single/T21_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 1.7881393432617188e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.0010023117065429688,
+      "max_margin": 49.312068939208984,
+      "min_action_vocab_mass": 0.9991439580917358
+    },
+    {
+      "path": "results/eval/rl_llm_catalog_single/T22_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 1.7881393432617188e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.0008220672607421875,
+      "max_margin": 40.902618408203125,
+      "min_action_vocab_mass": 0.9995709657669067
+    },
+    {
+      "path": "results/eval/rl_llm_catalog_single/T23_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 1.7881393432617188e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.003726959228515625,
+      "max_margin": 38.25959777832031,
+      "min_action_vocab_mass": 0.9998283386230469
+    },
+    {
+      "path": "results/eval/rl_llm_catalog_single/T24_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 1.7881393432617188e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.0001811981201171875,
+      "max_margin": 36.89528274536133,
+      "min_action_vocab_mass": 0.9996395707130432
+    },
+    {
+      "path": "results/eval/rl_llm_single_single/T01_i020/trajectory.npz",
+      "steps": 81,
+      "probability_max_sum_error": 2.384185791015625e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.0016937255859375,
+      "max_margin": 45.42687225341797,
+      "min_action_vocab_mass": 0.9999980330467224
+    },
+    {
+      "path": "results/eval/rl_llm_single_single/T02_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 2.384185791015625e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.009243011474609375,
+      "max_margin": 45.83782958984375,
+      "min_action_vocab_mass": 0.9999980330467224
+    },
+    {
+      "path": "results/eval/rl_llm_single_single/T03_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 1.7881393432617188e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.004207611083984375,
+      "max_margin": 54.95246124267578,
+      "min_action_vocab_mass": 0.9999980330467224
+    },
+    {
+      "path": "results/eval/rl_llm_single_single/T04_i020/trajectory.npz",
+      "steps": 217,
+      "probability_max_sum_error": 1.1920928955078125e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.04806709289550781,
+      "max_margin": 47.28594970703125,
+      "min_action_vocab_mass": 0.9999980330467224
+    },
+    {
+      "path": "results/eval/rl_llm_single_single/T05_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 1.7881393432617188e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.0021419525146484375,
+      "max_margin": 44.107017517089844,
+      "min_action_vocab_mass": 0.9998970031738281
+    },
+    {
+      "path": "results/eval/rl_llm_single_single/T06_i020/trajectory.npz",
+      "steps": 108,
+      "probability_max_sum_error": 1.1920928955078125e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.0009002685546875,
+      "max_margin": 46.74995040893555,
+      "min_action_vocab_mass": 0.9999714493751526
+    },
+    {
+      "path": "results/eval/rl_llm_single_single/T07_i020/trajectory.npz",
+      "steps": 107,
+      "probability_max_sum_error": 1.1920928955078125e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.03605842590332031,
+      "max_margin": 44.652217864990234,
+      "min_action_vocab_mass": 0.9999885559082031
+    },
+    {
+      "path": "results/eval/rl_llm_single_single/T08_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 2.384185791015625e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.010204315185546875,
+      "max_margin": 42.6575927734375,
+      "min_action_vocab_mass": 0.9999980330467224
+    },
+    {
+      "path": "results/eval/rl_llm_single_single/T09_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 2.384185791015625e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.0013942718505859375,
+      "max_margin": 35.873905181884766,
+      "min_action_vocab_mass": 0.9996320009231567
+    },
+    {
+      "path": "results/eval/rl_llm_single_single/T10_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 1.7881393432617188e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 4.76837158203125e-05,
+      "max_margin": 33.99577331542969,
+      "min_action_vocab_mass": 0.995827853679657
+    },
+    {
+      "path": "results/eval/rl_llm_single_single/T11_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 1.7881393432617188e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.001247406005859375,
+      "max_margin": 31.453046798706055,
+      "min_action_vocab_mass": 0.9986067414283752
+    },
+    {
+      "path": "results/eval/rl_llm_single_single/T12_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 2.384185791015625e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.0004940032958984375,
+      "max_margin": 30.96544075012207,
+      "min_action_vocab_mass": 0.9988181591033936
+    },
+    {
+      "path": "results/eval/rl_llm_single_single/T13_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 1.7881393432617188e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.008899688720703125,
+      "max_margin": 33.85143280029297,
+      "min_action_vocab_mass": 0.9999237060546875
+    },
+    {
+      "path": "results/eval/rl_llm_single_single/T14_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 1.7881393432617188e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.001216888427734375,
+      "max_margin": 33.01115417480469,
+      "min_action_vocab_mass": 0.9990696310997009
+    },
+    {
+      "path": "results/eval/rl_llm_single_single/T15_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 1.7881393432617188e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.005672454833984375,
+      "max_margin": 33.790931701660156,
+      "min_action_vocab_mass": 0.9999885559082031
+    },
+    {
+      "path": "results/eval/rl_llm_single_single/T16_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 2.384185791015625e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.0001850128173828125,
+      "max_margin": 35.044166564941406,
+      "min_action_vocab_mass": 0.9999361038208008
+    },
+    {
+      "path": "results/eval/rl_llm_single_single/T17_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 2.384185791015625e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.0015010833740234375,
+      "max_margin": 41.0157585144043,
+      "min_action_vocab_mass": 0.9982525706291199
+    },
+    {
+      "path": "results/eval/rl_llm_single_single/T18_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 1.7881393432617188e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 3.814697265625e-05,
+      "max_margin": 39.67420196533203,
+      "min_action_vocab_mass": 0.999671995639801
+    },
+    {
+      "path": "results/eval/rl_llm_single_single/T19_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 1.7881393432617188e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.0044384002685546875,
+      "max_margin": 42.212974548339844,
+      "min_action_vocab_mass": 0.9992811679840088
+    },
+    {
+      "path": "results/eval/rl_llm_single_single/T20_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 2.384185791015625e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.0001735687255859375,
+      "max_margin": 39.14161682128906,
+      "min_action_vocab_mass": 0.9996033310890198
+    },
+    {
+      "path": "results/eval/rl_llm_single_single/T21_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 2.384185791015625e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.0053119659423828125,
+      "max_margin": 49.26451873779297,
+      "min_action_vocab_mass": 0.9993784427642822
+    },
+    {
+      "path": "results/eval/rl_llm_single_single/T22_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 1.7881393432617188e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.000102996826171875,
+      "max_margin": 40.90589141845703,
+      "min_action_vocab_mass": 0.9995213747024536
+    },
+    {
+      "path": "results/eval/rl_llm_single_single/T23_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 2.384185791015625e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.0031719207763671875,
+      "max_margin": 38.28001022338867,
+      "min_action_vocab_mass": 0.999977171421051
+    },
+    {
+      "path": "results/eval/rl_llm_single_single/T24_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 2.384185791015625e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.0002002716064453125,
+      "max_margin": 36.86698913574219,
+      "min_action_vocab_mass": 0.9995747208595276
+    },
+    {
+      "path": "results/eval/sft_llm_catalog_single/T01_i020/trajectory.npz",
+      "steps": 80,
+      "probability_max_sum_error": 1.7881393432617188e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.02973175048828125,
+      "max_margin": 41.44184875488281,
+      "min_action_vocab_mass": 0.9865105152130127
+    },
+    {
+      "path": "results/eval/sft_llm_catalog_single/T02_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 2.384185791015625e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.00102996826171875,
+      "max_margin": 49.42225646972656,
+      "min_action_vocab_mass": 0.9959218502044678
+    },
+    {
+      "path": "results/eval/sft_llm_catalog_single/T03_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 2.384185791015625e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.021762847900390625,
+      "max_margin": 52.33488464355469,
+      "min_action_vocab_mass": 0.9999847412109375
+    },
+    {
+      "path": "results/eval/sft_llm_catalog_single/T04_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 2.384185791015625e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.0013256072998046875,
+      "max_margin": 48.56281661987305,
+      "min_action_vocab_mass": 0.9998445510864258
+    },
+    {
+      "path": "results/eval/sft_llm_catalog_single/T05_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 2.384185791015625e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.0006818771362304688,
+      "max_margin": 41.49118423461914,
+      "min_action_vocab_mass": 0.9914290904998779
+    },
+    {
+      "path": "results/eval/sft_llm_catalog_single/T06_i020/trajectory.npz",
+      "steps": 110,
+      "probability_max_sum_error": 1.7881393432617188e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.0030345916748046875,
+      "max_margin": 44.69608688354492,
+      "min_action_vocab_mass": 0.9901450276374817
+    },
+    {
+      "path": "results/eval/sft_llm_catalog_single/T07_i020/trajectory.npz",
+      "steps": 106,
+      "probability_max_sum_error": 1.7881393432617188e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.01468658447265625,
+      "max_margin": 46.60334014892578,
+      "min_action_vocab_mass": 0.9997978806495667
+    },
+    {
+      "path": "results/eval/sft_llm_catalog_single/T08_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 1.7881393432617188e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.000640869140625,
+      "max_margin": 47.66117477416992,
+      "min_action_vocab_mass": 0.9997720718383789
+    },
+    {
+      "path": "results/eval/sft_llm_catalog_single/T09_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 2.384185791015625e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.0013341903686523438,
+      "max_margin": 40.83538818359375,
+      "min_action_vocab_mass": 0.9890577793121338
+    },
+    {
+      "path": "results/eval/sft_llm_catalog_single/T10_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 2.384185791015625e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.0016117095947265625,
+      "max_margin": 38.492671966552734,
+      "min_action_vocab_mass": 0.9872879981994629
+    },
+    {
+      "path": "results/eval/sft_llm_catalog_single/T11_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 2.384185791015625e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.00064849853515625,
+      "max_margin": 37.12122344970703,
+      "min_action_vocab_mass": 0.9852506518363953
+    },
+    {
+      "path": "results/eval/sft_llm_catalog_single/T12_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 2.384185791015625e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.0009918212890625,
+      "max_margin": 37.63325500488281,
+      "min_action_vocab_mass": 0.9483497738838196
+    },
+    {
+      "path": "results/eval/sft_llm_catalog_single/T13_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 2.384185791015625e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.000598907470703125,
+      "max_margin": 35.81601333618164,
+      "min_action_vocab_mass": 0.8739557862281799
+    },
+    {
+      "path": "results/eval/sft_llm_catalog_single/T14_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 2.384185791015625e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.003528594970703125,
+      "max_margin": 29.38844108581543,
+      "min_action_vocab_mass": 0.9836105704307556
+    },
+    {
+      "path": "results/eval/sft_llm_catalog_single/T15_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 2.384185791015625e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.0033206939697265625,
+      "max_margin": 35.56806182861328,
+      "min_action_vocab_mass": 0.9948937892913818
+    },
+    {
+      "path": "results/eval/sft_llm_catalog_single/T16_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 2.384185791015625e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.00072479248046875,
+      "max_margin": 31.99212074279785,
+      "min_action_vocab_mass": 0.9122191071510315
+    },
+    {
+      "path": "results/eval/sft_llm_catalog_single/T17_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 1.7881393432617188e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.0012464523315429688,
+      "max_margin": 41.3271369934082,
+      "min_action_vocab_mass": 0.9581907391548157
+    },
+    {
+      "path": "results/eval/sft_llm_catalog_single/T18_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 2.384185791015625e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.0009098052978515625,
+      "max_margin": 37.889442443847656,
+      "min_action_vocab_mass": 0.9518000483512878
+    },
+    {
+      "path": "results/eval/sft_llm_catalog_single/T19_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 1.7881393432617188e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.00028514862060546875,
+      "max_margin": 43.130584716796875,
+      "min_action_vocab_mass": 0.913665235042572
+    },
+    {
+      "path": "results/eval/sft_llm_catalog_single/T20_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 2.384185791015625e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.000469207763671875,
+      "max_margin": 40.72437286376953,
+      "min_action_vocab_mass": 0.9430781602859497
+    },
+    {
+      "path": "results/eval/sft_llm_catalog_single/T21_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 1.7881393432617188e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.0037288665771484375,
+      "max_margin": 51.14890670776367,
+      "min_action_vocab_mass": 0.980634868144989
+    },
+    {
+      "path": "results/eval/sft_llm_catalog_single/T22_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 2.384185791015625e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.000213623046875,
+      "max_margin": 41.59222412109375,
+      "min_action_vocab_mass": 0.991788387298584
+    },
+    {
+      "path": "results/eval/sft_llm_catalog_single/T23_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 1.7881393432617188e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.00047969818115234375,
+      "max_margin": 41.076316833496094,
+      "min_action_vocab_mass": 0.9356480240821838
+    },
+    {
+      "path": "results/eval/sft_llm_catalog_single/T24_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 2.384185791015625e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.000396728515625,
+      "max_margin": 38.18170928955078,
+      "min_action_vocab_mass": 0.9675127267837524
+    },
+    {
+      "path": "results/eval/sft_llm_single_single/T01_i020/trajectory.npz",
+      "steps": 82,
+      "probability_max_sum_error": 1.1920928955078125e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.010122299194335938,
+      "max_margin": 45.395015716552734,
+      "min_action_vocab_mass": 0.9999962449073792
+    },
+    {
+      "path": "results/eval/sft_llm_single_single/T02_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 2.384185791015625e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 8.96453857421875e-05,
+      "max_margin": 45.832149505615234,
+      "min_action_vocab_mass": 0.9992926716804504
+    },
+    {
+      "path": "results/eval/sft_llm_single_single/T03_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 1.7881393432617188e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.0004596710205078125,
+      "max_margin": 52.47913360595703,
+      "min_action_vocab_mass": 0.9999980330467224
+    },
+    {
+      "path": "results/eval/sft_llm_single_single/T04_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 2.384185791015625e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.0038433074951171875,
+      "max_margin": 47.281333923339844,
+      "min_action_vocab_mass": 0.9995023012161255
+    },
+    {
+      "path": "results/eval/sft_llm_single_single/T05_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 1.7881393432617188e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.0021343231201171875,
+      "max_margin": 40.53369903564453,
+      "min_action_vocab_mass": 0.9914035201072693
+    },
+    {
+      "path": "results/eval/sft_llm_single_single/T06_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 1.7881393432617188e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.00115966796875,
+      "max_margin": 46.7533073425293,
+      "min_action_vocab_mass": 0.9999828338623047
+    },
+    {
+      "path": "results/eval/sft_llm_single_single/T07_i020/trajectory.npz",
+      "steps": 117,
+      "probability_max_sum_error": 1.1920928955078125e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.0055027008056640625,
+      "max_margin": 46.425933837890625,
+      "min_action_vocab_mass": 0.9999943375587463
+    },
+    {
+      "path": "results/eval/sft_llm_single_single/T08_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 1.7881393432617188e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.0025615692138671875,
+      "max_margin": 42.6762580871582,
+      "min_action_vocab_mass": 0.9999923706054688
+    },
+    {
+      "path": "results/eval/sft_llm_single_single/T09_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 2.384185791015625e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.001773834228515625,
+      "max_margin": 34.43526840209961,
+      "min_action_vocab_mass": 0.9999599456787109
+    },
+    {
+      "path": "results/eval/sft_llm_single_single/T10_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 1.7881393432617188e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.004486083984375,
+      "max_margin": 32.385162353515625,
+      "min_action_vocab_mass": 0.9998131394386292
+    },
+    {
+      "path": "results/eval/sft_llm_single_single/T11_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 2.384185791015625e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.0021495819091796875,
+      "max_margin": 34.35237121582031,
+      "min_action_vocab_mass": 0.9998875260353088
+    },
+    {
+      "path": "results/eval/sft_llm_single_single/T12_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 1.7881393432617188e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.002773284912109375,
+      "max_margin": 35.42193603515625,
+      "min_action_vocab_mass": 0.9995814561843872
+    },
+    {
+      "path": "results/eval/sft_llm_single_single/T13_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 1.7881393432617188e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.0005035400390625,
+      "max_margin": 34.72797775268555,
+      "min_action_vocab_mass": 0.9998283386230469
+    },
+    {
+      "path": "results/eval/sft_llm_single_single/T14_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 1.1920928955078125e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.0043849945068359375,
+      "max_margin": 38.96158981323242,
+      "min_action_vocab_mass": 0.9999857544898987
+    },
+    {
+      "path": "results/eval/sft_llm_single_single/T15_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 1.7881393432617188e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.00250244140625,
+      "max_margin": 32.50088119506836,
+      "min_action_vocab_mass": 0.9997215867042542
+    },
+    {
+      "path": "results/eval/sft_llm_single_single/T16_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 1.7881393432617188e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.0006809234619140625,
+      "max_margin": 30.27889633178711,
+      "min_action_vocab_mass": 0.9996739625930786
+    },
+    {
+      "path": "results/eval/sft_llm_single_single/T17_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 1.7881393432617188e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.001636505126953125,
+      "max_margin": 41.03651428222656,
+      "min_action_vocab_mass": 0.9992773532867432
+    },
+    {
+      "path": "results/eval/sft_llm_single_single/T18_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 1.7881393432617188e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.0021228790283203125,
+      "max_margin": 40.28583526611328,
+      "min_action_vocab_mass": 0.9996339082717896
+    },
+    {
+      "path": "results/eval/sft_llm_single_single/T19_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 1.7881393432617188e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.0021343231201171875,
+      "max_margin": 42.230804443359375,
+      "min_action_vocab_mass": 0.9987943768501282
+    },
+    {
+      "path": "results/eval/sft_llm_single_single/T20_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 2.384185791015625e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.000583648681640625,
+      "max_margin": 36.00448226928711,
+      "min_action_vocab_mass": 0.9996548891067505
+    },
+    {
+      "path": "results/eval/sft_llm_single_single/T21_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 1.7881393432617188e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.000705718994140625,
+      "max_margin": 47.71328353881836,
+      "min_action_vocab_mass": 0.9993345737457275
+    },
+    {
+      "path": "results/eval/sft_llm_single_single/T22_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 1.7881393432617188e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.0018100738525390625,
+      "max_margin": 40.923194885253906,
+      "min_action_vocab_mass": 0.9970384240150452
+    },
+    {
+      "path": "results/eval/sft_llm_single_single/T23_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 1.7881393432617188e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.0010471343994140625,
+      "max_margin": 41.16230773925781,
+      "min_action_vocab_mass": 0.9998769760131836
+    },
+    {
+      "path": "results/eval/sft_llm_single_single/T24_i020/trajectory.npz",
+      "steps": 300,
+      "probability_max_sum_error": 2.384185791015625e-07,
+      "finite_logits": true,
+      "success_agrees": true,
+      "min_margin": 0.0026950836181640625,
+      "max_margin": 37.682281494140625,
+      "min_action_vocab_mass": 0.9999523758888245
+    }
+  ],
+  "diagnostics_completed": [],
+  "branches": {},
+  "workers": {
+    "0": {
+      "status": "started",
+      "unix": 1794196185.8775723
+    },
+    "1": {
+      "status": "started",
+      "unix": 1794196175.3928838
+    }
+  },
+  "limitations": [
+    "single training seed",
+    "three initial states per task planned",
+    "spatial-finetuned base",
+    "SFT imitates failures too",
+    "offline RL with fixed source occupancy",
+    "mechanistic subset six tasks",
+    "not a real robot experiment"
+  ]
+}

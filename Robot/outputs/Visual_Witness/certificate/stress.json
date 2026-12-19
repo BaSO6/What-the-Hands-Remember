@@ -1,0 +1,163 @@
+[
+  {
+    "p": 0.05,
+    "cost": {
+      "oracle": 1.3763541666666668,
+      "best_gini_tie": 1.40125,
+      "worst_gini_tie": 1.40125,
+      "uniform_optimal_tie_with_p": 1.4010416666666667
+    },
+    "all_roots": 192,
+    "gini_strictly_worse": 28,
+    "gap_to_best_gini_percent": 1.776687481415403,
+    "first_counterexample": {
+      "old": [
+        0,
+        0,
+        0
+      ],
+      "abc": [
+        1,
+        0,
+        2
+      ],
+      "task": 2,
+      "best": [
+        2
+      ],
+      "greedy": [
+        4
+      ],
+      "expected_after_first_with_optimal_continuation": [
+        2.05,
+        2.95,
+        2.0,
+        2.42875,
+        2.38
+      ],
+      "gini_after_first": [
+        0.0952375,
+        0.1807375,
+        0.095,
+        0.09725625,
+        0.09262467196132597
+      ]
+    }
+  },
+  {
+    "p": 0.1,
+    "cost": {
+      "oracle": 1.3877083333333333,
+      "best_gini_tie": 1.4070833333333332,
+      "worst_gini_tie": 1.4070833333333332,
+      "uniform_optimal_tie_with_p": 1.40625
+    },
+    "all_roots": 192,
+    "gini_strictly_worse": 28,
+    "gap_to_best_gini_percent": 1.3769618004145692,
+    "first_counterexample": {
+      "old": [
+        0,
+        0,
+        0
+      ],
+      "abc": [
+        1,
+        0,
+        2
+      ],
+      "task": 2,
+      "best": [
+        2
+      ],
+      "greedy": [
+        4
+      ],
+      "expected_after_first_with_optimal_continuation": [
+        2.1,
+        2.9,
+        2.0,
+        2.365,
+        2.27
+      ],
+      "gini_after_first": [
+        0.1818,
+        0.3258,
+        0.18,
+        0.1881,
+        0.1709890243902439
+      ]
+    }
+  },
+  {
+    "p": 0.2,
+    "cost": {
+      "oracle": 1.4091666666666667,
+      "best_gini_tie": 1.42,
+      "worst_gini_tie": 1.42,
+      "uniform_optimal_tie_with_p": 1.4166666666666667
+    },
+    "all_roots": 192,
+    "gini_strictly_worse": 28,
+    "gap_to_best_gini_percent": 0.7629107981220657,
+    "first_counterexample": {
+      "old": [
+        0,
+        0,
+        0
+      ],
+      "abc": [
+        1,
+        0,
+        2
+      ],
+      "task": 2,
+      "best": [
+        2
+      ],
+      "greedy": [
+        4
+      ],
+      "expected_after_first_with_optimal_continuation": [
+        2.2,
+        2.8,
+        2.0,
+        2.26,
+        2.08
+      ],
+      "gini_after_first": [
+        0.3328,
+        0.5248,
+        0.32,
+        0.3456,
+        0.2876235294117647
+      ]
+    }
+  },
+  {
+    "p": 0.35,
+    "cost": {
+      "oracle": 1.4322916666666667,
+      "best_gini_tie": 1.4322916666666667,
+      "worst_gini_tie": 1.4322916666666667,
+      "uniform_optimal_tie_with_p": 1.4322916666666667
+    },
+    "all_roots": 192,
+    "gini_strictly_worse": 0,
+    "gap_to_best_gini_percent": 0.0,
+    "first_counterexample": null
+  },
+  {
+    "p": 0.5,
+    "cost": {
+      "oracle": 1.4479166666666667,
+      "best_gini_tie": 1.4479166666666667,
+      "worst_gini_tie": 1.4479166666666667,
+      "uniform_optimal_tie_with_p": 1.4479166666666667
+    },
+    "all_roots": 192,
+    "gini_strictly_worse": 0,
+    "gap_to_best_gini_percent": 0.0,
+    "first_counterexample": null
+  }
+]

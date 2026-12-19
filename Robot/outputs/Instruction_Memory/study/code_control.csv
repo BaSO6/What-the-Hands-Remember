@@ -1,0 +1,7 @@
+condition,arm,cap,used,scenes,reads,correct,success,D
+branches,short,16,16,12,144,144,144,0.0
+branches,long,128,16,12,144,144,144,0.0
+no_torsion,short,16,16,12,144,144,96,0.0
+no_torsion,long,128,16,12,144,144,96,0.0
+open_gripper,short,16,16,12,144,144,0,0.0
+open_gripper,long,128,16,12,144,144,0,0.0

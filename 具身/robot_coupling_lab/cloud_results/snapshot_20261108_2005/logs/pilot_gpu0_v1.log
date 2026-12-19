@@ -1,0 +1,37 @@
+Loading official pretrained model
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:00,  4.92it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:00<00:00,  6.11it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:00<00:00,  6.62it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00,  7.17it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00,  6.70it/s]
+Model ready
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python /home/ma-user/robot_coupling_20261108/.venv/lib/python3.9/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+TASK 0 pick up the black bowl between the plate and the ramekin and place it on the plate
+{"episode": "task00_init000", "step": 0, "seconds": 11.9, "action": [-0.003, 0.119, 0.049, -0.016, 0.015, -0.009, -1.0], "success": false}
+{"episode": "task00_init000", "step": 20, "seconds": 19.9, "action": [0.934, 0.493, -0.003, 0.0, 0.0, 0.0, -1.0], "success": false}
+{"episode": "task00_init000", "step": 40, "seconds": 27.5, "action": [-0.478, 0.421, -0.934, 0.007, -0.017, 0.016, -1.0], "success": false}
+{"episode": "task00_init000", "step": 60, "seconds": 35.0, "action": [0.268, -0.001, 0.76, -0.036, 0.0, -0.037, 1.0], "success": false}
+{"episode": "task00_init000", "step": 80, "seconds": 42.8, "action": [-0.089, -0.001, -0.934, 0.045, -0.033, 0.0, 1.0], "success": false}
+EPISODE_RESULT {"task_id": 0, "initial_state_id": 0, "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate", "seed": 20261108, "split": "train", "success": true, "steps": 86, "seconds": 45.61521625518799, "error": null, "valid_episode": true, "status": "completed"}
+{"episode": "task00_init001", "step": 0, "seconds": 6.9, "action": [0.083, -0.001, -0.003, 0.0, 0.0, 0.0, -1.0], "success": false}
+{"episode": "task00_init001", "step": 20, "seconds": 14.9, "action": [0.934, 0.427, -0.069, 0.0, 0.032, 0.0, -1.0], "success": false}
+{"episode": "task00_init001", "step": 40, "seconds": 22.5, "action": [-0.617, -0.001, -0.934, 0.033, -0.102, -0.022, 1.0], "success": false}
+{"episode": "task00_init001", "step": 60, "seconds": 29.9, "action": [0.459, -0.019, 0.84, -0.006, 0.128, -0.118, 1.0], "success": false}
+{"episode": "task00_init001", "step": 80, "seconds": 37.3, "action": [-0.742, -0.001, -0.905, 0.0, -0.063, 0.0, 1.0], "success": false}
+{"episode": "task00_init001", "step": 100, "seconds": 44.7, "action": [-0.003, -0.001, 0.496, 0.0, 0.0, -0.03, 1.0], "success": false}
+{"episode": "task00_init001", "step": 120, "seconds": 52.1, "action": [-0.003, -0.001, 0.496, -0.034, 0.0, -0.087, 1.0], "success": false}
+{"episode": "task00_init001", "step": 140, "seconds": 59.5, "action": [-0.003, -0.001, 0.159, 0.0, 0.0, -0.184, 1.0], "success": false}
+{"episode": "task00_init001", "step": 160, "seconds": 67.1, "action": [0.413, 0.095, 0.423, -0.016, 0.0, -0.116, 1.0], "success": false}
+{"episode": "task00_init001", "step": 180, "seconds": 74.4, "action": [-0.003, -0.001, 0.071, 0.0, 0.002, 0.0, 1.0], "success": false}
+{"episode": "task00_init001", "step": 200, "seconds": 81.8, "action": [-0.003, -0.001, -0.164, -0.024, 0.0, 0.0, 1.0], "success": false}
+EPISODE_RESULT {"task_id": 0, "initial_state_id": 1, "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate", "seed": 20261109, "split": "train", "success": false, "steps": 220, "seconds": 89.48487663269043, "error": null, "valid_episode": true, "status": "completed"}
+{"episode": "task00_init002", "step": 0, "seconds": 7.0, "action": [0.175, 0.083, 0.225, -0.026, 0.047, 0.0, -1.0], "success": false}
+{"episode": "task00_init002", "step": 20, "seconds": 14.9, "action": [0.934, 0.155, -0.641, 0.062, -0.122, 0.0, -1.0], "success": false}
+{"episode": "task00_init002", "step": 40, "seconds": 22.6, "action": [-0.326, 0.155, -0.443, 0.0, 0.132, 0.0, 1.0], "success": false}
+{"episode": "task00_init002", "step": 60, "seconds": 30.3, "action": [-0.742, 0.161, -0.934, 0.034, -0.039, 0.0, -1.0], "success": false}
+{"episode": "task00_init002", "step": 80, "seconds": 38.1, "action": [-0.003, -0.001, -0.003, 0.0, -0.038, -0.09, 1.0], "success": false}
+{"episode": "task00_init002", "step": 100, "seconds": 45.8, "action": [0.723, -0.001, 0.269, 0.0, 0.0, -0.098, 1.0], "success": false}
+{"episode": "task00_init002", "step": 120, "seconds": 53.5, "action": [-0.742, -0.001, -0.905, 0.0, -0.063, 0.0, 1.0], "success": false}
+EPISODE_RESULT {"task_id": 0, "initial_state_id": 2, "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate", "seed": 20261110, "split": "train", "success": true, "steps": 124, "seconds": 55.130544662475586, "error": null, "valid_episode": true, "status": "completed"}

@@ -1,0 +1,137 @@
+{
+  "world": "cp_kvm_dev31_e1_20261212_26_t06",
+  "tick": 44,
+  "simulator": "CPU, ControlEnv, no rendering",
+  "policy": "first command from design, subsequent commands from A_native at t+1..t+4",
+  "sampling_ms": [
+    50,
+    100,
+    150,
+    200,
+    250
+  ],
+  "versions": {
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "mujoco": "2.3.7",
+    "robosuite": "1.4.0"
+  },
+  "mug": "instantaneous left finger / porcelain_mug_1_main contact, distance <= 0",
+  "hit": "either finger / non-robot body, distance <= 0",
+  "normal_sum_N": "sum over instantaneous left mug contact points only, in newtons",
+  "e1_manifest": "3e293b82f29289b20a47fac5078517444c9a6e2f6d2af1eb1d99a1468692887a",
+  "libero_commit": "8f1084e3132a39270c3a13ebe37270a43ece2a01",
+  "bddl_sha256": "dbc9464b424cdc9b771b92d0b8a8c185b1b539f6a4133b323dc858bcf8f6a9c2",
+  "design_sha256": "e563b88a272b6329fbba81c68f055990c1a2519819239981bcae0d9f19cad00e",
+  "code_sha256": "ca5b20129b1ebf7abdd6470f0d309f94948affe0dc5b3c5a18455f0ef6eacf94",
+  "historical_sha256": "0cebfda91a023990c11437ef7db92c9012752ca3e05361f9bedac39f1d6f4e85",
+  "mug_sha256": "d628df21b78927eca312d929a3bf535db29615eb2403861fa9360275c5d854ce",
+  "commands_sha256": "f1a8cf21214a5338ba46497291fe04665ead35d4421679a135fcd7113494705f",
+  "log_sha256": "ca8b4dabda35519bb519a29ff8a982045a29625ac4798a57038146135c33da25",
+  "controls": {
+    "A_native": [
+      6.13176176500474e-13,
+      2.7755575615628914e-17,
+      1.2432050435751766e-16,
+      0.0
+    ],
+    "X_POS": [
+      1.795638637780428e-11,
+      0.0,
+      0.0,
+      3.469446951953614e-17
+    ],
+    "X_NEG": [
+      1.898523005472441e-12,
+      0.0,
+      0.0,
+      6.938893903907228e-18
+    ],
+    "Y_POS": [
+      2.3830937223578985e-13,
+      3.368045037175248e-16,
+      5.448246990350958e-16,
+      6.938893903907228e-18
+    ],
+    "Y_NEG": [
+      2.3819834993332734e-12,
+      0.0,
+      0.0,
+      6.938893903907228e-18
+    ],
+    "Z_POS": [
+      6.412648190234904e-13,
+      1.3877787807814457e-17,
+      4.906538933386797e-17,
+      0.0
+    ],
+    "Z_NEG": [
+      9.177103521551544e-13,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "NOOP": [
+      6.13176176500474e-13,
+      2.7755575615628914e-17,
+      1.2432050435751766e-16,
+      0.0
+    ],
+    "NOOP_REPEAT": [
+      6.13176176500474e-13,
+      2.7755575615628914e-17,
+      1.2432050435751766e-16,
+      0.0
+    ]
+  },
+  "worst": [
+    1.795638637780428e-11,
+    3.368045037175248e-16,
+    5.448246990350958e-16,
+    3.469446951953614e-17
+  ],
+  "strict_1e10": true,
+  "prior_control_errors_exact": true,
+  "reset_and_repeats_exact": true,
+  "commands": 288,
+  "observations": 1440,
+  "reverse_all_steps_exact": true,
+  "one_step_exact_ids": [
+    12,
+    13,
+    84,
+    85
+  ],
+  "five_step_mug_exact_ids": [
+    12,
+    24,
+    84,
+    108,
+    120
+  ],
+  "n_one_step_exact": 4,
+  "n_five_step_mug_exact": 5,
+  "counts": {
+    "50": {
+      "mug": 108,
+      "hit": 108
+    },
+    "100": {
+      "mug": 57,
+      "hit": 57
+    },
+    "150": {
+      "mug": 59,
+      "hit": 59
+    },
+    "200": {
+      "mug": 86,
+      "hit": 86
+    },
+    "250": {
+      "mug": 115,
+      "hit": 115
+    }
+  },
+  "physics_sha256": "a0f4a9e8968f701050bcd1d3319ac9bf0d95428d52eda3be8b96b03cbca24e1e"
+}

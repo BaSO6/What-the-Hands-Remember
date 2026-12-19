@@ -1,0 +1,70 @@
+{
+  "status": "BLOCKED_BEFORE_MODEL_LOAD",
+  "old_world_inputs": 320,
+  "real_model_replays": 0,
+  "valid_native_KV": 0,
+  "inputs_verified_only": true,
+  "remote": {
+    "huawei-current": "name resolution failed",
+    "zenith": "SSH connection not permitted by execution environment"
+  },
+  "local": {
+    "ready": false,
+    "versions": {
+      "torch": "2.12.0",
+      "transformers": "MISSING",
+      "numpy": "2.2.6",
+      "scipy": "1.15.3",
+      "mujoco": "2.3.0",
+      "robosuite": "MISSING",
+      "tensorflow-cpu": "MISSING",
+      "timm": "MISSING",
+      "tokenizers": "MISSING"
+    },
+    "unmet": [
+      "torch",
+      "transformers",
+      "numpy",
+      "scipy",
+      "mujoco",
+      "robosuite",
+      "tensorflow-cpu",
+      "timm",
+      "tokenizers",
+      "CUDA_BF16",
+      "__init__.py",
+      "configuration_prismatic.py",
+      "modeling_prismatic.py",
+      "processing_prismatic.py",
+      ".gitattributes",
+      "README.md",
+      "added_tokens.json",
+      "config.json",
+      "dataset_statistics.json",
+      "generation_config.json",
+      "model-00001-of-00004.safetensors",
+      "model-00002-of-00004.safetensors",
+      "model-00003-of-00004.safetensors",
+      "model-00004-of-00004.safetensors",
+      "model.safetensors.index.json",
+      "preprocessor_config.json",
+      "special_tokens_map.json",
+      "tokenizer.json",
+      "tokenizer.model",
+      "tokenizer_config.json"
+    ],
+    "assets_matched": 0,
+    "assets_required": 20
+  },
+  "hook_interface_only": "synthetic unit test passed, not native evidence",
+  "target_layers_zero_based": [
+    15,
+    23
+  ],
+  "requires": "match exact model, prompt/visual layout, per-attention vs returned cache, logits, consumed tokens, duplicate capture, off/on raw and decoded actions; online non-interference separately",
+  "cost_plan": {
+    "targets": 320,
+    "off_on_repeat": 960
+  },
+  "labels": "None of the current 40 worlds has a validated KV feature in this study."
+}

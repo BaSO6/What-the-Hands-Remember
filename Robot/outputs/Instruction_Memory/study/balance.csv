@@ -1,0 +1,11 @@
+input,family,design_cells,best_lookup_on_uniform_cells
+current_only,B,128,0.5
+current_only,T,128,0.5
+old_shortcut_and_current,B,128,0.5
+old_shortcut_and_current,T,128,0.5
+no_object_correspondence,B,128,0.5
+no_object_correspondence,T,128,0.5
+unordered_scans_with_id,B,128,1.0
+unordered_scans_with_id,T,128,0.5
+relations_and_current,B,128,1.0
+relations_and_current,T,128,1.0

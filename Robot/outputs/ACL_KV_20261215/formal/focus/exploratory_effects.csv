@@ -1,0 +1,7 @@
+method,baseline,metric,n,rate,baseline_rate,delta,low95,high95,improved,tied,declined,tasks_up,tasks_tied,tasks_down
+Correct3,WF3,exact_1_commands_vs_BF16,2000,0.917,0.8785,0.0385,0.026500000000000003,0.0495,132,1813,55,33,4,3
+Correct3,KVQuant3,exact_1_commands_vs_BF16,2000,0.917,0.407,0.51,0.48599999999999993,0.5349999999999999,1042,936,22,40,0,0
+Correct3,WF3,exact_5_commands_vs_BF16,2000,0.643,0.527,0.116,0.1,0.132,360,1512,128,39,0,1
+Correct3,KVQuant3,exact_5_commands_vs_BF16,2000,0.643,0.055,0.588,0.5635,0.612,1186,804,10,40,0,0
+WF3,KVQuant3,success,2000,0.75,0.7295,0.0205,0.0005000000000000004,0.043,273,1495,232,20,8,12
+WF3,full,success,2000,0.75,0.745,0.005,-0.017,0.026000000000000002,241,1528,231,22,3,15

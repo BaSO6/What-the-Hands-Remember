@@ -1,0 +1,88 @@
+src/intervene.py: OK
+src/codec.py: OK
+src/protect.py: OK
+prismatic/__init__.py: OK
+prismatic/configuration_prismatic.py: OK
+prismatic/modeling_prismatic.py: OK
+prismatic/processing_prismatic.py: OK
+model/added_tokens.json: OK
+model/config.json: OK
+model/dataset_statistics.json: OK
+model/generation_config.json: OK
+model/model.safetensors.index.json: OK
+model/preprocessor_config.json: OK
+model/special_tokens_map.json: OK
+model/tokenizer.json: OK
+model/tokenizer_config.json: OK
+model/tokenizer.model: OK
+meta/g10_lock.json: OK
+meta/openvla.blob.json: OK
+src/dose.py: OK
+EXPLORATORY.md: OK
+2026-12-16T16:40:57+00:00
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:02<00:06,  2.27s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:04<00:04,  2.18s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:06<00:02,  2.15s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:06<00:00,  1.39s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:06<00:00,  1.68s/it]
+2.4.1+cu121 NVIDIA A100-SXM4-80GB <class 'transformers.models.llama.modeling_llama.LlamaAttention'>
+pair0_00 6.05
+pair0_01 5.55
+pair0_02 5.68
+pair0_03 5.6
+pair0_04 5.35
+pair0_05 5.75
+pair0_06 5.59
+pair0_07 5.43
+pair0_08 5.63
+pair0_09 5.61
+pair0_10 5.64
+pair0_11 5.39
+pair0_12 5.62
+pair0_13 3.33
+pair0_14 4.14
+pair0_15 5.49
+pair1_00 5.77
+pair1_01 5.63
+pair1_02 5.64
+pair1_03 5.39
+pair1_04 5.77
+pair1_05 5.62
+pair1_06 5.67
+pair1_07 5.38
+pair1_08 5.76
+pair1_09 5.64
+pair1_10 5.65
+pair1_11 5.37
+pair1_12 5.75
+pair1_13 5.59
+pair1_14 5.46
+pair1_15 5.6
+pair4_00 5.73
+pair4_01 5.59
+pair4_02 5.45
+pair4_03 5.63
+pair4_04 5.68
+pair4_05 5.6
+pair4_06 5.37
+pair4_07 5.76
+pair4_08 5.62
+pair4_09 5.62
+pair4_10 5.41
+pair4_11 5.67
+pair4_12 5.61
+pair4_13 5.41
+pair4_14 5.69
+pair4_15 5.62
+pair7_00 5.65
+pair7_01 5.38
+pair7_02 5.73
+pair7_03 5.58
+pair7_04 5.36
+pair7_05 5.77
+pair7_06 5.59
+pair7_07 5.53
+pair7_08 5.54
+pair7_09 5.74
+pair7_10 5.61
+pair7_11 5.64
+pair7_12 5.42
+pair7_13 5.76
+pair7_14 5.57
+pair7_15 5.37

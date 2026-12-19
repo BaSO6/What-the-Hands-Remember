@@ -1,0 +1,32 @@
+{
+  "t": 1797616310.0851498,
+  "files": {
+    "results/policies.json": "c48a3196a195203e53c5c1e53edc7494091fad4534534c867b4e8a4c45689a40",
+    "results/history.bin": "7a34644ed9511501f9d102bcd36dc2ff1e9cb703c3208424ccbb84b5123880f9",
+    "phys/bank.lock": "1cf6e42190028dd7b35e4e3b4d5cf92f859f37c6b25265d64ae079fc91f6dd1c",
+    "PROTOCOL.md": "b7aad489b76ed846576ea1908c2f2409b281b779c00fd0c2eae19aa4276b577b",
+    "run/gpu.py": "3e20064e00b21606b1b0ca00c269222446276683e9597d642ff9307a5d25324a",
+    "run/policies.py": "2b0c78e6aa885baa75caec6e9f03969330c05d3bf706f598fe0d408932e08c6f",
+    "run/reader.py": "576ec74e5ba3305e80655a0069568f8fb2417fad86cbfd519e46ecf6fe7ba508",
+    "run/environment.py": "304b28f2a15da8cf1e500319fa4ec249ab49fc4480156f534f0194ef62b21112",
+    "run/bank.py": "16154aeadaa12da45d36ee2ba7d30e247c66e79e57e250bda6f64c86a0c4eb6a",
+    "run/prompt.py": "ce1c501653f74ae8fadbb44f78d9503366ac8065eaa2e9bcbf65e010790f88b6",
+    "run/pre.py": "5cec3699223ed99e3d8c9d0e90daf12d4250cd6f80a0c9f0d1df153d195a0943",
+    "run/commit.py": "d591fb79af3ba41c97a442c37cf8894b9c6b31c9a57071764edb186ffc6eb47c",
+    "run/seal.py": "866b44deaa2f28b6e1b23c49e08194a3e46a7dd9e0bb9c386c471b42a1092e5e",
+    "tables/prompt_plan.json": "b06f57a41ea0b6a47b370c824032f63587b4052cad13ff1df831c801d0b8bdaf",
+    "tables/dev_counts.json": "9fd15d10bcd57dd17a60858a6f08e78793652726fe54ae97052a230fcd8a4616",
+    "tables/questions.json": "145c755eff0f17c0224f31fa000fb9d71a8cf0214d10756e09c6ce3242a252ea",
+    "tables/menu.json": "83ce6ab3e96b7643289f066cad220895bbadcd9c8168ab9b10e8bb2e1d0d2386",
+    "results/gemma/prompt.jsonl": "ff0a8d2358f61d1608707ab8a0ec53a5fc26e2ac46c2f70775682b15e0f72f57",
+    "results/gemma/field.jsonl": "0c1cf901028d3e9c8d58b076d125a4027f9249121618e93182265f31b3f4afca",
+    "results/gemma/environment.json": "fb1524afae1436f7294510e6d41e0396688cde9c9e5e05b349c587aa4b82c931",
+    "results/gemma/decoded.json": "0c190e52fdcdadfbdcf76567c0f6e02555a2e9a5f5a39d84b0223b63182d2cd4",
+    "results/gemma/roles.jsonl": "affee293a1f5122e4e501b6815dac9acac0b3c5f217da2dda62b54e48c73a4b8",
+    "results/qwen/prompt.jsonl": "6e764403fd589200c4603c15f509fd652d4c26dbce7f8e479f8a440cfe38a1db",
+    "results/qwen/field.jsonl": "8dba2d35a6abeb926ed7cb074bc126f429ebc8f6baa02df4a76abb660cbf56f2",
+    "results/qwen/environment.json": "f7a1506dc7d0fe858a0427f2921722860136416097e73899f3a108377155859b",
+    "results/qwen/decoded.json": "b3f62dce4df72f9c8e588876612a5b68684c38fad2c5fb1fdd28e8517b5b7767",
+    "results/qwen/roles.jsonl": "8fbbb26660c54cd0316bf583a5742ed0b59d0559642300925004afe5dbc84db4"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "model": "qwen",
+  "torch": "2.14.0+cu130",
+  "transformers": "5.27.1",
+  "dtype": "bf16",
+  "hw": "NVIDIA A100-SXM4-80GB",
+  "init": 31.323517560958862,
+  "memGB": 70.968451584,
+  "map": "{'ngram_embedding': 'cpu', 'others': 'cuda'}",
+  "eos": [
+    248044,
+    248046
+  ],
+  "options": [
+    43,
+    49,
+    436,
+    423
+  ],
+  "reader": "unconstrained greedy first token; whitespace trimmed L/R, all other tokens invalid",
+  "writer": "greedy free generation through EOS, no truncation to budget"
+}

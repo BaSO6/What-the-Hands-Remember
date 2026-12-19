@@ -1,0 +1,10 @@
+{"schema":"openai.presentation.layout/v5","unit":"px","slide":{"id":"sl/wxok90","index":7,"layout":{"id":"ly/2dwn25sv","name":"Blank"},"backgroundColor":"rgba(255,255,255,1)","position":{"left":0,"top":0,"width":1280,"height":720}},
+"elements":[
+{"id":"sh/nqtor254","kind":"textbox","name":"slide-title","position":{"left":60,"top":35,"width":1160,"height":62},"text":"中间执行步骤要在未见组合上检验","style":{"fontSize":42,"typeface":"Arial Unicode MS","color":"#17354B","bold":true,"alignment":"left"},"geometry":"rect","lineWidth":0},
+{"id":"sh/4vy5836l","kind":"textbox","name":"slide-subtitle","position":{"left":60,"top":109,"width":1160,"height":72},"text":"下列划分仅为设计示例，正式目标需要先验证可行性；尚未完成这组机器人实验","style":{"fontSize":25,"typeface":"Arial Unicode MS","color":"#556773","alignment":"left"},"geometry":"rect","lineWidth":0},
+{"id":"tb/4j6lcn2p","kind":"table","position":{"left":60,"top":184,"width":1160,"height":180},"text":"划分示例\t组合一\t组合二\n训练中出现\t物体A放左侧\t物体B放右侧\n独立新组合\t物体A放右侧\t物体B放左侧","rows":3,"cols":3},
+{"id":"tb/up4jmt07","kind":"table","position":{"left":60,"top":382,"width":1160,"height":220},"text":"经验比较\t保持相同的条件\n仅最终结果\t经历来源、存储字节、模型与可比计算\n中间步骤的无序集合\t事件证据相同，但不给先后关系\n有序且绑定对象的步骤\t检查对象和顺序是否带来独立收益","rows":4,"cols":2},
+{"id":"sh/69ore183","kind":"textbox","name":"slide-takeaway","position":{"left":60,"top":612,"width":1160,"height":64},"text":"比较最终结果、无序步骤、绑定对象的有序步骤，才能识别关系本身的收益。","style":{"fontSize":26,"typeface":"Arial Unicode MS","color":"#087F8C","bold":true,"alignment":"left"},"geometry":"rect","lineWidth":0},
+{"id":"sh/tcfqpg7e","kind":"textbox","name":"page-counter","position":{"left":60,"top":688,"width":230,"height":22},"text":"续讲 8 / 14","style":{"fontSize":16,"typeface":"Arial Unicode MS","color":"#556773","alignment":"left"},"geometry":"rect","lineWidth":0},
+{"id":"sh/8b69gbqt","kind":"textbox","name":"course-label","position":{"left":400,"top":688,"width":820,"height":22},"text":"Representation Learning and Self-Improvement in Language Models","style":{"fontSize":16,"typeface":"Arial Unicode MS","color":"#556773","alignment":"left"},"geometry":"rect","lineWidth":0}
+]}

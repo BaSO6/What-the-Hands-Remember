@@ -1,0 +1,15 @@
+{
+  "task": {
+    "id": "T02",
+    "suite": "libero_spatial",
+    "task_id": 1,
+    "instruction": "pick up the black bowl next to the ramekin and place it on the plate"
+  },
+  "init": 20,
+  "success": false,
+  "steps": 300,
+  "seconds": 436.9528076648712,
+  "prompt_mode": "single",
+  "sample": false,
+  "valid": true
+}

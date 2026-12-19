@@ -1,0 +1,649 @@
+{
+  "actions": [
+    "continue",
+    "realign",
+    "tighten",
+    "reset"
+  ],
+  "books": {
+    "3101_decision_0": {
+      "bits": 0,
+      "codebook": [
+        [
+          2,
+          2
+        ]
+      ],
+      "message_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "3101_decision_1": {
+      "bits": 1,
+      "codebook": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "message_bytes": 250,
+      "sha256": "27eee15280c86b8e2554fea966ef6f5c57aedd4ca517839b80612a233d0918fa"
+    },
+    "3101_decision_2": {
+      "bits": 2,
+      "codebook": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "message_bytes": 500,
+      "sha256": "6cc40d641934595b87c535e62bfc74f03b036da307808bdc85eb247add192c22"
+    },
+    "3101_decision_4": {
+      "bits": 4,
+      "codebook": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "message_bytes": 1000,
+      "sha256": "931c133dfa481895c5e61fa8ada09dd9dbb91aa7f43c934a8d2dfd82dc264c01"
+    },
+    "3101_merge_2": {
+      "bits": 2,
+      "codebook": [
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "message_bytes": 500,
+      "sha256": "8f68e935e20f46723779337707a47f0a5649f441f569955c95afc0637486b5af"
+    },
+    "3101_risk_2": {
+      "bits": 2,
+      "codebook": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "message_bytes": 500,
+      "sha256": "78074b411f710a147ad5f4dfd176c15ff0f7bf53b7424dc1b813bc2c565081c1",
+      "threshold": 0.43
+    },
+    "3101_reconstruct_2": {
+      "bits": 2,
+      "codebook": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "message_bytes": 500,
+      "sha256": "3c6c75528c1194061e7cadea2eadfcdbc5953e067a6aa3fb8d071808076563f8"
+    },
+    "3101_separate_2": {
+      "bits": 2,
+      "codebook": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "message_bytes": 500,
+      "sha256": "fd75d0336fa3779b4338e0e3d56932d018ecbe9100fe38d14d9f7d0e4e318c9c"
+    },
+    "3102_decision_0": {
+      "bits": 0,
+      "codebook": [
+        [
+          2,
+          2
+        ]
+      ],
+      "message_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "3102_decision_1": {
+      "bits": 1,
+      "codebook": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "message_bytes": 250,
+      "sha256": "132de6e3c669ec742fb2c9f35f390bb12f8d15fab7cb88a972388753a4609cc1"
+    },
+    "3102_decision_2": {
+      "bits": 2,
+      "codebook": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "message_bytes": 500,
+      "sha256": "645cb4c78883893b3647d391c85e14d002b3ba89c85cd04cfe99170877c1c90a"
+    },
+    "3102_decision_4": {
+      "bits": 4,
+      "codebook": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "message_bytes": 1000,
+      "sha256": "641b6364391623b72d65fb479c7b9db24f04ab9d402f40bcc2dab687abac2d06"
+    },
+    "3102_merge_2": {
+      "bits": 2,
+      "codebook": [
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "message_bytes": 500,
+      "sha256": "0a7a81739569cbcde1ab48aeefdae23b1aef5eec01e5571096234f04e93f18d1"
+    },
+    "3102_risk_2": {
+      "bits": 2,
+      "codebook": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "message_bytes": 500,
+      "sha256": "ae154dffb411d59bbe77f9c5c411d306d7322884afb1de45c7e9dd268a9b7ecd",
+      "threshold": 0.43
+    },
+    "3102_reconstruct_2": {
+      "bits": 2,
+      "codebook": [
+        [
+          3,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "message_bytes": 500,
+      "sha256": "b6c5f34025d23f7144f7e61d2676fa18d16723d16e8593ee8b6d109c9cd1608e"
+    },
+    "3102_separate_2": {
+      "bits": 2,
+      "codebook": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "message_bytes": 500,
+      "sha256": "5bc76b6cffa659482af5382ec5a611a644602a582876db6e74b0a928becdf762"
+    },
+    "3103_decision_0": {
+      "bits": 0,
+      "codebook": [
+        [
+          2,
+          2
+        ]
+      ],
+      "message_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "3103_decision_1": {
+      "bits": 1,
+      "codebook": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "message_bytes": 250,
+      "sha256": "7587f638dd03df058a02c412aa442a6101ac70536567c92fdf922e9db65fffab"
+    },
+    "3103_decision_2": {
+      "bits": 2,
+      "codebook": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "message_bytes": 500,
+      "sha256": "4cd2bb4b738535a1d879a2930cad33229b7049e97e749d2402e3eac6b767a48a"
+    },
+    "3103_decision_4": {
+      "bits": 4,
+      "codebook": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "message_bytes": 1000,
+      "sha256": "68659b39d8ff9998187503245382419ab002b1cfd88db9f5f99231624d5d9b9d"
+    },
+    "3103_merge_2": {
+      "bits": 2,
+      "codebook": [
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "message_bytes": 500,
+      "sha256": "13cc3d678bbf9b47484a1d1e4f4ee99cd97b5c5c62e77742bae33e3a8f2d6487"
+    },
+    "3103_risk_2": {
+      "bits": 2,
+      "codebook": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "message_bytes": 500,
+      "sha256": "9d55666aba4fa6f7d3f2d9b63f404f3af431d8fabb487164daff9c4767e80895",
+      "threshold": 0.43
+    },
+    "3103_reconstruct_2": {
+      "bits": 2,
+      "codebook": [
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "message_bytes": 500,
+      "sha256": "9bbd0d2affbcb4ed11ffe4afe0ab4a7751a3e1c971cf3f4e85599db6f14a857f"
+    },
+    "3103_separate_2": {
+      "bits": 2,
+      "codebook": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "message_bytes": 500,
+      "sha256": "4cd2bb4b738535a1d879a2930cad33229b7049e97e749d2402e3eac6b767a48a"
+    }
+  }
+}

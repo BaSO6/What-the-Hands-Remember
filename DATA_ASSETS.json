@@ -1,0 +1,212 @@
+[
+  {
+    "asset": "robot-Active_Recall-01.zip",
+    "bytes": 996415612,
+    "sha256": "aaffd06bad4416baec1715db38c06ce82f16908786d89c1020edf48e81b68d6a",
+    "group": "robot-Active_Recall"
+  },
+  {
+    "asset": "robot-Active_Recall-02.zip",
+    "bytes": 996113342,
+    "sha256": "7e6e00226efb40fd8a9d277ac43417623303e0a6a0b9428f4326c3182229b236",
+    "group": "robot-Active_Recall"
+  },
+  {
+    "asset": "robot-Active_Recall-03.zip",
+    "bytes": 626656269,
+    "sha256": "78d406f95790ebc8ca4b8777071ab0759a0694edef4198fcc52fba51a94c069f",
+    "group": "robot-Active_Recall"
+  },
+  {
+    "asset": "robot-Visual_Witness-01.zip",
+    "bytes": 987866843,
+    "sha256": "e1be4b2f5b5f81f736da8c3febf7d723a9350d9191f844e0fad1ea5939a6cad9",
+    "group": "robot-Visual_Witness"
+  },
+  {
+    "asset": "robot-Visual_Witness-02.zip",
+    "bytes": 999089994,
+    "sha256": "7e77dea28324a613b1f61410390d9822844e140dd48135e4748ad1d33bbf100c",
+    "group": "robot-Visual_Witness"
+  },
+  {
+    "asset": "robot-Visual_Witness-03.zip",
+    "bytes": 788855338,
+    "sha256": "de5d15f16ce5fc68451fe37d8ac8ef435c0fd33715e32f467d6fc7dfc52224ee",
+    "group": "robot-Visual_Witness"
+  },
+  {
+    "asset": "robot-Blind_Recovery-01.zip",
+    "bytes": 518086808,
+    "sha256": "984765ab24d4e0477476965f04143b956d7df3ffab38c90dfd111ed9afa3500b",
+    "group": "robot-Blind_Recovery"
+  },
+  {
+    "asset": "robot-Hands_Mechanism-01.zip",
+    "bytes": 502323533,
+    "sha256": "bfc871cc74252eed53860ae06d0d03f9caa0961ac42f52aaabcf134f3b2f6b0b",
+    "group": "robot-Hands_Mechanism"
+  },
+  {
+    "asset": "robot-Instruction_Memory-01.zip",
+    "bytes": 427604019,
+    "sha256": "6fac06b2c8416c0554c3165851e344a086af229af2af318ba295a2a29fbb23c9",
+    "group": "robot-Instruction_Memory"
+  },
+  {
+    "asset": "robot-Instruction_Memory-02.zip",
+    "bytes": 830611728,
+    "sha256": "1ed323af360bf8e36512b4d1770906663d552cb6fdd6f531268bb3d073710983",
+    "group": "robot-Instruction_Memory"
+  },
+  {
+    "asset": "robot-KV_Mechanism_20261216-01.zip",
+    "bytes": 34390338,
+    "sha256": "62008db01ec936e2b9f8e1cea41b5d6943ebd34689d19d904a88b993563320e3",
+    "group": "robot-KV_Mechanism_20261216"
+  },
+  {
+    "asset": "robot-ACL_KV_20261215-01.zip",
+    "bytes": 951171227,
+    "sha256": "21ca99b41d148277788a83335f36871550938fcc228caf1f427962b8aa94e946",
+    "group": "robot-ACL_KV_20261215"
+  },
+  {
+    "asset": "robot-ACL_KV_20261215-02.zip",
+    "bytes": 788055679,
+    "sha256": "477ff5ec9be0aa8abd90ec43256b7523ab0ac9e9869de5aacb7d49fa297a6bd2",
+    "group": "robot-ACL_KV_20261215"
+  },
+  {
+    "asset": "robot-ACL_KV_20261215-03.zip",
+    "bytes": 891036456,
+    "sha256": "2782f2fa22129a3826e0d41be3423629c1e4dbdb95b8bbd0eec6d244e1b57094",
+    "group": "robot-ACL_KV_20261215"
+  },
+  {
+    "asset": "robot-ACL_KV_20261215-04.zip",
+    "bytes": 155730737,
+    "sha256": "d2aefc1ee97d23ed84ddc6e85ad37464385a1ed2567011614990573f9b2d3fbb",
+    "group": "robot-ACL_KV_20261215"
+  },
+  {
+    "asset": "robot-lm_coupling_20261214-01.zip",
+    "bytes": 269187082,
+    "sha256": "a84aa493aba9148c607997e28e8b10b399e997de2ecd63737513987faf96320e",
+    "group": "robot-lm_coupling_20261214"
+  },
+  {
+    "asset": "robot-qwen_dynamics-01.zip",
+    "bytes": 95731499,
+    "sha256": "64d303ae5287bdad3ca4f25c7118921b4f0617cfe9beb5672877d6164fb84694",
+    "group": "robot-qwen_dynamics"
+  },
+  {
+    "asset": "robot-Transfer-01.zip",
+    "bytes": 115267,
+    "sha256": "e418d5e6c35ecad21a0dfa618b9845a1a0b2d56f8eb6212764714f21367c9e61",
+    "group": "robot-Transfer"
+  },
+  {
+    "asset": "robot-ActionGeometry-01.zip",
+    "bytes": 3644,
+    "sha256": "47cf660c25ca3db85443b9de8591536b1a73ae72510b15cab001aba01ac4b63a",
+    "group": "robot-ActionGeometry"
+  },
+  {
+    "asset": "robot-JointKV-01.zip",
+    "bytes": 21009177,
+    "sha256": "791aa77c2292e86190d23b3bbb8c3f64a1788d32ae977858f85fdc55f2e9bc2d",
+    "group": "robot-JointKV"
+  },
+  {
+    "asset": "robot-E2-01.zip",
+    "bytes": 20007398,
+    "sha256": "afd7ec624d4a70f19ec0832035d0b121a88d9e43c4f6209be67319b5d784c805",
+    "group": "robot-E2"
+  },
+  {
+    "asset": "robot-devnext-01.zip",
+    "bytes": 28005481,
+    "sha256": "59bfa84e31f6cc5312588b12a4d88c74b57dfe7a5d1d0b867fb40a5768fa7a1d",
+    "group": "robot-devnext"
+  },
+  {
+    "asset": "robot-cpplus-01.zip",
+    "bytes": 108918638,
+    "sha256": "ee7b8ff5ffca4bc20604ef5d8681b699221e4db203bad10665d4c8499c6840ed",
+    "group": "robot-cpplus"
+  },
+  {
+    "asset": "robot-native-01.zip",
+    "bytes": 8538465,
+    "sha256": "d5f7cb195d1f59798920de5795d7fa8dc8bf1e350d894b65a0352ebf3040d98c",
+    "group": "robot-native"
+  },
+  {
+    "asset": "embodied-toy_experiment-01.zip",
+    "bytes": 135911411,
+    "sha256": "8f565851780ec9719b812724bbb66818aae0f141112d0e2e8d7168ff9e73e009",
+    "group": "embodied-toy_experiment"
+  },
+  {
+    "asset": "embodied-dynamic_failure_experiment-01.zip",
+    "bytes": 78244434,
+    "sha256": "381e1ca15ce85166b1ab2619af467295406cefe8489925d0e45fd5418e617910",
+    "group": "embodied-dynamic_failure_experiment"
+  },
+  {
+    "asset": "embodied-robot_coupling_lab-01.zip",
+    "bytes": 514927190,
+    "sha256": "0011645be137361ba5cb4d026c0521842a72a408aeb0c1525b86e7820194e39e",
+    "group": "embodied-robot_coupling_lab"
+  },
+  {
+    "asset": "embodied-gct_icml_audit_20261120-01.zip",
+    "bytes": 903797121,
+    "sha256": "5870c7654b0b224a14f2e5bc0f77e589efe92fff750e8624dd7aa56ffe7b3d33",
+    "group": "embodied-gct_icml_audit_20261120"
+  },
+  {
+    "asset": "embodied-gct_icml_audit_20261120-02.zip",
+    "bytes": 584098429,
+    "sha256": "1c88decdf2fc25db424aaf49eebf61d238c3faf9e5c1a90b717d09196450b5fa",
+    "group": "embodied-gct_icml_audit_20261120"
+  },
+  {
+    "asset": "embodied-gct_v19_integral_gpu1_20261116-01.zip",
+    "bytes": 2570297,
+    "sha256": "d38affd1b2ff9ade6e15c21fdf3538ac034047f3da5a26bed6b8b3ad9792bf5d",
+    "group": "embodied-gct_v19_integral_gpu1_20261116"
+  },
+  {
+    "asset": "embodied-gct_response_handoff_v3_20261121-01.zip",
+    "bytes": 375294,
+    "sha256": "56101151d2c7616be065cc1197759bfd7f8d93458ef59fe94b2eacca461f4466",
+    "group": "embodied-gct_response_handoff_v3_20261121"
+  },
+  {
+    "asset": "embodied-proposal-01.zip",
+    "bytes": 157457,
+    "sha256": "0f33958a8861d37fb559cd1fe4ce9b36d4eeb71f6313e743ac0aaf3a50700afb",
+    "group": "embodied-proposal"
+  },
+  {
+    "asset": "embodied-defense_followup_20261108-01.zip",
+    "bytes": 230139,
+    "sha256": "1eb95d4eb9d1a656ed616a05a5601bc6ff847fd6a0dd29b0860d206b36e22486",
+    "group": "embodied-defense_followup_20261108"
+  },
+  {
+    "asset": "embodied-gct_feedback_results_20261119-01.zip",
+    "bytes": 477193,
+    "sha256": "231ec0cf1a9ea0273ad6a7fa52c279a3d125f4d48128ad08140c58004a4a42f6",
+    "group": "embodied-gct_feedback_results_20261119"
+  },
+  {
+    "asset": "embodied-gct_opportunity_progress_20261120_v2-01.zip",
+    "bytes": 19483919,
+    "sha256": "fe5a4bb7dfa5aa513fffbe08e338b58b48725f177cccbd429712c279647d7796",
+    "group": "embodied-gct_opportunity_progress_20261120_v2"
+  }
+]

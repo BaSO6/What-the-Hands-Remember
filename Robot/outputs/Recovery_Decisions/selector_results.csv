@@ -1,0 +1,17 @@
+panel,subset,method,n,base,success,scheduled,edited,rescued,harmed,net,delta_pp,lo_pp,hi_pp,regret_count
+E1,all,fixed_train,40,26,26,0,0,0,0,0,0.0,0.0,0.0,8
+E1,all,risk,40,26,23,16,16,1,4,-3,-7.5,-20.0,2.5,11
+E1,all,value,40,26,24,30,30,4,6,-2,-5.0,-20.0,10.0,10
+E1,all,value_history,40,26,28,29,29,5,3,2,5.0,-15.0,30.0,6
+E1,all,repeat_current,40,26,24,32,32,4,6,-2,-5.0,-25.0,12.5,10
+GCT40,all,fixed_train,120,95,97,120,56,4,2,2,1.667,0.0,4.167,8
+GCT40,source_agrees,fixed_train,107,87,87,107,52,2,2,0,0.0,,,5
+GCT40,all,risk,120,95,95,102,50,3,3,0,0.0,-2.5,2.5,10
+GCT40,source_agrees,risk,107,87,87,90,46,2,2,0,0.0,,,5
+GCT40,all,value,120,95,94,74,59,3,4,-1,-0.833,-5.0,3.333,11
+GCT40,source_agrees,value,107,87,87,67,55,2,2,0,0.0,,,5
+E1_no02,all,fixed_train,36,26,26,0,0,0,0,0,0.0,0.0,0.0,4
+E1_no02,all,risk,36,26,24,5,5,0,2,-2,-5.556,-13.889,0.0,6
+E1_no02,all,value,36,26,21,20,20,0,5,-5,-13.889,-25.0,-2.778,9
+E1_no02,all,value_history,36,26,23,24,24,1,4,-3,-8.333,-22.222,5.556,7
+E1_no02,all,repeat_current,36,26,23,26,26,2,5,-3,-8.333,-22.222,5.556,7

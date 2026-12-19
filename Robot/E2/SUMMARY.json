@@ -1,0 +1,464 @@
+{
+  "worlds": 40,
+  "task_counts": {
+    "0": 4,
+    "1": 4,
+    "2": 4,
+    "3": 4,
+    "4": 4,
+    "5": 4,
+    "6": 4,
+    "7": 4,
+    "8": 4,
+    "9": 4
+  },
+  "baseline_success": 26,
+  "candidate_results": {
+    "X_POS": {
+      "R": 3,
+      "H": 9,
+      "U": -15,
+      "success": 20,
+      "rescue_worlds": [
+        "cp_kvm_dev31_e1_20261212_02_t02",
+        "cp_kvm_dev31_e1_20261212_10_t00",
+        "cp_kvm_dev31_e1_20261212_22_t02"
+      ],
+      "harm_worlds": [
+        "cp_kvm_dev31_e1_20261212_03_t03",
+        "cp_kvm_dev31_e1_20261212_13_t03",
+        "cp_kvm_dev31_e1_20261212_18_t08",
+        "cp_kvm_dev31_e1_20261212_19_t09",
+        "cp_kvm_dev31_e1_20261212_24_t04",
+        "cp_kvm_dev31_e1_20261212_26_t06",
+        "cp_kvm_dev31_e1_20261212_30_t00",
+        "cp_kvm_dev31_e1_20261212_33_t03",
+        "cp_kvm_dev31_e1_20261212_38_t08"
+      ],
+      "perfect_veto_U": 3,
+      "veto_gain_U": 18,
+      "missed_rescue_worlds": [
+        {
+          "world": "cp_kvm_dev31_e1_20261212_00_t00",
+          "winning_directions": [
+            "Y_POS",
+            "Z_POS",
+            "Z_NEG"
+          ]
+        },
+        {
+          "world": "cp_kvm_dev31_e1_20261212_06_t06",
+          "winning_directions": [
+            "X_NEG",
+            "Y_NEG",
+            "Z_POS",
+            "Z_NEG"
+          ]
+        },
+        {
+          "world": "cp_kvm_dev31_e1_20261212_12_t02",
+          "winning_directions": [
+            "X_NEG",
+            "Y_NEG",
+            "Z_POS",
+            "Z_NEG"
+          ]
+        },
+        {
+          "world": "cp_kvm_dev31_e1_20261212_29_t09",
+          "winning_directions": [
+            "Y_POS"
+          ]
+        },
+        {
+          "world": "cp_kvm_dev31_e1_20261212_32_t02",
+          "winning_directions": [
+            "X_NEG",
+            "Y_POS",
+            "Y_NEG",
+            "Z_POS",
+            "Z_NEG"
+          ]
+        }
+      ]
+    },
+    "X_NEG": {
+      "R": 4,
+      "H": 7,
+      "U": -10,
+      "success": 23,
+      "rescue_worlds": [
+        "cp_kvm_dev31_e1_20261212_02_t02",
+        "cp_kvm_dev31_e1_20261212_06_t06",
+        "cp_kvm_dev31_e1_20261212_12_t02",
+        "cp_kvm_dev31_e1_20261212_32_t02"
+      ],
+      "harm_worlds": [
+        "cp_kvm_dev31_e1_20261212_13_t03",
+        "cp_kvm_dev31_e1_20261212_16_t06",
+        "cp_kvm_dev31_e1_20261212_27_t07",
+        "cp_kvm_dev31_e1_20261212_33_t03",
+        "cp_kvm_dev31_e1_20261212_34_t04",
+        "cp_kvm_dev31_e1_20261212_36_t06",
+        "cp_kvm_dev31_e1_20261212_38_t08"
+      ],
+      "perfect_veto_U": 4,
+      "veto_gain_U": 14,
+      "missed_rescue_worlds": [
+        {
+          "world": "cp_kvm_dev31_e1_20261212_00_t00",
+          "winning_directions": [
+            "Y_POS",
+            "Z_POS",
+            "Z_NEG"
+          ]
+        },
+        {
+          "world": "cp_kvm_dev31_e1_20261212_10_t00",
+          "winning_directions": [
+            "X_POS",
+            "Y_NEG"
+          ]
+        },
+        {
+          "world": "cp_kvm_dev31_e1_20261212_22_t02",
+          "winning_directions": [
+            "X_POS",
+            "Y_POS",
+            "Z_NEG"
+          ]
+        },
+        {
+          "world": "cp_kvm_dev31_e1_20261212_29_t09",
+          "winning_directions": [
+            "Y_POS"
+          ]
+        }
+      ]
+    },
+    "Y_POS": {
+      "R": 4,
+      "H": 7,
+      "U": -10,
+      "success": 23,
+      "rescue_worlds": [
+        "cp_kvm_dev31_e1_20261212_00_t00",
+        "cp_kvm_dev31_e1_20261212_22_t02",
+        "cp_kvm_dev31_e1_20261212_29_t09",
+        "cp_kvm_dev31_e1_20261212_32_t02"
+      ],
+      "harm_worlds": [
+        "cp_kvm_dev31_e1_20261212_03_t03",
+        "cp_kvm_dev31_e1_20261212_04_t04",
+        "cp_kvm_dev31_e1_20261212_16_t06",
+        "cp_kvm_dev31_e1_20261212_18_t08",
+        "cp_kvm_dev31_e1_20261212_26_t06",
+        "cp_kvm_dev31_e1_20261212_33_t03",
+        "cp_kvm_dev31_e1_20261212_34_t04"
+      ],
+      "perfect_veto_U": 4,
+      "veto_gain_U": 14,
+      "missed_rescue_worlds": [
+        {
+          "world": "cp_kvm_dev31_e1_20261212_02_t02",
+          "winning_directions": [
+            "X_POS",
+            "X_NEG",
+            "Z_POS",
+            "Z_NEG"
+          ]
+        },
+        {
+          "world": "cp_kvm_dev31_e1_20261212_06_t06",
+          "winning_directions": [
+            "X_NEG",
+            "Y_NEG",
+            "Z_POS",
+            "Z_NEG"
+          ]
+        },
+        {
+          "world": "cp_kvm_dev31_e1_20261212_10_t00",
+          "winning_directions": [
+            "X_POS",
+            "Y_NEG"
+          ]
+        },
+        {
+          "world": "cp_kvm_dev31_e1_20261212_12_t02",
+          "winning_directions": [
+            "X_NEG",
+            "Y_NEG",
+            "Z_POS",
+            "Z_NEG"
+          ]
+        }
+      ]
+    },
+    "Y_NEG": {
+      "R": 4,
+      "H": 7,
+      "U": -10,
+      "success": 23,
+      "rescue_worlds": [
+        "cp_kvm_dev31_e1_20261212_06_t06",
+        "cp_kvm_dev31_e1_20261212_10_t00",
+        "cp_kvm_dev31_e1_20261212_12_t02",
+        "cp_kvm_dev31_e1_20261212_32_t02"
+      ],
+      "harm_worlds": [
+        "cp_kvm_dev31_e1_20261212_03_t03",
+        "cp_kvm_dev31_e1_20261212_09_t09",
+        "cp_kvm_dev31_e1_20261212_13_t03",
+        "cp_kvm_dev31_e1_20261212_21_t01",
+        "cp_kvm_dev31_e1_20261212_24_t04",
+        "cp_kvm_dev31_e1_20261212_26_t06",
+        "cp_kvm_dev31_e1_20261212_33_t03"
+      ],
+      "perfect_veto_U": 4,
+      "veto_gain_U": 14,
+      "missed_rescue_worlds": [
+        {
+          "world": "cp_kvm_dev31_e1_20261212_00_t00",
+          "winning_directions": [
+            "Y_POS",
+            "Z_POS",
+            "Z_NEG"
+          ]
+        },
+        {
+          "world": "cp_kvm_dev31_e1_20261212_02_t02",
+          "winning_directions": [
+            "X_POS",
+            "X_NEG",
+            "Z_POS",
+            "Z_NEG"
+          ]
+        },
+        {
+          "world": "cp_kvm_dev31_e1_20261212_22_t02",
+          "winning_directions": [
+            "X_POS",
+            "Y_POS",
+            "Z_NEG"
+          ]
+        },
+        {
+          "world": "cp_kvm_dev31_e1_20261212_29_t09",
+          "winning_directions": [
+            "Y_POS"
+          ]
+        }
+      ]
+    },
+    "Z_POS": {
+      "R": 5,
+      "H": 6,
+      "U": -7,
+      "success": 25,
+      "rescue_worlds": [
+        "cp_kvm_dev31_e1_20261212_00_t00",
+        "cp_kvm_dev31_e1_20261212_02_t02",
+        "cp_kvm_dev31_e1_20261212_06_t06",
+        "cp_kvm_dev31_e1_20261212_12_t02",
+        "cp_kvm_dev31_e1_20261212_32_t02"
+      ],
+      "harm_worlds": [
+        "cp_kvm_dev31_e1_20261212_03_t03",
+        "cp_kvm_dev31_e1_20261212_09_t09",
+        "cp_kvm_dev31_e1_20261212_21_t01",
+        "cp_kvm_dev31_e1_20261212_27_t07",
+        "cp_kvm_dev31_e1_20261212_34_t04",
+        "cp_kvm_dev31_e1_20261212_38_t08"
+      ],
+      "perfect_veto_U": 5,
+      "veto_gain_U": 12,
+      "missed_rescue_worlds": [
+        {
+          "world": "cp_kvm_dev31_e1_20261212_10_t00",
+          "winning_directions": [
+            "X_POS",
+            "Y_NEG"
+          ]
+        },
+        {
+          "world": "cp_kvm_dev31_e1_20261212_22_t02",
+          "winning_directions": [
+            "X_POS",
+            "Y_POS",
+            "Z_NEG"
+          ]
+        },
+        {
+          "world": "cp_kvm_dev31_e1_20261212_29_t09",
+          "winning_directions": [
+            "Y_POS"
+          ]
+        }
+      ]
+    },
+    "Z_NEG": {
+      "R": 6,
+      "H": 8,
+      "U": -10,
+      "success": 24,
+      "rescue_worlds": [
+        "cp_kvm_dev31_e1_20261212_00_t00",
+        "cp_kvm_dev31_e1_20261212_02_t02",
+        "cp_kvm_dev31_e1_20261212_06_t06",
+        "cp_kvm_dev31_e1_20261212_12_t02",
+        "cp_kvm_dev31_e1_20261212_22_t02",
+        "cp_kvm_dev31_e1_20261212_32_t02"
+      ],
+      "harm_worlds": [
+        "cp_kvm_dev31_e1_20261212_07_t07",
+        "cp_kvm_dev31_e1_20261212_09_t09",
+        "cp_kvm_dev31_e1_20261212_13_t03",
+        "cp_kvm_dev31_e1_20261212_18_t08",
+        "cp_kvm_dev31_e1_20261212_24_t04",
+        "cp_kvm_dev31_e1_20261212_27_t07",
+        "cp_kvm_dev31_e1_20261212_30_t00",
+        "cp_kvm_dev31_e1_20261212_38_t08"
+      ],
+      "perfect_veto_U": 6,
+      "veto_gain_U": 16,
+      "missed_rescue_worlds": [
+        {
+          "world": "cp_kvm_dev31_e1_20261212_10_t00",
+          "winning_directions": [
+            "X_POS",
+            "Y_NEG"
+          ]
+        },
+        {
+          "world": "cp_kvm_dev31_e1_20261212_29_t09",
+          "winning_directions": [
+            "Y_POS"
+          ]
+        }
+      ]
+    }
+  },
+  "rescue_worlds": [
+    "cp_kvm_dev31_e1_20261212_00_t00",
+    "cp_kvm_dev31_e1_20261212_02_t02",
+    "cp_kvm_dev31_e1_20261212_06_t06",
+    "cp_kvm_dev31_e1_20261212_10_t00",
+    "cp_kvm_dev31_e1_20261212_12_t02",
+    "cp_kvm_dev31_e1_20261212_22_t02",
+    "cp_kvm_dev31_e1_20261212_29_t09",
+    "cp_kvm_dev31_e1_20261212_32_t02"
+  ],
+  "harm_worlds": [
+    "cp_kvm_dev31_e1_20261212_03_t03",
+    "cp_kvm_dev31_e1_20261212_04_t04",
+    "cp_kvm_dev31_e1_20261212_07_t07",
+    "cp_kvm_dev31_e1_20261212_09_t09",
+    "cp_kvm_dev31_e1_20261212_13_t03",
+    "cp_kvm_dev31_e1_20261212_16_t06",
+    "cp_kvm_dev31_e1_20261212_18_t08",
+    "cp_kvm_dev31_e1_20261212_19_t09",
+    "cp_kvm_dev31_e1_20261212_21_t01",
+    "cp_kvm_dev31_e1_20261212_24_t04",
+    "cp_kvm_dev31_e1_20261212_26_t06",
+    "cp_kvm_dev31_e1_20261212_27_t07",
+    "cp_kvm_dev31_e1_20261212_30_t00",
+    "cp_kvm_dev31_e1_20261212_33_t03",
+    "cp_kvm_dev31_e1_20261212_34_t04",
+    "cp_kvm_dev31_e1_20261212_36_t06",
+    "cp_kvm_dev31_e1_20261212_38_t08"
+  ],
+  "oracle": {
+    "R": 8,
+    "H": 0,
+    "U": 8,
+    "success": 34
+  },
+  "best_direction_by_U": "Z_POS",
+  "best_direction_by_success": "Z_POS",
+  "best_fixed_including_NOOP": "NOOP",
+  "best_direction_with_perfect_veto": "Z_NEG",
+  "mandatory_noop_worlds": [],
+  "costs_by_path": {
+    "A_native": {
+      "policy_calls": 14670,
+      "physical_steps": 15070,
+      "policy_seconds": 2696.151541205123
+    },
+    "NOOP": {
+      "policy_calls": 14670,
+      "physical_steps": 15070,
+      "policy_seconds": 2693.409186217934
+    },
+    "NOOP_REPEAT": {
+      "policy_calls": 14670,
+      "physical_steps": 15070,
+      "policy_seconds": 2692.1914911828935
+    },
+    "X_POS": {
+      "policy_calls": 15825,
+      "physical_steps": 16225,
+      "policy_seconds": 2900.777910070494
+    },
+    "X_NEG": {
+      "policy_calls": 15029,
+      "physical_steps": 15429,
+      "policy_seconds": 2759.313064929098
+    },
+    "Y_POS": {
+      "policy_calls": 15204,
+      "physical_steps": 15604,
+      "policy_seconds": 2796.236455500126
+    },
+    "Y_NEG": {
+      "policy_calls": 15342,
+      "physical_steps": 15742,
+      "policy_seconds": 2816.2295755958185
+    },
+    "Z_POS": {
+      "policy_calls": 14614,
+      "physical_steps": 15014,
+      "policy_seconds": 2687.7016429649666
+    },
+    "Z_NEG": {
+      "policy_calls": 14546,
+      "physical_steps": 14946,
+      "policy_seconds": 2674.5249002166092
+    }
+  },
+  "total_cost": {
+    "policy_calls": 134570,
+    "physical_steps": 138170,
+    "policy_seconds": 24716.535767883062
+  },
+  "shards": [
+    {
+      "status": "complete",
+      "completed_worlds": 1,
+      "policy_calls": 4301,
+      "physical_steps": 4391,
+      "elapsed_seconds": 1517.656842470169
+    },
+    {
+      "status": "complete",
+      "completed_worlds": 19,
+      "policy_calls": 61387,
+      "physical_steps": 63097,
+      "elapsed_seconds": 21540.670904397964
+    },
+    {
+      "status": "complete",
+      "completed_worlds": 20,
+      "policy_calls": 68882,
+      "physical_steps": 70682,
+      "elapsed_seconds": 23683.856759548187
+    }
+  ],
+  "integrity": {
+    "noop_trajectories": 80,
+    "candidate_prefixes": 240,
+    "branch_tick_inputs_checked": 320,
+    "baseline_frame_hashes": 14670,
+    "frozen_config_sha256": "087fc355a59076d031bc70c663bb0ff582e262fc60b20a412c297628548bc955"
+  }
+}

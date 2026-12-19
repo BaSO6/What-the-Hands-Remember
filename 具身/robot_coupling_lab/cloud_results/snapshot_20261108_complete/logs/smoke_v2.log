@@ -1,0 +1,21 @@
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python /home/ma-user/robot_coupling_20261108/.venv/lib/python3.9/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+Traceback (most recent call last):
+  File "/home/ma-user/robot_coupling_20261108/smoke.py", line 41, in <module>
+    if __name__=='__main__':main()
+  File "/home/ma-user/robot_coupling_20261108/smoke.py", line 7, in main
+    env,task,states=create_env(0)
+  File "/home/ma-user/robot_coupling_20261108/runtime.py", line 67, in create_env
+    from libero.libero.envs import OffScreenRenderEnv
+  File "/home/ma-user/robot_coupling_20261108/vendor/LIBERO/libero/libero/envs/__init__.py", line 1, in <module>
+    from .bddl_base_domain import TASK_MAPPING
+  File "/home/ma-user/robot_coupling_20261108/vendor/LIBERO/libero/libero/envs/bddl_base_domain.py", line 15, in <module>
+    import libero.libero.envs.bddl_utils as BDDLUtils
+  File "/home/ma-user/robot_coupling_20261108/vendor/LIBERO/libero/libero/envs/bddl_utils.py", line 1, in <module>
+    from bddl.parsing import *
+  File "/home/ma-user/robot_coupling_20261108/.venv/lib/python3.9/site-packages/bddl/__init__.py", line 1, in <module>
+    from bddl.backend_abc import BDDLBackend
+  File "/home/ma-user/robot_coupling_20261108/.venv/lib/python3.9/site-packages/bddl/backend_abc.py", line 3, in <module>
+    from future.utils import with_metaclass
+ModuleNotFoundError: No module named 'future'

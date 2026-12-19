@@ -1,0 +1,49 @@
+{
+  "method": "V19 frozen thresholds precomputed from V16 only",
+  "V19_test_outcomes_used": false,
+  "reference_V16_OOF_joint_is_primary": true,
+  "other_thresholds_are_V16_in_sample_controls": true,
+  "thresholds": {
+    "20": {
+      "integral_joint_in_sample_p90_success": 0.30397632608083575,
+      "recent5_joint_in_sample_p90_success": 0.3087403433788268,
+      "persistent_entropy_in_sample_p90_success": 0.3205957482204193,
+      "integral_joint_oof_p90_success": 0.24760947607172304
+    },
+    "40": {
+      "integral_joint_in_sample_p90_success": 0.26578959898422877,
+      "recent5_joint_in_sample_p90_success": 0.5645459883748176,
+      "persistent_entropy_in_sample_p90_success": 0.3493193894316356,
+      "integral_joint_oof_p90_success": 0.27475686899224544
+    },
+    "60": {
+      "integral_joint_in_sample_p90_success": 0.36866837613110065,
+      "recent5_joint_in_sample_p90_success": 0.8441414871964323,
+      "persistent_entropy_in_sample_p90_success": 0.3235860976560481,
+      "integral_joint_oof_p90_success": 0.2795973580648923
+    }
+  },
+  "statistics": [
+    {
+      "cut": 20,
+      "V16_success_n": 165,
+      "joint_mean": 0.16764643334822854,
+      "recent_mean": 0.12217678094678185,
+      "persistent_mean": 0.16463415918321722
+    },
+    {
+      "cut": 40,
+      "V16_success_n": 165,
+      "joint_mean": 0.15449461198934814,
+      "recent_mean": 0.2485478156230887,
+      "persistent_mean": 0.18375020803807138
+    },
+    {
+      "cut": 60,
+      "V16_success_n": 165,
+      "joint_mean": 0.21067329142411634,
+      "recent_mean": 0.4197722525159305,
+      "persistent_mean": 0.19693085282193604
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+start gemma/model Sat Dec 19 12:41:05 2026 2.14.0+cu130 5.27.1 NVIDIA A100-SXM4-80GB
+Loading weights:   0%|          | 0/677 [00:00<?, ?it/s]Loading weights:   0%|          | 3/677 [00:00<00:54, 12.44it/s]Loading weights:   3%|▎         | 21/677 [00:00<00:09, 69.98it/s]Loading weights:   6%|▌         | 40/677 [00:00<00:05, 108.05it/s]Loading weights:   9%|▉         | 62/677 [00:00<00:04, 140.40it/s]Loading weights:  12%|█▏        | 79/677 [00:00<00:04, 144.66it/s]Loading weights:  15%|█▌        | 103/677 [00:00<00:03, 166.77it/s]Loading weights:  18%|█▊        | 121/677 [00:00<00:03, 163.27it/s]Loading weights:  21%|██▏       | 145/677 [00:01<00:03, 177.03it/s]Loading weights:  24%|██▍       | 164/677 [00:01<00:02, 171.47it/s]Loading weights:  27%|██▋       | 186/677 [00:01<00:02, 175.00it/s]Loading weights:  30%|███       | 204/677 [00:01<00:02, 166.62it/s]Loading weights:  34%|███▎      | 228/677 [00:01<00:02, 178.61it/s]Loading weights:  36%|███▋      | 247/677 [00:01<00:02, 174.07it/s]Loading weights:  40%|███▉      | 269/677 [00:01<00:02, 177.28it/s]Loading weights:  42%|████▏     | 287/677 [00:01<00:02, 170.56it/s]Loading weights:  46%|████▌     | 311/677 [00:01<00:01, 184.69it/s]Loading weights:  49%|████▊     | 330/677 [00:02<00:01, 179.28it/s]Loading weights:  52%|█████▏    | 352/677 [00:02<00:01, 181.11it/s]Loading weights:  55%|█████▍    | 371/677 [00:02<00:01, 176.39it/s]Loading weights:  58%|█████▊    | 394/677 [00:02<00:01, 186.50it/s]Loading weights:  61%|██████    | 413/677 [00:02<00:01, 180.21it/s]Loading weights:  64%|██████▍   | 435/677 [00:02<00:01, 181.96it/s]Loading weights:  67%|██████▋   | 454/677 [00:02<00:01, 175.44it/s]Loading weights:  70%|███████   | 477/677 [00:02<00:01, 182.24it/s]Loading weights:  73%|███████▎  | 496/677 [00:03<00:01, 173.57it/s]Loading weights:  77%|███████▋  | 518/677 [00:03<00:00, 179.26it/s]Loading weights:  79%|███████▉  | 536/677 [00:03<00:00, 174.12it/s]Loading weights:  83%|████████▎ | 560/677 [00:03<00:00, 188.35it/s]Loading weights:  86%|████████▌ | 579/677 [00:03<00:00, 180.89it/s]Loading weights:  89%|████████▉ | 601/677 [00:03<00:00, 184.75it/s]Loading weights:  92%|█████████▏| 620/677 [00:03<00:00, 180.55it/s]Loading weights:  95%|█████████▍| 643/677 [00:03<00:00, 189.62it/s]Loading weights:  98%|█████████▊| 663/677 [00:03<00:00, 180.42it/s]Loading weights: 100%|██████████| 677/677 [00:03<00:00, 171.73it/s]
+loaded {'model': 'gemma', 'torch': '2.14.0+cu130', 'transformers': '5.27.1', 'dtype': 'bf16', 'hw': 'NVIDIA A100-SXM4-80GB', 'init': 9.027096033096313, 'memGB': 23.919488512, 'map': '{}', 'eos': [0, 1, 106, 50], 'options': [236798, 236794, 639, 630], 'reader': 'unconstrained greedy first token; whitespace trimmed L/R, all other tokens invalid', 'writer': 'greedy free generation through EOS, no truncation to budget'}
+gemma tail 96 9.9
+gemma tail 192 19.5
+gemma tail 288 29.0
+gemma tail 384 38.5
+gemma tail 480 48.0
+gemma tail 576 57.6
+gemma tail 672 67.1
+gemma tail done 720
+gemma two 768 77.2
+gemma two 864 87.6
+gemma two 960 98.1
+gemma two 1056 108.6
+gemma two 1152 119.0
+gemma two 1248 129.6
+gemma two 1344 140.1
+gemma two 1440 150.6
+gemma two done 1440
+gemma full 1536 168.9
+gemma full 1632 187.1
+gemma full 1728 205.4
+gemma full 1824 223.6
+gemma full 1920 242.0
+gemma full 2016 260.3
+gemma full 2112 278.6
+gemma full done 2160

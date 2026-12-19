@@ -1,0 +1,54 @@
+{
+ "3": {
+  "checks": {
+   "drift_ols": {
+    "mae_pp": 1.9511,
+    "mean_direction_accuracy_pct": 81.7388,
+    "pearson": 0.985881
+   },
+   "drift_ridge": {
+    "mae_pp": 8.2882,
+    "mean_direction_accuracy_pct": 89.96,
+    "pearson": 0.759529
+   },
+   "matched_ols": {
+    "mae_pp": 0.591,
+    "mean_direction_accuracy_pct": 82.4857,
+    "pearson": 0.998386
+   },
+   "matched_ridge": {
+    "mae_pp": 8.2557,
+    "mean_direction_accuracy_pct": 90.857,
+    "pearson": 0.805947
+   }
+  },
+  "mean_prediction_pct": 82.6018,
+  "n": 252
+ },
+ "4": {
+  "checks": {
+   "drift_ols": {
+    "mae_pp": 1.6632,
+    "mean_direction_accuracy_pct": 91.7426,
+    "pearson": 0.974642
+   },
+   "drift_ridge": {
+    "mae_pp": 3.5259,
+    "mean_direction_accuracy_pct": 94.4649,
+    "pearson": 0.840188
+   },
+   "matched_ols": {
+    "mae_pp": 0.3911,
+    "mean_direction_accuracy_pct": 92.6139,
+    "pearson": 0.998381
+   },
+   "matched_ridge": {
+    "mae_pp": 2.7324,
+    "mean_direction_accuracy_pct": 95.3933,
+    "pearson": 0.917046
+   }
+  },
+  "mean_prediction_pct": 92.6713,
+  "n": 378
+ }
+}

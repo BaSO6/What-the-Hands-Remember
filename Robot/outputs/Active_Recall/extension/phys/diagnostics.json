@@ -1,0 +1,19 @@
+{
+  "dev": {
+    "strata": 384,
+    "varied": 0
+  },
+  "test": {
+    "strata": 1152,
+    "varied": 0
+  },
+  "causes": {
+    "dev": {
+      "force": 20,
+      "tilt": 4
+    },
+    "test": {
+      "force": 56
+    }
+  }
+}

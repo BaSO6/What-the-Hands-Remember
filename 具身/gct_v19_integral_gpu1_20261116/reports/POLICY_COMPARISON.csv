@@ -1,0 +1,39 @@
+arm,rule,n_complete_pairs,interventions,successes,success_rate,rescues,harms,net_vs_noop,note
+geometry_stage,never,0,0,0,,0,0,0,one prespecified cut40 per new episode; same full simulated potential outcomes
+geometry_stage,always,0,0,0,,0,0,0,one prespecified cut40 per new episode; same full simulated potential outcomes
+geometry_stage,integral_joint,0,0,0,,0,0,0,one prespecified cut40 per new episode; same full simulated potential outcomes
+geometry_stage,recent5_joint,0,0,0,,0,0,0,one prespecified cut40 per new episode; same full simulated potential outcomes
+geometry_stage,persistent_entropy,0,0,0,,0,0,0,one prespecified cut40 per new episode; same full simulated potential outcomes
+geometry_stage,v16_action_policy,0,0,0,,0,0,0,one prespecified cut40 per new episode; same full simulated potential outcomes
+geometry_stage,random_hash_10pct,0,0,0,,0,0,0,one prespecified cut40 per new episode; same full simulated potential outcomes
+geometry_stage,top2_integral_joint_retrospective_budget,0,0,0,,0,0,0,NOT deployable threshold: retrospective rank across full cohort; outcomes not used for ranking
+geometry_stage,top2_recent5_joint_retrospective_budget,0,0,0,,0,0,0,NOT deployable threshold: retrospective rank across full cohort; outcomes not used for ranking
+geometry_stage,top2_persistent_entropy_retrospective_budget,0,0,0,,0,0,0,NOT deployable threshold: retrospective rank across full cohort; outcomes not used for ranking
+geometry_stage,top2_v16_action_policy_retrospective_budget,0,0,0,,0,0,0,NOT deployable threshold: retrospective rank across full cohort; outcomes not used for ranking
+geometry_stage,top4_integral_joint_retrospective_budget,0,0,0,,0,0,0,NOT deployable threshold: retrospective rank across full cohort; outcomes not used for ranking
+geometry_stage,top4_recent5_joint_retrospective_budget,0,0,0,,0,0,0,NOT deployable threshold: retrospective rank across full cohort; outcomes not used for ranking
+geometry_stage,top4_persistent_entropy_retrospective_budget,0,0,0,,0,0,0,NOT deployable threshold: retrospective rank across full cohort; outcomes not used for ranking
+geometry_stage,top4_v16_action_policy_retrospective_budget,0,0,0,,0,0,0,NOT deployable threshold: retrospective rank across full cohort; outcomes not used for ranking
+geometry_stage,top6_integral_joint_retrospective_budget,0,0,0,,0,0,0,NOT deployable threshold: retrospective rank across full cohort; outcomes not used for ranking
+geometry_stage,top6_recent5_joint_retrospective_budget,0,0,0,,0,0,0,NOT deployable threshold: retrospective rank across full cohort; outcomes not used for ranking
+geometry_stage,top6_persistent_entropy_retrospective_budget,0,0,0,,0,0,0,NOT deployable threshold: retrospective rank across full cohort; outcomes not used for ranking
+geometry_stage,top6_v16_action_policy_retrospective_budget,0,0,0,,0,0,0,NOT deployable threshold: retrospective rank across full cohort; outcomes not used for ranking
+bounded_geometry,never,0,0,0,,0,0,0,one prespecified cut40 per new episode; same full simulated potential outcomes
+bounded_geometry,always,0,0,0,,0,0,0,one prespecified cut40 per new episode; same full simulated potential outcomes
+bounded_geometry,integral_joint,0,0,0,,0,0,0,one prespecified cut40 per new episode; same full simulated potential outcomes
+bounded_geometry,recent5_joint,0,0,0,,0,0,0,one prespecified cut40 per new episode; same full simulated potential outcomes
+bounded_geometry,persistent_entropy,0,0,0,,0,0,0,one prespecified cut40 per new episode; same full simulated potential outcomes
+bounded_geometry,v16_action_policy,0,0,0,,0,0,0,one prespecified cut40 per new episode; same full simulated potential outcomes
+bounded_geometry,random_hash_10pct,0,0,0,,0,0,0,one prespecified cut40 per new episode; same full simulated potential outcomes
+bounded_geometry,top2_integral_joint_retrospective_budget,0,0,0,,0,0,0,NOT deployable threshold: retrospective rank across full cohort; outcomes not used for ranking
+bounded_geometry,top2_recent5_joint_retrospective_budget,0,0,0,,0,0,0,NOT deployable threshold: retrospective rank across full cohort; outcomes not used for ranking
+bounded_geometry,top2_persistent_entropy_retrospective_budget,0,0,0,,0,0,0,NOT deployable threshold: retrospective rank across full cohort; outcomes not used for ranking
+bounded_geometry,top2_v16_action_policy_retrospective_budget,0,0,0,,0,0,0,NOT deployable threshold: retrospective rank across full cohort; outcomes not used for ranking
+bounded_geometry,top4_integral_joint_retrospective_budget,0,0,0,,0,0,0,NOT deployable threshold: retrospective rank across full cohort; outcomes not used for ranking
+bounded_geometry,top4_recent5_joint_retrospective_budget,0,0,0,,0,0,0,NOT deployable threshold: retrospective rank across full cohort; outcomes not used for ranking
+bounded_geometry,top4_persistent_entropy_retrospective_budget,0,0,0,,0,0,0,NOT deployable threshold: retrospective rank across full cohort; outcomes not used for ranking
+bounded_geometry,top4_v16_action_policy_retrospective_budget,0,0,0,,0,0,0,NOT deployable threshold: retrospective rank across full cohort; outcomes not used for ranking
+bounded_geometry,top6_integral_joint_retrospective_budget,0,0,0,,0,0,0,NOT deployable threshold: retrospective rank across full cohort; outcomes not used for ranking
+bounded_geometry,top6_recent5_joint_retrospective_budget,0,0,0,,0,0,0,NOT deployable threshold: retrospective rank across full cohort; outcomes not used for ranking
+bounded_geometry,top6_persistent_entropy_retrospective_budget,0,0,0,,0,0,0,NOT deployable threshold: retrospective rank across full cohort; outcomes not used for ranking
+bounded_geometry,top6_v16_action_policy_retrospective_budget,0,0,0,,0,0,0,NOT deployable threshold: retrospective rank across full cohort; outcomes not used for ranking

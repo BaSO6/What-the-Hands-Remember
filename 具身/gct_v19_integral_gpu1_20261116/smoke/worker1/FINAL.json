@@ -1,0 +1,22 @@
+{
+  "version": "v19-integrated-risk-prospective-gpu1-v1",
+  "worker": 1,
+  "smoke": true,
+  "planned_episodes": 1,
+  "baseline_files": 1,
+  "eligible_primary_cut40": 1,
+  "paired_primary_cut40": 1,
+  "completed_secondary_cuts": 0,
+  "eligible_secondary_cuts": 2,
+  "planned_secondary_cuts": 0,
+  "completed_checkpoints": 1,
+  "counts": {
+    "baseline_valid": 1,
+    "completed_checkpoints": 1
+  },
+  "budget_elapsed_seconds": 715.76,
+  "stopped": false,
+  "all_baselines_finished": true,
+  "primary_experiment_complete": true,
+  "secondary_experiment_complete": true
+}

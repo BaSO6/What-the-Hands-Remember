@@ -1,0 +1,4162 @@
+[
+  {
+    "world": "cp_kvm_dev31_e1_20261212_00_t00",
+    "task": 0,
+    "seed": 2737938095,
+    "y0": 0,
+    "trigger_tick": 54,
+    "outcomes": {
+      "NOOP": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "NOOP_REPEAT": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "X_POS": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "X_NEG": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Y_POS": {
+        "success": 1,
+        "R": 1,
+        "H": 0,
+        "U": 1
+      },
+      "Y_NEG": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Z_POS": {
+        "success": 1,
+        "R": 1,
+        "H": 0,
+        "U": 1
+      },
+      "Z_NEG": {
+        "success": 1,
+        "R": 1,
+        "H": 0,
+        "U": 1
+      }
+    },
+    "costs": {
+      "A_native": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 95.92646067310125
+      },
+      "NOOP": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 94.9707114212215
+      },
+      "NOOP_REPEAT": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 94.7814769949764
+      },
+      "X_POS": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 94.87772852368653
+      },
+      "X_NEG": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 94.7246746364981
+      },
+      "Y_POS": {
+        "policy_calls": 346,
+        "physical_steps": 356,
+        "policy_seconds": 62.9809161638841
+      },
+      "Y_NEG": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 95.63588151708245
+      },
+      "Z_POS": {
+        "policy_calls": 446,
+        "physical_steps": 456,
+        "policy_seconds": 81.81502621527761
+      },
+      "Z_NEG": {
+        "policy_calls": 389,
+        "physical_steps": 399,
+        "policy_seconds": 70.72235563583672
+      }
+    }
+  },
+  {
+    "world": "cp_kvm_dev31_e1_20261212_01_t01",
+    "task": 1,
+    "seed": 262640602,
+    "y0": 1,
+    "trigger_tick": 59,
+    "outcomes": {
+      "NOOP": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "NOOP_REPEAT": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "X_POS": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "X_NEG": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Y_POS": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Y_NEG": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Z_POS": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Z_NEG": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      }
+    },
+    "costs": {
+      "A_native": {
+        "policy_calls": 292,
+        "physical_steps": 302,
+        "policy_seconds": 53.7002122187987
+      },
+      "NOOP": {
+        "policy_calls": 292,
+        "physical_steps": 302,
+        "policy_seconds": 53.377544755116105
+      },
+      "NOOP_REPEAT": {
+        "policy_calls": 292,
+        "physical_steps": 302,
+        "policy_seconds": 53.42187635228038
+      },
+      "X_POS": {
+        "policy_calls": 277,
+        "physical_steps": 287,
+        "policy_seconds": 50.937446990050375
+      },
+      "X_NEG": {
+        "policy_calls": 292,
+        "physical_steps": 302,
+        "policy_seconds": 53.32175653241575
+      },
+      "Y_POS": {
+        "policy_calls": 255,
+        "physical_steps": 265,
+        "policy_seconds": 46.60535399708897
+      },
+      "Y_NEG": {
+        "policy_calls": 362,
+        "physical_steps": 372,
+        "policy_seconds": 66.52851850632578
+      },
+      "Z_POS": {
+        "policy_calls": 248,
+        "physical_steps": 258,
+        "policy_seconds": 45.49073318950832
+      },
+      "Z_NEG": {
+        "policy_calls": 252,
+        "physical_steps": 262,
+        "policy_seconds": 46.46452872734517
+      }
+    }
+  },
+  {
+    "world": "cp_kvm_dev31_e1_20261212_02_t02",
+    "task": 2,
+    "seed": 1472593715,
+    "y0": 0,
+    "trigger_tick": 64,
+    "outcomes": {
+      "NOOP": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "NOOP_REPEAT": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "X_POS": {
+        "success": 1,
+        "R": 1,
+        "H": 0,
+        "U": 1
+      },
+      "X_NEG": {
+        "success": 1,
+        "R": 1,
+        "H": 0,
+        "U": 1
+      },
+      "Y_POS": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Y_NEG": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Z_POS": {
+        "success": 1,
+        "R": 1,
+        "H": 0,
+        "U": 1
+      },
+      "Z_NEG": {
+        "success": 1,
+        "R": 1,
+        "H": 0,
+        "U": 1
+      }
+    },
+    "costs": {
+      "A_native": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 95.48917121719569
+      },
+      "NOOP": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 95.80214852560312
+      },
+      "NOOP_REPEAT": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 95.80503034964204
+      },
+      "X_POS": {
+        "policy_calls": 295,
+        "physical_steps": 305,
+        "policy_seconds": 54.281967292539775
+      },
+      "X_NEG": {
+        "policy_calls": 281,
+        "physical_steps": 291,
+        "policy_seconds": 51.23219388816506
+      },
+      "Y_POS": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 94.82392171118408
+      },
+      "Y_NEG": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 94.7814062172547
+      },
+      "Z_POS": {
+        "policy_calls": 324,
+        "physical_steps": 334,
+        "policy_seconds": 59.41003544908017
+      },
+      "Z_NEG": {
+        "policy_calls": 337,
+        "physical_steps": 347,
+        "policy_seconds": 61.598537052981555
+      }
+    }
+  },
+  {
+    "world": "cp_kvm_dev31_e1_20261212_03_t03",
+    "task": 3,
+    "seed": 2733990195,
+    "y0": 1,
+    "trigger_tick": 69,
+    "outcomes": {
+      "NOOP": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "NOOP_REPEAT": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "X_POS": {
+        "success": 0,
+        "R": 0,
+        "H": 1,
+        "U": -2
+      },
+      "X_NEG": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Y_POS": {
+        "success": 0,
+        "R": 0,
+        "H": 1,
+        "U": -2
+      },
+      "Y_NEG": {
+        "success": 0,
+        "R": 0,
+        "H": 1,
+        "U": -2
+      },
+      "Z_POS": {
+        "success": 0,
+        "R": 0,
+        "H": 1,
+        "U": -2
+      },
+      "Z_NEG": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      }
+    },
+    "costs": {
+      "A_native": {
+        "policy_calls": 196,
+        "physical_steps": 206,
+        "policy_seconds": 35.61201467458159
+      },
+      "NOOP": {
+        "policy_calls": 196,
+        "physical_steps": 206,
+        "policy_seconds": 35.63735862914473
+      },
+      "NOOP_REPEAT": {
+        "policy_calls": 196,
+        "physical_steps": 206,
+        "policy_seconds": 35.69586235936731
+      },
+      "X_POS": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 94.59542124532163
+      },
+      "X_NEG": {
+        "policy_calls": 200,
+        "physical_steps": 210,
+        "policy_seconds": 36.40634826011956
+      },
+      "Y_POS": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 95.04696809314191
+      },
+      "Y_NEG": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 95.05263499729335
+      },
+      "Z_POS": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 94.51663398463279
+      },
+      "Z_NEG": {
+        "policy_calls": 189,
+        "physical_steps": 199,
+        "policy_seconds": 34.73854021821171
+      }
+    }
+  },
+  {
+    "world": "cp_kvm_dev31_e1_20261212_04_t04",
+    "task": 4,
+    "seed": 3928588296,
+    "y0": 1,
+    "trigger_tick": 54,
+    "outcomes": {
+      "NOOP": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "NOOP_REPEAT": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "X_POS": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "X_NEG": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Y_POS": {
+        "success": 0,
+        "R": 0,
+        "H": 1,
+        "U": -2
+      },
+      "Y_NEG": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Z_POS": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Z_NEG": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      }
+    },
+    "costs": {
+      "A_native": {
+        "policy_calls": 232,
+        "physical_steps": 242,
+        "policy_seconds": 43.166561224497855
+      },
+      "NOOP": {
+        "policy_calls": 232,
+        "physical_steps": 242,
+        "policy_seconds": 42.23998180218041
+      },
+      "NOOP_REPEAT": {
+        "policy_calls": 232,
+        "physical_steps": 242,
+        "policy_seconds": 42.075221069157124
+      },
+      "X_POS": {
+        "policy_calls": 222,
+        "physical_steps": 232,
+        "policy_seconds": 40.540925732813776
+      },
+      "X_NEG": {
+        "policy_calls": 229,
+        "physical_steps": 239,
+        "policy_seconds": 42.033888339065015
+      },
+      "Y_POS": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 95.44585003517568
+      },
+      "Y_NEG": {
+        "policy_calls": 214,
+        "physical_steps": 224,
+        "policy_seconds": 39.29430926498026
+      },
+      "Z_POS": {
+        "policy_calls": 209,
+        "physical_steps": 219,
+        "policy_seconds": 38.077321887016296
+      },
+      "Z_NEG": {
+        "policy_calls": 223,
+        "physical_steps": 233,
+        "policy_seconds": 41.143553857691586
+      }
+    }
+  },
+  {
+    "world": "cp_kvm_dev31_e1_20261212_05_t05",
+    "task": 5,
+    "seed": 2845955437,
+    "y0": 1,
+    "trigger_tick": 64,
+    "outcomes": {
+      "NOOP": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "NOOP_REPEAT": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "X_POS": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "X_NEG": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Y_POS": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Y_NEG": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Z_POS": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Z_NEG": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      }
+    },
+    "costs": {
+      "A_native": {
+        "policy_calls": 203,
+        "physical_steps": 213,
+        "policy_seconds": 37.15115095116198
+      },
+      "NOOP": {
+        "policy_calls": 203,
+        "physical_steps": 213,
+        "policy_seconds": 37.189158271066844
+      },
+      "NOOP_REPEAT": {
+        "policy_calls": 203,
+        "physical_steps": 213,
+        "policy_seconds": 37.11445011943579
+      },
+      "X_POS": {
+        "policy_calls": 252,
+        "physical_steps": 262,
+        "policy_seconds": 46.280940337106586
+      },
+      "X_NEG": {
+        "policy_calls": 230,
+        "physical_steps": 240,
+        "policy_seconds": 42.73660199344158
+      },
+      "Y_POS": {
+        "policy_calls": 205,
+        "physical_steps": 215,
+        "policy_seconds": 37.279694504104555
+      },
+      "Y_NEG": {
+        "policy_calls": 203,
+        "physical_steps": 213,
+        "policy_seconds": 37.09116336796433
+      },
+      "Z_POS": {
+        "policy_calls": 220,
+        "physical_steps": 230,
+        "policy_seconds": 40.28952114563435
+      },
+      "Z_NEG": {
+        "policy_calls": 244,
+        "physical_steps": 254,
+        "policy_seconds": 44.337150782346725
+      }
+    }
+  },
+  {
+    "world": "cp_kvm_dev31_e1_20261212_06_t06",
+    "task": 6,
+    "seed": 975772923,
+    "y0": 0,
+    "trigger_tick": 44,
+    "outcomes": {
+      "NOOP": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "NOOP_REPEAT": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "X_POS": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "X_NEG": {
+        "success": 1,
+        "R": 1,
+        "H": 0,
+        "U": 1
+      },
+      "Y_POS": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Y_NEG": {
+        "success": 1,
+        "R": 1,
+        "H": 0,
+        "U": 1
+      },
+      "Z_POS": {
+        "success": 1,
+        "R": 1,
+        "H": 0,
+        "U": 1
+      },
+      "Z_NEG": {
+        "success": 1,
+        "R": 1,
+        "H": 0,
+        "U": 1
+      }
+    },
+    "costs": {
+      "A_native": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 95.75401546154171
+      },
+      "NOOP": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 94.81933738756925
+      },
+      "NOOP_REPEAT": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 94.65983614418656
+      },
+      "X_POS": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 95.30498199537396
+      },
+      "X_NEG": {
+        "policy_calls": 186,
+        "physical_steps": 196,
+        "policy_seconds": 33.64575645606965
+      },
+      "Y_POS": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 94.73593771457672
+      },
+      "Y_NEG": {
+        "policy_calls": 198,
+        "physical_steps": 208,
+        "policy_seconds": 36.071105253882706
+      },
+      "Z_POS": {
+        "policy_calls": 184,
+        "physical_steps": 194,
+        "policy_seconds": 33.51043082214892
+      },
+      "Z_NEG": {
+        "policy_calls": 298,
+        "physical_steps": 308,
+        "policy_seconds": 54.302327167242765
+      }
+    }
+  },
+  {
+    "world": "cp_kvm_dev31_e1_20261212_07_t07",
+    "task": 7,
+    "seed": 299713004,
+    "y0": 1,
+    "trigger_tick": 59,
+    "outcomes": {
+      "NOOP": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "NOOP_REPEAT": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "X_POS": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "X_NEG": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Y_POS": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Y_NEG": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Z_POS": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Z_NEG": {
+        "success": 0,
+        "R": 0,
+        "H": 1,
+        "U": -2
+      }
+    },
+    "costs": {
+      "A_native": {
+        "policy_calls": 290,
+        "physical_steps": 300,
+        "policy_seconds": 52.354238516651094
+      },
+      "NOOP": {
+        "policy_calls": 290,
+        "physical_steps": 300,
+        "policy_seconds": 52.53700246382505
+      },
+      "NOOP_REPEAT": {
+        "policy_calls": 290,
+        "physical_steps": 300,
+        "policy_seconds": 52.66411143075675
+      },
+      "X_POS": {
+        "policy_calls": 294,
+        "physical_steps": 304,
+        "policy_seconds": 54.10245576221496
+      },
+      "X_NEG": {
+        "policy_calls": 360,
+        "physical_steps": 370,
+        "policy_seconds": 66.14898868836462
+      },
+      "Y_POS": {
+        "policy_calls": 322,
+        "physical_steps": 332,
+        "policy_seconds": 59.041813062503934
+      },
+      "Y_NEG": {
+        "policy_calls": 267,
+        "physical_steps": 277,
+        "policy_seconds": 48.719097464345396
+      },
+      "Z_POS": {
+        "policy_calls": 402,
+        "physical_steps": 412,
+        "policy_seconds": 73.20189426094294
+      },
+      "Z_NEG": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 95.15346436668187
+      }
+    }
+  },
+  {
+    "world": "cp_kvm_dev31_e1_20261212_08_t08",
+    "task": 8,
+    "seed": 4042821540,
+    "y0": 0,
+    "trigger_tick": 99,
+    "outcomes": {
+      "NOOP": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "NOOP_REPEAT": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "X_POS": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "X_NEG": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Y_POS": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Y_NEG": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Z_POS": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Z_NEG": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      }
+    },
+    "costs": {
+      "A_native": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 94.72932677995414
+      },
+      "NOOP": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 94.53711681533605
+      },
+      "NOOP_REPEAT": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 95.2908243983984
+      },
+      "X_POS": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 95.23754437547177
+      },
+      "X_NEG": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 94.58751572016627
+      },
+      "Y_POS": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 94.88976200670004
+      },
+      "Y_NEG": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 95.35643603652716
+      },
+      "Z_POS": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 94.76372279040515
+      },
+      "Z_NEG": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 95.33297117706388
+      }
+    }
+  },
+  {
+    "world": "cp_kvm_dev31_e1_20261212_09_t09",
+    "task": 9,
+    "seed": 2561536989,
+    "y0": 1,
+    "trigger_tick": 84,
+    "outcomes": {
+      "NOOP": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "NOOP_REPEAT": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "X_POS": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "X_NEG": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Y_POS": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Y_NEG": {
+        "success": 0,
+        "R": 0,
+        "H": 1,
+        "U": -2
+      },
+      "Z_POS": {
+        "success": 0,
+        "R": 0,
+        "H": 1,
+        "U": -2
+      },
+      "Z_NEG": {
+        "success": 0,
+        "R": 0,
+        "H": 1,
+        "U": -2
+      }
+    },
+    "costs": {
+      "A_native": {
+        "policy_calls": 330,
+        "physical_steps": 340,
+        "policy_seconds": 59.755509439855814
+      },
+      "NOOP": {
+        "policy_calls": 330,
+        "physical_steps": 340,
+        "policy_seconds": 59.96921322308481
+      },
+      "NOOP_REPEAT": {
+        "policy_calls": 330,
+        "physical_steps": 340,
+        "policy_seconds": 60.09318591468036
+      },
+      "X_POS": {
+        "policy_calls": 306,
+        "physical_steps": 316,
+        "policy_seconds": 55.6989650093019
+      },
+      "X_NEG": {
+        "policy_calls": 301,
+        "physical_steps": 311,
+        "policy_seconds": 54.905772250145674
+      },
+      "Y_POS": {
+        "policy_calls": 249,
+        "physical_steps": 259,
+        "policy_seconds": 45.12807141151279
+      },
+      "Y_NEG": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 94.35670133959502
+      },
+      "Z_POS": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 94.87485219165683
+      },
+      "Z_NEG": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 94.70602792315185
+      }
+    }
+  },
+  {
+    "world": "cp_kvm_dev31_e1_20261212_10_t00",
+    "task": 0,
+    "seed": 3809349284,
+    "y0": 0,
+    "trigger_tick": 74,
+    "outcomes": {
+      "NOOP": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "NOOP_REPEAT": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "X_POS": {
+        "success": 1,
+        "R": 1,
+        "H": 0,
+        "U": 1
+      },
+      "X_NEG": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Y_POS": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Y_NEG": {
+        "success": 1,
+        "R": 1,
+        "H": 0,
+        "U": 1
+      },
+      "Z_POS": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Z_NEG": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      }
+    },
+    "costs": {
+      "A_native": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 94.8021700643003
+      },
+      "NOOP": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 94.56419218704104
+      },
+      "NOOP_REPEAT": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 94.95635522715747
+      },
+      "X_POS": {
+        "policy_calls": 347,
+        "physical_steps": 357,
+        "policy_seconds": 63.667086879722774
+      },
+      "X_NEG": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 94.35393986664712
+      },
+      "Y_POS": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 94.73667695280164
+      },
+      "Y_NEG": {
+        "policy_calls": 273,
+        "physical_steps": 283,
+        "policy_seconds": 49.25113575998694
+      },
+      "Z_POS": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 94.87349758390337
+      },
+      "Z_NEG": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 95.0909356418997
+      }
+    }
+  },
+  {
+    "world": "cp_kvm_dev31_e1_20261212_11_t01",
+    "task": 1,
+    "seed": 2934015269,
+    "y0": 0,
+    "trigger_tick": 64,
+    "outcomes": {
+      "NOOP": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "NOOP_REPEAT": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "X_POS": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "X_NEG": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Y_POS": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Y_NEG": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Z_POS": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Z_NEG": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      }
+    },
+    "costs": {
+      "A_native": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 94.95184460375458
+      },
+      "NOOP": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 95.65783238690346
+      },
+      "NOOP_REPEAT": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 94.96383768692613
+      },
+      "X_POS": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 94.4376932810992
+      },
+      "X_NEG": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 94.83336478192359
+      },
+      "Y_POS": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 95.10198025777936
+      },
+      "Y_NEG": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 94.27179217431694
+      },
+      "Z_POS": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 95.21136030461639
+      },
+      "Z_NEG": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 94.82438047695905
+      }
+    }
+  },
+  {
+    "world": "cp_kvm_dev31_e1_20261212_12_t02",
+    "task": 2,
+    "seed": 2054561969,
+    "y0": 0,
+    "trigger_tick": 49,
+    "outcomes": {
+      "NOOP": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "NOOP_REPEAT": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "X_POS": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "X_NEG": {
+        "success": 1,
+        "R": 1,
+        "H": 0,
+        "U": 1
+      },
+      "Y_POS": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Y_NEG": {
+        "success": 1,
+        "R": 1,
+        "H": 0,
+        "U": 1
+      },
+      "Z_POS": {
+        "success": 1,
+        "R": 1,
+        "H": 0,
+        "U": 1
+      },
+      "Z_NEG": {
+        "success": 1,
+        "R": 1,
+        "H": 0,
+        "U": 1
+      }
+    },
+    "costs": {
+      "A_native": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 94.89997843652964
+      },
+      "NOOP": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 94.53641155362129
+      },
+      "NOOP_REPEAT": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 94.77997133601457
+      },
+      "X_POS": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 93.97769020777196
+      },
+      "X_NEG": {
+        "policy_calls": 268,
+        "physical_steps": 278,
+        "policy_seconds": 48.27146829292178
+      },
+      "Y_POS": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 94.60271458979696
+      },
+      "Y_NEG": {
+        "policy_calls": 448,
+        "physical_steps": 458,
+        "policy_seconds": 81.00251945760101
+      },
+      "Z_POS": {
+        "policy_calls": 268,
+        "physical_steps": 278,
+        "policy_seconds": 49.5433582123369
+      },
+      "Z_NEG": {
+        "policy_calls": 423,
+        "physical_steps": 433,
+        "policy_seconds": 76.57478432543576
+      }
+    }
+  },
+  {
+    "world": "cp_kvm_dev31_e1_20261212_13_t03",
+    "task": 3,
+    "seed": 1294228389,
+    "y0": 1,
+    "trigger_tick": 84,
+    "outcomes": {
+      "NOOP": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "NOOP_REPEAT": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "X_POS": {
+        "success": 0,
+        "R": 0,
+        "H": 1,
+        "U": -2
+      },
+      "X_NEG": {
+        "success": 0,
+        "R": 0,
+        "H": 1,
+        "U": -2
+      },
+      "Y_POS": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Y_NEG": {
+        "success": 0,
+        "R": 0,
+        "H": 1,
+        "U": -2
+      },
+      "Z_POS": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Z_NEG": {
+        "success": 0,
+        "R": 0,
+        "H": 1,
+        "U": -2
+      }
+    },
+    "costs": {
+      "A_native": {
+        "policy_calls": 235,
+        "physical_steps": 245,
+        "policy_seconds": 42.59474581666291
+      },
+      "NOOP": {
+        "policy_calls": 235,
+        "physical_steps": 245,
+        "policy_seconds": 42.56584504619241
+      },
+      "NOOP_REPEAT": {
+        "policy_calls": 235,
+        "physical_steps": 245,
+        "policy_seconds": 42.97257352806628
+      },
+      "X_POS": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 94.92088730353862
+      },
+      "X_NEG": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 94.345204917714
+      },
+      "Y_POS": {
+        "policy_calls": 219,
+        "physical_steps": 229,
+        "policy_seconds": 39.330464526079595
+      },
+      "Y_NEG": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 94.86995036900043
+      },
+      "Z_POS": {
+        "policy_calls": 245,
+        "physical_steps": 255,
+        "policy_seconds": 44.37154084444046
+      },
+      "Z_NEG": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 94.89735342841595
+      }
+    }
+  },
+  {
+    "world": "cp_kvm_dev31_e1_20261212_14_t04",
+    "task": 4,
+    "seed": 3259700778,
+    "y0": 1,
+    "trigger_tick": 49,
+    "outcomes": {
+      "NOOP": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "NOOP_REPEAT": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "X_POS": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "X_NEG": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Y_POS": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Y_NEG": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Z_POS": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Z_NEG": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      }
+    },
+    "costs": {
+      "A_native": {
+        "policy_calls": 226,
+        "physical_steps": 236,
+        "policy_seconds": 41.42698094062507
+      },
+      "NOOP": {
+        "policy_calls": 226,
+        "physical_steps": 236,
+        "policy_seconds": 41.66379215661436
+      },
+      "NOOP_REPEAT": {
+        "policy_calls": 226,
+        "physical_steps": 236,
+        "policy_seconds": 41.35594501905143
+      },
+      "X_POS": {
+        "policy_calls": 374,
+        "physical_steps": 384,
+        "policy_seconds": 68.80730876326561
+      },
+      "X_NEG": {
+        "policy_calls": 230,
+        "physical_steps": 240,
+        "policy_seconds": 42.933553664945066
+      },
+      "Y_POS": {
+        "policy_calls": 237,
+        "physical_steps": 247,
+        "policy_seconds": 44.44849304296076
+      },
+      "Y_NEG": {
+        "policy_calls": 221,
+        "physical_steps": 231,
+        "policy_seconds": 41.797598684206605
+      },
+      "Z_POS": {
+        "policy_calls": 211,
+        "physical_steps": 221,
+        "policy_seconds": 41.858563367277384
+      },
+      "Z_NEG": {
+        "policy_calls": 224,
+        "physical_steps": 234,
+        "policy_seconds": 43.54816533718258
+      }
+    }
+  },
+  {
+    "world": "cp_kvm_dev31_e1_20261212_15_t05",
+    "task": 5,
+    "seed": 3394143037,
+    "y0": 1,
+    "trigger_tick": 59,
+    "outcomes": {
+      "NOOP": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "NOOP_REPEAT": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "X_POS": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "X_NEG": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Y_POS": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Y_NEG": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Z_POS": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Z_NEG": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      }
+    },
+    "costs": {
+      "A_native": {
+        "policy_calls": 168,
+        "physical_steps": 178,
+        "policy_seconds": 32.53224104642868
+      },
+      "NOOP": {
+        "policy_calls": 168,
+        "physical_steps": 178,
+        "policy_seconds": 32.30591257940978
+      },
+      "NOOP_REPEAT": {
+        "policy_calls": 168,
+        "physical_steps": 178,
+        "policy_seconds": 32.14438479486853
+      },
+      "X_POS": {
+        "policy_calls": 166,
+        "physical_steps": 176,
+        "policy_seconds": 31.700370885431767
+      },
+      "X_NEG": {
+        "policy_calls": 162,
+        "physical_steps": 172,
+        "policy_seconds": 31.12758314050734
+      },
+      "Y_POS": {
+        "policy_calls": 247,
+        "physical_steps": 257,
+        "policy_seconds": 47.884843442589045
+      },
+      "Y_NEG": {
+        "policy_calls": 172,
+        "physical_steps": 182,
+        "policy_seconds": 32.836144311353564
+      },
+      "Z_POS": {
+        "policy_calls": 208,
+        "physical_steps": 218,
+        "policy_seconds": 39.908353633247316
+      },
+      "Z_NEG": {
+        "policy_calls": 179,
+        "physical_steps": 189,
+        "policy_seconds": 34.524571870453656
+      }
+    }
+  },
+  {
+    "world": "cp_kvm_dev31_e1_20261212_16_t06",
+    "task": 6,
+    "seed": 241476259,
+    "y0": 1,
+    "trigger_tick": 59,
+    "outcomes": {
+      "NOOP": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "NOOP_REPEAT": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "X_POS": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "X_NEG": {
+        "success": 0,
+        "R": 0,
+        "H": 1,
+        "U": -2
+      },
+      "Y_POS": {
+        "success": 0,
+        "R": 0,
+        "H": 1,
+        "U": -2
+      },
+      "Y_NEG": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Z_POS": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Z_NEG": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      }
+    },
+    "costs": {
+      "A_native": {
+        "policy_calls": 370,
+        "physical_steps": 380,
+        "policy_seconds": 70.61987899895757
+      },
+      "NOOP": {
+        "policy_calls": 370,
+        "physical_steps": 380,
+        "policy_seconds": 71.14871987048537
+      },
+      "NOOP_REPEAT": {
+        "policy_calls": 370,
+        "physical_steps": 380,
+        "policy_seconds": 70.45296058710665
+      },
+      "X_POS": {
+        "policy_calls": 246,
+        "physical_steps": 256,
+        "policy_seconds": 46.71251317579299
+      },
+      "X_NEG": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 99.42920397035778
+      },
+      "Y_POS": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 98.9265693007037
+      },
+      "Y_NEG": {
+        "policy_calls": 346,
+        "physical_steps": 356,
+        "policy_seconds": 65.97332550212741
+      },
+      "Z_POS": {
+        "policy_calls": 265,
+        "physical_steps": 275,
+        "policy_seconds": 50.771267622709274
+      },
+      "Z_NEG": {
+        "policy_calls": 246,
+        "physical_steps": 256,
+        "policy_seconds": 47.38148112222552
+      }
+    }
+  },
+  {
+    "world": "cp_kvm_dev31_e1_20261212_17_t07",
+    "task": 7,
+    "seed": 793230160,
+    "y0": 1,
+    "trigger_tick": 54,
+    "outcomes": {
+      "NOOP": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "NOOP_REPEAT": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "X_POS": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "X_NEG": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Y_POS": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Y_NEG": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Z_POS": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Z_NEG": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      }
+    },
+    "costs": {
+      "A_native": {
+        "policy_calls": 228,
+        "physical_steps": 238,
+        "policy_seconds": 43.583128375932574
+      },
+      "NOOP": {
+        "policy_calls": 228,
+        "physical_steps": 238,
+        "policy_seconds": 43.308947250247
+      },
+      "NOOP_REPEAT": {
+        "policy_calls": 228,
+        "physical_steps": 238,
+        "policy_seconds": 43.196006457321346
+      },
+      "X_POS": {
+        "policy_calls": 277,
+        "physical_steps": 287,
+        "policy_seconds": 52.5325357215479
+      },
+      "X_NEG": {
+        "policy_calls": 233,
+        "physical_steps": 243,
+        "policy_seconds": 44.65020636096597
+      },
+      "Y_POS": {
+        "policy_calls": 250,
+        "physical_steps": 260,
+        "policy_seconds": 47.81813349202275
+      },
+      "Y_NEG": {
+        "policy_calls": 222,
+        "physical_steps": 232,
+        "policy_seconds": 42.01838369295001
+      },
+      "Z_POS": {
+        "policy_calls": 242,
+        "physical_steps": 252,
+        "policy_seconds": 46.565625556744635
+      },
+      "Z_NEG": {
+        "policy_calls": 241,
+        "physical_steps": 251,
+        "policy_seconds": 45.67857825849205
+      }
+    }
+  },
+  {
+    "world": "cp_kvm_dev31_e1_20261212_18_t08",
+    "task": 8,
+    "seed": 252746355,
+    "y0": 1,
+    "trigger_tick": 94,
+    "outcomes": {
+      "NOOP": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "NOOP_REPEAT": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "X_POS": {
+        "success": 0,
+        "R": 0,
+        "H": 1,
+        "U": -2
+      },
+      "X_NEG": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Y_POS": {
+        "success": 0,
+        "R": 0,
+        "H": 1,
+        "U": -2
+      },
+      "Y_NEG": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Z_POS": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Z_NEG": {
+        "success": 0,
+        "R": 0,
+        "H": 1,
+        "U": -2
+      }
+    },
+    "costs": {
+      "A_native": {
+        "policy_calls": 514,
+        "physical_steps": 524,
+        "policy_seconds": 97.98789367917925
+      },
+      "NOOP": {
+        "policy_calls": 514,
+        "physical_steps": 524,
+        "policy_seconds": 98.2382242102176
+      },
+      "NOOP_REPEAT": {
+        "policy_calls": 514,
+        "physical_steps": 524,
+        "policy_seconds": 98.27651895117015
+      },
+      "X_POS": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 98.5775743201375
+      },
+      "X_NEG": {
+        "policy_calls": 477,
+        "physical_steps": 487,
+        "policy_seconds": 90.80290464684367
+      },
+      "Y_POS": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 98.91492178104818
+      },
+      "Y_NEG": {
+        "policy_calls": 491,
+        "physical_steps": 501,
+        "policy_seconds": 93.74190176837146
+      },
+      "Z_POS": {
+        "policy_calls": 492,
+        "physical_steps": 502,
+        "policy_seconds": 93.82120445556939
+      },
+      "Z_NEG": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 99.82122985552996
+      }
+    }
+  },
+  {
+    "world": "cp_kvm_dev31_e1_20261212_19_t09",
+    "task": 9,
+    "seed": 2688619744,
+    "y0": 1,
+    "trigger_tick": 94,
+    "outcomes": {
+      "NOOP": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "NOOP_REPEAT": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "X_POS": {
+        "success": 0,
+        "R": 0,
+        "H": 1,
+        "U": -2
+      },
+      "X_NEG": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Y_POS": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Y_NEG": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Z_POS": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Z_NEG": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      }
+    },
+    "costs": {
+      "A_native": {
+        "policy_calls": 348,
+        "physical_steps": 358,
+        "policy_seconds": 66.08548050932586
+      },
+      "NOOP": {
+        "policy_calls": 348,
+        "physical_steps": 358,
+        "policy_seconds": 66.73520067986101
+      },
+      "NOOP_REPEAT": {
+        "policy_calls": 348,
+        "physical_steps": 358,
+        "policy_seconds": 66.00386011693627
+      },
+      "X_POS": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 98.76044164597988
+      },
+      "X_NEG": {
+        "policy_calls": 331,
+        "physical_steps": 341,
+        "policy_seconds": 62.793414236977696
+      },
+      "Y_POS": {
+        "policy_calls": 259,
+        "physical_steps": 269,
+        "policy_seconds": 48.817277691327035
+      },
+      "Y_NEG": {
+        "policy_calls": 303,
+        "physical_steps": 313,
+        "policy_seconds": 57.58619814179838
+      },
+      "Z_POS": {
+        "policy_calls": 338,
+        "physical_steps": 348,
+        "policy_seconds": 64.31681970693171
+      },
+      "Z_NEG": {
+        "policy_calls": 300,
+        "physical_steps": 310,
+        "policy_seconds": 57.188930939882994
+      }
+    }
+  },
+  {
+    "world": "cp_kvm_dev31_e1_20261212_20_t00",
+    "task": 0,
+    "seed": 3342161475,
+    "y0": 1,
+    "trigger_tick": 59,
+    "outcomes": {
+      "NOOP": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "NOOP_REPEAT": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "X_POS": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "X_NEG": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Y_POS": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Y_NEG": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Z_POS": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Z_NEG": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      }
+    },
+    "costs": {
+      "A_native": {
+        "policy_calls": 258,
+        "physical_steps": 268,
+        "policy_seconds": 47.31879206094891
+      },
+      "NOOP": {
+        "policy_calls": 258,
+        "physical_steps": 268,
+        "policy_seconds": 47.519259663298726
+      },
+      "NOOP_REPEAT": {
+        "policy_calls": 258,
+        "physical_steps": 268,
+        "policy_seconds": 47.62103306595236
+      },
+      "X_POS": {
+        "policy_calls": 252,
+        "physical_steps": 262,
+        "policy_seconds": 46.19835809338838
+      },
+      "X_NEG": {
+        "policy_calls": 247,
+        "physical_steps": 257,
+        "policy_seconds": 45.47036314755678
+      },
+      "Y_POS": {
+        "policy_calls": 323,
+        "physical_steps": 333,
+        "policy_seconds": 59.00504414923489
+      },
+      "Y_NEG": {
+        "policy_calls": 258,
+        "physical_steps": 268,
+        "policy_seconds": 47.14822807069868
+      },
+      "Z_POS": {
+        "policy_calls": 272,
+        "physical_steps": 282,
+        "policy_seconds": 49.545810227282345
+      },
+      "Z_NEG": {
+        "policy_calls": 280,
+        "physical_steps": 290,
+        "policy_seconds": 51.54261343181133
+      }
+    }
+  },
+  {
+    "world": "cp_kvm_dev31_e1_20261212_21_t01",
+    "task": 1,
+    "seed": 1649346638,
+    "y0": 1,
+    "trigger_tick": 59,
+    "outcomes": {
+      "NOOP": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "NOOP_REPEAT": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "X_POS": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "X_NEG": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Y_POS": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Y_NEG": {
+        "success": 0,
+        "R": 0,
+        "H": 1,
+        "U": -2
+      },
+      "Z_POS": {
+        "success": 0,
+        "R": 0,
+        "H": 1,
+        "U": -2
+      },
+      "Z_NEG": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      }
+    },
+    "costs": {
+      "A_native": {
+        "policy_calls": 234,
+        "physical_steps": 244,
+        "policy_seconds": 42.78794261813164
+      },
+      "NOOP": {
+        "policy_calls": 234,
+        "physical_steps": 244,
+        "policy_seconds": 43.03679576609284
+      },
+      "NOOP_REPEAT": {
+        "policy_calls": 234,
+        "physical_steps": 244,
+        "policy_seconds": 42.967597391456366
+      },
+      "X_POS": {
+        "policy_calls": 275,
+        "physical_steps": 285,
+        "policy_seconds": 51.26276812609285
+      },
+      "X_NEG": {
+        "policy_calls": 250,
+        "physical_steps": 260,
+        "policy_seconds": 45.91705268342048
+      },
+      "Y_POS": {
+        "policy_calls": 234,
+        "physical_steps": 244,
+        "policy_seconds": 42.84672968927771
+      },
+      "Y_NEG": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 95.22509920503944
+      },
+      "Z_POS": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 95.38212049659342
+      },
+      "Z_NEG": {
+        "policy_calls": 252,
+        "physical_steps": 262,
+        "policy_seconds": 46.208093950524926
+      }
+    }
+  },
+  {
+    "world": "cp_kvm_dev31_e1_20261212_22_t02",
+    "task": 2,
+    "seed": 1113339734,
+    "y0": 0,
+    "trigger_tick": 54,
+    "outcomes": {
+      "NOOP": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "NOOP_REPEAT": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "X_POS": {
+        "success": 1,
+        "R": 1,
+        "H": 0,
+        "U": 1
+      },
+      "X_NEG": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Y_POS": {
+        "success": 1,
+        "R": 1,
+        "H": 0,
+        "U": 1
+      },
+      "Y_NEG": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Z_POS": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Z_NEG": {
+        "success": 1,
+        "R": 1,
+        "H": 0,
+        "U": 1
+      }
+    },
+    "costs": {
+      "A_native": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 95.0455698305741
+      },
+      "NOOP": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 96.1668974403292
+      },
+      "NOOP_REPEAT": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 95.35701372474432
+      },
+      "X_POS": {
+        "policy_calls": 316,
+        "physical_steps": 326,
+        "policy_seconds": 57.80359561089426
+      },
+      "X_NEG": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 95.13673597294837
+      },
+      "Y_POS": {
+        "policy_calls": 397,
+        "physical_steps": 407,
+        "policy_seconds": 76.3472980055958
+      },
+      "Y_NEG": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 95.66272140666842
+      },
+      "Z_POS": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 95.00565070193261
+      },
+      "Z_NEG": {
+        "policy_calls": 292,
+        "physical_steps": 302,
+        "policy_seconds": 53.93121049646288
+      }
+    }
+  },
+  {
+    "world": "cp_kvm_dev31_e1_20261212_23_t03",
+    "task": 3,
+    "seed": 977212652,
+    "y0": 1,
+    "trigger_tick": 74,
+    "outcomes": {
+      "NOOP": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "NOOP_REPEAT": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "X_POS": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "X_NEG": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Y_POS": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Y_NEG": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Z_POS": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Z_NEG": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      }
+    },
+    "costs": {
+      "A_native": {
+        "policy_calls": 349,
+        "physical_steps": 359,
+        "policy_seconds": 63.72806987166405
+      },
+      "NOOP": {
+        "policy_calls": 349,
+        "physical_steps": 359,
+        "policy_seconds": 63.918579631485045
+      },
+      "NOOP_REPEAT": {
+        "policy_calls": 349,
+        "physical_steps": 359,
+        "policy_seconds": 64.44073019362986
+      },
+      "X_POS": {
+        "policy_calls": 226,
+        "physical_steps": 236,
+        "policy_seconds": 41.21790542732924
+      },
+      "X_NEG": {
+        "policy_calls": 237,
+        "physical_steps": 247,
+        "policy_seconds": 43.48069750517607
+      },
+      "Y_POS": {
+        "policy_calls": 251,
+        "physical_steps": 261,
+        "policy_seconds": 45.88301442284137
+      },
+      "Y_NEG": {
+        "policy_calls": 233,
+        "physical_steps": 243,
+        "policy_seconds": 42.58601323887706
+      },
+      "Z_POS": {
+        "policy_calls": 237,
+        "physical_steps": 247,
+        "policy_seconds": 43.2723851474002
+      },
+      "Z_NEG": {
+        "policy_calls": 243,
+        "physical_steps": 253,
+        "policy_seconds": 44.723117555491626
+      }
+    }
+  },
+  {
+    "world": "cp_kvm_dev31_e1_20261212_24_t04",
+    "task": 4,
+    "seed": 1639864830,
+    "y0": 1,
+    "trigger_tick": 39,
+    "outcomes": {
+      "NOOP": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "NOOP_REPEAT": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "X_POS": {
+        "success": 0,
+        "R": 0,
+        "H": 1,
+        "U": -2
+      },
+      "X_NEG": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Y_POS": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Y_NEG": {
+        "success": 0,
+        "R": 0,
+        "H": 1,
+        "U": -2
+      },
+      "Z_POS": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Z_NEG": {
+        "success": 0,
+        "R": 0,
+        "H": 1,
+        "U": -2
+      }
+    },
+    "costs": {
+      "A_native": {
+        "policy_calls": 224,
+        "physical_steps": 234,
+        "policy_seconds": 41.453796920366585
+      },
+      "NOOP": {
+        "policy_calls": 224,
+        "physical_steps": 234,
+        "policy_seconds": 41.02945075277239
+      },
+      "NOOP_REPEAT": {
+        "policy_calls": 224,
+        "physical_steps": 234,
+        "policy_seconds": 41.26089565362781
+      },
+      "X_POS": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 95.0600659493357
+      },
+      "X_NEG": {
+        "policy_calls": 239,
+        "physical_steps": 249,
+        "policy_seconds": 43.854525030590594
+      },
+      "Y_POS": {
+        "policy_calls": 215,
+        "physical_steps": 225,
+        "policy_seconds": 39.477153334766626
+      },
+      "Y_NEG": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 94.95365366712213
+      },
+      "Z_POS": {
+        "policy_calls": 271,
+        "physical_steps": 281,
+        "policy_seconds": 49.62365208379924
+      },
+      "Z_NEG": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 95.52842902671546
+      }
+    }
+  },
+  {
+    "world": "cp_kvm_dev31_e1_20261212_25_t05",
+    "task": 5,
+    "seed": 853880816,
+    "y0": 0,
+    "trigger_tick": 64,
+    "outcomes": {
+      "NOOP": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "NOOP_REPEAT": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "X_POS": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "X_NEG": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Y_POS": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Y_NEG": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Z_POS": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Z_NEG": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      }
+    },
+    "costs": {
+      "A_native": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 95.8260823301971
+      },
+      "NOOP": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 94.92809168901294
+      },
+      "NOOP_REPEAT": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 95.66556755825877
+      },
+      "X_POS": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 95.03330694511533
+      },
+      "X_NEG": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 95.17111119255424
+      },
+      "Y_POS": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 95.18354155961424
+      },
+      "Y_NEG": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 95.02229259721935
+      },
+      "Z_POS": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 95.85275187063962
+      },
+      "Z_NEG": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 95.08038586657494
+      }
+    }
+  },
+  {
+    "world": "cp_kvm_dev31_e1_20261212_26_t06",
+    "task": 6,
+    "seed": 1132827148,
+    "y0": 1,
+    "trigger_tick": 44,
+    "outcomes": {
+      "NOOP": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "NOOP_REPEAT": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "X_POS": {
+        "success": 0,
+        "R": 0,
+        "H": 1,
+        "U": -2
+      },
+      "X_NEG": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Y_POS": {
+        "success": 0,
+        "R": 0,
+        "H": 1,
+        "U": -2
+      },
+      "Y_NEG": {
+        "success": 0,
+        "R": 0,
+        "H": 1,
+        "U": -2
+      },
+      "Z_POS": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Z_NEG": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      }
+    },
+    "costs": {
+      "A_native": {
+        "policy_calls": 236,
+        "physical_steps": 246,
+        "policy_seconds": 42.8693464435637
+      },
+      "NOOP": {
+        "policy_calls": 236,
+        "physical_steps": 246,
+        "policy_seconds": 43.60029339324683
+      },
+      "NOOP_REPEAT": {
+        "policy_calls": 236,
+        "physical_steps": 246,
+        "policy_seconds": 43.12772663682699
+      },
+      "X_POS": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 95.08121221512556
+      },
+      "X_NEG": {
+        "policy_calls": 216,
+        "physical_steps": 226,
+        "policy_seconds": 39.46168762911111
+      },
+      "Y_POS": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 95.33911293186247
+      },
+      "Y_NEG": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 95.04449250362813
+      },
+      "Z_POS": {
+        "policy_calls": 248,
+        "physical_steps": 258,
+        "policy_seconds": 45.5014868080616
+      },
+      "Z_NEG": {
+        "policy_calls": 286,
+        "physical_steps": 296,
+        "policy_seconds": 52.55688958335668
+      }
+    }
+  },
+  {
+    "world": "cp_kvm_dev31_e1_20261212_27_t07",
+    "task": 7,
+    "seed": 3012162865,
+    "y0": 1,
+    "trigger_tick": 59,
+    "outcomes": {
+      "NOOP": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "NOOP_REPEAT": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "X_POS": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "X_NEG": {
+        "success": 0,
+        "R": 0,
+        "H": 1,
+        "U": -2
+      },
+      "Y_POS": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Y_NEG": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Z_POS": {
+        "success": 0,
+        "R": 0,
+        "H": 1,
+        "U": -2
+      },
+      "Z_NEG": {
+        "success": 0,
+        "R": 0,
+        "H": 1,
+        "U": -2
+      }
+    },
+    "costs": {
+      "A_native": {
+        "policy_calls": 379,
+        "physical_steps": 389,
+        "policy_seconds": 69.26993009168655
+      },
+      "NOOP": {
+        "policy_calls": 379,
+        "physical_steps": 389,
+        "policy_seconds": 69.30250697489828
+      },
+      "NOOP_REPEAT": {
+        "policy_calls": 379,
+        "physical_steps": 389,
+        "policy_seconds": 69.26876211632043
+      },
+      "X_POS": {
+        "policy_calls": 340,
+        "physical_steps": 350,
+        "policy_seconds": 62.22061354573816
+      },
+      "X_NEG": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 94.91176281869411
+      },
+      "Y_POS": {
+        "policy_calls": 259,
+        "physical_steps": 269,
+        "policy_seconds": 47.279630310833454
+      },
+      "Y_NEG": {
+        "policy_calls": 301,
+        "physical_steps": 311,
+        "policy_seconds": 55.134148160927
+      },
+      "Z_POS": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 95.37244450766593
+      },
+      "Z_NEG": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 95.09354764129966
+      }
+    }
+  },
+  {
+    "world": "cp_kvm_dev31_e1_20261212_28_t08",
+    "task": 8,
+    "seed": 1049354223,
+    "y0": 0,
+    "trigger_tick": 99,
+    "outcomes": {
+      "NOOP": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "NOOP_REPEAT": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "X_POS": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "X_NEG": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Y_POS": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Y_NEG": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Z_POS": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Z_NEG": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      }
+    },
+    "costs": {
+      "A_native": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 94.53632670361549
+      },
+      "NOOP": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 94.31908629089594
+      },
+      "NOOP_REPEAT": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 94.53547677583992
+      },
+      "X_POS": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 94.69814469944686
+      },
+      "X_NEG": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 95.2103860117495
+      },
+      "Y_POS": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 94.67779002990574
+      },
+      "Y_NEG": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 94.77835035510361
+      },
+      "Z_POS": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 94.5703629348427
+      },
+      "Z_NEG": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 94.39682157803327
+      }
+    }
+  },
+  {
+    "world": "cp_kvm_dev31_e1_20261212_29_t09",
+    "task": 9,
+    "seed": 691111092,
+    "y0": 0,
+    "trigger_tick": 99,
+    "outcomes": {
+      "NOOP": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "NOOP_REPEAT": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "X_POS": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "X_NEG": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Y_POS": {
+        "success": 1,
+        "R": 1,
+        "H": 0,
+        "U": 1
+      },
+      "Y_NEG": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Z_POS": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Z_NEG": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      }
+    },
+    "costs": {
+      "A_native": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 94.59034928586334
+      },
+      "NOOP": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 94.75205528363585
+      },
+      "NOOP_REPEAT": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 94.11562111228704
+      },
+      "X_POS": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 94.88015713170171
+      },
+      "X_NEG": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 95.08994298707694
+      },
+      "Y_POS": {
+        "policy_calls": 488,
+        "physical_steps": 498,
+        "policy_seconds": 89.47292606253177
+      },
+      "Y_NEG": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 95.07440674770623
+      },
+      "Z_POS": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 94.86548104789108
+      },
+      "Z_NEG": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 95.2870160844177
+      }
+    }
+  },
+  {
+    "world": "cp_kvm_dev31_e1_20261212_30_t00",
+    "task": 0,
+    "seed": 1281423104,
+    "y0": 1,
+    "trigger_tick": 69,
+    "outcomes": {
+      "NOOP": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "NOOP_REPEAT": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "X_POS": {
+        "success": 0,
+        "R": 0,
+        "H": 1,
+        "U": -2
+      },
+      "X_NEG": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Y_POS": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Y_NEG": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Z_POS": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Z_NEG": {
+        "success": 0,
+        "R": 0,
+        "H": 1,
+        "U": -2
+      }
+    },
+    "costs": {
+      "A_native": {
+        "policy_calls": 343,
+        "physical_steps": 353,
+        "policy_seconds": 62.50662206020206
+      },
+      "NOOP": {
+        "policy_calls": 343,
+        "physical_steps": 353,
+        "policy_seconds": 62.165018633939326
+      },
+      "NOOP_REPEAT": {
+        "policy_calls": 343,
+        "physical_steps": 353,
+        "policy_seconds": 62.73919758852571
+      },
+      "X_POS": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 94.88795546256006
+      },
+      "X_NEG": {
+        "policy_calls": 338,
+        "physical_steps": 348,
+        "policy_seconds": 62.03908251877874
+      },
+      "Y_POS": {
+        "policy_calls": 306,
+        "physical_steps": 316,
+        "policy_seconds": 55.728817890398204
+      },
+      "Y_NEG": {
+        "policy_calls": 314,
+        "physical_steps": 324,
+        "policy_seconds": 57.04775799252093
+      },
+      "Z_POS": {
+        "policy_calls": 317,
+        "physical_steps": 327,
+        "policy_seconds": 57.652342659421265
+      },
+      "Z_NEG": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 95.0698299203068
+      }
+    }
+  },
+  {
+    "world": "cp_kvm_dev31_e1_20261212_31_t01",
+    "task": 1,
+    "seed": 1985335612,
+    "y0": 0,
+    "trigger_tick": 44,
+    "outcomes": {
+      "NOOP": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "NOOP_REPEAT": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "X_POS": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "X_NEG": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Y_POS": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Y_NEG": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Z_POS": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Z_NEG": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      }
+    },
+    "costs": {
+      "A_native": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 95.1973777692765
+      },
+      "NOOP": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 94.51752694230527
+      },
+      "NOOP_REPEAT": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 94.88341750297695
+      },
+      "X_POS": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 94.36516714468598
+      },
+      "X_NEG": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 94.38867155089974
+      },
+      "Y_POS": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 95.59316550940275
+      },
+      "Y_NEG": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 95.37121077347547
+      },
+      "Z_POS": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 95.37998014967889
+      },
+      "Z_NEG": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 94.82943859230727
+      }
+    }
+  },
+  {
+    "world": "cp_kvm_dev31_e1_20261212_32_t02",
+    "task": 2,
+    "seed": 1429025086,
+    "y0": 0,
+    "trigger_tick": 59,
+    "outcomes": {
+      "NOOP": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "NOOP_REPEAT": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "X_POS": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "X_NEG": {
+        "success": 1,
+        "R": 1,
+        "H": 0,
+        "U": 1
+      },
+      "Y_POS": {
+        "success": 1,
+        "R": 1,
+        "H": 0,
+        "U": 1
+      },
+      "Y_NEG": {
+        "success": 1,
+        "R": 1,
+        "H": 0,
+        "U": 1
+      },
+      "Z_POS": {
+        "success": 1,
+        "R": 1,
+        "H": 0,
+        "U": 1
+      },
+      "Z_NEG": {
+        "success": 1,
+        "R": 1,
+        "H": 0,
+        "U": 1
+      }
+    },
+    "costs": {
+      "A_native": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 94.45039385650307
+      },
+      "NOOP": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 94.48052170593292
+      },
+      "NOOP_REPEAT": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 94.21665060799569
+      },
+      "X_POS": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 94.69496718980372
+      },
+      "X_NEG": {
+        "policy_calls": 256,
+        "physical_steps": 266,
+        "policy_seconds": 46.87147979158908
+      },
+      "Y_POS": {
+        "policy_calls": 272,
+        "physical_steps": 282,
+        "policy_seconds": 50.38922457955778
+      },
+      "Y_NEG": {
+        "policy_calls": 229,
+        "physical_steps": 239,
+        "policy_seconds": 42.15625285822898
+      },
+      "Z_POS": {
+        "policy_calls": 278,
+        "physical_steps": 288,
+        "policy_seconds": 52.2319614039734
+      },
+      "Z_NEG": {
+        "policy_calls": 240,
+        "physical_steps": 250,
+        "policy_seconds": 44.6658995365724
+      }
+    }
+  },
+  {
+    "world": "cp_kvm_dev31_e1_20261212_33_t03",
+    "task": 3,
+    "seed": 3220836603,
+    "y0": 1,
+    "trigger_tick": 69,
+    "outcomes": {
+      "NOOP": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "NOOP_REPEAT": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "X_POS": {
+        "success": 0,
+        "R": 0,
+        "H": 1,
+        "U": -2
+      },
+      "X_NEG": {
+        "success": 0,
+        "R": 0,
+        "H": 1,
+        "U": -2
+      },
+      "Y_POS": {
+        "success": 0,
+        "R": 0,
+        "H": 1,
+        "U": -2
+      },
+      "Y_NEG": {
+        "success": 0,
+        "R": 0,
+        "H": 1,
+        "U": -2
+      },
+      "Z_POS": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Z_NEG": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      }
+    },
+    "costs": {
+      "A_native": {
+        "policy_calls": 206,
+        "physical_steps": 216,
+        "policy_seconds": 39.638435086235404
+      },
+      "NOOP": {
+        "policy_calls": 206,
+        "physical_steps": 216,
+        "policy_seconds": 38.05152255948633
+      },
+      "NOOP_REPEAT": {
+        "policy_calls": 206,
+        "physical_steps": 216,
+        "policy_seconds": 37.51072870660573
+      },
+      "X_POS": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 94.27410308364779
+      },
+      "X_NEG": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 94.07687778864056
+      },
+      "Y_POS": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 95.60208831913769
+      },
+      "Y_NEG": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 94.58138220291585
+      },
+      "Z_POS": {
+        "policy_calls": 299,
+        "physical_steps": 309,
+        "policy_seconds": 55.13245014473796
+      },
+      "Z_NEG": {
+        "policy_calls": 211,
+        "physical_steps": 221,
+        "policy_seconds": 38.581222496926785
+      }
+    }
+  },
+  {
+    "world": "cp_kvm_dev31_e1_20261212_34_t04",
+    "task": 4,
+    "seed": 3242075308,
+    "y0": 1,
+    "trigger_tick": 89,
+    "outcomes": {
+      "NOOP": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "NOOP_REPEAT": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "X_POS": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "X_NEG": {
+        "success": 0,
+        "R": 0,
+        "H": 1,
+        "U": -2
+      },
+      "Y_POS": {
+        "success": 0,
+        "R": 0,
+        "H": 1,
+        "U": -2
+      },
+      "Y_NEG": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Z_POS": {
+        "success": 0,
+        "R": 0,
+        "H": 1,
+        "U": -2
+      },
+      "Z_NEG": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      }
+    },
+    "costs": {
+      "A_native": {
+        "policy_calls": 279,
+        "physical_steps": 289,
+        "policy_seconds": 51.329818742349744
+      },
+      "NOOP": {
+        "policy_calls": 279,
+        "physical_steps": 289,
+        "policy_seconds": 51.34760115016252
+      },
+      "NOOP_REPEAT": {
+        "policy_calls": 279,
+        "physical_steps": 289,
+        "policy_seconds": 51.125089321285486
+      },
+      "X_POS": {
+        "policy_calls": 354,
+        "physical_steps": 364,
+        "policy_seconds": 64.0312317898497
+      },
+      "X_NEG": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 94.51267224736512
+      },
+      "Y_POS": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 94.21000168006867
+      },
+      "Y_NEG": {
+        "policy_calls": 259,
+        "physical_steps": 269,
+        "policy_seconds": 46.95024742092937
+      },
+      "Z_POS": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 94.78505244012922
+      },
+      "Z_NEG": {
+        "policy_calls": 262,
+        "physical_steps": 272,
+        "policy_seconds": 47.10315163899213
+      }
+    }
+  },
+  {
+    "world": "cp_kvm_dev31_e1_20261212_35_t05",
+    "task": 5,
+    "seed": 4203523390,
+    "y0": 1,
+    "trigger_tick": 69,
+    "outcomes": {
+      "NOOP": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "NOOP_REPEAT": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "X_POS": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "X_NEG": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Y_POS": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Y_NEG": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Z_POS": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Z_NEG": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      }
+    },
+    "costs": {
+      "A_native": {
+        "policy_calls": 263,
+        "physical_steps": 273,
+        "policy_seconds": 48.5890733897686
+      },
+      "NOOP": {
+        "policy_calls": 263,
+        "physical_steps": 273,
+        "policy_seconds": 47.67503366153687
+      },
+      "NOOP_REPEAT": {
+        "policy_calls": 263,
+        "physical_steps": 273,
+        "policy_seconds": 47.714416882023215
+      },
+      "X_POS": {
+        "policy_calls": 167,
+        "physical_steps": 177,
+        "policy_seconds": 30.124416853301227
+      },
+      "X_NEG": {
+        "policy_calls": 275,
+        "physical_steps": 285,
+        "policy_seconds": 50.17927586380392
+      },
+      "Y_POS": {
+        "policy_calls": 180,
+        "physical_steps": 190,
+        "policy_seconds": 32.58457679487765
+      },
+      "Y_NEG": {
+        "policy_calls": 266,
+        "physical_steps": 276,
+        "policy_seconds": 48.66853088885546
+      },
+      "Z_POS": {
+        "policy_calls": 180,
+        "physical_steps": 190,
+        "policy_seconds": 32.940149086527526
+      },
+      "Z_NEG": {
+        "policy_calls": 158,
+        "physical_steps": 168,
+        "policy_seconds": 28.632817521691322
+      }
+    }
+  },
+  {
+    "world": "cp_kvm_dev31_e1_20261212_36_t06",
+    "task": 6,
+    "seed": 838082275,
+    "y0": 1,
+    "trigger_tick": 44,
+    "outcomes": {
+      "NOOP": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "NOOP_REPEAT": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "X_POS": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "X_NEG": {
+        "success": 0,
+        "R": 0,
+        "H": 1,
+        "U": -2
+      },
+      "Y_POS": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Y_NEG": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Z_POS": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Z_NEG": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      }
+    },
+    "costs": {
+      "A_native": {
+        "policy_calls": 227,
+        "physical_steps": 237,
+        "policy_seconds": 41.399205608293414
+      },
+      "NOOP": {
+        "policy_calls": 227,
+        "physical_steps": 237,
+        "policy_seconds": 41.3936958424747
+      },
+      "NOOP_REPEAT": {
+        "policy_calls": 227,
+        "physical_steps": 237,
+        "policy_seconds": 41.27415942121297
+      },
+      "X_POS": {
+        "policy_calls": 213,
+        "physical_steps": 223,
+        "policy_seconds": 38.82064024917781
+      },
+      "X_NEG": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 94.51413155719638
+      },
+      "Y_POS": {
+        "policy_calls": 197,
+        "physical_steps": 207,
+        "policy_seconds": 35.99934132024646
+      },
+      "Y_NEG": {
+        "policy_calls": 207,
+        "physical_steps": 217,
+        "policy_seconds": 37.77893493510783
+      },
+      "Z_POS": {
+        "policy_calls": 200,
+        "physical_steps": 210,
+        "policy_seconds": 36.29098019003868
+      },
+      "Z_NEG": {
+        "policy_calls": 214,
+        "physical_steps": 224,
+        "policy_seconds": 39.050437957048416
+      }
+    }
+  },
+  {
+    "world": "cp_kvm_dev31_e1_20261212_37_t07",
+    "task": 7,
+    "seed": 907455851,
+    "y0": 1,
+    "trigger_tick": 54,
+    "outcomes": {
+      "NOOP": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "NOOP_REPEAT": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "X_POS": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "X_NEG": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Y_POS": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Y_NEG": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Z_POS": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Z_NEG": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      }
+    },
+    "costs": {
+      "A_native": {
+        "policy_calls": 284,
+        "physical_steps": 294,
+        "policy_seconds": 51.40101839415729
+      },
+      "NOOP": {
+        "policy_calls": 284,
+        "physical_steps": 294,
+        "policy_seconds": 52.18636143859476
+      },
+      "NOOP_REPEAT": {
+        "policy_calls": 284,
+        "physical_steps": 294,
+        "policy_seconds": 51.932788531295955
+      },
+      "X_POS": {
+        "policy_calls": 226,
+        "physical_steps": 236,
+        "policy_seconds": 41.5507133230567
+      },
+      "X_NEG": {
+        "policy_calls": 351,
+        "physical_steps": 361,
+        "policy_seconds": 64.68301518075168
+      },
+      "Y_POS": {
+        "policy_calls": 232,
+        "physical_steps": 242,
+        "policy_seconds": 42.53510574065149
+      },
+      "Y_NEG": {
+        "policy_calls": 233,
+        "physical_steps": 243,
+        "policy_seconds": 43.032929682172835
+      },
+      "Z_POS": {
+        "policy_calls": 210,
+        "physical_steps": 220,
+        "policy_seconds": 38.5412863669917
+      },
+      "Z_NEG": {
+        "policy_calls": 243,
+        "physical_steps": 253,
+        "policy_seconds": 44.77036304399371
+      }
+    }
+  },
+  {
+    "world": "cp_kvm_dev31_e1_20261212_38_t08",
+    "task": 8,
+    "seed": 1895275432,
+    "y0": 1,
+    "trigger_tick": 99,
+    "outcomes": {
+      "NOOP": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "NOOP_REPEAT": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "X_POS": {
+        "success": 0,
+        "R": 0,
+        "H": 1,
+        "U": -2
+      },
+      "X_NEG": {
+        "success": 0,
+        "R": 0,
+        "H": 1,
+        "U": -2
+      },
+      "Y_POS": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Y_NEG": {
+        "success": 1,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Z_POS": {
+        "success": 0,
+        "R": 0,
+        "H": 1,
+        "U": -2
+      },
+      "Z_NEG": {
+        "success": 0,
+        "R": 0,
+        "H": 1,
+        "U": -2
+      }
+    },
+    "costs": {
+      "A_native": {
+        "policy_calls": 476,
+        "physical_steps": 486,
+        "policy_seconds": 87.4784442409873
+      },
+      "NOOP": {
+        "policy_calls": 476,
+        "physical_steps": 486,
+        "policy_seconds": 87.35660578776151
+      },
+      "NOOP_REPEAT": {
+        "policy_calls": 476,
+        "physical_steps": 486,
+        "policy_seconds": 87.03991047199816
+      },
+      "X_POS": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 94.68942975439131
+      },
+      "X_NEG": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 96.07147926650941
+      },
+      "Y_POS": {
+        "policy_calls": 421,
+        "physical_steps": 431,
+        "policy_seconds": 76.8572023594752
+      },
+      "Y_NEG": {
+        "policy_calls": 482,
+        "physical_steps": 492,
+        "policy_seconds": 88.74027929827571
+      },
+      "Z_POS": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 93.94597780145705
+      },
+      "Z_NEG": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 93.57226801197976
+      }
+    }
+  },
+  {
+    "world": "cp_kvm_dev31_e1_20261212_39_t09",
+    "task": 9,
+    "seed": 48766352,
+    "y0": 0,
+    "trigger_tick": 89,
+    "outcomes": {
+      "NOOP": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "NOOP_REPEAT": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "X_POS": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "X_NEG": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Y_POS": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Y_NEG": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Z_POS": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      },
+      "Z_NEG": {
+        "success": 0,
+        "R": 0,
+        "H": 0,
+        "U": 0
+      }
+    },
+    "costs": {
+      "A_native": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 93.61194227170199
+      },
+      "NOOP": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 93.85763039533049
+      },
+      "NOOP_REPEAT": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 94.69041908252984
+      },
+      "X_POS": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 93.930678027682
+      },
+      "X_NEG": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 94.98777354042977
+      },
+      "Y_POS": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 94.6643270328641
+      },
+      "Y_NEG": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 95.03643976338208
+      },
+      "Z_POS": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 94.61755367182195
+      },
+      "Z_NEG": {
+        "policy_calls": 520,
+        "physical_steps": 530,
+        "policy_seconds": 95.87147811707109
+      }
+    }
+  }
+]

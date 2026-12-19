@@ -1,0 +1,157 @@
+{
+  "fresh": {
+    "max_rgb_cluster": 2,
+    "methods": {
+      "bf": {
+        "bpe": 16.0,
+        "bytes": 55993171968,
+        "correct": 1276,
+        "exact_bf_tokens": 1375,
+        "kl": 0.0,
+        "literal_letter": 584,
+        "total_ms": {
+          "dec_ms": {
+            "p50": 176.82138364762068,
+            "p95": 251.93699430674314
+          },
+          "first_ms": {
+            "p50": 85.18422767519951,
+            "p95": 95.67638048902154
+          }
+        }
+      },
+      "pub": {
+        "bpe": 4.054698363038807,
+        "bytes": 14189713920,
+        "correct": 1221,
+        "exact_bf_tokens": 765,
+        "kl": 0.05121421553260924,
+        "literal_letter": 712,
+        "total_ms": {
+          "dec_ms": {
+            "p50": 131.45398534834385,
+            "p95": 386.81795559823473
+          },
+          "first_ms": {
+            "p50": 94.86147575080395,
+            "p95": 111.54459584504366
+          }
+        }
+      },
+      "single": {
+        "bpe": 4.054698363038807,
+        "bytes": 14189713920,
+        "correct": 1206,
+        "exact_bf_tokens": 862,
+        "kl": 0.03515713443906286,
+        "literal_letter": 677,
+        "total_ms": {
+          "dec_ms": {
+            "p50": 140.6723354011774,
+            "p95": 283.67093196138734
+          },
+          "first_ms": {
+            "p50": 96.0429897531867,
+            "p95": 111.82309137657285
+          }
+        }
+      }
+    },
+    "order_counts": {
+      "gpu0_pub_first": 681,
+      "gpu0_single_first": 694
+    },
+    "prefix_tokens": 379728,
+    "qids": 1375,
+    "repeated_rgb_rows": 17,
+    "rgb": 1358,
+    "rows": 1375,
+    "short_prefixes": 0,
+    "single_vs_pub": {
+      "correct_gain": 20,
+      "correct_loss": 35,
+      "kl_higher": 641,
+      "kl_lower": 734,
+      "kl_mean_difference": -0.016057081093546383
+    }
+  },
+  "full": {
+    "max_rgb_cluster": 11,
+    "methods": {
+      "bf": {
+        "bpe": 16.0,
+        "bytes": 76526272512,
+        "correct": 1873,
+        "exact_bf_tokens": 2017,
+        "kl": 0.0,
+        "literal_letter": 1091,
+        "total_ms": {
+          "dec_ms": {
+            "p50": 118.97111590951681,
+            "p95": 252.31023821979755
+          },
+          "first_ms": {
+            "p50": 84.9118810147047,
+            "p95": 95.15876416116953
+          }
+        }
+      },
+      "pub": {
+        "bpe": 4.1617056247194,
+        "bytes": 19904988672,
+        "correct": 1781,
+        "exact_bf_tokens": 1201,
+        "kl": 0.063787143659446,
+        "literal_letter": 1167,
+        "total_ms": {
+          "dec_ms": {
+            "p50": 128.82124818861485,
+            "p95": 308.9023742824793
+          },
+          "first_ms": {
+            "p50": 93.23239419609308,
+            "p95": 110.33230908215042
+          }
+        }
+      },
+      "single": {
+        "bpe": 4.1617056247194,
+        "bytes": 19904988672,
+        "correct": 1762,
+        "exact_bf_tokens": 1316,
+        "kl": 0.039645748215608075,
+        "literal_letter": 1152,
+        "total_ms": {
+          "dec_ms": {
+            "p50": 129.33486513793468,
+            "p95": 280.75841199606623
+          },
+          "first_ms": {
+            "p50": 94.38817296177149,
+            "p95": 110.7806971296668
+          }
+        }
+      }
+    },
+    "order_counts": {
+      "gpu0_pub_first": 1009,
+      "gpu0_single_first": 1008
+    },
+    "prefix_tokens": 518977,
+    "qids": 2017,
+    "repeated_rgb_rows": 218,
+    "rgb": 1799,
+    "rows": 2017,
+    "short_prefixes": 0,
+    "single_vs_pub": {
+      "correct_gain": 37,
+      "correct_loss": 56,
+      "kl_higher": 901,
+      "kl_lower": 1116,
+      "kl_mean_difference": -0.02414139544383793
+    }
+  },
+  "index_sha256": "6469949ff7c44890ae67648cc37a219d58109c6876852ee6820c19c7c0847dd9",
+  "ordered_rows_sha256": "e8ccd5201b7cb7fb73899e17b3330971fca0004b36d027d5b10cdc5ecdd2e211",
+  "plan_sha256": "90ba7eb0659c251158332a330473c09a16a675bdedaae3169de7f687a866c40f"
+}

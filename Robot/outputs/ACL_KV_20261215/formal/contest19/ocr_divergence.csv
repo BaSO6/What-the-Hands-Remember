@@ -1,0 +1,15 @@
+method,group,n,median_len,active,ref_hit,hit,lost,rescued,lost_at_1,lost_at_2,lost_at_3_to_5,lost_after_5
+pub,all,1000,177.5,566,858,727,138,7,40,19,53,26
+pub,Doc+KIE,400,774.0,365,349,226,127,4,39,15,49,24
+pub,Doc-oriented VQA,200,572.5,200,173,96,80,3,28,14,30,8
+pub,Handwritten Mathematical Expression Recognition,100,99.0,3,62,61,1,0,0,0,1,0
+pub,Key Information Extraction,200,774.0,165,176,130,47,1,11,1,19,16
+pub,Scene Text-centric VQA,200,250.5,182,177,171,9,3,1,3,3,2
+pub,Text Recognition,300,89.0,16,270,269,1,0,0,1,0,0
+single,all,1000,177.5,566,858,742,121,5,30,22,52,17
+single,Doc+KIE,400,774.0,365,349,243,111,5,29,19,50,13
+single,Doc-oriented VQA,200,572.5,200,173,110,67,4,19,10,29,9
+single,Handwritten Mathematical Expression Recognition,100,99.0,3,62,61,1,0,0,0,1,0
+single,Key Information Extraction,200,774.0,165,176,133,44,1,10,9,21,4
+single,Scene Text-centric VQA,200,250.5,182,177,168,9,0,1,3,1,4
+single,Text Recognition,300,89.0,16,270,270,0,0,0,0,0,0

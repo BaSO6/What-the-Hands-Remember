@@ -1,0 +1,9 @@
+stage,reference,method,n,tasks,base,success,win,loss,draw,raw_effect,task_effect,lo,hi,descriptive_exact_p
+public_dev,full,F3144,20,4,15,14,2,3,15,-0.05,-0.04999999999999993,,,1.0
+public_dev,full,J3144,20,4,15,12,3,6,11,-0.15,-0.15000000000000002,,,0.5078125
+public_dev,full,KIVI2,20,4,15,15,3,3,14,0.0,1.1102230246251565e-16,,,1.0
+public_dev,full,KVQuant3,20,4,15,15,4,4,12,0.0,1.1102230246251565e-16,,,1.0
+public_dev,full,KVTuner_search,20,4,15,10,2,7,11,-0.25,-0.25,,,0.1796875
+public_dev,full,WF3,20,4,15,16,3,2,15,0.05,0.04999999999999993,,,1.0
+public_dev,full,WJ3,20,4,15,10,1,6,13,-0.25,-0.25,,,0.125
+public_dev,full,WT3,20,4,15,14,3,4,13,-0.05,-0.050000000000000044,,,1.0

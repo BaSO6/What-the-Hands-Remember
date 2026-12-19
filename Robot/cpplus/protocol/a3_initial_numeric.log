@@ -1,0 +1,25 @@
+/Users/liubeibeizzicloud.com/Documents/ChatGPT/Robot/cpplus/code/a3.py:86: RuntimeWarning: divide by zero encountered in matmul
+  cov=np.swapaxes(j,1,2)@j
+/Users/liubeibeizzicloud.com/Documents/ChatGPT/Robot/cpplus/code/a3.py:86: RuntimeWarning: overflow encountered in matmul
+  cov=np.swapaxes(j,1,2)@j
+/Users/liubeibeizzicloud.com/Documents/ChatGPT/Robot/cpplus/code/a3.py:86: RuntimeWarning: invalid value encountered in matmul
+  cov=np.swapaxes(j,1,2)@j
+all 0 135 2.68
+all 1 270 5.24
+all 2 405 7.81
+all 3 540 10.46
+all 4 675 13.04
+all 5 810 15.62
+all 6 945 18.28
+all 7 1080 20.84
+all 8 1215 23.36
+all 9 1350 25.95
+no02 0 1485 28.44
+no02 1 1620 31.07
+no02 3 1755 33.68
+no02 4 1890 36.19
+no02 5 2025 38.82
+no02 6 2160 41.46
+no02 7 2295 44.01
+no02 8 2430 46.6
+no02 9 2565 49.1

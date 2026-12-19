@@ -1,0 +1,17 @@
+{
+  "canonical_sha": "fe35a6cf9cf0153a56604173951a0bb098e5063a5d7efa3db1298a851ad2e163",
+  "case": {
+    "episode": "task05_init029_v17_v19_integral_smoke",
+    "legacy_episode": "task05_init029_v17",
+    "task": 5,
+    "init": 29,
+    "seed": 2026112136,
+    "worker": 1,
+    "cohort": "development_v17_known_smoke",
+    "stress_m": 0.0,
+    "stress_axis": 0
+  },
+  "cut": 40,
+  "cached_image_mismatch_steps": [],
+  "meaning": "canonical fresh observation was used for all branches"
+}

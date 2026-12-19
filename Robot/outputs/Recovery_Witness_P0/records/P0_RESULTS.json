@@ -1,0 +1,315 @@
+{
+  "oracle": {
+    "total": 358,
+    "denom": 360,
+    "rate": 0.9944444444444445,
+    "per_family": [
+      72,
+      72,
+      71,
+      71,
+      72
+    ]
+  },
+  "methods": {
+    "nominal": {
+      "total": 31,
+      "denom": 360,
+      "rate": 0.08611111111111111,
+      "per_family": [
+        0,
+        0,
+        0,
+        0,
+        31
+      ]
+    },
+    "constant": {
+      "total": 144,
+      "denom": 360,
+      "rate": 0.4,
+      "per_family": [
+        15,
+        14,
+        71,
+        0,
+        44
+      ]
+    },
+    "state": {
+      "total": 214,
+      "denom": 360,
+      "rate": 0.5944444444444444,
+      "per_family": [
+        0,
+        72,
+        71,
+        71,
+        0
+      ]
+    },
+    "geometry": {
+      "total": 285,
+      "denom": 360,
+      "rate": 0.7916666666666666,
+      "per_family": [
+        71,
+        72,
+        71,
+        71,
+        0
+      ]
+    },
+    "ridge_tail": {
+      "total": 218,
+      "denom": 360,
+      "rate": 0.6055555555555555,
+      "per_family": [
+        58,
+        43,
+        61,
+        20,
+        36
+      ]
+    },
+    "ridge_full": {
+      "total": 296,
+      "denom": 360,
+      "rate": 0.8222222222222222,
+      "per_family": [
+        71,
+        71,
+        71,
+        71,
+        12
+      ]
+    },
+    "gemma_tail": {
+      "total": 133,
+      "denom": 360,
+      "rate": 0.36944444444444446,
+      "per_family": [
+        39,
+        37,
+        16,
+        18,
+        23
+      ]
+    },
+    "gemma_two": {
+      "total": 98,
+      "denom": 360,
+      "rate": 0.2722222222222222,
+      "per_family": [
+        32,
+        32,
+        6,
+        3,
+        25
+      ]
+    },
+    "gemma_full": {
+      "total": 123,
+      "denom": 360,
+      "rate": 0.3416666666666667,
+      "per_family": [
+        28,
+        25,
+        23,
+        19,
+        28
+      ]
+    },
+    "qwen_tail": {
+      "total": 135,
+      "denom": 360,
+      "rate": 0.375,
+      "per_family": [
+        34,
+        27,
+        15,
+        25,
+        34
+      ]
+    },
+    "qwen_two": {
+      "total": 135,
+      "denom": 360,
+      "rate": 0.375,
+      "per_family": [
+        31,
+        22,
+        23,
+        20,
+        39
+      ]
+    },
+    "qwen_full": {
+      "total": 157,
+      "denom": 360,
+      "rate": 0.4361111111111111,
+      "per_family": [
+        22,
+        22,
+        58,
+        20,
+        35
+      ]
+    }
+  },
+  "one_shot_all_targets": {
+    "nominal": 9,
+    "constant": 36,
+    "state": 70,
+    "geometry": 93,
+    "ridge_tail": 37,
+    "ridge_full": 93,
+    "gemma_tail": 8,
+    "gemma_two": 2,
+    "gemma_full": 3,
+    "qwen_tail": 4,
+    "qwen_two": 6,
+    "qwen_full": 17
+  },
+  "history_peak_lift_ge60": 0,
+  "full_vs_tail": {
+    "gemma": {
+      "delta_pp": -2.7777777777777777,
+      "ci_pp": [
+        -8.055555555555555,
+        2.5
+      ],
+      "rescued": 40,
+      "harmed": 50
+    },
+    "qwen": {
+      "delta_pp": 6.111111111111111,
+      "ci_pp": [
+        -1.1111111111111112,
+        13.333333333333334
+      ],
+      "rescued": 76,
+      "harmed": 54
+    }
+  },
+  "best_nonoracle": "ridge_full",
+  "headroom_pp": 17.22222222222223,
+  "P0_pass": false,
+  "scenes_with_any_recoverable_target": 120,
+  "known_target_success_sets_counts": {
+    "2": 154,
+    "3": 58,
+    "1": 146,
+    "0": 2
+  },
+  "baseline_vs_nominal": {
+    "nominal": {
+      "delta_pp": 0.0,
+      "ci_pp": [
+        0.0,
+        0.0
+      ],
+      "rescued": 0,
+      "harmed": 0
+    },
+    "constant": {
+      "delta_pp": 31.38888888888889,
+      "ci_pp": [
+        24.444444444444443,
+        38.611111111111114
+      ],
+      "rescued": 113,
+      "harmed": 0
+    },
+    "state": {
+      "delta_pp": 50.83333333333333,
+      "ci_pp": [
+        39.166666666666664,
+        62.22222222222222
+      ],
+      "rescued": 214,
+      "harmed": 31
+    },
+    "geometry": {
+      "delta_pp": 70.55555555555556,
+      "ci_pp": [
+        59.166666666666664,
+        81.11111111111111
+      ],
+      "rescued": 285,
+      "harmed": 31
+    },
+    "ridge_tail": {
+      "delta_pp": 51.94444444444445,
+      "ci_pp": [
+        44.44444444444444,
+        59.166666666666664
+      ],
+      "rescued": 196,
+      "harmed": 9
+    },
+    "ridge_full": {
+      "delta_pp": 73.61111111111111,
+      "ci_pp": [
+        63.61111111111111,
+        82.77777777777777
+      ],
+      "rescued": 286,
+      "harmed": 21
+    },
+    "gemma_tail": {
+      "delta_pp": 28.333333333333332,
+      "ci_pp": [
+        20.555555555555554,
+        35.833333333333336
+      ],
+      "rescued": 126,
+      "harmed": 24
+    },
+    "gemma_two": {
+      "delta_pp": 18.61111111111111,
+      "ci_pp": [
+        11.666666666666666,
+        25.27777777777778
+      ],
+      "rescued": 89,
+      "harmed": 22
+    },
+    "gemma_full": {
+      "delta_pp": 25.555555555555554,
+      "ci_pp": [
+        18.88888888888889,
+        31.944444444444443
+      ],
+      "rescued": 109,
+      "harmed": 17
+    },
+    "qwen_tail": {
+      "delta_pp": 28.888888888888886,
+      "ci_pp": [
+        23.333333333333332,
+        34.72222222222222
+      ],
+      "rescued": 116,
+      "harmed": 12
+    },
+    "qwen_two": {
+      "delta_pp": 28.888888888888886,
+      "ci_pp": [
+        23.61111111111111,
+        34.166666666666664
+      ],
+      "rescued": 113,
+      "harmed": 9
+    },
+    "qwen_full": {
+      "delta_pp": 35.0,
+      "ci_pp": [
+        27.500000000000004,
+        42.5
+      ],
+      "rescued": 140,
+      "harmed": 14
+    }
+  }
+}

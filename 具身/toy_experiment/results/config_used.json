@@ -1,0 +1,42 @@
+{
+  "seeds": [
+    20261104,
+    20261105,
+    20261106
+  ],
+  "length": 96,
+  "train_episodes": 2400,
+  "development_episodes": 600,
+  "calibration_episodes": 1000,
+  "test_episodes": 2000,
+  "block_size": 4,
+  "record_budgets": [
+    2,
+    4,
+    8,
+    16,
+    32,
+    48
+  ],
+  "primary_records": 16,
+  "false_alarm_target": 0.05,
+  "cusum_drifts": [
+    0.0,
+    0.1,
+    0.2,
+    0.3,
+    0.4
+  ],
+  "gru_hidden": 24,
+  "gru_epochs": 30,
+  "gru_patience": 6,
+  "gru_batch_size": 128,
+  "gru_learning_rate": 0.003,
+  "torch_threads": 2,
+  "bootstrap_repetitions": 500,
+  "recovery_success_early": 0.8,
+  "recovery_success_late": 0.2,
+  "recovery_early_lead_steps": 12,
+  "healthy_intervention_harm": 0.03,
+  "intervention_cost": 0.08
+}

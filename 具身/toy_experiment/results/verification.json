@@ -1,0 +1,18 @@
+{
+  "config_and_experiment_source_match_run": true,
+  "all_saved_probabilities_finite_and_in_unit_interval": true,
+  "all_metric_auprc_values_recomputed": true,
+  "bootstrap_ap_matches_sklearn_including_ties": true,
+  "all_calibration_fpr_values_at_most_five_percent": true,
+  "linear_and_gru_saved_model_replay": true,
+  "all_prior_integrity_checks_pass": true,
+  "max_saved_metric_auprc_difference": 1.1102230246251565e-16,
+  "max_saved_model_replay_absolute_error": 2.0474182138574548e-07,
+  "figures_visually_reviewed": [
+    "main_results",
+    "memory_budget",
+    "binding_geometry_control",
+    "recovery_cost_sensitivity",
+    "example_trajectories"
+  ]
+}

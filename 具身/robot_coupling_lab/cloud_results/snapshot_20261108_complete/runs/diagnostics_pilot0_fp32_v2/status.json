@@ -1,0 +1,9 @@
+{
+  "status": "completed_analysis",
+  "checkpoints": 3,
+  "limitations": [
+    "finite perturbations",
+    "quantized image and bf16 forward",
+    "no downstream outcome claim"
+  ]
+}
