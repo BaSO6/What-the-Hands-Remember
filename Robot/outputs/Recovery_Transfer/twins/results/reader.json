@@ -1,0 +1,66 @@
+{
+  "distinct_absolute_bytes": 306,
+  "distinct_scenes": 27,
+  "distinct_subjects": 31,
+  "pairs": {
+    "any_difference": 1045,
+    "both_solvable": 992,
+    "disjoint": 57,
+    "n": 1395,
+    "subjects_with_disjoint": 5
+  },
+  "partitions": {
+    "choice_full": {
+      "cells": 51,
+      "unavoidable": 7,
+      "within_cell_oracle": 250
+    },
+    "initial_geometry": {
+      "cells": 31,
+      "unavoidable": 13,
+      "within_cell_oracle": 244
+    },
+    "predicted_scores": {
+      "cells": 297,
+      "unavoidable": 0,
+      "within_cell_oracle": 257
+    },
+    "target_FP16": {
+      "cells": 310,
+      "unavoidable": 0,
+      "within_cell_oracle": 257
+    },
+    "used_inputs": {
+      "cells": 301,
+      "unavoidable": 0,
+      "within_cell_oracle": 257
+    }
+  },
+  "policies": {
+    "flat160": {
+      "constant_choice_subjects": 11,
+      "solves_both_disjoint": 30,
+      "success": 180,
+      "switches_on_disjoint": 35
+    },
+    "nearest": {
+      "constant_choice_subjects": 31,
+      "solves_both_disjoint": 0,
+      "success": 189,
+      "switches_on_disjoint": 0
+    },
+    "original": {
+      "constant_choice_subjects": 13,
+      "solves_both_disjoint": 12,
+      "success": 126,
+      "switches_on_disjoint": 30
+    },
+    "primary": {
+      "constant_choice_subjects": 15,
+      "solves_both_disjoint": 26,
+      "success": 176,
+      "switches_on_disjoint": 30
+    }
+  },
+  "worlds": 310
+}

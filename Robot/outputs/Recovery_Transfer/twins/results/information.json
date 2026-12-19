@@ -1,0 +1,58 @@
+{
+  "history_all_failed": 273,
+  "memory": {
+    "decoded_fp16": {
+      "cells": 310,
+      "unavoidable": 0,
+      "within_cell_oracle": 257
+    },
+    "prior_case_only": {
+      "cells": 31,
+      "unavoidable": 13,
+      "within_cell_oracle": 244
+    },
+    "recorded_public": {
+      "cells": 310,
+      "unavoidable": 0,
+      "within_cell_oracle": 257
+    },
+    "sealed_archive": {
+      "cells": 310,
+      "unavoidable": 0,
+      "within_cell_oracle": 257
+    }
+  },
+  "n": 310,
+  "no_skill": 53,
+  "policies": {
+    "flat160": {
+      "cells": 310,
+      "unavoidable": 0,
+      "unrecovered_within_cell": 77,
+      "wins": 180,
+      "within_cell_oracle": 257
+    },
+    "nearest": {
+      "cells": 310,
+      "unavoidable": 0,
+      "unrecovered_within_cell": 68,
+      "wins": 189,
+      "within_cell_oracle": 257
+    },
+    "original": {
+      "cells": 310,
+      "unavoidable": 0,
+      "unrecovered_within_cell": 131,
+      "wins": 126,
+      "within_cell_oracle": 257
+    },
+    "primary": {
+      "cells": 310,
+      "unavoidable": 0,
+      "unrecovered_within_cell": 81,
+      "wins": 176,
+      "within_cell_oracle": 257
+    }
+  },
+  "solvable": 257
+}
