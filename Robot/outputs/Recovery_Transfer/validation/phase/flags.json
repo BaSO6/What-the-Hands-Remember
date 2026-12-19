@@ -1,0 +1,41 @@
+{
+  "first": {
+    "bits": {
+      "FN": 0,
+      "FP": 1097,
+      "TN": 22768,
+      "TP": 4935,
+      "total": 28800
+    },
+    "hashes": {
+      "indigo": "867228676f338d0ab57e6b6e2c3682036c419e976e5178940c8b567e29c06deb",
+      "ochre": "a837caecf12ee33f75d3eef753ee0061016fc9acf111609f5b41999db3ecf7f3"
+    },
+    "objects": {
+      "FN": 0,
+      "FP": 454,
+      "TN": 4386,
+      "TP": 2360,
+      "n": 7200
+    }
+  },
+  "legacy": {
+    "bits": {
+      "FN": 0,
+      "FP": 46,
+      "TN": 942,
+      "TP": 164,
+      "total": 1152
+    },
+    "hashes": {
+      "legacy": "857738d685793671fe2d2d2deae0045b3867bd9c2426454b8932cab707ee514d"
+    },
+    "objects": {
+      "FN": 0,
+      "FP": 17,
+      "TN": 183,
+      "TP": 88,
+      "n": 288
+    }
+  }
+}
