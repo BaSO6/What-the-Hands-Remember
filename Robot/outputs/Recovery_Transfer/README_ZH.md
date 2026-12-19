@@ -31,3 +31,5 @@ OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python audit.py
 data/dev.npz 和 data/legacy.npz 来自 [memory.py](memory.py) 对实际定长档案的解码，提供两种读出器共用的四次试探动作、FP16 读数及整包摘要。两种读出器都忽略等额附带的 JPEG。对应的 *_y.npz 保存每个动作的成功标签、滑落计数与复核摘要，须与推理隔离。legacy_chosen.npz 只用于失败诊断。若拥有旧归档，可运行 python verify_legacy.py /path/to/records 独立对照旧分支。模拟器、旧反演与基线来自未改动的 physics.py、tri.py、methods.py。
 
 此处为已知目标、固定成功谓词、RGB 颜色跟踪与本体接触测量、复位夹具实验。历史封存后没有额外隐蔽扰动。英语句子由助手事前编写，数值策略只读目标编号，未检验独立人写语言、实机、开放任务或连续纠错。新实验须在确认前锁定，所有负结果与改动保留。
+
+[开发对照和完整初筛](development/README_ZH.md)

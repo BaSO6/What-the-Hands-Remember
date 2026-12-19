@@ -1,0 +1,32 @@
+geom (180, 15, 5)
+none all [329 165 164] slow [333 169 164]
+can all [335 172 163] slow [337 173 164]
+equal all [343 172 171] slow [344 173 171]
+pose (180, 15, 10)
+none all [325 165 160] slow [325 165 160]
+can all [340 173 167] slow [339 171 168]
+equal all [336 167 169] slow [337 168 169]
+id (180, 15, 19)
+none all [337 175 162] slow [345 180 165]
+can all [338 177 161] slow [341 178 163]
+equal all [335 172 163] slow [339 176 163]
+near (180, 15, 27)
+none all [361 183 178] slow [365 183 182]
+can all [365 188 177] slow [365 188 177]
+equal all [357 180 177] slow [361 180 181]
+min (180, 15, 59)
+none all [364 185 179] slow [368 188 180]
+can all [364 189 175] slow [365 189 176]
+equal all [367 186 181] slow [367 186 181]
+full (180, 15, 139)
+none all [364 189 175] slow [374 194 180]
+can all [364 185 179] slow [364 185 179]
+equal all [373 193 180] slow [372 192 180]
+contact (180, 15, 83)
+none all [369 189 180] slow [371 190 181]
+can all [359 184 175] slow [364 187 177]
+equal all [364 185 179] slow [367 187 180]
+long (180, 15, 579)
+none all [356 183 173] slow [365 187 178]
+can all [359 184 175] slow [362 187 175]
+equal all [367 187 180] slow [368 188 180]

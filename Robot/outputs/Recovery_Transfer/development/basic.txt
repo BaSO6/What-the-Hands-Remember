@@ -1,0 +1,14 @@
+legacy 288 targets. columns: total | all prior failed | previously solved
+oracle 200 112 88
+original 159 81 78
+sorted 168 87 81
+old_rule 137 72 65
+calibrated_nearest_slow_10 161 86 75
+profiles lost by forcing slow at every position 7
+design 576 targets. columns: total | all prior failed | previously solved
+oracle 413 219 194
+original 326 167 159
+sorted 345 177 168
+old_rule 263 132 131
+calibrated_nearest_slow_10 341 168 173
+profiles lost by forcing slow at every position 9
