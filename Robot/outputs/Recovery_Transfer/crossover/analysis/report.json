@@ -1,0 +1,158 @@
+{
+  "distinct_archives": 318,
+  "n": 320,
+  "opposite_endpoints_recreated": 10,
+  "oracle": 280,
+  "originals": 10,
+  "reader_wins": {
+    "flat160": 205,
+    "full": 200,
+    "nearest": 221,
+    "no_A": 203,
+    "no_I": 213,
+    "no_W": 210,
+    "original": 173
+  },
+  "total_flips": {
+    "dx": {
+      "disjoint": 12,
+      "disjoint_same_archive": 0,
+      "disjoint_same_target": 0,
+      "disjoint_solve_both": {
+        "flat160": 0,
+        "full": 0,
+        "nearest": 0,
+        "no_A": 0,
+        "no_I": 0,
+        "no_W": 0,
+        "original": 5
+      },
+      "disjoint_switches": {
+        "flat160": 6,
+        "full": 0,
+        "nearest": 0,
+        "no_A": 0,
+        "no_I": 0,
+        "no_W": 0,
+        "original": 5
+      },
+      "n": 160,
+      "phi_abs_mean": 0.426667,
+      "phi_mean": 0.426667,
+      "set_changed": 92,
+      "solvability_changed": 16
+    },
+    "dy": {
+      "disjoint": 2,
+      "disjoint_same_archive": 0,
+      "disjoint_same_target": 0,
+      "disjoint_solve_both": {
+        "flat160": 0,
+        "full": 0,
+        "nearest": 0,
+        "no_A": 0,
+        "no_I": 0,
+        "no_W": 0,
+        "original": 0
+      },
+      "disjoint_switches": {
+        "flat160": 2,
+        "full": 0,
+        "nearest": 0,
+        "no_A": 0,
+        "no_I": 0,
+        "no_W": 0,
+        "original": 1
+      },
+      "n": 160,
+      "phi_abs_mean": 0.121111,
+      "phi_mean": 0.11,
+      "set_changed": 50,
+      "solvability_changed": 8
+    },
+    "mass": {
+      "disjoint": 0,
+      "disjoint_same_archive": 0,
+      "disjoint_same_target": 0,
+      "disjoint_solve_both": {
+        "flat160": 0,
+        "full": 0,
+        "nearest": 0,
+        "no_A": 0,
+        "no_I": 0,
+        "no_W": 0,
+        "original": 0
+      },
+      "disjoint_switches": {
+        "flat160": 0,
+        "full": 0,
+        "nearest": 0,
+        "no_A": 0,
+        "no_I": 0,
+        "no_W": 0,
+        "original": 0
+      },
+      "n": 160,
+      "phi_abs_mean": 0.104445,
+      "phi_mean": 0.104445,
+      "set_changed": 56,
+      "solvability_changed": 0
+    },
+    "mu": {
+      "disjoint": 24,
+      "disjoint_same_archive": 0,
+      "disjoint_same_target": 0,
+      "disjoint_solve_both": {
+        "flat160": 3,
+        "full": 1,
+        "nearest": 0,
+        "no_A": 3,
+        "no_I": 0,
+        "no_W": 5,
+        "original": 1
+      },
+      "disjoint_switches": {
+        "flat160": 5,
+        "full": 4,
+        "nearest": 0,
+        "no_A": 6,
+        "no_I": 0,
+        "no_W": 8,
+        "original": 4
+      },
+      "n": 160,
+      "phi_abs_mean": 1.076667,
+      "phi_mean": 1.076667,
+      "set_changed": 150,
+      "solvability_changed": 40
+    },
+    "yaw": {
+      "disjoint": 6,
+      "disjoint_same_archive": 0,
+      "disjoint_same_target": 0,
+      "disjoint_solve_both": {
+        "flat160": 0,
+        "full": 0,
+        "nearest": 0,
+        "no_A": 0,
+        "no_I": 0,
+        "no_W": 0,
+        "original": 1
+      },
+      "disjoint_switches": {
+        "flat160": 2,
+        "full": 0,
+        "nearest": 0,
+        "no_A": 0,
+        "no_I": 0,
+        "no_W": 0,
+        "original": 2
+      },
+      "n": 160,
+      "phi_abs_mean": 0.404445,
+      "phi_mean": 0.282222,
+      "set_changed": 114,
+      "solvability_changed": 40
+    }
+  }
+}
